@@ -62651,8 +62651,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-27T23:46:54.627Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18429574183152991"
+      }
+    },
     "createdAt": "2026-11-27T05:04:12.979Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -62673,7 +62677,8 @@
       "checkedAt": "2026-11-27T05:03:06.632Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-28T23:23:14.408Z"
   },
   {
     "id": "2bb7714d-c68c-4a12-b789-3c5ab49d0ff8",
