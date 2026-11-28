@@ -62781,8 +62781,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-27T22:08:04.922Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18111901049305336"
+      }
+    },
     "createdAt": "2026-11-27T07:09:38.700Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -62806,7 +62810,8 @@
       "pattern": "A",
       "checkedAt": "2026-11-27T07:09:37.360Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-28T20:19:40.362Z"
   },
   {
     "id": "ebb2ce83-b4ab-4cbf-87e6-3cd1d3cda2f9",
