@@ -65097,5 +65097,43 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "35948bd1-53ff-42f9-93b9-b6d7f08e8e3f",
+    "text": "🌊 Haeundae Beach – Busan’s most famous beach, lined with hotels and restaurants, crowds peak in summer.\nGamcheon Culture Village – colorful hillside walk with steep stairs, so wear comfy shoes.\nKTX from Seoul to Busan takes roughly 2.5–3 hours.\nWhich would you visit first: the beach or the art village?\n📖 Full guide: https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🎵 \"Beach Party\" by Martin Eigenmann is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 🌊 海雲台ビーチ – 釜山で最も有名なビーチで、ホテルやレストランが立ち並び、夏は混雑がピークです。甘川文化村 – カラフルな丘陵の散策路で急な階段が多いので、歩きやすい靴を履いてください。ソウルから釜山までのKTXは約2.5〜3時間です。まずはどちらに行きますか？ビーチとアート村、どちらが先ですか？\n\n🇨🇳 🌊 海云台海滩 – 釜山最著名的海滩，两旁有酒店和餐厅，夏季人潮最高。甘川文化村 – 色彩斑斓的山坡步道，楼梯陡峭，请穿舒适的鞋子。从首尔到釜山的KTX大约需要2.5–3小时。你会先去哪里？海滩还是艺术村？\n\n🇹🇼 🌊 海雲臺海灘 – 釜山最著名的海灘，兩旁有飯店和餐廳，夏季人潮最高。甘川文化村 – 色彩繽紛的山坡步道，階梯陡峭，請穿舒適的鞋子。從首爾到釜山的KTX約需2.5–3小時。你會先去哪裡？海灘還是藝術村？",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1795994708044-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-11-30T09:15:12.563Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-11-29T23:25:32.725Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gcf56ae4939df8a06c6eb4b535c895367f4e0105a6ba122890421550d55233d0f8b36250c0bc8ce2a73ac36665d93996aac1cd574f3baf4f823cdbd7ac294e84e_1280.jpg#pixabay=806951",
+      "https://pixabay.com/get/ge4f6b42e957cfb821d1f7d986748fc82cb44f633c365a7dc5f8212cebcf5513c8500d4bbd37b4bbca2f16b455645372688d9ec4f40cd4b70bea5d8996216967d_1280.jpg#pixabay=3938140",
+      "https://pixabay.com/get/g0a648eb3bbfecc3b251bedf29921a8924ee80c3721beb3ad0ef7e5379dcb3d90611be77da39b4d1103f76c4ccc7f87f1e0408f60d55b10a6cfc786f2168e7a9d_1280.jpg#pixabay=3845031"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook fails – first line does not make a specific promise or identify a confusion/mistake, it’s just a description.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-11-29T23:24:52.802Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-11-29T23:25:32.696Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
