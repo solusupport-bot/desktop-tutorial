@@ -87,7 +87,7 @@ numbers)는 중복 쪽이 미발행이라 같이 제거. 재발 방지: `scripts
   `queue_topic.js`는 큐에 올릴 플랫폼 캡션만 만든다(영상이 있으면 자막용 instagram 포함). 품질게이트 기준은 그대로.
 - **페이스북 주제 배정 = 장소 우선, 생활 정보는 연속 금지 (2026-11-29 사용자 결정: "렌트카·팁 같은 주제도 한번씩
   들어가도 괜찮아 연속으로 들어가지 않음 돼"):** 페이스북은 사진 필수라 렌터카·팁처럼 장소가 없는 주제는 한국+주제 일치
-  사진이 거의 없어 반복 반려됐다. `ensure-facebook-daily.js`는 장소 주제(`placeKeyword` 또는 category `attraction`)를
+  사진이 거의 없어 반복 반려됐다. `ensure-facebook-daily.js`는 장소 주제(category `attraction` — `placeKeyword`는 생활 정보 주제에도 있어 기준 아님)를
   LRU 순서로 먼저 고르고, 직전 페이스북 글이 장소 주제였을 때만 실행당 첫 시도에서 생활 정보 주제를 허용한다
   (`pickNextTopic`의 `prefer` 옵션). 생활 정보 주제를 페이스북에서 아예 빼거나, 연속 허용으로 바꾸지 말 것.
   테스트: `node --test scripts/ensure-facebook-daily.test.js`.

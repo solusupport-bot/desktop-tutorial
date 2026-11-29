@@ -32,9 +32,10 @@ const todayCount = () => {
 };
 
 // 2026-11-29 사용자 결정: 페이스북은 사진이 필수라 실제 장소 주제(경복궁·명동·해운대처럼
-// placeKeyword가 있는 주제)를 먼저 배정한다. 렌터카·팁 같은 생활 정보 주제도 "한 번씩은 괜찮다,
+// category가 attraction인 주제)를 먼저 배정한다. placeKeyword는 검색어라 "카카오페이"·"한국 식당 팁"
+// 같은 생활 정보 주제에도 붙어 있어 기준으로 쓰지 않는다(첫 적용에서 오분류 실측). 렌터카·팁 같은 생활 정보 주제도 "한 번씩은 괜찮다,
 // 연속으로만 안 들어가면 된다" — 직전 페이스북 글이 생활 정보 주제였으면 이번엔 장소 주제만 고른다.
-const isPlaceTopic = (topic) => Boolean(topic && (topic.placeKeyword || topic.category === 'attraction'));
+const isPlaceTopic = (topic) => Boolean(topic && topic.category === 'attraction');
 
 const lastFacebookTopicWasPlace = (topics) => {
   const bySource = new Map(topics.map((t) => [t.source, t]));
