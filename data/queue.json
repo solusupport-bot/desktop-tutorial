@@ -65009,5 +65009,45 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-11-29T09:27:05.060Z",
     "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "dbbf8d36-91cc-494f-bcf0-fab57ded2097",
+    "text": "Jeju Island can't be reached by KTX or any train—only by plane or a long ferry.\nHallasan, the island's volcano, is South Korea's tallest mountain and a popular hike.\nBecause public transit is limited, renting a car is the most practical way to explore Jeju.\n📖 Full guide: https://landinkorea.com/posts/korea-jeju-island.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🇯🇵 제주도는 KTX나 기차로 갈 수 없습니다. 비행기나 긴 페리만 이용할 수 있습니다. 제주도에는 한라산이라는 한국에서 가장 높은 산이 있습니다. 또한 한라산은 인기 있는 등반지입니다. 그러나 공공교통이 제한적이기 때문에 자동차를 임대하는 것이 제주도를 탐험하는 가장 현실적인 방법입니다.\n\n🇨🇳 济州岛不能通过KTX或任何火车到达，只能通过飞机或长途渡轮。济州岛上的火山是韩国最高的山脉，也是热门的徒步旅行目的地。由于公交车有限，租车是探索济州岛的最实用方法。\n\n🇹🇼 濟州島不能透過KTX或任何火車到達，只能透過飛機或長途渡輪。濟州島上的火山是韓國最高的山脈，也是熱門的徒步旅行目的地。由於公交車有限，租車是探索濟州島的最實用方法。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1795965943726-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1795965943726-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-11-29T23:53:56.347Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-11-29T15:26:00.296Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g1ec2713ee01e454632f7828b1df354b9dd070e5f26daa15858b96ddf640dab8b41f54cd90380dcf51e54bb2ef533b9be5bdf08a2c28eca96b22249dd64666d4f_1280.jpg#pixabay=1594587",
+      "https://pixabay.com/get/g1a5e8a6625a97cf99adfe89931cb7e4d039a7eec6cd5760cc54fa820e36fc51b5777cad62129552169517c9229b132f76e2fcdbd74562488469167ff47b1a78e_1280.jpg#pixabay=4926473",
+      "https://pixabay.com/get/gfbcfcfc35331394e2cf4b75597b3e14d4e3d5b8429bfc0f9e5bb18d9aec5a0f72fcfdcf0b2442c5163cf2e26bd0c6eb4e0d3d54904a10f36c36968da020a7001_1280.jpg#pixabay=6929634"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Jeju Island",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: payoff missing – after stating train limitation, the post doesn't provide the promised details about travel options, only mentions Hallasan and car rental. | facebook: reaction missing – no call to comment, save, or share is included.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-11-29T15:25:34.706Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-11-29T15:26:00.273Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-jeju-island.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
