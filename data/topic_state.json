@@ -1,18 +1,6 @@
 {
-  "lastIndex": 31,
+  "lastIndex": 62,
   "history": [
-    {
-      "index": 55,
-      "topic": "Mobile payments in Korea: Kakao Pay, Naver Pay, and why Apple Pay doesn’t work",
-      "at": "2026-11-28T15:26:42.004Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 56,
-      "topic": "Public bathhouse culture in Korea beyond the jjimjilbang: the mogyoktang rules",
-      "at": "2026-11-28T15:26:45.196Z",
-      "source": "instagram-fill"
-    },
     {
       "index": 40,
       "topic": "Learning to read Hangul in a weekend — and why romanized signs still confuse you",
@@ -1200,6 +1188,18 @@
       "topic": "Hailing a taxi in Korea: Kakao T vs. street taxis vs. airport 'deluxe' cabs",
       "at": "2026-11-29T18:24:46.939Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 32,
+      "topic": "Why Google Maps fails in Korea and how the road-name address system actually works",
+      "at": "2026-11-29T18:24:51.458Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 62,
+      "topic": "Changdeokgung Secret Garden: how the timed Huwon tickets actually work",
+      "at": "2026-11-29T18:24:55.304Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -2633,7 +2633,9 @@
     "https://pixabay.com/get/g1ec2713ee01e454632f7828b1df354b9dd070e5f26daa15858b96ddf640dab8b41f54cd90380dcf51e54bb2ef533b9be5bdf08a2c28eca96b22249dd64666d4f_1280.jpg#pixabay=1594587",
     "https://pixabay.com/get/g1a5e8a6625a97cf99adfe89931cb7e4d039a7eec6cd5760cc54fa820e36fc51b5777cad62129552169517c9229b132f76e2fcdbd74562488469167ff47b1a78e_1280.jpg#pixabay=4926473",
     "https://pixabay.com/get/gfbcfcfc35331394e2cf4b75597b3e14d4e3d5b8429bfc0f9e5bb18d9aec5a0f72fcfdcf0b2442c5163cf2e26bd0c6eb4e0d3d54904a10f36c36968da020a7001_1280.jpg#pixabay=6929634",
-    "https://pixabay.com/get/gd1803b1ca615e99c59e6e8347ff2f8785f260f20e94508ea5ed0c800fe7a2d016b83ec7d908dcb8d356ff265107d0553876d88f1f219845b90b675299d66f2e2_1280.jpg#pixabay=5383202"
+    "https://pixabay.com/get/gd1803b1ca615e99c59e6e8347ff2f8785f260f20e94508ea5ed0c800fe7a2d016b83ec7d908dcb8d356ff265107d0553876d88f1f219845b90b675299d66f2e2_1280.jpg#pixabay=5383202",
+    "https://pixabay.com/get/gab6dea17dc8712de00a17e23fd2b3cb279a11e3276ddcee722b7b7824a62267cb87a1607fb262b4f33ea9a0829ebb91bd97ef570c6858d03cfe7f0b3dd8ba02d_1280.jpg#pixabay=7095482",
+    "https://pixabay.com/get/ga0aeac6ab30ad0974bf3c4acc9d2c5d3f3165a34d06313fd89882734aee946a7a6649d3304666d10df6c748ea3d278d25e5539b4fa91f8ccf9969b0ecec1c043_1280.jpg#pixabay=7366039"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
