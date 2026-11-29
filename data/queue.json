@@ -64491,5 +64491,90 @@
       "pattern": "A"
     },
     "processedAt": "2026-11-28T17:05:47.231Z"
+  },
+  {
+    "id": "16fe3958-74a2-401f-892d-82010adca30c",
+    "text": "At the subway exit in Seoul, can I grab a concert ticket from the CU counter?\n\nYes—you can buy concert and show tickets at CU, GS25, and 7‑Eleven counters across Seoul.\n\nThey’re open 24 h, have microwaves, hot water and even ATMs, so you can heat a meal while you wait. Watch for 1+1 or 2+1 stickers—those bundles save you more than buying items separately. Did you ever find a surprise service at a Korean convenience store? Share your story! Open the Land in Korea link in my profile.\n\n🇯🇵 セウルの地下鉄出口でコンサートチケットをCUカウンターで買えるか？　はい、CU、GS25、セブンイレブンカウンターでコンサートやショーチケットが購入できるよ。\n\n🇨🇳 在首尔地铁出口可以在CU柜台买演唱会票吗？是的，在首尔CU、GS25、7-11柜台都可以购买演唱会和表演票。\n\n🇹🇼 在首爾地鐵出口可以在CU櫃台買演唱會票嗎？是的，在首爾CU、GS25、7-11櫃台都可以購買演唱會和表演票。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-29T21:06:16.351Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-29T00:25:14.156Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Convenience store hacks",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽고, 사실 주장도 크게 문제 없으며 여행자에게 유용한 정보다.",
+      "model": "groq",
+      "checkedAt": "2026-11-29T00:25:11.253Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-convenience-store-hacks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "a3c66ffb-109d-4fe5-9cd6-d0b9627a026f",
+    "text": "Do I need a heavy raincoat for the July monsoon when I land at Incheon Airport?\n\nNo—just a compact umbrella and breathable, light clothing will keep you dry and comfortable.\n\nSummer (June‑Aug) in Korea is hot and humid, so pack quick‑dry shirts, shorts and a small umbrella. Winter (Dec‑Feb) can bring heavy snow outside Seoul; bring a proper coat and layer your outfits. What season are you planning to visit? Open the Land in Korea link in our profile for more.\n\n🇯🇵 インチョン空港着陸時は、7月の台風シーズンに大雨が降るのを心配する必要はありません。小さな傘と軽く、息が利く服を着ると、雨に濡れることなく快適に過ごせます。\n\n🇨🇳 到达仁川国际机场时，不需要一件大雨衣，仅需携带一把小雨伞和轻薄、透气的衣物即可避雨。\n\n🇹🇼 到達仁川國際機場時，不需要一件大雨衣，僅需攜帶一把小雨傘和輕薄、透氣的衣物即可避雨。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-29T14:39:50.520Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-29T00:25:47.503Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seasonal packing & weather tips",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Caption is relevant, well-formed, factually reasonable and provides useful packing tips.",
+      "model": "groq",
+      "checkedAt": "2026-11-29T00:25:34.641Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seasonal-packing-weather-tips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "f30f7324-0a29-42c8-a5c1-a55e044924a5",
+    "text": "Need a taxi in Hongdae after 11 PM and worried the driver will ignore you?\n\nKakao T works with most foreign numbers, sets the drop‑off in Korean, and the base fare starts at ₩4,800.\n\nStreet hailing still works in busy spots, but after midnight in nightlife areas you’ll compete with many riders. Night surcharge adds 40% from 11 PM‑2 AM (20% 10‑11 PM & 2‑4 AM), and drivers may favor passengers heading their preferred direction. What’s the most unexpected taxi moment you’ve experienced in Seoul? Open the Land in Korea link in my profile for more.\n\n🇯🇵 ハンギョレ区で深夜にタクシーを呼びますか？\n\n🇨🇳 在韩国汉阳区深夜打车时担心司机会忽视你吗？\n\n🇹🇼 在韓國漢陽區深夜打車時擔心司機會忽視你嗎？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-29T05:58:58.000Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-11-29T00:27:13.409Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hailing a taxi in Korea: Kakao T vs. street taxis vs. airport 'deluxe' cabs",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Night surcharge percentages appear inaccurate, making factual claim questionable",
+      "model": "groq",
+      "checkedAt": "2026-11-29T00:27:12.339Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-11-29T00:27:13.389Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-hailing-a-taxi-in-korea-kakao-t-vs-street-taxis-vs-airport-deluxe-cabs.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
