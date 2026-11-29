@@ -64761,5 +64761,61 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7263fce2-e1aa-4487-bf66-11789655ca3e",
+    "text": "Will the coin lockers at Seoul Station be empty on a Saturday?\n\nAlmost always they’re full on weekends— you’ll rarely find an empty slot.\n\nInstead, use the luggage storage counters in Myeongdong or Hongdae; they charge a flat daily rate and stay available. If you need a place after checkout, ask your hotel first—they often keep bags for free. What’s the most surprising storage hack you’ve discovered in Korea? Open the Land in Korea link in our profile for details.\n\n🇯🇵 토요일 서울역 동전 보관함이 빈 상태일 확률이 거의 없어요. 대신 미용동이나 홍대에 있는 수하물 보관대가 있습니다. 요금은 일일 정액이며 24시간 운영합니다. 호텔에서 체크아웃 후에 어디에 맡길지 고민될 때는 호텔에 문의해보세요. 대부분 무료로 보관해 줍니다.\n\n🇨🇳 周六日韩首尔站的硬币储物柜几乎总是满的。建议去明洞或弘大找储物柜代替，价格是每日固定费用，24小时可用。如果您需要在退房后存放行李，先问问酒店他们是否免费存放。\n\n🇹🇼 周六日韓首爾站的硬幣儲物櫃幾乎總是滿的。建議去明洞或弘大找儲物櫃代替，價格是每日固定費用，24小時可用。如果您需要在退房後存放行李，先問問酒店他們是否免費存放。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-29T03:39:49.784Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-29T02:24:35.309Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Luggage storage & forwarding services",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 맞으며 문장이 자연스럽고, 과장된 사실이 없고 여행자에게 유용한 정보를 제공합니다.",
+      "model": "groq",
+      "checkedAt": "2026-11-29T02:24:31.565Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-luggage-storage-forwarding-services.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c3e5f576-1b6d-431c-a77e-f6529c5fa5c0",
+    "text": "I'm at Seoul Station buying a ticket to Busan—do I have to take the KTX?\n\nNo—SRT also runs Seoul‑Busan high‑speed trains from Suseo Station, same 2.5‑hour ride for ₩54,400.\n\nChoose based on where you start: Seoul Station serves central districts, while Suseo is convenient for southeastern neighborhoods. Both require a seat reservation in advance—no hop‑on like the intercity bus. Which station will you start from? Check the full guide via the Land in Korea link in our profile.\n\n🇯🇵 Suseo駅からでも高速列車が走っています。\n\n🇨🇳 从Suseo站也能坐高速列车去 부산！\n\n🇹🇼 從Suseo站也能坐高速列車去釜山!",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-29T22:06:29.180Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-29T02:25:03.411Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "KTX vs. SRT vs. intercity bus for long-distance travel",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 부합하고 문장이 자연스럽으며 사실도 크게 문제되지 않아 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-11-29T02:24:41.925Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-ktx-vs-srt-vs-intercity-bus-for-long-distance-travel.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
