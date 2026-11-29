@@ -64932,5 +64932,72 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-11-29T08:38:50.696Z",
     "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1de77c10-0cf5-469a-9722-0e3b62ad2da6",
+    "text": "Cherry blossoms bloom first in Jeju, Busan, and Changwon around late March.\nThey reach Seoul in early April.\nAutumn colors start in Seoraksan in early‑mid October, then hit Seoul late October‑early November.\n📖 Full guide: https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🎬 Video source: Pixabay\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 제주도, 부산, 창원에서 3월 후반에 벚꽃이 피고, 서울에는 4월 초에 피는 것을 볼 수 있습니다. 추분색은 서라벌산에서 10월 중순에 시작되어, 10월 말부터 11월 초까지 서울에 도달합니다.\n\n🇨🇳 春天，济州岛、釜山和昌原的樱花会在3月下旬开放，首尔会在4月初开放。秋天，西拉山的落叶树会在10月中旬开始变色，然后在10月下旬至11月初到达首尔。\n\n🇹🇼 春天，濟州島、釜山和昌原的櫻花會在3月下旬开放，首爾會在4月初开放。秋天，西拉山的落葉樹會在10月中旬開始變色，然後在10月下旬至11月初到達首爾。",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1795944316786-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-11-29T10:09:27.020Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-11-29T09:25:18.994Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2022/03/27/112144-693362069_large.mp4",
+    "videoAttribution": "Pixabay",
+    "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제인 벚꽃과 단풍 시기 안내에 단풍 내용이 빠져 있어 주제와 완전 일치하지 않는다",
+      "model": "groq",
+      "checkedAt": "2026-11-29T09:24:59.044Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-11-29T09:25:18.973Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "574461a6-e7b6-4ff6-a5f2-8669b131903e",
+    "text": "🎎 Don’t wander into Gyeongbokgung at any hour—most miss the royal guard ceremony because they arrive at the wrong time.\nThe ceremony follows a strict schedule, and the palace also houses the National Folk Museum you can explore while you wait.\nRemember, Gyeongbokgung is closed on Tuesdays, so plan your visit for any other day to see the guard change and enjoy free entry in a hanbok.\n📖 Full guide: https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🎵 \"Korean taste (146 bpm)\" by Prana Yama is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 🎎 朝昼夜問わず景福宮に入らないでください—多くの人は時間を間違えて王宮衛兵交代式を見逃します。式は厳格なスケジュールで行われ、待ち時間には国立民俗博物館を見学できます。景福宮は火曜が休館なので、他の日に訪れて衛兵交代を観賞し、韓服での無料入場を楽しんでください。\n\n🇨🇳 🎎 不要随意进入景福宫——大多数人因为时间不对而错过守卫交接仪式。仪式严格按时进行，宫内还有国立民俗博物馆，可在等候时参观。记得景福宫周二闭馆，请安排在其他日子前往观看交接仪式，并穿韩服免费入场。\n\n🇹🇼 🎎 請勿隨意進入景福宮——大多數人因時間錯誤而錯過守衛交接儀式。儀式依照嚴格時間表進行，宮內亦有國立民俗博物館，可在等候時參觀。記得景福宮每週二閉館，請安排在其他日子前往觀看交接儀式，並穿韓服免費入場。",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1795944399945-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-11-29T10:55:23.845Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-11-29T09:27:05.081Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g6995899316cb1cea617e02a14d8db63200e24c9fc4099ae1683685ac7d7ae5ab068610700d40ccb95132f6c40c91c167_1280.jpg#pixabay=96646",
+      "https://pixabay.com/get/gfeb6f6c32227801ad51f4a14c8993326152fec07670081bbd1151c6441c1b72703d9189ca5a8da2f8585e027569419fa2617d6a0fa110a0be68fcebcc8feddd3_1280.jpg#pixabay=7490465"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gyeongbokgung Palace",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: payoff - does not provide the specific ceremony times promised in the hook | facebook: reaction - no call to comment, save, or share",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-11-29T09:26:28.449Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-11-29T09:27:05.060Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
