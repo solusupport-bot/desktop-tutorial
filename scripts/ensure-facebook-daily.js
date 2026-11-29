@@ -31,6 +31,23 @@ const todayCount = () => {
   }).length;
 };
 
+// 2026-11-29 사용자 결정: 페이스북은 사진이 필수라 실제 장소 주제(경복궁·명동·해운대처럼
+// placeKeyword가 있는 주제)를 먼저 배정한다. 렌터카·팁 같은 생활 정보 주제도 "한 번씩은 괜찮다,
+// 연속으로만 안 들어가면 된다" — 직전 페이스북 글이 생활 정보 주제였으면 이번엔 장소 주제만 고른다.
+const isPlaceTopic = (topic) => Boolean(topic && (topic.placeKeyword || topic.category === 'attraction'));
+
+const lastFacebookTopicWasPlace = (topics) => {
+  const bySource = new Map(topics.map((t) => [t.source, t]));
+  const queue = loadQueue();
+  for (let i = queue.length - 1; i >= 0; i -= 1) {
+    const item = queue[i];
+    if (!(item.platforms || []).includes('facebook') || item.status === 'rejected') continue;
+    const topic = bySource.get(item.topic);
+    if (topic) return isPlaceTopic(topic);
+  }
+  return false;
+};
+
 const lastFacebookStatus = () => {
   const queue = loadQueue();
   for (let i = queue.length - 1; i >= 0; i -= 1) {
@@ -54,8 +71,11 @@ const main = async () => {
   while (todayCount() < TARGET_PER_DAY && attempts < MAX_ATTEMPTS && !budget.exhausted()) {
     attempts += 1;
     const historyLengthBefore = loadState().history.length;
-    const topicAndSeed = pickNextTopic(topics, 'facebook-fill');
-    log.ok(`시도 ${attempts}/${MAX_ATTEMPTS}: ${topicAndSeed.topic.source}`);
+    // 생활 정보 주제는 직전 페이스북 글이 장소 주제였고 이번 실행의 첫 시도일 때만 허용한다
+    // (그 시도가 사진 없음으로 떨어지면 나머지 시도는 장소 주제로).
+    const allowLifeTopic = attempts === 1 && lastFacebookTopicWasPlace(topics);
+    const topicAndSeed = pickNextTopic(topics, 'facebook-fill', allowLifeTopic ? {} : { prefer: isPlaceTopic });
+    log.ok(`시도 ${attempts}/${MAX_ATTEMPTS}${isPlaceTopic(topicAndSeed.topic) ? ' [장소]' : ' [생활 정보]'}: ${topicAndSeed.topic.source}`);
     try {
       const run = await budget.withinBudget(queueOneTopic(topicAndSeed, [0, 24], ['facebook']), topicAndSeed.topic.source);
       if (run.timedOut) {
@@ -86,7 +106,9 @@ const main = async () => {
   }
 };
 
-main().then(() => process.exit(0)).catch((err) => {
+if (require.main === module) main().then(() => process.exit(0)).catch((err) => {
   log.err(`Facebook 하루 목표 보충 실패: ${err.message}`);
   process.exit(1);
 });
+
+module.exports = { isPlaceTopic, lastFacebookTopicWasPlace };
