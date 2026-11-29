@@ -1,8 +1,8 @@
 {
   "groq-vision": {
-    "until": "2026-11-29T04:27:29.355Z",
+    "until": "2026-11-29T06:20:31.217Z",
     "reason": "Rate limit reached for model `qwen/qwen3.8-27b` in organization `org_01kzzdmjzveggs757apxyanzes` service tier `on_demand` on tokens per day (TPD): Limit 200000,",
-    "markedAt": "2026-11-29T03:27:29.355Z"
+    "markedAt": "2026-11-29T05:20:31.218Z"
   },
   "groq:openai/gpt-oss-120b": {
     "until": "2026-11-28T11:12:06.097Z",
