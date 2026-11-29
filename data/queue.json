@@ -64827,5 +64827,39 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-ktx-vs-srt-vs-intercity-bus-for-long-distance-travel.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "ff88232b-5087-4591-97fc-33ef94f31ac5",
+    "text": "The National Museum of Korea in Yongsan offers free entry to its permanent galleries, Children’s Museum, and free special exhibitions.\nOpen daily 9:30 a.m.–5:30 p.m., with extended hours to 9:00 p.m. on Wednesdays and Saturdays (last entry 30 min before closing).\nReach it via Line 4 or the Gyeongui‑Jungang Line to Ichon Station, Exit 2.\n📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🇯🇵 국립중앙박물관(용산)에서는 영구전시관, 어린이 박물관, 무료특별전시관에 무료로 입장할 수 있습니다. 매일 9:30-17:30까지 개장하며, 수요일과 토요일은 21:00까지 개장합니다(입장 마감 30분 전까지). Ichon역 2번 출구에서 Line 4 또는 경의중앙선으로 갈 수 있습니다.\n\n🇨🇳 韩国国家博物馆(용산)开放时间每天9:30-17:30,周三和周六延长时间至21:00(最后入场时间30分钟前). 可以通过Line 4或京义中央线到伊川站2号出口.\n\n🇹🇼 韓國國家博物館(龍山)免費參觀時間每天9:30-17:30,星期三及星期六延長時間至21:00(最後入場時間30分鐘前). 可以透過Line 4或京義中央線到伊川站2號出口.",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1795940602816-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1795940602816-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-11-30T00:07:20.989Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-11-29T08:23:24.567Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g790e62689878adbe6f8f9fe7641869065bd996ff6581118d5cc7cb4fdbd3aef8967907c2b90620f4fd3fae9b48d71eff1404b92c7c2a0acdc5e8e8579d08f390_1280.jpg#pixabay=929494"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "National Museum of Korea: free entry, the galleries to see first, and the Room of Quiet Contemplation",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제에 포함된 '첫 번째로 볼 갤러리'와 '조용한 사색의 방'에 대한 언급이 없으며, 내용이 주제와 완전히 일치하지 않습니다.",
+      "model": "groq",
+      "checkedAt": "2026-11-29T08:22:19.243Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-11-29T08:23:24.526Z",
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
