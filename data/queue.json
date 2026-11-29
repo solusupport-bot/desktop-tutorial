@@ -63418,8 +63418,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-28T08:10:29.456Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18130303307482015"
+      }
+    },
     "createdAt": "2026-11-28T02:41:02.279Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -63436,7 +63440,8 @@
       "checkedAt": "2026-11-28T02:40:49.724Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-mobile-payments-in-korea-kakao-pay-naver-pay-and-why-apple-pay-doesn-t-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-mobile-payments-in-korea-kakao-pay-naver-pay-and-why-apple-pay-doesn-t-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-29T08:20:41.477Z"
   },
   {
     "id": "de66e352-dadd-4124-9a5a-85698af2d1b2",
