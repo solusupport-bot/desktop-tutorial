@@ -64576,5 +64576,89 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-11-29T00:27:13.389Z",
     "blogUrl": "https://landinkorea.com/posts/korea-hailing-a-taxi-in-korea-kakao-t-vs-street-taxis-vs-airport-deluxe-cabs.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "5238e6ef-84b3-4529-9ea3-23b09f72c6b6",
+    "text": "Booked a noraebang in Gangnam and assumed you'd join a crowd‑style karaoke night.\n\nActually, a noraebang is a private room you rent by the hour for just your group – the opposite of a Western karaoke bar.\n\nThe song machines include English search and thousands of English tracks, so you can sing in English without hassle. Split the hourly fee among all guests; otherwise the cost can add up quickly even though rooms are cheap. What was the biggest surprise when you first walked into a Korean karaoke room? Open the Land in Korea link in our profile.\n\n🇯🇵 ノ래방はグループ専用の時間貸しプライベートルームです。\n\n🇨🇳 noraebang是按小时租用的私人包间，供你的团队使用。\n\n🇹🇼 noraebang是按小時租用的私人包間，供你的團隊使用。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-29T23:46:58.842Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-29T00:50:57.414Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Noraebang etiquette: how Korean karaoke actually works for first-timers",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 맞으며 문장이 자연스럽고 사실도 과장되지 않아 여행 콘텐츠로 충분히 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-11-29T00:50:42.949Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1ce0cefd-1194-4e0f-b8cb-00476b9c7766",
+    "text": "Will cherry blossoms be in bloom in Seoul if I land on April 5th?\n\nThey usually hit Seoul in early April after opening in Jeju and Busan in late March.\n\nCheck the KMA’s bloom forecast map a couple weeks before you go for the exact dates. Avoid booking weeks ahead of the forecast; a cold spell can push the bloom a week later. What’s your preferred blossom spot, and did you check the forecast? Open the Land in Korea link in profile.\n\n🇯🇵 4月5日に来韓した場合、ソウルの桜が咲いているか？通常は3月下旬に済州島・釜山で開花し、4月初旬にソウルに到着する。\n\n🇨🇳 4月5号来韩的你，韩国樱花会开花吗？一般来说，3月下旬在济州岛和釜山开花，4月初旬到达首尔。\n\n🇹🇼 4月5日來韓的你，韓國櫻花會開花嗎？一般來說，三月下旬在濟州島和釜山開花，四月初旬到達首爾。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-29T08:17:38.896Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-29T00:52:17.129Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Caption is relevant, well‑formed, factually reasonable and offers useful timing advice.",
+      "model": "groq",
+      "checkedAt": "2026-11-29T00:51:21.003Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1dd150b8-2c66-4a41-976d-c89a18e165f4",
+    "text": "At a Lotteria drive‑through in Seoul, do you have to speak Korean to place your order?\n\nYes—look for a small ‘ENGLISH’ or flag icon on the corner; one tap switches the whole menu to English.\n\nChains like Mom’s Touch, Starbucks and Baskin‑Robbins have English menus on their kiosks for years. If a kiosk is truly Korean‑only, Google Translate’s camera mode can read the screen in a pinch. Did you ever get stuck at a Korean kiosk before you knew this? Open the Land in Korea link in the profile.\n\n🇯🇵 韓国語で注文する必要がある？ Lotteriaのドライブスルーで英語メニューを探せ。\n\n🇨🇳 在韩国Lotteria的自助餐厅，是否必须用韩语点餐？\n\n🇹🇼 在韓國的樂天食品店，是否必須用韓語點餐？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-29T17:59:39.607Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-29T00:53:13.023Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Unmanned kiosk ordering in Korea: why humans are disappearing from the counter",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련 있고 문장도 자연하며 사실도 적절해 여행 정보로 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-11-29T00:52:37.337Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-unmanned-kiosk-ordering-in-korea-why-humans-are-disappearing-from-the-counter.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
