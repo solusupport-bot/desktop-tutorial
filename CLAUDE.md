@@ -91,6 +91,13 @@ numbers)는 중복 쪽이 미발행이라 같이 제거. 재발 방지: `scripts
   LRU 순서로 먼저 고르고, 직전 페이스북 글이 장소 주제였을 때만 실행당 첫 시도에서 생활 정보 주제를 허용한다
   (`pickNextTopic`의 `prefer` 옵션). 생활 정보 주제를 페이스북에서 아예 빼거나, 연속 허용으로 바꾸지 말 것.
   테스트: `node --test scripts/ensure-facebook-daily.test.js`.
+- **원인 7 — Cloudflare 비전 "빈 응답" + Pexels 월 한도 소진 (2026-11-29, 사용자: "페이스북 글 안올라갔고 전체적인
+  자동화 확인다시해줘라"):** ① gemma-4가 기본으로 생각(reasoning)부터 써서 max_tokens 400을 다 쓰고 답이 비었다 —
+  그래서 모든 사진 검증이 Groq로 넘어가 Groq 하루 한도를 태웠다. `cfBody`에 `chat_template_kwargs:{enable_thinking:false}`
+  (같은 사진 35토큰·약 3.7 Neurons로 판정, `scripts/diagnose-media-sources.js`로 실측). **이 옵션을 빼지 말 것.**
+  ② Pexels 월 25,000회 소진(`x-ratelimit-remaining: 0`, 2026-12-15 초기화) — 검색어 하나당 최대 8페이지를 뒤져
+  요청이 8배로 늘어난 게 원인. 이제 월 한도 소진 응답이면 `quota_state`에 'pexels'로 기록하고 초기화 시각까지 안 부른다.
+  ③ `UNSPLASH_ACCESS_KEY`가 워크플로 env에 빠져 있어 Unsplash 보충이 한 번도 안 돌았다 — scheduler/daily-topic에 추가.
 - **원인 4 — 인스타 영상이 블로그 글 대기에 묶임:** 블로그 글이 없는 주제는 SNS 발행을 미루는데, 인스타 단독
   글은 캡션 링크가 안 눌려 기다릴 이유가 없다 → `claimDuePosts`에서 인스타 단독 글은 이 대기에서 제외.
 

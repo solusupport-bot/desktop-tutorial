@@ -38,4 +38,14 @@ const cf = async () => {
   }
 };
 
-(async () => { await pexels(); await cf(); })();
+const unsplash = async () => {
+  const key = process.env.UNSPLASH_ACCESS_KEY;
+  console.log('UNSPLASH key present:', Boolean(key), 'TOUR key present:', Boolean(process.env.TOUR_AUDIO_GUIDE_API_KEY));
+  if (!key) return;
+  try {
+    const r = await axios.get('https://api.unsplash.com/search/photos?query=seoul&per_page=1', { headers: { Authorization: `Client-ID ${key}` } });
+    console.log('UNSPLASH status', r.status, 'remaining', r.headers['x-ratelimit-remaining'], 'total', r.data.total);
+  } catch (e) { console.log('UNSPLASH ERROR', e.response && e.response.status); }
+};
+
+(async () => { await pexels(); await unsplash(); })();
