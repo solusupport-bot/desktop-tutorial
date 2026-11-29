@@ -8,5 +8,10 @@
     "until": "2026-11-28T11:12:06.097Z",
     "reason": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kzzdmjzveggs757apxyanzes` service tier `on_demand` on tokens per day (TPD): Limit 2000",
     "markedAt": "2026-11-28T10:12:06.097Z"
+  },
+  "pexels": {
+    "until": "2026-12-15T12:24:24.000Z",
+    "reason": "Pexels 429 x-ratelimit-remaining=0",
+    "markedAt": "2026-11-29T08:27:22.174Z"
   }
 }
