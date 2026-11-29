@@ -65054,5 +65054,38 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-11-29T15:26:00.273Z",
     "blogUrl": "https://landinkorea.com/posts/korea-jeju-island.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "19368eea-52c4-49a6-8108-90f7b8f20616",
+    "text": "Don’t assume you need a car—take the KTX-Eum from Seoul to Andong Station.\nFrom Andong Station, hop the local bus that stops right at Hahoe Village.\nMask-dance performances follow the schedule posted at the village entrance—check it before you go.\nWhich performance time did you enjoy most on your visit?\n📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🇯🇵 車を必要としないように、KTX-Eumでソウルから安東駅まで移動してください。安東駅から、村の入り口でポスターに記載されているスケジュールに従って、村に近いバスに乗ります。.maskダンスのパフォーマンスは村の入り口でポスターに記載されているスケジュールに従ってください。\n\n🇨🇳 不必租用车辆，乘坐KTX-Eum从首尔到安东站。从安东站乘坐附近的公交车，按照村庄入口的海报时间表观看.mask舞蹈表演的时间表，请在村庄入口查看。\n\n🇹🇼 不必租用車輛，乘坐KTX-Eum從首爾到安東站。從安東站乘坐附近的公車，按照村莊入口的海報時間表觀看.mask舞蹈表演的時間表，請在村莊入口查看。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1795972964998-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1795972964998-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-11-29T22:20:52.217Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-29T17:22:46.925Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gd1803b1ca615e99c59e6e8347ff2f8785f260f20e94508ea5ed0c800fe7a2d016b83ec7d908dcb8d356ff265107d0553876d88f1f219845b90b675299d66f2e2_1280.jpg#pixabay=5383202"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Andong Hahoe Village from Seoul: the KTX-Eum, the bus to the village, and the mask dance schedule",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 부합하고 자연스럽게 작성돼 있어 발행해도 좋다",
+      "model": "groq",
+      "checkedAt": "2026-11-29T17:22:30.549Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
