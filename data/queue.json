@@ -64895,5 +64895,42 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-11-29T08:28:20.787Z",
     "blogUrl": "https://landinkorea.com/posts/korea-gwangjang-market-what-to-eat-when-stalls-close-and-how-to-avoid-overpaying.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7538f4e5-58be-4142-9b7f-5c6c5c9375e0",
+    "text": "Don’t try to walk into Huwon anytime – only 100 visitors per guided, timed session.\nBook half of the tickets online; bookings open at 10 a.m. exactly six days ahead on the official palace site.\nAdult entry costs ₩5,000 (plus the palace fee ₩3,000) and ₩2,500 for kids 7‑18.\n📖 Full guide: https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 ハヌォンへの入場は、1時間ごとに最大100名までのガイド付きセッションで行われます。予約は公式パラソルサイトで6日前に10時より開始されます。成人用の入場料は ₩5,000（パラソル料金 ₩3,000を含み）、子供（7歳以上18歳）用の入場料は ₩2,500です。\n\n🇨🇳 不要试图走进华文 anytime – 只有100名的参观者每个带时限的导游会。预订一半的门票在官方宫殿网站上，预订开始于10点，六天前。成人入场费为₩5,000（宫殿费用₩3,000）和₩2,500为7-18岁的儿童。\n\n🇹🇼 不要試圖走進華文任何時間 – 只有100名參觀者每個帶時限的導遊會。預訂半數的門票在官方宮殿網站上，預訂開始於10點，六天前。成人入場費為₩5,000（宮殿費用₩3,000）和₩2,500為7-18歲的兒童。",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1795941528279-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-11-29T09:49:49.227Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-11-29T08:38:50.729Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gf0a226fc6127d7eaa0301feb22a6093edb208af36ab0b65ee3668dcbbec6659fe7e2429db1827edcc40f1ce28372780214fb5421e49f3abd42bdf3468b7095a0_1280.jpg#pixabay=4846172",
+      "https://pixabay.com/get/gebdb537c9b7e908bd92397a6cc2ae7a9e0814d54a7140dd748d6367e3591bda08233f701689aff71bb77da426d224c2097a3ec0db2016ae722a685bd0f466121_1280.jpg#pixabay=4595784"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Changdeokgung Secret Garden: how the timed Huwon tickets actually work",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: reaction missing – no call to comment, save, or share.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-11-29T08:38:33.880Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-11-29T08:38:50.696Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
