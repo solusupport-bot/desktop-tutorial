@@ -64861,5 +64861,39 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-11-29T08:23:24.526Z",
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "13fb10be-3044-4710-8d69-9bf13cc8f4d7",
+    "text": "Think Gwangjang’s food stalls stay open past 11 p.m.? They actually close at 11 p.m. 🍽️\nArrive early— the market’s food alley starts serving crispy bindaetteok at 9 a.m., so you won’t miss the must‑try dishes.\nRemember fabric shops shut on Sundays, and use Jongno 5‑ga Exit 8 or Euljiro 4‑ga Exit 4 for the quickest entrance.\n📖 Full guide: https://landinkorea.com/posts/korea-gwangjang-market-what-to-eat-when-stalls-close-and-how-to-avoid-overpaying.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🇯🇵 「広蔵市場の屋台は午後11時まで営業していると思っていませんか？実際は11時に閉まります 🍽️\n早めに来てください—食堂街は午前9時からカリッとしたビンデトックを提供開始ですので、必食メニューを逃しません。\n布地店は日曜日は閉まっているので、最も近い入口は鍾路5街8番出口か、乙支路4街4番出口です。」\n\n🇨🇳 以为广藏市场的小吃摊会营业到晚上11点？其实它们在晚上11点就关门了 🍽️\n早点到——市场的美食巷从上午9点开始供应酥脆的绿豆煎饼，这样你就不会错过必尝的菜品。\n记得布料店周日休息，建议使用钟路5街8号出口或乙支路4街4号出口进入。\n\n🇹🇼 以為廣藏市場的小吃攤會營業到晚上11點？其實它們在晚上11點就關門了 🍽️\n早点到——市場的美食巷從上午9點開始供應酥脆的綠豆煎餅，這樣你就不會錯過必嘗的菜品。\n記得布料店週日休息，建議使用鍾路5街8號出口或乙支路4街4號出口進入。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1795940896249-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1795940896249-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-11-29T10:59:14.047Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-11-29T08:28:20.817Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/ga8e22f144a422af5faabe6e3a4636219024358505783ef40a351ad8eaa834a139330d99e6e92f2818a5972e137a4c4f5be32d6c47b4416cb20c801d12b8184a1_1280.jpg#pixabay=344598"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying",
+    "qualityGate": {
+      "pass": false,
+      "reason": "캡션에 과도한 가격 방지 방법이 누락돼 주제 전체와 완전히 연결되지 않는다",
+      "model": "groq",
+      "checkedAt": "2026-11-29T08:28:05.781Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-11-29T08:28:20.787Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-gwangjang-market-what-to-eat-when-stalls-close-and-how-to-avoid-overpaying.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
