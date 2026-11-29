@@ -6,3 +6,6 @@ data/topic_state.json merge=jsonmerge
 data/topic_bank.json merge=jsonmerge
 data/topic_blog_links.json merge=jsonmerge
 data/blog_content_queue.json merge=jsonmerge
+# 2026-11-29: 미디어 판정 기억·AI 한도 상태도 여러 실행이 동시에 쓴다(첫날 바로 충돌로 인스타 보충 커밋 실패).
+data/media_verdicts.json merge=jsonmerge
+data/ai_quota_state.json merge=jsonmerge
