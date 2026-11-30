@@ -64668,8 +64668,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-29T08:17:38.896Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18061420850564792"
+      }
+    },
     "createdAt": "2026-11-29T00:52:17.129Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -64686,7 +64690,8 @@
       "checkedAt": "2026-11-29T00:51:21.003Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-30T12:52:02.433Z"
   },
   {
     "id": "1dd150b8-2c66-4a41-976d-c89a18e165f4",
@@ -66451,8 +66456,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-11-30T11:16:18.752Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "18480163138143694"
+      }
+    },
     "createdAt": "2026-11-30T10:54:54.154Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66471,7 +66480,8 @@
       "reason": "관련 있는 내용이고 문장이 자연스럽다.",
       "model": "groq",
       "checkedAt": "2026-11-30T10:54:35.758Z"
-    }
+    },
+    "processedAt": "2026-11-30T12:52:36.393Z"
   },
   {
     "id": "1f29e6ef-f375-4470-8d0f-eee737c099e5",
