@@ -66339,5 +66339,36 @@
     },
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-11-30T07:59:53.179Z"
+  },
+  {
+    "id": "6061d6a5-c140-4630-ad09-91c05c2084b4",
+    "text": "Don’t walk past Insadong thinking it’s just another tourist strip! 🌟\nHere’s why it’s actually Seoul’s real hub for traditional art, antiques, and hanji.\n- Every Sunday the main road bans cars, turning it into a pedestrian‑only street packed with street performers and craft stalls.\n- Just off the road, the spiral‑shaped Ssamziegil houses dozens of design studios and craft shops you won’t find anywhere else.\n- Tuck into a side‑alley tea house (전통찻집) for a proper tea ceremony – it’s a sit‑down experience, not a quick coffee.\nSave this for your Korea trip!\n#KoreaTravel #VisitKorea #SeoulTrip #Insadong #TraditionalArt\n\n📖 Open the Land in Korea link in our profile and search “Insadong traditional culture street”.\n\n🎵 \"Korean taste (146 bpm)\" by Prana Yama is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 インサドンを単なる観光地だと思わないで! 🌟\nここが実際に伝統芸術、古品、ハンジの本場だ。\n- 毎週日曜、メイン通りは自動車を排除し、歩行者専用道路に変わり、ストリートパフォーマーと手作り物屋が並ぶ。\n- 道路から少し離れた、螺旋状のSSAMZIEGILには、他の場所にないデザインスタジオや手作り物屋が数十軒並ぶ。\n- 道路の横道にある伝統的な茶屋で、正統な茶会を体験しよう! これは座席のある体験、速いコーヒーではありません。\nこの記事を保存して、来韓の旅行計画に!\n#韓国旅行 #韓国訪問 #ソウルトリップ #インサドン #伝統芸術\n\n🇨🇳 不要把 Insadong 当成只是一个游客区! 🌟\n这里才是真正的传统艺术、古董、韩纸的集散地。\n- 每周日曜日，主路关闭车辆，变成行人专用街，充满街头表演者和手工艺品小店。\n- 主路旁边的螺旋形 Ssamziegil 有数十个设计工作室和手工艺品店，别的地方找不到。\n- 穿过主路的小巷里的传统茶馆，体验一下正宗的茶会 - 这不是快速喝一杯咖啡。\n保存这篇文章，做好来韩国旅行的准备！\n#韩国旅游 #韩国游览 #首尔之旅 #Insadong #传统艺术\n\n🇹🇼 不要把 Insadong 當成只是個觀光區! 🌟\n這裡才是真正的傳統藝術、古董、韓紙的集散地。\n- 每週日曜日，主路關閉車輛，變成行人專用街，充滿街頭表演者和手工藝品小店。\n- 主路旁邊的螺旋形 Ssamziegil 有數十個設計工作室和手工藝品店，別的地方找不到。\n- 穿過主路的小巷里的傳統茶館，體驗一下正宗的茶會 - 這不是快速喝一杯咖啡。\n保存這篇文章，做好來韓國旅行的準備！\n#韓國旅遊 #韓國遊覽 #首爾之旅 #Insadong #傳統藝術",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796032485685-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-11-30T23:50:56.223Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-30T09:54:49.116Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1786801525028-5be8739f4ae5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjR8fHNvdXRoJTIwa29yZWElMjBpbnNhZG9uZyUyMHNlb3VsJTIwa29yZWElMjB0cmFkaXRpb25hbCUyMHRlYSUyMGhvdXNlJTIwYWxsZXl8ZW58MHwwfHx8MTc5NjAzMjQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=Xf4xEtuE374",
+      "https://images.unsplash.com/photo-1716330057070-b3476ee6841f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjV8fHNvdXRoJTIwa29yZWElMjBpbnNhZG9uZyUyMHNlb3VsJTIwa29yZWElMjB0cmFkaXRpb25hbCUyMHRlYSUyMGhvdXNlJTIwYWxsZXl8ZW58MHwwfHx8MTc5NjAzMjQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=rqI2W-TRs4A"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Insadong traditional culture street",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 내용이 일치하고, 문장이 자연스럽고 사실도 크게 문제되지 않아 발행해도 좋습니다.",
+      "model": "groq",
+      "checkedAt": "2026-11-30T09:54:30.059Z",
+      "pattern": "A"
+    }
   }
 ]

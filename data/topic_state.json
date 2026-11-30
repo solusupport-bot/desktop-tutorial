@@ -1,5 +1,5 @@
 {
-  "lastIndex": 2,
+  "lastIndex": 23,
   "history": [
     {
       "index": 0,
@@ -432,6 +432,36 @@
       "topic": "N Seoul Tower (Namsan)",
       "at": "2026-11-30T08:00:04.231Z",
       "source": "facebook-fill"
+    },
+    {
+      "index": 22,
+      "topic": "Jjimjilbang etiquette",
+      "at": "2026-11-30T09:53:02.597Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 3,
+      "topic": "Myeongdong shopping district",
+      "at": "2026-11-30T09:53:16.129Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 4,
+      "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
+      "at": "2026-11-30T09:53:30.412Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 5,
+      "topic": "Jeju Island",
+      "at": "2026-11-30T09:53:37.809Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 23,
+      "topic": "Insadong traditional culture street",
+      "at": "2026-11-30T09:54:21.550Z",
+      "source": "instagram-fill"
     }
   ],
   "recentImageUrls": [
@@ -1921,7 +1951,13 @@
     "https://images.unsplash.com/photo-1772331274809-4a6ad75c9947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjB8fHNvdXRoJTIwa29yZWElMjBpbnNhZG9uZyUyMHNlb3VsJTIwa29yZWElMjBwZWRlc3RyaWFuJTIwc3RyZWV0JTIwY3JhZnQlMjBzaG9wc3xlbnwwfDB8fHwxNzk2MDI1NDYxfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=9cx9xP_EM3k",
     "https://images.unsplash.com/photo-1793039951134-14e1afba3ce3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTN8fHNvdXRoJTIwa29yZWElMjBldmVybGFuZCUyMHRoZW1lJTIwcGFyayUyMGtvcmVhJTIwcmlkZXN8ZW58MHwwfHx8MTc5NjAyNTQ4NHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=dls00KMQV6Q",
     "https://pixabay.com/get/gd14af42aa3e9ca75afb20e1dcf1df22b71e29e845cb14962b49b286f10ddea40dc09eaf81c16f054a8f2b69df88699a92ee801756df7d6dce5c57b47a0f8f3e0_1280.jpg#pixabay=7095474",
-    "https://pixabay.com/get/g10034e043d67d7356d210e0263f1c2970217678affde2f35a8f1cde7ec033dcf3a8ca706a65662408e5e1fd36fcc9720731fca5305099acca47837232c8db170_1280.jpg#pixabay=6683247"
+    "https://pixabay.com/get/g10034e043d67d7356d210e0263f1c2970217678affde2f35a8f1cde7ec033dcf3a8ca706a65662408e5e1fd36fcc9720731fca5305099acca47837232c8db170_1280.jpg#pixabay=6683247",
+    "https://images.unsplash.com/photo-1751571964263-e407682f8778?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjV8fHNvdXRoJTIwa29yZWElMjBteWVvbmdkb25nJTIwc2VvdWwlMjBrb3JlYSUyMHNob3BwaW5nJTIwc3RyZWV0JTIwY29zbWV0aWNzfGVufDB8MHx8fDE3OTYwMzIzOTd8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=kyNkN95uYtQ",
+    "https://pixabay.com/get/g3beb61fa6b4e82102c7bace8544b52aea4db1aada7f62f35c67122640d689e069cd7a8beb9ff1f63375dd34518732b431d8146180d5dec00c4e93b80388b850f_1280.jpg#pixabay=2250852",
+    "https://pixabay.com/get/gcaa35e29edd4811cc1deb59087fc1464c0cb693c5a8d0181ccea476e375288760bf32fed8c9df9b447c96576de9d58e82002deb13f3b07b3c1e1a2bf201e7f63_1280.jpg#pixabay=1193280",
+    "https://pixabay.com/get/gffb39c506c7d0e3ae5ad602eda07c3d7f94faae473c476feef66e18815b86e8e2fa501863c670c1828ec39735be6577114a7f0117920f04841f2c82bf49fb1cc_1280.jpg#pixabay=2250854",
+    "https://images.unsplash.com/photo-1786801525028-5be8739f4ae5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjR8fHNvdXRoJTIwa29yZWElMjBpbnNhZG9uZyUyMHNlb3VsJTIwa29yZWElMjB0cmFkaXRpb25hbCUyMHRlYSUyMGhvdXNlJTIwYWxsZXl8ZW58MHwwfHx8MTc5NjAzMjQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=Xf4xEtuE374",
+    "https://images.unsplash.com/photo-1716330057070-b3476ee6841f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjV8fHNvdXRoJTIwa29yZWElMjBpbnNhZG9uZyUyMHNlb3VsJTIwa29yZWElMjB0cmFkaXRpb25hbCUyMHRlYSUyMGhvdXNlJTIwYWxsZXl8ZW58MHwwfHx8MTc5NjAzMjQ2Mnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=rqI2W-TRs4A"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -2617,7 +2653,8 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=1343436&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=283541&format=mp32",
-    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32"
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32"
   ],
   "topicPhotographers": {
     "Why Google Maps fails in Korea and how the road-name address system actually works": [
