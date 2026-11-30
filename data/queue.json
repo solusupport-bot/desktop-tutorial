@@ -65590,8 +65590,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-11-30T07:37:07.855Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "834692934206193664",
+        "url": "https://landinkorea.tumblr.com/post/834692934206193664"
+      }
+    },
     "createdAt": "2026-11-30T03:55:14.680Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65608,7 +65613,8 @@
       "checkedAt": "2026-11-30T03:55:09.661Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-30T07:53:33.755Z"
   },
   {
     "id": "926356fe-f0e7-40d1-8eaf-2e1081b23b08",
