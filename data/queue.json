@@ -65264,5 +65264,61 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-jjimjilbang-etiquette.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "abee69eb-aa2f-4462-939b-d1c3c1c71935",
+    "text": "Are restaurants really open on December 25 in Seoul, or should I plan a take‑out?\n\nYes—most stay open. Paris Baguette took 2,026 pre‑orders for Christmas, with pickup from Dec 21‑25.\n\nCouples treat it as a date night; tables fill by mid‑December, so reserve early. Avoid last‑minute walks to popular spots; they can be fully booked and you’ll miss the holiday vibe. What’s your go‑to Christmas dinner in Korea? Open the Land in Korea link in profile for more tips.\n\n🇯🇵 ソウルのレストランは25日も開いているのですか？出前は予約しておいてください。パリバゲットは25日までの前日から予約が2万026件ありました。\n\n🇨🇳 韩国餐厅是否在12月25日开放？请提前预约。巴黎包厄特在25日前一天就接到2万026个预约。\n\n🇹🇼 韓國餐廳是否在12月25日營業？請提前預約。巴黎包厄特在25日前一天就接到2萬026個預約。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-30T20:30:55.527Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-30T02:21:47.569Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Christmas in Korea: a couples' holiday, light displays, and what stays open on December 25",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 사실 주장에 큰 문제가 없어 발행 가능하다.",
+      "model": "groq",
+      "checkedAt": "2026-11-30T02:21:31.838Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "4b400a98-1f0d-4355-bedb-3aedb21dcab7",
+    "text": "Will the KTX from Seoul drop me at Jeonju Hanok Village?\n\nNo. The KTX from Yongsan arrives at Jeonju Station in 1 h 40 m, seat costs ₩31,600, and the village is still 25 min away by bus.\n\nCity buses 79, 119 and 999 run from the station to the Jeondong Catholic Church stop (Hanok Village) in about 25 minutes. If you arrive at the express‑bus terminal, buses 79, 999 and 1994 get you there in roughly 15 minutes, so add a few minutes for the transfer. Which transfer would you pick for your first Jeonju day trip? Open the Land in Korea link in my profile for more details.\n\n🇯🇵 KTXからソウルを出発する場合、乗車料金は₩31,600で1時間40分で済州駅に到着します。そこからバスで25分で行きます。\n\n🇨🇳 KTX从永登世站出发，坐车费₩31,600，1小时40分钟到达全州站，下车后再乘坐25分钟的公交车到达韩屋村。\n\n🇹🇼 KTX從永登世站出發，坐車費₩31,600，1小時40分到達全州站，下車後再乘坐25分鐘的公交車到達韓屋村。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-30T21:17:13.935Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-30T02:22:40.888Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Jeonju Hanok Village from Seoul: KTX vs express bus, the station-to-village bus, and day trip vs hanok stay",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant, clear, factual and useful for travelers",
+      "model": "groq",
+      "checkedAt": "2026-11-30T02:22:11.962Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-jeonju-hanok-village-from-seoul-ktx-vs-express-bus-the-station-to-village-bus-and-day-trip-vs-hanok-stay.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
