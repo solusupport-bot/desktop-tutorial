@@ -64768,8 +64768,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-29T16:58:11.296Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18076391714622531"
+      }
+    },
     "createdAt": "2026-11-29T00:57:32.908Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -64786,7 +64790,8 @@
       "checkedAt": "2026-11-29T00:57:04.902Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-30T21:53:10.572Z"
   },
   {
     "id": "28d4f208-7be0-44ca-bc44-6782fe46e01b",
