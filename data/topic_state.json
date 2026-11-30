@@ -1,24 +1,6 @@
 {
-  "lastIndex": 42,
+  "lastIndex": 5,
   "history": [
-    {
-      "index": 62,
-      "topic": "Changdeokgung Secret Garden: how the timed Huwon tickets actually work",
-      "at": "2026-11-29T03:25:58.930Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 65,
-      "topic": "Gyeongju from Seoul: the KTX, the bus to Bulguksa, and which tombs to see first",
-      "at": "2026-11-29T03:27:38.800Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 66,
-      "topic": "Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths",
-      "at": "2026-11-29T03:28:05.453Z",
-      "source": "facebook-fill"
-    },
     {
       "index": 0,
       "topic": "Gyeongbokgung Palace",
@@ -1200,6 +1182,24 @@
       "topic": "Cafes as workspaces in Korea: unspoken rules of study cafes, franchise chains, and 'no-laptop' signs",
       "at": "2026-11-30T06:54:12.010Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 43,
+      "topic": "Bus travel inside Korean cities: color codes, tag-off transfers, and why you must flag the bus",
+      "at": "2026-11-30T06:54:30.668Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 4,
+      "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
+      "at": "2026-11-30T06:54:47.836Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 5,
+      "topic": "Jeju Island",
+      "at": "2026-11-30T06:55:42.581Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -2669,7 +2669,13 @@
     "https://images.unsplash.com/photo-1760020954071-13a2c86076ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8NXx8c291dGglMjBrb3JlYSUyMG15ZW9uZ2RvbmclMjBzZW91bCUyMGtvcmVhJTIwc2hvcHBpbmclMjBzdHJlZXQlMjBjb3NtZXRpY3N8ZW58MHwwfHx8MTc5NjAxNDY0OHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=9jqWyq4VW-8",
     "https://images.unsplash.com/photo-1743271853206-ea3d52a472ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mnx8c291dGglMjBrb3JlYSUyMG15ZW9uZ2RvbmclMjBzZW91bCUyMGtvcmVhJTIwc3RyZWV0JTIwZm9vZCUyMHN0YWxscyUyMGV2ZW5pbmd8ZW58MHwwfHx8MTc5NjAxNDY1NXww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=lrFgrnXrt64",
     "https://images.unsplash.com/photo-1699316788084-d4c0943a4bcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTV8fHNvdXRoJTIwa29yZWElMjBteWVvbmdkb25nJTIwc2VvdWwlMjBrb3JlYSUyMHNob3BwaW5nJTIwc3RyZWV0JTIwY29zbWV0aWNzfGVufDB8MHx8fDE3OTYwMTQ2NDh8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=9NpaqwthQXE",
-    "https://images.unsplash.com/photo-1590189182193-1fd44f2b4048?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MXx8c291dGglMjBrb3JlYSUyMGtvcmVhbiUyMHNvanUlMjBwb3VyaW5nJTIwdHdvJTIwaGFuZHMlMjBzZW91bHxlbnwwfDB8fHwxNzk2MDIxNjIzfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=JWqQFv0n5U4"
+    "https://images.unsplash.com/photo-1590189182193-1fd44f2b4048?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MXx8c291dGglMjBrb3JlYSUyMGtvcmVhbiUyMHNvanUlMjBwb3VyaW5nJTIwdHdvJTIwaGFuZHMlMjBzZW91bHxlbnwwfDB8fHwxNzk2MDIxNjIzfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=JWqQFv0n5U4",
+    "https://images.unsplash.com/photo-1788145748876-137bb6fd9ead?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MXx8c291dGglMjBrb3JlYSUyMGhhZXVuZGFlJTIwYmVhY2glMjBidXNhbiUyMGtvcmVhJTIwY29hc3RsaW5lfGVufDB8MHx8fDE3OTYwMjE2ODh8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=0c75vb6ilZQ",
+    "https://images.unsplash.com/photo-1762619050315-2fd8fa5f110d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8M3x8c291dGglMjBrb3JlYSUyMGdhbWNoZW9uJTIwY3VsdHVyZSUyMHZpbGxhZ2UlMjBidXNhbiUyMGtvcmVhJTIwY29sb3JmdWwlMjBob3VzZXN8ZW58MHwwfHx8MTc5NjAyMTcxNHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=FY4BAm9xTOY",
+    "https://pixabay.com/get/g32a86780c5bba45c4f8591aee2b977ece004904d15cdca61d5e2e0d13119569488e3d07888267847947c2fee453b2bbce4ccd4efaf6d395146926e69a9a1ad54_1280.jpg#pixabay=7233823",
+    "https://pixabay.com/get/gc31f471a8bb5afaf11cc5af36112e560027a0ab6c2641b18ec02f5dec152d43d4dbea60c8134ae57e68a63f981520904d807b37ac9b942090a0ed5eafe41e325_1280.jpg#pixabay=988916",
+    "https://pixabay.com/get/gd3e9b790095dff9140f298f51147eaaacc660d156ecf786c034046b331234b8d85778383cd2870ec20e6a5184efc168ef2a2ca039a38a0538a241bd2d6bf69ca_1280.jpg#pixabay=999811",
+    "https://pixabay.com/get/g69e6e548c243e13742fa67a0d6f7afc4b9787cd37ef25c702741edc239f7817f4588bbc116682e2ee0c9fca0183f0a7222b74a191febf9d2d7f974dda4dbcc7f_1280.jpg#pixabay=2128491"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -3362,7 +3368,9 @@
     "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=967007&format=mp32",
-    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32"
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=1343436&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=283541&format=mp32"
   ],
   "topicPhotographers": {
     "Why Google Maps fails in Korea and how the road-name address system actually works": [
