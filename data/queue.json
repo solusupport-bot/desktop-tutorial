@@ -65135,5 +65135,45 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-11-29T23:25:32.696Z",
     "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "26402427-8e8e-499a-bbe9-03bcee5218f8",
+    "text": "Jeju Island isn’t on the train network—only flights or a long ferry can get you there.\nHallasan on Jeju is South Korea’s tallest mountain, a must‑see volcano.\nOn Jeju, renting a 🚗 is the most practical way to travel because buses are limited.\nWhat was the biggest surprise you faced when planning transport on Jeju?\n📖 Full guide: https://landinkorea.com/posts/korea-jeju-island.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🇯🇵 제주도에는 철도망이 없으니 항공편이나 긴 페리가 유일한 방법입니다. \n 제주도에 있는 하산산은 한국에서 가장 높은 산으로 꼭 방문해야 할 화산입니다. \n 제주도에서는 자동차를 임대하는 것이 가장 실용적인 방법입니다. 왜냐하면 버스는 제한적이기 때문입니다. \n 제주도에서 교통을 계획하는 동안 가장 큰 놀람은 무엇이었나요?\n\n🇨🇳 济州岛没有铁路网络，唯一的交通方式是飞机或长途轮渡。 \n济州岛上的哈拉山是韩国最高的山峰，是必须参观的火山。 \n在济州岛租用车辆是最实用的交通方式，因为公共汽车有限。 \n您在计划济州岛交通时遇到的最大惊喜是什么？\n\n🇹🇼 濟州島沒有鐵路網路，唯一的交通方式是飛機或長途輪渡。 \n濟州島上的哈拉山是韓國最高的山峰，是必須參觀的火山。 \n在濟州島租用車輛是最實用的交通方式，因為公共汽車有限。 \n您在計畫濟州島交通時遇到的最大驚喜是什麼？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1795996810752-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1795996810752-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-11-30T08:23:36.434Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-11-30T00:00:32.576Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g1928a5c7bfbd33100ce55c447df3aa8ff61dd9930269b6ac210be17b7acf42e717de4b774b595efffeae6a4b2d26d38b5d9dc6e5e71236953df0eb94f74aeea5_1280.jpg#pixabay=3986297",
+      "https://pixabay.com/get/g872986ba7fddf7ca6a31f6bd503bc59d93135f0b26c218df47f54e43db572840fda44d99b249cf878bbf63ef438a12b8b81e0ddfec773f002ce07d6b7d4cdffe_1280.jpg#pixabay=2250856",
+      "https://pixabay.com/get/gdd66c905a5d17dba2d9caaa1d66997d254a5381fe4e0cac01ab0358fc08831e558ecaecc4f7ec07d9d8527933e9365917b6aad732e14175cf5e30627169efcff_1280.jpg#pixabay=782899"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Jeju Island",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed – first line \"Jeju Island isn’t on the train network—only flights or a long ferry can get you there.\" does not make a specific promise or name a specific confusion/mistake; payoff failed – the following lines about Hallasan, car rental, and a question do not deliver the promised information about transport options (flights or ferry).",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "D",
+      "checkedAt": "2026-11-30T00:00:05.084Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-11-30T00:00:32.553Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-jeju-island.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
