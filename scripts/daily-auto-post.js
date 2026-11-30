@@ -68,20 +68,29 @@ const main = async () => {
   }
 
   const topics = await fetchKoreaTravelTopics();
-  for (let i = 0; i < remaining; i += 1) {
-    const windowIndex = (already + i) % DAY_WINDOWS_HOURS.length;
+  // 2026-11-30 실측: 주제 하나가 예외로 실패하면 그 자리에서 전체를 멈춰 그날 Bluesky·Mastodon·Tumblr
+  // 글이 0건이 됐다(11/29). 실패한 주제는 기록을 되돌려 다음 날 다시 후보로 남기고, 다른 주제로
+  // 넘어간다. 시도는 목표의 2배까지 — 끝내 하나도 못 넣었을 때만 실패로 끝낸다.
+  let done = 0;
+  let lastErr = null;
+  const failed = new Set(); // 기록을 되돌린 주제는 LRU 맨 앞에 다시 오므로 이번 실행에선 건너뛴다
+  for (let attempt = 0; attempt < remaining * 2 && done < remaining; attempt += 1) {
+    const windowIndex = (already + done) % DAY_WINDOWS_HOURS.length;
     const historyLengthBefore = loadState().history.length;
-    const topicAndSeed = pickNextTopic(topics, 'daily');
+    const topicAndSeed = pickNextTopic(topics, 'daily', { prefer: (t) => !failed.has(t.source) });
     try {
       await queueOneTopic(topicAndSeed, DAY_WINDOWS_HOURS[windowIndex]);
+      done += 1;
     } catch (err) {
+      lastErr = err;
+      failed.add(topicAndSeed.topic.source);
       const state = loadState();
       state.history = state.history.slice(0, historyLengthBefore);
       saveState(state);
-      log.err(`주제 "${topicAndSeed.topic.source}" 큐잉 실패 — 선택 기록을 되돌리고 다음 실행에서 재시도합니다.`);
-      throw err;
+      log.err(`주제 "${topicAndSeed.topic.source}" 큐잉 실패(${err.message}) — 기록을 되돌리고 다음 주제로 넘어갑니다.`);
     }
   }
+  if (done === 0 && lastErr) throw lastErr;
 
   log.ok(`오늘 ${remaining}개 주제를 ${PLATFORMS.join(', ')} 채널에 하루 안에서 랜덤 시각으로 예약했습니다.`);
 };
