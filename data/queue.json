@@ -66472,5 +66472,37 @@
       "model": "groq",
       "checkedAt": "2026-11-30T10:54:35.758Z"
     }
+  },
+  {
+    "id": "1f29e6ef-f375-4470-8d0f-eee737c099e5",
+    "text": "Seoul's Christmas lights cluster in Myeongdong. The Shinsegae main store's media facade plays a new Christmas film daily from 5 p.m. to midnight. Every Seoul palace is open on Friday, December 25, 2026. Did you explore Seoul's Christmas lights on a cold winter evening? 📸 Save this for your trip! 📖 Full guide: https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🇯🇵 서울의 크리스마스 조명이 모여있는 명동. 신세계 본점의 미디어 фас드가 매일 밤 5시부터 12시까지 새로운 크리스마스 영화를 상영합니다. 12월 25일 금요일, 모든 서울 궁궐이 열립니다. 추운 겨울 밤에 서울 크리스마스 조명을 탐험했나요? 📸 여행 계획을 위해 저장해주세요!\n\n🇨🇳 首尔的圣诞节灯光集中的明洞。新世界大楼的媒体墙每天下午5点到12点播放新的圣诞节电影。12月25日周五，所有首尔宫殿都会开放。您在寒冷的冬夜里探索首尔的圣诞节灯光吗？ 📸 为您的行程保存一下！\n\n🇹🇼 首爾的聖誕節燈光聚集在明洞。新世界大樓的媒體牆每天下午5點到12點播放新的聖誕節電影。12月25日星期五，所有首爾宮殿都會開放。您在寒冷的冬夜裡探索首爾的聖誕節燈光嗎？ 📸 為您的旅程保存一下！",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796036125458-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796036125458-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-11-30T10:59:58.011Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-30T10:55:28.194Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1597552661064-af143a5f3bee?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTB8fHNvdXRoJTIwa29yZWElMjBjaHJpc3RtYXMlMjBjb3VwbGUlMjBzZW91bCUyMHN0cmVldCUyMGxpZ2h0cyUyMGtvcmVhfGVufDB8MHx8fDE3OTYwMzYwOTd8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=q9rSwpv5mFk"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Christmas in Korea: a couples' holiday, light displays, and what stays open on December 25",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련 있는 내용으로, 문장이 자연스럽고 완성돼 있으며, 가격/시간/운영 여부 등에 대한 주장이 과장되지 않아, 여행 콘텐츠로서 최소한의 유용성이 있다.",
+      "model": "groq",
+      "checkedAt": "2026-11-30T10:55:12.916Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
