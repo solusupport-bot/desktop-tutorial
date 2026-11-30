@@ -65096,8 +65096,13 @@
       "facebook"
     ],
     "scheduledAt": "2026-11-29T22:20:52.217Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "122134495647446391",
+        "post_id": "1288453561012463_122134495671446391"
+      }
+    },
     "createdAt": "2026-11-29T17:22:46.925Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65116,7 +65121,8 @@
       "checkedAt": "2026-11-29T17:22:30.549Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-30T10:53:37.391Z"
   },
   {
     "id": "35948bd1-53ff-42f9-93b9-b6d7f08e8e3f",
