@@ -65175,5 +65175,89 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-11-30T00:00:32.553Z",
     "blogUrl": "https://landinkorea.com/posts/korea-jeju-island.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c1b7624c-d86c-43c3-b675-808f00b370cd",
+    "text": "Is bungeoppang really ₩2,000 for three pieces at a Seoul winter market?\n\nYes—late‑2025 reports show typical street carts charge exactly ₩2,000 for three bungeoppang due to “bung‑flation.”\n\nThose same carts also offer hotteok, gyeranppang, and eomuk skewers, but they’re disappearing as ingredient costs rise. Tip: winter stalls are fewer and often cash‑only, so keep small bills handy. What winter snack shocked you first? Open the Land in Korea link in our profile for more.\n\n🇯🇵 実際に ₩2,000 で 3 枚のブンゲオッパンが売られているのを見たことがありますか？ \n\n🇨🇳 真的有人在首尔冬季市场 ₩2,000 扣 3 个布根泡泡糖？ \n\n🇹🇼 真的有人在首爾冬季市場 ₩2,000 扣 3 個布根泡泡糖？ ",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-30T14:10:58.301Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-30T00:25:38.180Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean winter street food: bungeoppang, hotteok, and where the stalls went",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 내용이 일치하고 문장은 자연하며, 제시된 가격·상황이 크게 과장되지 않아 여행 정보로 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-11-30T00:25:34.855Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-winter-street-food-bungeoppang-hotteok-and-where-the-stalls-went.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1d23233c-2e18-4ad3-9695-e1bb048c92b6",
+    "text": "Packing souvenirs at a Seoul post office and worrying about airline excess‑bag fees?\n\nYou can ship them same day – EMS takes up to 30 kg with English tracking, small packets up to 2 kg, sea‑mail for heavier loads.\n\nThe counter sells boxes and tape, so you can pack right there without bringing your own supplies. Sea‑mail is cheapest for heavy items but takes weeks or months, so reserve it for non‑urgent parcels. Which shipping option fits your next haul? Check the Land in Korea link in my bio for more tips.\n\n🇯🇵 ソウルの郵便局で旅行品を詰め合わせるのに気になる航空会社の荷物超過料金?  その荷物は直ちに送ることができる – EMSは30kgまでの英語のトラッキング、重量が2kg以下の小包は小型の船で送ることができる。カウンターでは箱とテープを売っているので、必要なものを持ってこなくてもそこで詰め合わせることができる。小型船は最も安いが、数週間か数ヶ月かかるので、急がない荷物に予約することをお勧めする。\n\n🇨🇳 在首尔的邮局打包旅行物品时担心航空公司的超重行李费?  可以在当天寄送 – EMS可以托运30kg的物品，带有英语跟踪信息，小包托运重量不超过2kg，海运适合重货，但海运最便宜但需要数周或数月，建议非紧急包裹使用。邮局售卖盒子和胶带，旅行者可以在当地打包，不用带自己的盒子和胶带。\n\n🇹🇼 在首爾的郵局打包旅行物品時擔心航空公司的超重行李費? 可以在當天寄送 – EMS可以托運30公斤的物品，帶有英語追蹤信息，小包托運重量不超過2公斤，海運適合重貨，但海運最便宜但需要數周或數月，建議非緊急包裹使用。郵局售賣盒子和膠帶，旅客可以在當地打包，不用帶自己的盒子和膠帶。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-30T05:21:47.635Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-30T00:26:24.897Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Shipping souvenirs home from a Korean post office: EMS, small packets, and sea mail",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽게 완성돼 있으며 사실 내용도 정확하고 여행자에게 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-11-30T00:26:02.533Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-shipping-souvenirs-home-from-a-korean-post-office-ems-small-packets-and-sea-mail.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "ac0cb868-a298-45de-904c-5eef80f7c3b7",
+    "text": "Just stepped into the co‑ed sauna at Dragon Hill Spa—should I be naked there?\n\nNo—you must wear the t‑shirt and shorts they hand you at check‑in for any co‑ed area.\n\nOnly the gender‑separated bathing rooms require nudity; they keep those zones separate for hygiene. If you have visible tattoos, confirm the spa’s policy first; older spots may still ban them. What was your biggest jjimjilbang surprise? Open the Land in Korea link in our profile for more.\n\n🇯🇵 ジェンダー区別の浴場では裸で入る必要がありますが、共用のサウナではシャツと短パンを着用する必要があります。\n\n🇨🇳 注意共浴区别于单性浴室，后者需要裸身入浴，但前者需要穿上他们提供的T恤和短裤。\n\n🇹🇼 注意共浴區別於單性浴室，後者需要裸身入浴，但前者需要穿上他們提供的T恤和短褲。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-11-30T16:58:46.240Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-30T00:26:46.577Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Jjimjilbang etiquette",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제에 부합하고 문장이 자연스럽으며 과장된 사실 없이 유용한 정보를 제공하고 있습니다",
+      "model": "groq",
+      "checkedAt": "2026-11-30T00:26:41.162Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-jjimjilbang-etiquette.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
