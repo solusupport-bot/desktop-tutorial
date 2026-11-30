@@ -64794,8 +64794,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-29T08:49:47.384Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17992176075094753"
+      }
+    },
     "createdAt": "2026-11-29T00:59:34.773Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -64815,7 +64819,8 @@
       "checkedAt": "2026-11-29T00:58:00.156Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-30T15:51:53.534Z"
   },
   {
     "id": "7263fce2-e1aa-4487-bf66-11789655ca3e",
@@ -65715,8 +65720,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-11-30T14:35:36.441Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3k3ltsohe2p",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3k3ltsohe2p"
+      }
+    },
     "createdAt": "2026-11-30T03:55:48.630Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65735,7 +65745,8 @@
       "checkedAt": "2026-11-30T03:55:27.790Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-30T15:51:56.702Z"
   },
   {
     "id": "67453280-c46b-4c81-b369-02d892381c2a",
@@ -65748,8 +65759,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-11-30T15:02:55.259Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117706189609079041",
+        "url": "https://mastodon.social/@landinkorea/117706189609079041"
+      }
+    },
     "createdAt": "2026-11-30T03:55:48.653Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65768,7 +65784,8 @@
       "checkedAt": "2026-11-30T03:55:27.790Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-30T15:52:01.121Z"
   },
   {
     "id": "9ad5a2db-7fce-447c-b91c-1e32990d620e",
