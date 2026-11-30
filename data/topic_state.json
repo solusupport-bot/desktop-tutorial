@@ -1,36 +1,6 @@
 {
-  "lastIndex": 3,
+  "lastIndex": 42,
   "history": [
-    {
-      "index": 19,
-      "topic": "Namdaemun Market",
-      "at": "2026-11-29T02:25:29.253Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 61,
-      "topic": "Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying",
-      "at": "2026-11-29T02:25:32.242Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 21,
-      "topic": "DMZ and JSA tours",
-      "at": "2026-11-29T03:24:35.171Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 57,
-      "topic": "Korean winter street food: bungeoppang, hotteok, and where the stalls went",
-      "at": "2026-11-29T03:25:49.881Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 60,
-      "topic": "Shipping souvenirs home from a Korean post office: EMS, small packets, and sea mail",
-      "at": "2026-11-29T03:25:55.349Z",
-      "source": "instagram-fill"
-    },
     {
       "index": 62,
       "topic": "Changdeokgung Secret Garden: how the timed Huwon tickets actually work",
@@ -1200,6 +1170,36 @@
       "topic": "Myeongdong shopping district",
       "at": "2026-11-30T04:57:27.709Z",
       "source": "facebook-fill"
+    },
+    {
+      "index": 56,
+      "topic": "Public bathhouse culture in Korea beyond the jjimjilbang: the mogyoktang rules",
+      "at": "2026-11-30T06:53:23.429Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 71,
+      "topic": "Korean drinking etiquette: soju pouring rules, pojangmacha tents, and year-end hoesik nights",
+      "at": "2026-11-30T06:53:42.498Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 40,
+      "topic": "Learning to read Hangul in a weekend — and why romanized signs still confuse you",
+      "at": "2026-11-30T06:53:59.192Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 41,
+      "topic": "Hospital vs. clinic vs. pharmacy in Korea: where to actually go when you get sick",
+      "at": "2026-11-30T06:54:02.565Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 42,
+      "topic": "Cafes as workspaces in Korea: unspoken rules of study cafes, franchise chains, and 'no-laptop' signs",
+      "at": "2026-11-30T06:54:12.010Z",
+      "source": "instagram-fill"
     }
   ],
   "recentImageUrls": [
@@ -2668,7 +2668,8 @@
     "https://images.unsplash.com/photo-1784045080287-fe1d0b21f8a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTh8fHNvdXRoJTIwa29yZWElMjBuJTIwc2VvdWwlMjB0b3dlciUyMG5hbXNhbiUyMGtvcmVhJTIwc2t5bGluZSUyMHZpZXd8ZW58MHwwfHx8MTc5NjAxNDYyMXww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=VnQ97-D8H9U",
     "https://images.unsplash.com/photo-1760020954071-13a2c86076ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8NXx8c291dGglMjBrb3JlYSUyMG15ZW9uZ2RvbmclMjBzZW91bCUyMGtvcmVhJTIwc2hvcHBpbmclMjBzdHJlZXQlMjBjb3NtZXRpY3N8ZW58MHwwfHx8MTc5NjAxNDY0OHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=9jqWyq4VW-8",
     "https://images.unsplash.com/photo-1743271853206-ea3d52a472ed?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mnx8c291dGglMjBrb3JlYSUyMG15ZW9uZ2RvbmclMjBzZW91bCUyMGtvcmVhJTIwc3RyZWV0JTIwZm9vZCUyMHN0YWxscyUyMGV2ZW5pbmd8ZW58MHwwfHx8MTc5NjAxNDY1NXww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=lrFgrnXrt64",
-    "https://images.unsplash.com/photo-1699316788084-d4c0943a4bcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTV8fHNvdXRoJTIwa29yZWElMjBteWVvbmdkb25nJTIwc2VvdWwlMjBrb3JlYSUyMHNob3BwaW5nJTIwc3RyZWV0JTIwY29zbWV0aWNzfGVufDB8MHx8fDE3OTYwMTQ2NDh8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=9NpaqwthQXE"
+    "https://images.unsplash.com/photo-1699316788084-d4c0943a4bcf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTV8fHNvdXRoJTIwa29yZWElMjBteWVvbmdkb25nJTIwc2VvdWwlMjBrb3JlYSUyMHNob3BwaW5nJTIwc3RyZWV0JTIwY29zbWV0aWNzfGVufDB8MHx8fDE3OTYwMTQ2NDh8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=9NpaqwthQXE",
+    "https://images.unsplash.com/photo-1590189182193-1fd44f2b4048?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MXx8c291dGglMjBrb3JlYSUyMGtvcmVhbiUyMHNvanUlMjBwb3VyaW5nJTIwdHdvJTIwaGFuZHMlMjBzZW91bHxlbnwwfDB8fHwxNzk2MDIxNjIzfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=JWqQFv0n5U4"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
