@@ -66302,5 +66302,37 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-11-30T07:58:35.029Z",
     "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "8c145791-9116-47d2-a841-45407f59b17c",
+    "text": "Don't assume all Korean palaces close on the same day, or your Seoul itinerary will be ruined! 🤯 Gyeongbokgung takes Tuesdays off, while Changdeokgung, Changgyeonggung, Deoksugung, and Jongmyo close on Mondays. Save this for your Korea trip and avoid a last-minute palace dash!\n\n📖 Open the Land in Korea link in our profile and search “The closed-on-Monday trap: how Korean palaces and museums schedule their days off”.\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 韓国王宮はすべて同じ休日を取っていないことを知っておけば、ソウルの旅行計画を立てることができるよ! 🤯 経験値を積んでいない旅行者は、王宮の休日を知らないと、最後の手段で王宮を訪れることになるよ! 📖 Open the Land in Korea link in our profile and search “The closed-on-Monday trap: how Korean palaces and museums schedule their days off”.\n\n🇨🇳 别以为所有韩国宫殿都在同一天休息，否则你的首尔行程将会被毁灭! 🤯 皇宫的休息日有所不同，否则你会在最后时刻疯狂地去参观宫殿! 📖 在我们的个人资料中打开 Land in Korea 的链接并搜索 “The closed-on-Monday trap: how Korean palaces and museums schedule their days off”.\n\n🇹🇼 別以为所有韓國宮殿都在同一天休息，否則你的首爾行程將會被毀滅! 🤯 皇宮的休息日有所不同，否則你會在最後時刻瘋狂地去參觀宮殿! 📖 在我們的個人資料中打開 Land in Korea 的連結並搜尋 “The closed-on-Monday trap: how Korean palaces and museums schedule their days off”.",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796025590796-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-11-30T09:14:18.864Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-11-30T07:59:53.203Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gd14af42aa3e9ca75afb20e1dcf1df22b71e29e845cb14962b49b286f10ddea40dc09eaf81c16f054a8f2b69df88699a92ee801756df7d6dce5c57b47a0f8f3e0_1280.jpg#pixabay=7095474",
+      "https://pixabay.com/get/g10034e043d67d7356d210e0263f1c2970217678affde2f35a8f1cde7ec033dcf3a8ca706a65662408e5e1fd36fcc9720731fca5305099acca47837232c8db170_1280.jpg#pixabay=6683247"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+    "qualityGate": {
+      "pass": false,
+      "reason": "캡션에 명시된 정보와 주제가 일치하지 않음(주제는 Monday에關한 정보지만 캡션은 Tuesday에關한 정보를 포함)",
+      "model": "groq",
+      "checkedAt": "2026-11-30T07:59:39.505Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-11-30T07:59:53.179Z"
   }
 ]
