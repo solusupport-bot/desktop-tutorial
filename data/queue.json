@@ -66218,8 +66218,12 @@
       "facebook"
     ],
     "scheduledAt": "2026-11-30T09:59:19.948Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "1860981788487967"
+      }
+    },
     "createdAt": "2026-11-30T04:57:55.252Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66239,7 +66243,8 @@
       "model": "groq",
       "checkedAt": "2026-11-30T04:57:33.233Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-myeongdong-shopping-district.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-myeongdong-shopping-district.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-30T16:53:37.812Z"
   },
   {
     "id": "b098d9d5-3191-46c0-8b83-696e4df50ddd",
