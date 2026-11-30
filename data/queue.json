@@ -66441,5 +66441,36 @@
       "checkedAt": "2026-11-30T09:56:16.692Z"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-nami-island-and-petite-france-day-trip.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "74030a66-e440-409b-a3c3-06248811e4d9",
+    "text": "Don't underestimate the Suwon Hwaseong Fortress walk - it's 5-6 km long and takes most visitors 2-3 hours to complete, so plan your day accordingly. Save this for your Korea trip.\n\n📖 Open the Land in Korea link in our profile and search “Suwon Hwaseong Fortress”.\n\n🎵 \"Korean taste (146 bpm)\" by Prana Yama is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 Suwon Hwaseong Fortress のウォーキングは 5-6 km あり、通常 2-3 時間かかります。予定を組んでください。\n\n🇨🇳 不要低估苏文华城堡的步行距离 - 5-6 公里，通常需要 2-3 小时才能完成，规划您的行程\n\n🇹🇼 不要低估首爾華城堡的步行距離 - 5-6 公里，通常需要 2-3 小時才能完成，規劃您的行程",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796036091566-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-11-30T11:16:18.752Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-11-30T10:54:54.154Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1775883379078-e364d22908d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MXx8c291dGglMjBrb3JlYSUyMHN1d29uJTIwaHdhc2VvbmclMjBmb3J0cmVzcyUyMGtvcmVhJTIwd2FsbCUyMHdhbGt8ZW58MHwwfHx8MTc5NjAzNjA2M3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=Jr4HI6V0-IY",
+      "https://images.unsplash.com/photo-1777113310230-31347ff76377?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mnx8c291dGglMjBrb3JlYSUyMHN1d29uJTIwaHdhc2VvbmclMjBmb3J0cmVzcyUyMGtvcmVhJTIwd2FsbCUyMHdhbGt8ZW58MHwwfHx8MTc5NjAzNjA2M3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=WI8MvAf3S34",
+      "https://images.unsplash.com/photo-1784016585484-4cb37daf9a33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8M3x8c291dGglMjBrb3JlYSUyMHN1d29uJTIwaHdhc2VvbmclMjBmb3J0cmVzcyUyMGtvcmVhJTIwd2FsbCUyMHdhbGt8ZW58MHwwfHx8MTc5NjAzNjA2M3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=ZOduciv41JI"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Suwon Hwaseong Fortress",
+    "qualityGate": {
+      "pass": true,
+      "reason": "관련 있는 내용이고 문장이 자연스럽다.",
+      "model": "groq",
+      "checkedAt": "2026-11-30T10:54:35.758Z"
+    }
   }
 ]
