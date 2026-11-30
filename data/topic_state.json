@@ -1,36 +1,6 @@
 {
-  "lastIndex": 5,
+  "lastIndex": 48,
   "history": [
-    {
-      "index": 0,
-      "topic": "Gyeongbokgung Palace",
-      "at": "2026-11-29T03:28:46.423Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 22,
-      "topic": "Jjimjilbang etiquette",
-      "at": "2026-11-29T05:19:10.583Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Bukchon Hanok Village",
-      "at": "2026-11-29T05:19:24.546Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 2,
-      "topic": "N Seoul Tower (Namsan)",
-      "at": "2026-11-29T05:19:37.997Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 3,
-      "topic": "Myeongdong shopping district",
-      "at": "2026-11-29T05:20:09.180Z",
-      "source": "instagram-fill"
-    },
     {
       "index": 4,
       "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
@@ -1200,6 +1170,36 @@
       "topic": "Jeju Island",
       "at": "2026-11-30T06:55:42.581Z",
       "source": "facebook-fill"
+    },
+    {
+      "index": 44,
+      "topic": "Reserving restaurants and joining waitlists in Korea: Catch Table, Naver booking, and the Tabling tablet",
+      "at": "2026-11-30T07:53:53.175Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 45,
+      "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
+      "at": "2026-11-30T07:54:42.138Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 46,
+      "topic": "Doing laundry in Korea: coin laundromats, the dryer problem, and neighborhood dry cleaners",
+      "at": "2026-11-30T07:54:44.852Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 47,
+      "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+      "at": "2026-11-30T07:54:57.103Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 48,
+      "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+      "at": "2026-11-30T07:55:53.882Z",
+      "source": "instagram-fill"
     }
   ],
   "recentImageUrls": [
@@ -2675,7 +2675,12 @@
     "https://pixabay.com/get/g32a86780c5bba45c4f8591aee2b977ece004904d15cdca61d5e2e0d13119569488e3d07888267847947c2fee453b2bbce4ccd4efaf6d395146926e69a9a1ad54_1280.jpg#pixabay=7233823",
     "https://pixabay.com/get/gc31f471a8bb5afaf11cc5af36112e560027a0ab6c2641b18ec02f5dec152d43d4dbea60c8134ae57e68a63f981520904d807b37ac9b942090a0ed5eafe41e325_1280.jpg#pixabay=988916",
     "https://pixabay.com/get/gd3e9b790095dff9140f298f51147eaaacc660d156ecf786c034046b331234b8d85778383cd2870ec20e6a5184efc168ef2a2ca039a38a0538a241bd2d6bf69ca_1280.jpg#pixabay=999811",
-    "https://pixabay.com/get/g69e6e548c243e13742fa67a0d6f7afc4b9787cd37ef25c702741edc239f7817f4588bbc116682e2ee0c9fca0183f0a7222b74a191febf9d2d7f974dda4dbcc7f_1280.jpg#pixabay=2128491"
+    "https://pixabay.com/get/g69e6e548c243e13742fa67a0d6f7afc4b9787cd37ef25c702741edc239f7817f4588bbc116682e2ee0c9fca0183f0a7222b74a191febf9d2d7f974dda4dbcc7f_1280.jpg#pixabay=2128491",
+    "https://images.unsplash.com/photo-1609527166729-9a37af65114d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Nnx8c291dGglMjBrb3JlYSUyMGd5ZW9uZ2Jva2d1bmclMjBwYWxhY2UlMjBzZW91bCUyMGtvcmVhfGVufDB8MHx8fDE3OTYwMjUyOTd8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=gYn9c3gjZCI",
+    "https://images.unsplash.com/photo-1594373605483-9694c67f0db9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8OXx8c291dGglMjBrb3JlYSUyMG5hdGlvbmFsJTIwbXVzZXVtJTIwb2YlMjBrb3JlYSUyMHNlb3VsfGVufDB8MHx8fDE3OTYwMjUzMTh8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=TFDXseFGAkQ",
+    "https://images.unsplash.com/photo-1704961254037-bb105fe556bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MXx8c291dGglMjBrb3JlYSUyMGJ1a2hhbnNhbiUyMG1vdW50YWluJTIwaGlraW5nJTIwc2VvdWwlMjBrb3JlYXxlbnwwfDB8fHwxNzk2MDI1MzU0fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=g4aiRlZEDWA",
+    "https://images.unsplash.com/photo-1703825867771-8862d1c5e37f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8NXx8c291dGglMjBrb3JlYSUyMGJ1a2hhbnNhbiUyMG1vdW50YWluJTIwaGlraW5nJTIwc2VvdWwlMjBrb3JlYXxlbnwwfDB8fHwxNzk2MDI1MzU0fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=UtLNNANwnvQ",
+    "https://images.unsplash.com/photo-1707724877083-b4ce2e214c32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8OHx8c291dGglMjBrb3JlYSUyMGtvcmVhJTIwbW91bnRhaW4lMjB0cmFpbCUyMGhpa2VycyUyMGF1dHVtbnxlbnwwfDB8fHwxNzk2MDI1Mzg2fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=VilX_qHy910"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
