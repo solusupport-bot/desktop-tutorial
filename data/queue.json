@@ -64583,8 +64583,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-29T14:39:50.520Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18662617021054379"
+      }
+    },
     "createdAt": "2026-11-29T00:25:47.503Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -64601,7 +64605,8 @@
       "checkedAt": "2026-11-29T00:25:34.641Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seasonal-packing-weather-tips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seasonal-packing-weather-tips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-30T18:51:31.918Z"
   },
   {
     "id": "f30f7324-0a29-42c8-a5c1-a55e044924a5",
@@ -65798,8 +65803,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-11-30T17:05:51.845Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "834734331519959040",
+        "url": "https://landinkorea.tumblr.com/post/834734331519959040"
+      }
+    },
     "createdAt": "2026-11-30T03:55:48.676Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65818,7 +65828,8 @@
       "checkedAt": "2026-11-30T03:55:27.790Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-11-30T18:51:33.234Z"
   },
   {
     "id": "8582c63d-51c7-4754-9463-6de06b78cd11",
