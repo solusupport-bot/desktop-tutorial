@@ -64706,8 +64706,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-29T17:59:39.607Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18203038114383501"
+      }
+    },
     "createdAt": "2026-11-29T00:53:13.023Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -64724,7 +64728,8 @@
       "checkedAt": "2026-11-29T00:52:37.337Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-unmanned-kiosk-ordering-in-korea-why-humans-are-disappearing-from-the-counter.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-unmanned-kiosk-ordering-in-korea-why-humans-are-disappearing-from-the-counter.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T00:52:31.610Z"
   },
   {
     "id": "7a1684bf-5686-4e0d-bae6-0c017ca17b59",
@@ -66579,8 +66584,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-11-30T23:33:05.343Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "18506245501099713"
+      }
+    },
     "createdAt": "2026-11-30T22:54:47.511Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66600,6 +66609,7 @@
       "model": "groq",
       "checkedAt": "2026-11-30T22:54:29.685Z",
       "pattern": "C"
-    }
+    },
+    "processedAt": "2026-12-01T00:53:04.459Z"
   }
 ]
