@@ -67686,5 +67686,39 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-01T18:53:39.515Z",
     "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1620feaa-8227-4dba-af3b-c5d3eba73d02",
+    "text": "Bukchon Hanok Village is a real residential neighborhood, not a museum — locals still live there.\nQuiet‑please signs appear after certain hours in alleys such as the sloped Gahoe‑dong lane.\nThe best photo viewpoint between Gyeongbokgung and Changdeokgung gets crowded quickly each morning.\n📸 Where did you capture your favorite Bukchon shot?\n📖 Full guide: https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🇯🇵 부촌 한옥 마을은 실제 주거 지역이며, 주민들이 여전히 거주하고 있습니다. 밤 늦은 시간 이후에는 가회동 언덕길과 같은 골목에서는 조용히 해 주세요의 표지판이 나타납니다. 경복궁과 창덕궁 사이의 최고의 사진 촬영 장소는 매일 아침 빠르게 붐빕니다. 📸 여러분이 가장 좋아하는 부촌 사진은 어디에서 촬영했나요?\n\n🇨🇳 布촌韩屋村是真正的居住社区，而不是博物馆——当地居民仍然居住在这里。夜晚后，某些巷弄如坡道的加河洞巷出现了请保持安静的标牌。每天早上，位于景福宫和昌德宫之间的最佳拍照地点迅速拥挤。📸 您在布村拍摄了您最喜欢的照片吗？\n\n🇹🇼 布村韓屋村是真正的居住社區，而不是博物館——當地居民仍然居住在這裡。晚上後，某些巷弄如坡道的加河洞巷出現了請保持靜音的標牌。每天早上，位於景福宮和昌德宮之間的最佳拍照地點迅速擠滿。📸 您在布村拍攝了您最喜歡的照片嗎？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796154913771-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796154913771-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-01T23:55:15.148Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T19:55:42.705Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1730026140087-93ebef75d29e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8N3x8c291dGglMjBrb3JlYSUyMGJ1a2Nob24lMjBoYW5vayUyMHZpbGxhZ2UlMjBzZW91bCUyMGtvcmVhJTIwYWxsZXklMjBob3VzZXN8ZW58MHwwfHx8MTc5NjAxNDU3OHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=K-Z2OXh5Wks",
+      "https://images.unsplash.com/photo-1753781795080-c70446bdfc53?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjB8fHNvdXRoJTIwa29yZWElMjBidWtjaG9uJTIwaGFub2slMjB2aWxsYWdlJTIwc2VvdWwlMjBrb3JlYSUyMHRyYWRpdGlvbmFsJTIwcm9vZnRvcHN8ZW58MHwwfHx8MTc5NjE1NDg3MHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=FZlOnFZwLkc"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Bukchon Hanok Village",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant, natural, factual, and useful",
+      "model": "groq",
+      "checkedAt": "2026-12-01T19:54:27.922Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
