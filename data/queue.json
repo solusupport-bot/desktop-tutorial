@@ -66808,8 +66808,13 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-01T00:59:25.490Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "122134724535446391",
+        "post_id": "1288453561012463_122134724559446391"
+      }
+    },
     "createdAt": "2026-12-01T00:59:46.805Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66830,7 +66835,8 @@
       "checkedAt": "2026-12-01T00:59:08.588Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T16:53:45.079Z"
   },
   {
     "id": "bb7cdc63-daa4-4bee-938e-336668aacc19",
