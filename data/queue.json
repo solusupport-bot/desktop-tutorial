@@ -66762,8 +66762,13 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-01T00:58:51.672Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "122134699221446391",
+        "post_id": "1288453561012463_122134699245446391"
+      }
+    },
     "createdAt": "2026-12-01T00:58:50.001Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66784,7 +66789,8 @@
       "checkedAt": "2026-12-01T00:57:33.458Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T13:53:40.077Z"
   },
   {
     "id": "eafa256a-1db2-4619-9212-85a6923cc06a",
