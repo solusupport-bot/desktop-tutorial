@@ -66967,5 +66967,33 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-seoul-attraction-pass-comparison.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "a69e92f5-55d0-4103-954a-5c663f0913d6",
+    "text": "Trying to navigate Seoul subway from Incheon Airport with Google Maps and ending up at the wrong platform?\n\nDownload Naver Map (and Papago) before you land – they give real‑time arrival times and platform‑level transfer directions.\n\nNaver Map also shows local restaurant reviews that are updated faster than most international apps. Both apps work best when your phone uses a Korean SIM/eSIM or a local IP, otherwise some features stay hidden. What navigation mishap did you experience on your first day in Korea? Open the Land in Korea link in the profile for more.\n\n🇯🇵 インチョン空港からソウル地下鉄で迷った？Naver Map（とPapago）をダウンロードしてください – これらはリアルタイム到着時刻とプラットフォームレベルの乗換指示を提供します。\n\n🇨🇳 去韩国之前下载Naver Map（和Papago），可以获取实时到达时间和转乘指南。\n\n🇹🇼 去韓國之前下載Naver Map（和Papago），可以取得實時到達時間和轉乘指南。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-01T17:37:50.129Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T04:55:42.121Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Useful travel apps",
+    "qualityGate": {
+      "pass": true,
+      "reason": "내용이 주제와 일치하고 문장이 자연하며 사실도 신뢰할 수 있어 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-01T04:55:18.328Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-useful-travel-apps.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
