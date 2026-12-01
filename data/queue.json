@@ -64650,8 +64650,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-29T23:46:58.842Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18287068498294866"
+      }
+    },
     "createdAt": "2026-11-29T00:50:57.414Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -64668,7 +64672,8 @@
       "checkedAt": "2026-11-29T00:50:42.949Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T09:52:57.601Z"
   },
   {
     "id": "1ce0cefd-1194-4e0f-b8cb-00476b9c7766",
