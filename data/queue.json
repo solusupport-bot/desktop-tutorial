@@ -65426,8 +65426,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-30T08:20:49.779Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17950898691358691"
+      }
+    },
     "createdAt": "2026-11-30T03:26:02.138Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65446,7 +65450,8 @@
       "checkedAt": "2026-11-30T03:25:46.782Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T18:51:41.560Z"
   },
   {
     "id": "22e8b896-a6e8-43c6-8756-c4472a98506d",
@@ -67314,8 +67319,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-01T17:03:23.650Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3mw4adfvp2v",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3mw4adfvp2v"
+      }
+    },
     "createdAt": "2026-12-01T16:04:08.411Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67334,7 +67344,8 @@
       ],
       "checkedAt": "2026-12-01T16:03:58.302Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T18:51:42.877Z"
   },
   {
     "id": "5c2dd068-fab2-4db7-9481-a2906044da02",
@@ -67344,8 +67355,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-01T17:35:53.573Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117712558691676005",
+        "url": "https://mastodon.social/@landinkorea/117712558691676005"
+      }
+    },
     "createdAt": "2026-12-01T16:04:08.451Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67364,7 +67380,8 @@
       ],
       "checkedAt": "2026-12-01T16:03:58.302Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T18:51:47.802Z"
   },
   {
     "id": "f09981c0-eb4c-44e7-9051-d0a6899a5e69",
