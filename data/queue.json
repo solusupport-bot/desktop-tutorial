@@ -67005,5 +67005,45 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-useful-travel-apps.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "318ab3f2-e895-4520-aaa0-9ec836cd6246",
+    "text": "Built in 1395, Gyeongbokgung is Seoul’s largest palace.\nThe royal guard ceremony runs at set times, so arriving any hour means you’ll miss it.\nWear a hanbok for free entry, but note the palace is closed on Tuesdays.\nWhat’s the one tip you’ll remember for your first palace visit?\n📖 Full guide: https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🇯🇵 1395年に建造された, 京都広福宮はソウルの最大の宮殿です。 皇帝の警備隊の儀式は固定時間に行われます。 したがって、どの時間にでも着席すると、儀式を見逃します。 伝統的な韓服を着用すると無料で入場できますが、火曜日は宮殿が閉鎖されます。 最初の宮殿訪問のための1つのヒントは何ですか?\n\n🇨🇳 1395年建造的，景福宫是首尔最大的宫殿。皇家卫队仪式是固定的时间进行的，所以任何时间来都可能错过。穿着传统韩服可以免费进入，但宫殿星期二闭馆。什么是你在首次宫殿参观时会记住的最重要提示?\n\n🇹🇼 1395年建造的，景福宮是首爾最大的宮殿。皇家衛隊儀式是固定的時間進行的，所以任何時間來都可能錯過。穿著傳統韓服可以免費進入，但宮殿星期二閉館。什麼是你在首次宮殿參觀時會記住的最重要提示?",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796111705358-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796111705358-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-01T22:45:04.460Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-01T07:55:33.005Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1570192107423-6f700661172d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTF8fHNvdXRoJTIwa29yZWElMjBneWVvbmdib2tndW5nJTIwcGFsYWNlJTIwc2VvdWwlMjBrb3JlYSUyMGd1YXJkJTIwY2VyZW1vbnl8ZW58MHwwfHx8MTc5NjExMTY1OHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=_M6ky-51m_g",
+      "https://images.unsplash.com/photo-1716329759192-2b7097ac782a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTR8fHNvdXRoJTIwa29yZWElMjBneWVvbmdib2tndW5nJTIwcGFsYWNlJTIwc2VvdWwlMjBrb3JlYSUyMGd1YXJkJTIwY2VyZW1vbnl8ZW58MHwwfHx8MTc5NjExMTY1OHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=5AkXTGJF4Mk",
+      "https://pixabay.com/get/g76caaf5d62b9c0d1ef133f769c1d235ba9cd43481766cdc9dacca55aa5699afe6fc61fe8cd42eaf2f76a176a43ca3f456b0d948e81013ab0d456701d5736f830_1280.jpg#pixabay=7093085"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gyeongbokgung Palace",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed – first line 'Built in 1395, Gyeongbokgung is Seoul’s largest palace.' does not make a specific promise, confusion, or mistake.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-01T07:55:00.300Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-01T07:55:32.984Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
