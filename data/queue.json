@@ -67050,5 +67050,39 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-01T07:55:32.984Z",
     "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "b8083827-621f-4185-84f7-1f2c2549a1db",
+    "text": "Bukchon isn’t a theme park—real families still live in the hanok houses behind the tiled roofs.\nKeep your voice low in the residential alleys, especially early morning or evening, to respect locals.\nVisit on weekday mornings for the quietest alleys, since most tourists walk the route between Gyeongbokgung and Changdeokgung later in the day.\nWhen was the quietest moment you experienced in Bukchon?\n📖 Full guide: https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🇯🇵 북촌은 테마파크가 아니라 실제 가족들이 한옥집에 살고 있는 곳입니다. 지붕에 있는 벽돌을 따라 가면 실제 한옥집이 있습니다. 주민들의 생활을 존중하기 위해 저녁이나 아침에는 소리 내지 마세요. 주말이 아닌 평일 아침에 방문하면 북촌의 조용한 모습을 경험할 수 있습니다. 북촌에서 가장 조용한 순간은 언제였나요?\n\n🇨🇳 北村不是一个主题公园—真正的家庭仍然住在后面的韩屋房屋里。请在住宅小巷里保持声音低调，特别是在早晨或傍晚，尊严地对待当地人。周一早晨访问北村的最静谧的小巷，因为大多数游客在白天走完景点之间的路线。北村中最静谧的瞬间是什么时候?\n\n🇹🇼 北村不是一個主題公園—真正的家庭仍然住在後面的韓屋房屋裡。請在住宅小巷裡保持聲音低調，特別是在早晨或傍晚，尊嚴地對待當地人。星期一早晨訪問北村的最靜謐的小巷，因為大多數遊客在白天走完景點之間的路線。北村中最靜謐的瞬間是什麼時候?",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796118843934-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796118843934-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-01T23:15:59.088Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T09:54:33.668Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1616627042766-2190228f1881?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTF8fHNvdXRoJTIwa29yZWElMjBidWtjaG9uJTIwaGFub2slMjB2aWxsYWdlJTIwc2VvdWwlMjBrb3JlYSUyMGFsbGV5JTIwaG91c2VzfGVufDB8MHx8fDE3OTYxMTg4MzB8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=tJRIRlsb1Oo",
+      "https://images.unsplash.com/photo-1794124811962-62806c2c284e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTJ8fHNvdXRoJTIwa29yZWElMjBidWtjaG9uJTIwaGFub2slMjB2aWxsYWdlJTIwc2VvdWwlMjBrb3JlYSUyMHRyYWRpdGlvbmFsJTIwcm9vZnRvcHN8ZW58MHwwfHx8MTc5NjExODg0MHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=CFwDABJNJFI"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Bukchon Hanok Village",
+    "qualityGate": {
+      "pass": true,
+      "reason": "내용이 북촌한옥마을과 직접 관련되고 문장도 자연하며 과장된 사실이 없어 여행 팁으로 충분히 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-01T09:53:58.814Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
