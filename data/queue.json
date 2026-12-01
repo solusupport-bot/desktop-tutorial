@@ -65550,8 +65550,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-30T04:34:40.884Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17955766035051298"
+      }
+    },
     "createdAt": "2026-11-30T03:55:14.597Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65568,7 +65572,8 @@
       "checkedAt": "2026-11-30T03:55:09.661Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T12:34:39.015Z"
   },
   {
     "id": "24ebc36d-d129-4ea3-96e6-95339ca325f4",
