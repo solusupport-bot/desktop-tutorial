@@ -66477,8 +66477,13 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-01T00:54:48.207Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "122134671303446391",
+        "post_id": "1288453561012463_122134671327446391"
+      }
+    },
     "createdAt": "2026-11-30T09:55:07.450Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66497,7 +66502,8 @@
       "checkedAt": "2026-11-30T09:55:04.165Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hongdae-nightlife-and-youth-culture-district.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hongdae-nightlife-and-youth-culture-district.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T10:41:12.042Z"
   },
   {
     "id": "3132bb61-8e2d-45c7-bf8d-6103b43c43fe",
