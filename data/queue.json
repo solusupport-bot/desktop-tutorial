@@ -66286,8 +66286,12 @@
       "facebook"
     ],
     "scheduledAt": "2026-11-30T22:14:46.768Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "1129321206669937"
+      }
+    },
     "createdAt": "2026-11-30T06:55:42.510Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66308,7 +66312,8 @@
       "checkedAt": "2026-11-30T06:55:07.580Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T04:53:36.614Z"
   },
   {
     "id": "4abe9d0a-b7a6-4a40-a8aa-27862b60ee73",
@@ -66419,8 +66424,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-11-30T23:50:56.223Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "18398942725162332"
+      }
+    },
     "createdAt": "2026-11-30T09:54:49.116Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66439,7 +66448,8 @@
       "model": "groq",
       "checkedAt": "2026-11-30T09:54:30.059Z",
       "pattern": "A"
-    }
+    },
+    "processedAt": "2026-12-01T04:54:41.591Z"
   },
   {
     "id": "f4b4a2ae-676c-4658-ad16-a4d4def1c2ab",
