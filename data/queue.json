@@ -67095,5 +67095,38 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "ba97f1e8-1760-488d-ab51-05de0dc391df",
+    "text": "Thinking the regular ₩33,000 ticket will get you straight to Seoul Sky’s glass floor?\nIf you’re at the Lotte World Tower ticket counter, here’s why that won’t happen.\nThe standard adult price is ₩33,000 (children ₩29,000) and you’ll join the regular queue, while the all‑ages Fast Pass for ₩62,000 lets you skip the line entirely. The double‑deck Sky Shuttle whisks you to the 117th floor in about one minute, and the glass‑floor Sky Deck holds the Guinness record for the highest glass‑floor observatory.\nWhich ticket would you choose for your first visit?\n#KoreaTravel #VisitKorea #SeoulTrip #LotteWorldTower #SeoulSky\n\n📖 Open the Land in Korea link in our profile and search “Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below”.\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 普通の ₩33,000 のチケットでも、直ちにソウル・スカイのガラスフロアに到達するわけではありません。\n\n🇨🇳 你以为普通的 ₩33,000 的票就能直接进去看玻璃地板吗？\n\n🇹🇼 你以為普通的 ₩33,000 的票就能直接進去看玻璃地板嗎？",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796128728518-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-01T15:28:27.042Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-01T12:38:50.595Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1795385138264-51bb9bf59027?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8NHx8c291dGglMjBrb3JlYSUyMExvdHRlJTIwV29ybGQlMjBUb3dlciUyMFNlb3VsJTIwS29yZWElMjBza3lzY3JhcGVyfGVufDB8MHx8fDE3OTYxMjg2NjV8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=wz0TzjSvi0Y",
+      "https://pixabay.com/get/gb0530798843b6a183745fbeaab09d22dbb0378a7055ec0b850baa364bcaf37f581b1bb88f92868d32bea30a45752d51fd36cf75e1ead7ba88fe8defa1cf63099_1280.jpg#pixabay=1791802",
+      "https://images.unsplash.com/photo-1771765674838-98ba965fc595?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8N3x8c291dGglMjBrb3JlYSUyMExvdHRlJTIwV29ybGQlMjBUb3dlciUyMFNlb3VsJTIwS29yZWElMjBza3lzY3JhcGVyfGVufDB8MHx8fDE3OTYxMjg2NjV8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=J_imzm7ed38"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below",
+    "qualityGate": {
+      "pass": false,
+      "reason": "캡션이 티켓 종류와 유리 바닥은 다루지만 일몰 시점이나 석촌호수 등 주제에 포함된 핵심 내용이 빠져 있어 주제와 충분히 맞지 않는다.",
+      "model": "groq",
+      "checkedAt": "2026-12-01T12:38:29.497Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-01T12:38:50.561Z"
   }
 ]
