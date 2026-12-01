@@ -67648,5 +67648,43 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "a01b4978-ce8c-4595-9ec3-9ec936e1a580",
+    "text": "The royal guard ceremony at Gyeongbokgung runs at set times — most visitors miss it by arriving whenever.\nWearing a hanbok grants you free entry, one of Seoul’s few truly useful tourist discounts.\nThe palace is closed on Tuesdays, which trips up more first‑timers than any other detail.\nWhich time did you try to see the ceremony, or did you end up missing it?\n📖 Full guide: https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🎵 \"Korean taste (146 bpm)\" by Prana Yama is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 경복궁의 왕실 경호원 행사 시간은 정해져 있지만 대부분의 관광객들은 언제 방문하느냐에 따라 놓치곤 합니다. 한복을 입으면 무료 입장 혜택을 받을 수 있습니다. 경복궁은 화요일이 휴관일입니다. \n\n🇨🇳 京畿道大宫的皇家卫队仪式时间是固定的，但大多数游客都因为来访的时间不同而错过了。穿着韩服可以免费入场，这是首尔旅游中少有的实惠。京畿道大宫是周二休息。 \n\n🇹🇼 京畿道大宮的皇家衛隊儀式時間是固定的，但大多數遊客都因來訪的時間不同而錯過了。穿著韓服可以免費入場，這是首爾旅遊中少有的實惠。京畿道大宮是星期二休息。 ",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796151217578-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-02T10:37:14.105Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-01T18:53:39.539Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1777589554643-2f5c9bf646b3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTd8fHNvdXRoJTIwa29yZWElMjBneWVvbmdib2tndW5nJTIwcGFsYWNlJTIwc2VvdWwlMjBrb3JlYSUyMGd1YXJkJTIwY2VyZW1vbnl8ZW58MHwwfHx8MTc5NjE1MTE2N3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=gEvkCAZ-lzk",
+      "https://images.unsplash.com/photo-1790768422209-0c6db586c75c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTl8fHNvdXRoJTIwa29yZWElMjBneWVvbmdib2tndW5nJTIwcGFsYWNlJTIwc2VvdWwlMjBrb3JlYSUyMGd1YXJkJTIwY2VyZW1vbnl8ZW58MHwwfHx8MTc5NjE1MTE2N3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=S_YqEHcOkyo",
+      "https://pixabay.com/get/gb0d157c41e1b731139fe9842251e09d97095a3fba0e08dd3cb67d486db6b498c0d302886d7663e674430af5a1588c1ef46f5211e9a317cf74755080724bbabd0_1280.jpg#pixabay=7095483"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gyeongbokgung Palace",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: payoff failed - the post does not provide the ceremony times or solution promised in the hook.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-01T18:53:21.580Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-01T18:53:39.515Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
   }
 ]
