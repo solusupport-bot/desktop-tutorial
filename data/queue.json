@@ -67139,5 +67139,491 @@
     },
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-01T12:38:50.561Z"
+  },
+  {
+    "id": "fac63118-5c9e-43e0-b772-166f4eabcff1",
+    "text": "Planning a KTX ride from Seoul to Busan right after arriving at Incheon? Don't book it yet if Chuseok is this month.\n\nChuseok and Seollal are the two times when almost all Koreans travel home, flooding highways and filling every KTX seat weeks early.\n\nEven regional buses sell out; flights between major cities fill up 2‑3 weeks before the holiday. If you miss the calendar, you’ll face sold‑out tickets or pay premium rates on last‑minute seats. When did a holiday crowd surprise you in Korea? Open the Land in Korea link in the profile.\n\n🇯🇵 インチョンからソウルへKTXで移動する予定の場合、 추석が今月の場合には予約をしないでください。\n\n🇨🇳 如果你打算从仁川机场坐KTX到首尔，千万别在9月中旬就订票了。\n\n🇹🇼 如果你打算從仁川機場坐KTX到首爾，千萬別在9月中旬就訂票了。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T03:08:55.920Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:01:09.884Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean public holidays that disrupt travel plans",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook fails because the first line is a generic statement rather than a specific promise or confusion ('Chuseok and Seollal are Korea’s two biggest travel rushes, when most people head home.'), | tumblr: reaction fails because the closing does not invite comments, saves, or shares—it only advises to plan ahead ('Plan ahead and check the Korean holiday schedule before you travel.')",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-01T16:00:44.440Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-public-holidays-that-disrupt-travel-plans.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1614869a-c077-4386-a4b9-3f71708ec760",
+    "text": "Planning to catch a KTX from Seoul after landing? Don't book it yet if Chuseok is this month.\n\nChuseok and Seollal are the two periods when almost everyone travels home, clogging highways and selling out KTX seats weeks early.\n\nEven budget buses fill up fast; flights between major cities are booked 2‑3 weeks ahead.\n\nIgnoring the holiday calendar can force you onto expensive last‑minute tickets or miss your connection.\n\nWhich Korean holiday surprised you with crowds? #KoreaTravel #Chuseok\n\n🇯🇵 KTXの予約をしないでください。\n\n🇨🇳 如果你打算从仁川机场坐KTX到首尔，千万别在9月中旬就订票了。\n\n🇹🇼 如果你打算從仁川機場坐KTX到首爾，千萬別在9月中旬就訂票了。",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-02T03:41:06.448Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:01:09.927Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean public holidays that disrupt travel plans",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook fails because the first line is a generic statement rather than a specific promise or confusion ('Chuseok and Seollal are Korea’s two biggest travel rushes, when most people head home.'), | tumblr: reaction fails because the closing does not invite comments, saves, or shares—it only advises to plan ahead ('Plan ahead and check the Korean holiday schedule before you travel.')",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-01T16:00:44.440Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-public-holidays-that-disrupt-travel-plans.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "02035f30-cc71-4f5b-8ca4-1c0bee5d430b",
+    "text": "Planning to catch a KTX from Seoul after landing? Don't book it yet if Chuseok is this month.\n\nChuseok and Seollal are the two periods when almost everyone travels home, clogging highways and selling out KTX seats weeks early.\n\nEven budget buses fill up fast; flights between major cities are booked 2‑3 weeks ahead.\n\nIgnoring the holiday calendar can force you onto expensive last‑minute tickets or miss your connection.\n\nWhich Korean holiday surprised you with crowds? #KoreaTravel #TravelTips #Chuseok #Seollal\n\n🇯🇵 KTXの予約をしないでください。\n\n🇨🇳 如果你打算从仁川机场坐KTX到首尔，千万别在9月中旬就订票了。\n\n🇹🇼 如果你打算從仁川機場坐KTX到首爾，千萬別在9月中旬就訂票了。",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-02T04:10:24.370Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:01:09.971Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean public holidays that disrupt travel plans",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook fails because the first line is a generic statement rather than a specific promise or confusion ('Chuseok and Seollal are Korea’s two biggest travel rushes, when most people head home.'), | tumblr: reaction fails because the closing does not invite comments, saves, or shares—it only advises to plan ahead ('Plan ahead and check the Korean holiday schedule before you travel.')",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-01T16:00:44.440Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-public-holidays-that-disrupt-travel-plans.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1a702fa6-3c78-41ff-b557-881c56b90496",
+    "text": "Don't book a KTX ticket right after arriving at Incheon Airport if Chuseok or Seollal is this month, because those are the two holidays when the whole country travels home and seats sell out weeks early.\n1. Highways become gridlocked, and buses fill up within days.\n2. Domestic flights and KTX routes are booked 2‑3 weeks ahead of the holidays.\n3. Missing the holiday calendar can cost you extra money or force a delayed trip.\nPlan ahead and check the Korean holiday schedule before you travel.\n\n🇯🇵 インチョンからソウルへKTXで移動する予定の場合、\n1.  9月中旬は国中が帰省するので、道路が混雑し、バスが満席になる。 \n2.  国内フライトやKTXの座席は9月中旬から2-3週間前に予約が完売する。 \n3.  休日カレンダーをチェックせずに予約をすると、費用が高くなるか、遅延することになる。\n\n🇨🇳 如果你打算从仁川机场坐KTX到首尔，千万别在9月中旬就订票了。\n1.  9月中旬是国民返乡的时间，高速公路会塞车，公共汽车会满座。\n2.  国内航班和KTX座位在9月中旬前2-3周就被预订一空。\n3.  不看休假日历就订票，可能会花高价钱或延误行程。\n\n🇹🇼 如果你打算從仁川機場坐KTX到首爾，千萬別在9月中旬就訂票了。\n1.  9月中旬是全國人返鄉的時間，高速公路會塞車，公共汽車會滿座。\n2.  國內航班和KTX座位在9月中旬前2-3周就被預訂一空。\n3.  不看休假日曆就訂票，可能會花高價錢或延誤行程。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-02T06:08:11.464Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-01T16:01:10.010Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean public holidays that disrupt travel plans",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook fails because the first line is a generic statement rather than a specific promise or confusion ('Chuseok and Seollal are Korea’s two biggest travel rushes, when most people head home.'), | tumblr: reaction fails because the closing does not invite comments, saves, or shares—it only advises to plan ahead ('Plan ahead and check the Korean holiday schedule before you travel.')",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-01T16:00:44.440Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-01T16:01:09.987Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-public-holidays-that-disrupt-travel-plans.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d35ba243-6f99-464c-a166-72a483ae45e8",
+    "text": "Don't board the AREX express at Incheon Airport if you're carrying heavy luggage.\n\nThe all‑stop AREX costs only ₩4,150‑₩4,750 with a transit card and takes about 59 minutes, versus ₩13,000 and 43 minutes for the express.\n\nIt has larger luggage racks, so big suitcases fit without extra fees. But rush‑hour crowds can make it tight—watch your bags. Which option would you choose for your first Seoul arrival? Open the Land in Korea link in profile.\n\n🇯🇵 AREX急行の乗り換えは避けましょう。\n\n🇨🇳 不要在仁川机场换乘AREX快车.\n\n🇹🇼 不要在仁川機場換乘AREX快速車.",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-01T16:36:23.305Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:04:08.369Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Airport transfer options",
+    "qualityGate": {
+      "pass": false,
+      "reason": "원본 자료에 없는 금액: tumblr: ₩8,850, tumblr: ₩9,450",
+      "model": "rule",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "checkedAt": "2026-12-01T16:03:58.302Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "30add660-d66e-4393-932b-2c7631cec522",
+    "text": "Don't board the AREX express at Incheon Airport if you're lugging heavy bags. #KoreaTravel\n\nThe all‑stop AREX costs ₩4,150‑₩4,750 and takes about 59 minutes, while the express is ₩13,000 for 43 minutes. #AREX\n\nIt offers spacious luggage racks, perfect for big suitcases.\n\nDuring peak hours it can be crowded, so keep an eye on your belongings.\n\nWhich option would you pick for your first Seoul arrival?\n\n🇯🇵 AREX急行の乗り換えは避けましょう。 #KoreaTravel\n\n🇨🇳 不要在仁川机场换乘AREX快车。 #KoreaTravel\n\n🇹🇼 不要在仁川機場換乘AREX快速車。 #KoreaTravel",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-01T17:03:23.650Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:04:08.411Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Airport transfer options",
+    "qualityGate": {
+      "pass": false,
+      "reason": "원본 자료에 없는 금액: tumblr: ₩8,850, tumblr: ₩9,450",
+      "model": "rule",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "checkedAt": "2026-12-01T16:03:58.302Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "5c2dd068-fab2-4db7-9481-a2906044da02",
+    "text": "Don't hop on the AREX express at Incheon Airport when you have big luggage. #TravelTips\n\nThe all‑stop AREX is only ₩4,150‑₩4,750 with a transit card and runs about 59 minutes, versus the ₩13,000 express at 43 minutes. #Seoul\n\nIt provides roomy luggage racks, so your suitcases fit easily.\n\nBut be aware: rush‑hour can get cramped, so stay alert to your bags.\n\nWhich route will you choose for your first trip to Seoul? #IncheonAirport #AREX\n\n🇯🇵 AREX急行の乗り換えは避けましょう。 #TravelTips\n\n🇨🇳 不要在仁川机场换乘AREX快车。 #TravelTips\n\n🇹🇼 不要在仁川機場換乘AREX快速車。 #TravelTips",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-01T17:35:53.573Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:04:08.451Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Airport transfer options",
+    "qualityGate": {
+      "pass": false,
+      "reason": "원본 자료에 없는 금액: tumblr: ₩8,850, tumblr: ₩9,450",
+      "model": "rule",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "checkedAt": "2026-12-01T16:03:58.302Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "f09981c0-eb4c-44e7-9051-d0a6899a5e69",
+    "text": "Don't take the AREX express from Incheon Airport if you have heavy luggage; the all‑stop AREX costs just ₩4,150‑₩4,750 and takes about 59 minutes, saving you ₩8,850‑₩9,450 compared to the ₩13,000 express.\n1. Express train: ₩13,000, 43 min, non‑stop to Seoul Station.\n2. All‑stop: ₩4,150‑₩4,750, 59 min, luggage racks available.\n3. Limousine bus N6701: ₩18,000, ~60 min, drops near hotels.\nWhich route will you choose for your first Seoul landing?\n\n🇯🇵 AREX急行の乗り換えは避けましょう。 #KoreaTravel\n\n🇨🇳 不要在仁川机场换乘AREX快车。\n\n🇹🇼 不要在仁川機場換乘AREX快速車。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-01T19:34:57.544Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-01T16:04:08.489Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Airport transfer options",
+    "qualityGate": {
+      "pass": false,
+      "reason": "원본 자료에 없는 금액: tumblr: ₩8,850, tumblr: ₩9,450",
+      "model": "rule",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "checkedAt": "2026-12-01T16:03:58.302Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-01T16:04:08.468Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "5be01a19-e53b-480e-944b-5ac6427bd773",
+    "text": "Tipping in Korea doesn't just go unused — it can actively confuse the person you hand it to.\n\nOther common first-timer mix-ups: escalators have a standing side by local custom (though rules vary by city); many small restaurants are cash-preferred or card-only with no split-bill custom; shoes usually come off indoors at traditional guesthouses and some restaurants with floor seating.\n\nHow much did this actually cost you on your trip?\n\n🇯🇵 韓国ではチップは使わないだけでなく、混乱を招くこともあります。\n\n🇨🇳 在韩国，tips不仅会被忽略，还可能会使对方感到困惑。\n\n🇹🇼 在韓國，tips不僅會被忽略，還可能會使對方感到困惑。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T00:31:41.589Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-01T16:04:41.652Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "First-timer etiquette & common mistakes",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-01T16:04:28.142Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-01T16:04:41.632Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "ab4f482a-382f-444a-956e-85702d766b24",
+    "text": "Tipping in Korea doesn't just go unused — it can actively confuse the person you hand it to.\n\nOther common first-timer mix-ups: escalators have a standing side by local custom (though rules vary by city); many small restaurants are cash-preferred or card-only with no split-bill custom; shoes usually come off indoors at traditional guesthouses and some restaurants with floor seating.\n\nHow much did this actually cost you on your trip?\n\n🇯🇵 韓国ではチップは使わないだけでなく、混乱を招くこともあります。 他らは初心者が混乱することの多い事例：エスカレータではローカルの慣習により立ち寄る側が決まっています（都市によって規則は異なります）；多くの小さな食堂は現金専用またはカード専用であり、請求の共有は慣習ではありません；床に座れる食堂やゲストハウスの場合は、靴を室内で脱ぐことが多いでしょう。\n\n🇨🇳 在韩国，tips不仅会被忽略，还可能会使对方感到困惑。其他常见的初级混淆：在韩国，电梯一般有一个固定的站在哪一边的规则（虽然城市之间有所不同）；许多小餐馆是现金优先或仅仅支持刷卡，并不支持账单分账；地板上坐着吃饭或入住的客栈里，通常需要脱鞋。\n\n🇹🇼 在韓國，tips不僅會被忽略，還可能會使對方感到困惑。其他常見的初級混淆：在韓國，電梯一般有一个固定的站在哪一邊的規則（雖然城市之間有所不同）；許多小餐館是現金優先或僅僅支持刷卡，並不支持帳單分帳；地板上坐著吃飯或入住的客棧里，通常需要脫鞋。",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-02T01:04:09.689Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:04:41.695Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "First-timer etiquette & common mistakes",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-01T16:04:28.142Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "6bdb6686-6cad-4778-a56f-517b691fa599",
+    "text": "Tipping in Korea doesn't just go unused — it can actively confuse the person you hand it to.\n\nOther common first-timer mix-ups: escalators have a standing side by local custom (though rules vary by city); many small restaurants are cash-preferred or card-only with no split-bill custom; shoes usually come off indoors at traditional guesthouses and some restaurants with floor seating.\n\nHow much did this actually cost you on your trip?\n\n🇯🇵 韓国ではチップは使わないだけでなく、混乱を招くこともあります。 他らは初心者が混乱することの多い事例：エスカレータではローカルの慣習により立ち寄る側が決まっています（都市によって規則は異なります）；多くの小さな食堂は現金専用またはカード専用であり、請求の共有は慣習ではありません；床に座れる食堂やゲストハウスの場合は、靴を室内で脱ぐことが多いでしょう。\n\n🇨🇳 在韩国，tips不仅会被忽略，还可能会使对方感到困惑。其他常见的初级混淆：在韩国，电梯一般有一个固定的站在哪一边的规则（虽然城市之间有所不同）；许多小餐馆是现金优先或仅仅支持刷卡，并不支持账单分账；地板上坐着吃饭或入住的客栈里，通常需要脱鞋。\n\n🇹🇼 在韓國，tips不僅會被忽略，還可能會使對方感到困惑。其他常見的初級混淆：在韓國，電梯一般有一个固定的站在哪一邊的規則（雖然城市之間有所不同）；許多小餐館是現金優先或僅僅支持刷卡，並不支持帳單分帳；地板上坐著吃飯或入住的客棧里，通常需要脫鞋。",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-02T01:31:30.225Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:04:41.737Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "First-timer etiquette & common mistakes",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-01T16:04:28.142Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "88514a0a-8a48-410a-be1f-9987e3cc532c",
+    "text": "Tipping in Korea doesn't just go unused — it can actively confuse the person you hand it to.\n\n1. Other common first-timer mix-ups: escalators have a standing side by local custom (though rules vary by city); many small restaurants are cash-preferred or card-only with no split-bill custom; shoes usually come off indoors at traditional guesthouses and some restaurants with floor seating.\n\n🇯🇵 韓国ではチップは使わないだけでなく、混乱を招くこともあります。\n\n🇨🇳 在韩国，tips不仅会被忽略，还可能会使对方感到困惑。\n\n🇹🇼 在韓國，tips不僅會被忽略，還可能會使對方感到困惑。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-02T03:29:45.019Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:04:41.778Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "First-timer etiquette & common mistakes",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-01T16:04:28.142Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "fc10bd34-be21-46db-8ee9-8dae0de0b6b4",
+    "text": "If you're about to head to Konjiam Resort in Gwangju, Gyeonggi Province, without a car, and you're not sure how to get there, and you're worried you'll be late.\n\nThe Gyeonggang Line to Gonjiam Station is the way to go, and from there, you can catch the resort shuttle.\n\nOne practical tip: check the shuttle schedule before heading out. One caution: shuttle schedules can change, so double-check the resort's website. Did this confuse you too?\n\n🇯🇵 Gyeonggang LineからGonjiam駅へ\n\n🇨🇳 去到高阳郡的高阳度假村没有车，如何到达？\n\n🇹🇼 去高陽郡的高陽度假村沒有車，如何到達？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T03:24:46.793Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:05:20.326Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Skiing near Seoul without a car: Konjiam, Elysian Gangchon, and shuttle buses",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있으며, 자연스럽고 완성된 문장을 사용하고 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-01T16:04:50.639Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "75d66d65-2ba2-440d-b0f2-16dde761a2ea",
+    "text": "If you're planning to head to Konjiam Resort without a car, and you're not sure how to get there, and you're worried you'll be late.\n\nThe Gyeonggang Line to Gonjiam Station is the way to go, and from there, you can catch the resort shuttle.\n\nOne practical tip: check the shuttle schedule before heading out.\n\nOne caution: shuttle schedules can change, so double-check the resort's website.\n\nDid this confuse you too?\n\n🇯🇵 Gyeonggang LineからGonjiam駅へ行き、そこからリゾートシャトルに乗り換えましょう。\n\n🇨🇳 去到高阳郡的高阳度假村没有车，如何到达？\n\n🇹🇼 去高陽郡的高陽度假村沒有車，如何到達？",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-02T03:52:52.469Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:05:20.366Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Skiing near Seoul without a car: Konjiam, Elysian Gangchon, and shuttle buses",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있으며, 자연스럽고 완성된 문장을 사용하고 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-01T16:04:50.639Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c148025e-897c-44bd-89dc-b94c7cca8fc5",
+    "text": "If you're about to head to Konjiam Resort in Gwangju, Gyeonggi Province, without a car, and you're not sure how to get there, and you're worried you'll be late.\n\nThe Gyeonggang Line to Gonjiam Station is the way to go, and from there, you can catch the resort shuttle.\n\nOne practical tip: check the shuttle schedule before heading out.\n\nOne caution: shuttle schedules can change, so double-check the resort's website.\n\n#KoreaTravel #KonjiamResort #GyeonggangLine #Seoul #TravelTips #KoreaTourism landinkorea.com\n\n🇯🇵 Gyeonggang LineからGonjiam駅へ行き、そこからリゾートシャトルに乗り換えましょう。1つの便利なアドバイスは、出発前にシャトル時刻表を確認することです。1つの注意は、シャトル時刻表が変更になる可能性があるので、リゾートのウェブサイトを確認してください。\n\n🇨🇳 去到高阳郡的高阳度假村没有车，如何到达？\n\n🇹🇼 去高陽郡的高陽度假村沒有車，如何到達？",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-02T04:22:10.672Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:05:20.407Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Skiing near Seoul without a car: Konjiam, Elysian Gangchon, and shuttle buses",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있으며, 자연스럽고 완성된 문장을 사용하고 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-01T16:04:50.639Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "e4d735c2-3bb5-4c4f-8c6b-3b76543d3d20",
+    "text": "Planning to hit the slopes at Konjiam Resort without a car? Take the Gyeonggang Line to Gonjiam Station, then hop on the resort shuttle. One practical tip: check the shuttle schedule before heading out. One caution: shuttle schedules can change, so double-check the resort's website. Save this for your Korea trip.\n\n🇯🇵 高陽度假村へ行く予定ですが車を持っていないので、如何に到達するか分かりません。\n\n🇨🇳 去到高阳郡的高阳度假村没有车，如何到达？\n\n🇹🇼 去高陽郡的高陽度假村沒有車，如何到達？",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-02T06:24:58.151Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-01T16:05:20.447Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Skiing near Seoul without a car: Konjiam, Elysian Gangchon, and shuttle buses",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있으며, 자연스럽고 완성된 문장을 사용하고 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-01T16:04:50.639Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
   }
 ]
