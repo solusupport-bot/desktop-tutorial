@@ -65395,8 +65395,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-30T09:26:35.964Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18164255917511558"
+      }
+    },
     "createdAt": "2026-11-30T03:25:10.553Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65413,7 +65417,8 @@
       "checkedAt": "2026-11-30T03:25:08.148Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-currency-card-payments.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-currency-card-payments.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-01T21:51:46.301Z"
   },
   {
     "id": "2023006e-c30e-439a-bb50-0c9be2f650ae",
