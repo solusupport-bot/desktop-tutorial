@@ -1,24 +1,6 @@
 {
-  "lastIndex": 45,
+  "lastIndex": 75,
   "history": [
-    {
-      "index": 7,
-      "topic": "T-money transit card",
-      "at": "2026-12-01T15:50:12.011Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 8,
-      "topic": "Tax refund (Tax Free) shopping",
-      "at": "2026-12-01T15:50:16.056Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 9,
-      "topic": "Travel advisories & safety notices",
-      "at": "2026-12-01T15:50:18.888Z",
-      "source": "instagram-fill"
-    },
     {
       "index": 69,
       "topic": "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples",
@@ -1200,6 +1182,24 @@
       "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
       "at": "2026-12-02T22:54:03.753Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 46,
+      "topic": "Doing laundry in Korea: coin laundromats, the dryer problem, and neighborhood dry cleaners",
+      "at": "2026-12-02T22:54:08.206Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 23,
+      "topic": "Insadong traditional culture street",
+      "at": "2026-12-02T22:54:11.226Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 75,
+      "topic": "Seoraksan National Park from Seoul: the express bus to Sokcho, the cable car, Ulsanbawi, and winter trail rules",
+      "at": "2026-12-02T22:54:15.283Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
