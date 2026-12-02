@@ -67876,5 +67876,90 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-02T01:07:27.201Z",
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "b4e46f8c-9862-4e04-a6d7-c3b5a34e3e50",
+    "text": "Arriving at Nami Island’s ferry dock and wondering why there’s no bridge?\n\nYou’ll need to take a 5‑minute ferry across the river – there’s no walkable bridge.\n\nBuy your ferry ticket at the Gapyeong bus terminal ahead of time to skip the line. Don’t assume you can drive onto the island; add ~15 min for the ferry round trip. What surprised you most on your first Nami Island visit? Check the Land in Korea link in our profile for full day‑trip details.\n\n🇯🇵 ナミアイランドのフェリー乗り場に着いて橋がないのはなぜ？　5分で渡河するフェリーに乗る必要がある。前日購入のバス乗車券を使用すると、行列を避けることができる。島への車でのアクセスはできないため、フェリー往復に15分程度を追加すること。初めてナミアイランドに訪れた際に驚いたことは何ですか？　ランドインコリアのプロフィールに記載されている、フルデイトリップの詳細をチェックしてください。\n\n🇨🇳 来到纳米岛的渡轮码头，为什么没有桥梁？你需要在河上乘坐5分钟的渡轮。提前购买的巴士票可以避免排队。不要以为可以开车进入岛屿，乘渡轮往返需要15分钟。第一次来到纳米岛时你最大的惊喜是什么？检查Land in Korea的链接，了解完整一天游的详细信息。\n\n🇹🇼 來到納米島的渡輪碼頭，為什麼沒有橋梁？你需要在河上乘坐5分鐘的渡輪。提前購買的巴士票可以避免排隊。不要以為可以開車進入島嶼，乘渡輪往返需要15分鐘。第一次來到納米島時你最大的驚喜是什麼？檢查Land in Korea的連結，了解完整一天遊的詳情。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T18:11:50.116Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-02T01:54:47.581Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Nami Island and Petite France day trip",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Nami Island 정보만 포함되고 Petite France 내용이 없어 주제와 맞지 않는다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T01:54:44.316Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-02T01:54:47.552Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-nami-island-and-petite-france-day-trip.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "63e0caab-0464-4d29-8b89-2347f3f46c38",
+    "text": "Don't buy a physical SIM at Incheon Airport if you want cheap data.\n\neSIMs for tourists cost about $3-4 for 1GB (7 days) - far cheaper than most airport SIMs.\n\nOrder the eSIM online, scan the QR code on arrival and stay connected without swapping cards. eSIMs usually don't give you a Korean 010 number, so keep your home SIM in the other slot for apps that need it. Did you ever waste money on an airport SIM? Tell us your experience and open the Land in Korea link in the profile.\n\n🇯🇵 仁川空港でSIMを買うのではなく、eSIMを利用しましょう。観光用のeSIMの料金は1GB(7日間)で約3-4ドルで、空港SIMの料金より安いです。オンラインでeSIMを予約し、到着時にはQRコードをスキャンし、カードを交換する必要がなくなるので便利です。eSIMは通常、韓国010の番号を提供しませんので、必要なアプリにはホームSIMを使用してください。\n\n🇨🇳 如果您想节省钱，不要在仁川机场购买SIM卡。旅行者版eSIM的费用约为3-4美元，1GB(7天)的数据量远远低于机场SIM的价格。您可以在线预订eSIM，到达时扫描QR码即可连接网络，不用交换卡片。请注意，eSIM通常不会提供韩国010的手机号码，所以请在另一个插槽中使用您的本地SIM卡，方便使用需要手机号码的应用。\n\n🇹🇼 如果您想省錢，不要在仁川機場購買SIM卡。旅行者版eSIM的費用約為3-4美元，1GB(7天)的資料量遠遠低於機場SIM的費用。您可以在網上預訂eSIM，到達時掃描QR碼即可連接網路，不用交換卡片。請注意，eSIM通常不會提供韓國010的電話號碼，所以請在另一個插槽中使用您的本地SIM卡，方便使用需要電話號碼的應用。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T07:17:50.464Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T01:55:15.233Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "eSIM & mobile data",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스러우며, 제시된 가격·시간 등도 크게 과장되지 않아 여행자에게 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-02T01:55:09.952Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-esim-mobile-data.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "2e3b855b-9aab-4731-ae35-4637eee18183",
+    "text": "Thinking you can just see Hwaseong Fortress from the outside and leave?\n\nActually the UNESCO wall stretches several kilometers—you can walk the whole circuit.\n\nThe path passes gates, command posts, watchtowers, and the Hwaseong Haenggung palace inside. Make sure to check Haenggung’s reenactment schedule—shows run only on select days. Which part of the fortress are you most excited to explore? Open the Land in Korea link in our profile.\n\n🇯🇵 外側から見て足りると思ったら、ハーソン要塞は実は数キロメートル続いています。\n\n🇨🇳 你以为外面就能看到华城堡的全貌吗？实际上它有几公里长的UNESCO墙，你可以走完整个环形路线。\n\n🇹🇼 你以为外面就能看到華城堡的全貌嗎？實際上它有幾公里長的UNESCO牆，你可以走完整個環形路線。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T15:47:46.257Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T01:55:52.748Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Suwon Hwaseong Fortress",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Caption is relevant, well‑formed, factually reasonable and provides useful travel information.",
+      "model": "groq",
+      "checkedAt": "2026-12-02T01:55:38.207Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
