@@ -67697,8 +67697,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-02T06:24:58.151Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "834874125787021312",
+        "url": "https://landinkorea.tumblr.com/post/834874125787021312"
+      }
+    },
     "createdAt": "2026-12-01T16:05:20.447Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67715,7 +67720,8 @@
       "checkedAt": "2026-12-01T16:04:50.639Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T07:53:31.437Z"
   },
   {
     "id": "a01b4978-ce8c-4595-9ec3-9ec936e1a580",
