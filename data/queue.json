@@ -65497,8 +65497,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-30T11:14:18.544Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18456162853135628"
+      }
+    },
     "createdAt": "2026-11-30T03:33:10.622Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65518,7 +65522,8 @@
       "model": "groq",
       "checkedAt": "2026-11-30T03:32:46.457Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T00:53:16.989Z"
   },
   {
     "id": "b88468e1-6a8e-439c-96aa-8f7690ae5a09",
