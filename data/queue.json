@@ -67105,7 +67105,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-01T23:15:59.088Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-01T09:54:33.668Z",
     "approved": true,
@@ -67465,7 +67465,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-02T01:04:09.689Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-01T16:04:41.695Z",
     "approved": true,
@@ -67495,7 +67495,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-02T01:31:30.225Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-01T16:04:41.737Z",
     "approved": true,
