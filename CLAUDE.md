@@ -540,6 +540,15 @@ write_homepage`를 쓰는지 **무조건** 검사한다(예전엔 "import가 있
     횟수는 그대로.
   - UTM: `lib/ingestion/topic_blog_links.js`의 `withUtm(url, platform, campaign)`이
     이미 플랫폼별로 `utm_source`를 다르게 넣고 있었음(실측 확인, 추가 수정 없음).
+  - **(정정) 위 첫 댓글 링크는 2026-11-18 사용자 결정으로 본문 링크로 되돌아갔다** — 12/2 확인 시
+    코드에 `postFirstComment`가 없었고 실제 게시물도 전부 본문 링크였다.
+  - **2026-12-03 링크 위치 A/B 테스트(사용자 지시):** 페이스북 글마다 본문 링크(`body`)와
+    첫 댓글 링크(`comment`)를 번갈아 쓴다(`queue_topic.js`의 `nextFacebookLinkVariant`, 큐 항목
+    `linkVariant`). comment 쪽은 본문 CTA를 "📖 Full guide in the comments 👇"로 바꾸고
+    `facebook.js`의 `postFirstComment`가 발행 직후 링크 댓글을 단다(실패해도 게시물은 성공, 결과에
+    `firstCommentError`). utm_campaign이 `fb_link_body` / `fb_link_comment`라 GoatCounter Campaigns에서
+    비교한다. 결론이 나면 한쪽으로 고정하고 분기를 지울 것 — 임의로 비율을 바꾸지 말 것.
+    테스트: `node --test lib/publishing/facebook.test.js lib/scheduler/queue_topic.test.js`.
 - **Instagram = 영상(Reels) 우선 + 주제에 맞는 배경음악.** Openverse(가입/키 불필요,
   상업적 이용+변형 가능 라이선스만)에서 주제 무드에 맞는 곡을 찾아 ffmpeg로 합성 후
   raw.githubusercontent.com으로 호스팅, CC BY 크레딧을 캡션에 자동 추가. 무드 매핑은
