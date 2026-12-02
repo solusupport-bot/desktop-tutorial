@@ -67212,8 +67212,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-02T03:41:06.448Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3nxqrhbie2m",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3nxqrhbie2m"
+      }
+    },
     "createdAt": "2026-12-01T16:01:09.927Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67234,7 +67239,8 @@
       "pattern": "A",
       "checkedAt": "2026-12-01T16:00:44.440Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-korean-public-holidays-that-disrupt-travel-plans.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-public-holidays-that-disrupt-travel-plans.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T04:53:45.685Z"
   },
   {
     "id": "02035f30-cc71-4f5b-8ca4-1c0bee5d430b",
@@ -67244,8 +67250,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-02T04:10:24.370Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117714926038176168",
+        "url": "https://mastodon.social/@landinkorea/117714926038176168"
+      }
+    },
     "createdAt": "2026-12-01T16:01:09.971Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67266,7 +67277,8 @@
       "pattern": "A",
       "checkedAt": "2026-12-01T16:00:44.440Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-korean-public-holidays-that-disrupt-travel-plans.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-public-holidays-that-disrupt-travel-plans.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T04:53:48.539Z"
   },
   {
     "id": "1a702fa6-3c78-41ff-b557-881c56b90496",
@@ -67548,8 +67560,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-02T03:29:45.019Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "834862819484876800",
+        "url": "https://landinkorea.tumblr.com/post/834862819484876800"
+      }
+    },
     "createdAt": "2026-12-01T16:04:41.778Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67568,7 +67585,8 @@
       ],
       "checkedAt": "2026-12-01T16:04:28.142Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T04:53:48.922Z"
   },
   {
     "id": "fc10bd34-be21-46db-8ee9-8dae0de0b6b4",
@@ -67731,8 +67749,13 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-01T23:55:15.148Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "122134814937446391",
+        "post_id": "1288453561012463_122134814961446391"
+      }
+    },
     "createdAt": "2026-12-01T19:55:42.705Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67752,7 +67775,8 @@
       "checkedAt": "2026-12-01T19:54:27.922Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T04:53:57.791Z"
   },
   {
     "id": "7affbb01-7e7e-4bfb-93aa-ddfd30525f36",
