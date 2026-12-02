@@ -65382,8 +65382,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-30T21:17:13.935Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18122436631965739"
+      }
+    },
     "createdAt": "2026-11-30T02:22:40.888Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65400,7 +65404,8 @@
       "checkedAt": "2026-11-30T02:22:11.962Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-jeonju-hanok-village-from-seoul-ktx-vs-express-bus-the-station-to-village-bus-and-day-trip-vs-hanok-stay.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-jeonju-hanok-village-from-seoul-ktx-vs-express-bus-the-station-to-village-bus-and-day-trip-vs-hanok-stay.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T18:51:52.958Z"
   },
   {
     "id": "4c962a20-8e24-42f3-a482-04c126de1c93",
