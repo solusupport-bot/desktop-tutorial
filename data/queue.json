@@ -67966,5 +67966,90 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "ed1361db-d6cc-4f19-9328-9b7b6d37424b",
+    "text": "Don’t buy a Seoul attraction pass at the Incheon Airport kiosk if you only plan two paid sites today.\n\nThe pass only becomes cheaper once you hit the pass’s threshold of several attractions in a single day.\n\nMost passes activate on first scan, so start using it early in the day to maximize coverage. If you waste hours before the first scan, you lose potential value—plan the first visit right after activation. What’s the most attractions you’d fit in one day? Save this tip and open the Land in Korea link in the profile.\n\n🇯🇵 インチョン空港で購入した大韓民国観光パスを活用するには、最初のスキャンから早く利用を開始する必要があります。\n\n🇨🇳 在首尔机场购买的景点通票，若只计划一天内访问两处收费景点，不建议在机场售票点购买。\n\n🇹🇼 在仁川機場購買的景點通票，如果只計畫一天內訪問兩處收費景點，不建議在機場售票點購買。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T06:52:38.125Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T03:53:09.300Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seoul attraction pass comparison",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련 있고 문장이 자연스럽고 사실도 의심되지 않으며 여행 정보로 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-02T03:53:02.164Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-attraction-pass-comparison.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "124674c4-ef2f-48a8-abd9-4e718ec9e7bf",
+    "text": "Is the National Museum of Korea really free on a Saturday evening?\n\nYes—its permanent galleries, Children’s Museum, and free special exhibitions cost nothing; only ticketed shows require payment.\n\nHours: 9:30‑5:30 daily; Wed & Sat extend to 9 pm, with last entry 30 min before closing. Closed on Jan 1, Lunar New Year’s Day and Chuseok, so double‑check dates before you go. What’s the first gallery you’ll explore? Open the Land in Korea link in our profile for more.\n\n🇯🇵 韓国国立博物館の土曜夕方は本当に無料か？はい、常設ギャラリー、子供用博物館、無料特別展示は無料ですが、チケット購入展示には料金がかかります。\n\n🇨🇳 韩国国立博物馆的周六晚上真的免费吗？是的，常设馆藏、儿童博物馆和免费的特别展览免费观看，只有售票的展览才需要付费。\n\n🇹🇼 韓國國立博物館的星期六晚上真的免費嗎？是的，常設展覽、兒童博物館和免費的特別展覽免費參觀，只有售票的展覽才需要付費。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T07:51:20.693Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T03:53:57.723Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "National Museum of Korea: free entry, the galleries to see first, and the Room of Quiet Contemplation",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장도 자연스럽고 사실도 정확해 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-02T03:53:41.618Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-national-museum-of-korea-free-entry-the-galleries-to-see-first-and-the-room-of-quiet-contemplation.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "9d5e6ba3-51a1-499b-90a4-d7608aee28c2",
+    "text": "Do I need to catch the KTX‑Eum from Seoul to Andong before I can see Hahoe Village, or is there a direct bus?\n\nTake the KTX‑Eum to Andong Station, then a local bus (route 31) brings you straight to Hahoe Village.\n\nThe village’s mask‑dance show runs most evenings; check the schedule at the visitor center for exact times. A ferry from the village to Buyongdae Cliff only runs in good weather, so have a backup plan. Did you ever waste time figuring this out? Share your tip and open the Land in Korea link in our profile.\n\n🇯🇵 KTX-Eumから和州駅に降り、そこからバス31番で湖浦里村に直行します。\n\n🇨🇳 从KTX-Eum到达安东站，接着乘坐31路公交车直接到达湖浦里村。\n\n🇹🇼 從KTX-Eum到達安東站，接着乘坐31路公車直接到達湖浦里村。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T20:30:23.267Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-02T03:55:12.545Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Andong Hahoe Village from Seoul: the KTX-Eum, the bus to the village, and the mask dance schedule",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Buyongdae Cliff ferry claim is dubious and likely inaccurate, making the factual reliability questionable.",
+      "model": "groq",
+      "checkedAt": "2026-12-02T03:55:09.479Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-02T03:55:12.533Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
