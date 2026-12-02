@@ -65708,8 +65708,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-30T14:03:07.745Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17867385390696803"
+      }
+    },
     "createdAt": "2026-11-30T03:55:48.582Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65728,7 +65732,8 @@
       "checkedAt": "2026-11-30T03:55:27.790Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T03:51:18.224Z"
   },
   {
     "id": "ecca83dc-3a7e-4711-88c0-9c11d86db415",
