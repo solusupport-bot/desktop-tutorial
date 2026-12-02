@@ -68075,5 +68075,66 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-02T03:55:12.533Z",
     "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "561894d1-e451-4672-b1b3-994bb4a35b52",
+    "text": "Does Google Maps work at Incheon Airport the moment you step off the plane?\n\nIncheon: Google Maps drops local data right after landing—switch to Naver Map or KakaoMap for accurate walking and subway routes.\n\nPapago’s camera translation instantly reads Korean menus and signs, far smoother than generic translators. For late‑night rides, avoid random ride‑hailing; use Kakao T to call a reliable taxi. What app saved you from getting lost in Seoul? Open the Land in Korea link in the profile.\n\n🇯🇵 インチョン空港で降り立つと、Google Mapsが機能するか？インチョン：Google Mapsは着陸直後にローカルデータを失うので、ナバーマップやカカオマップに切り替えましょう。\n\n🇨🇳 机场落地后，谷歌地图会失去本地数据？在仁川机场：谷歌地图落地后立即失去本地数据，改用百度地图或腾讯地图获取准确步行和地铁线路。\n\n🇹🇼 機場落地後，谷歌地圖會失去本地資料？仁川機場：谷歌地圖落地後立即失去本地資料，改用Naver地圖或Kakao地圖查詢准確步行與地鐵線路。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T17:46:12.569Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-02T05:03:56.159Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Useful travel apps",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: Papago: hook failed - lacks a specific promise or question; payoff missing - no further details provided; reaction missing - no CTA. Quote: 'Papago’s camera translation instantly reads Korean menus and signs, far smoother than generic translators.' | Late-night rides: reaction failed - no closing call to action or engagement prompt. Quote: 'For late‑night rides, avoid random ride‑hailing; use Kakao T to call a reliable taxi.'",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-02T05:03:52.743Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-02T05:03:56.141Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-useful-travel-apps.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c48c9199-6c51-454e-9fca-ac98f4f84eef",
+    "text": "CU, GS25, and 7-Eleven in Korea do a lot more than sell snacks — most tourists use maybe 10% of what's actually available at the counter.\n\nThey're open 24/7 almost everywhere and double as a mini pharmacy, ATM, and hot-food counter — many have microwaves and hot water for instant noodles or heat-and-eat meals right at the counter or a small seating area.\n\nYou can pay bills, buy concert/show tickets, or even ship a parcel through some counters. Did this trip you up your first time too? Drop a comment.\n\n🇯🇵 韓国で旅行したときに初めて意外なことに遭遇したのは、CU、GS25、7-Elevenがスナック以外の多くのサービスを提供していることです。\n\n🇨🇳 韩国旅行初来时，发现CU、GS25、7-Eleven不仅卖零食，还提供许多其他服务。\n\n🇹🇼 韓國旅行初來時，發現CU、GS25、7-Eleven不僅賣零食，還提供許多其他服務。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T06:35:02.513Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T05:04:35.896Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Convenience store hacks",
+    "qualityGate": {
+      "pass": true,
+      "reason": "관련 있는 주제와 자연스럽게 완성된 문장으로, 구체적 사실 주장도 의심스럽지 않다.",
+      "model": "groq",
+      "checkedAt": "2026-12-02T05:04:28.600Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-convenience-store-hacks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
