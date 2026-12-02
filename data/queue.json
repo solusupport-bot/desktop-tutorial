@@ -65250,8 +65250,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-30T14:10:58.301Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18081353408750390"
+      }
+    },
     "createdAt": "2026-11-30T00:25:38.180Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65268,7 +65272,8 @@
       "checkedAt": "2026-11-30T00:25:34.855Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-korean-winter-street-food-bungeoppang-hotteok-and-where-the-stalls-went.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-winter-street-food-bungeoppang-hotteok-and-where-the-stalls-went.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T06:50:16.042Z"
   },
   {
     "id": "1d23233c-2e18-4ad3-9695-e1bb048c92b6",
@@ -67624,8 +67629,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-02T03:52:52.469Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3o6b5gl6f22",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3o6b5gl6f22"
+      }
+    },
     "createdAt": "2026-12-01T16:05:20.366Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67642,7 +67652,8 @@
       "checkedAt": "2026-12-01T16:04:50.639Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T06:50:17.197Z"
   },
   {
     "id": "c148025e-897c-44bd-89dc-b94c7cca8fc5",
@@ -67652,8 +67663,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-02T04:22:10.672Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117715384238830243",
+        "url": "https://mastodon.social/@landinkorea/117715384238830243"
+      }
+    },
     "createdAt": "2026-12-01T16:05:20.407Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67670,7 +67686,8 @@
       "checkedAt": "2026-12-01T16:04:50.639Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T06:50:20.196Z"
   },
   {
     "id": "e4d735c2-3bb5-4c4f-8c6b-3b76543d3d20",
