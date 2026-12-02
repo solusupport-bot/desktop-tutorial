@@ -67730,5 +67730,99 @@
       "pattern": "C"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7affbb01-7e7e-4bfb-93aa-ddfd30525f36",
+    "text": "Throwing trash at your Seoul apartment building and getting it rejected?\n\nThe fix: buy the official 종량제 봉투 sold at your neighborhood convenience store; only that district’s bag is accepted.\n\nLook for the district name printed on the bag – it tells you which area it belongs to. Never swap a bag from another district, even if it looks identical; the collection fee is built into that specific bag. Have you ever had Korean waste collectors refuse your bag? Open the Land in Korea link in my profile for more.\n\n🇯🇵 韓国でのゴミ収集で問題があったら？地域ごとの袋を使いましょう。\n\n🇨🇳 韩国废物处理遇到问题？使用区域袋即可解决。\n\n🇹🇼 韓國垃圾處理遇到問題？使用地區袋即可解決。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T10:42:11.778Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T01:04:10.550Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Trash and recycling rules for residents",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽고 사실도 정확해 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T01:04:07.684Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-trash-and-recycling-rules-for-residents.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "0b202ceb-53cf-4f43-8b6c-205259468c7b",
+    "text": "Is there a direct bus from Seoul to Seoraksan National Park?\n\nNo—take the express bus from Seoul Express Bus Terminal to Sokcho (≈2h 20m, 45 daily departures), then city bus 7/7‑1 to Sogongwon.\n\nAt Sogongwon the cable car rides five minutes up to Gwongeumseong fortress; tickets are sold only on site. Ulsanbawi’s 7.6 km loop takes about four hours and ends with steep stairs—bring good shoes and water. Which trail are you planning—Ulsanbawi or easy Biseondae? Check the Land in Korea link in our profile for full routes.\n\n🇯🇵 ソウルからソクチョまで高速バスで2時間20分、45本の便あり。\n\n🇨🇳 从首尔到 Sokcho 的高速巴士大约2小时20分，45班次。\n\n🇹🇼 從首爾到 Sokcho 的高速巴士大約2小時20分，45班次。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T09:24:35.642Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T01:04:56.568Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1786429891655-3e2bc5a301a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Nnx8c291dGglMjBrb3JlYSUyMFNlb3Jha3NhbiUyMGNhYmxlJTIwY2FyJTIwVWxzYW5iYXdpJTIwcm9jayUyMEtvcmVhfGVufDB8MHx8fDE3OTYxNzM0NTN8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=xjsxzIvAnbY",
+      "https://pixabay.com/get/ga21ace3c91bb43c6111ec1be3bd725d057a13cac807043eb21d1761556d1ba0e01081f20ab0e0af0d1d5457d75eb000c68bc0dfb5b53f9fdcb604e18d43cfc31_1280.jpg#pixabay=4353331",
+      "https://pixabay.com/get/g93f9dba68d60016e2f1c06a004350395370a071986d67b646372c4e5d7e829c0241506141983420b21e37ef69ab037b48349113a085db0f12274521098ca50fe_1280.jpg#pixabay=4880759"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seoraksan National Park from Seoul: the express bus to Sokcho, the cable car, Ulsanbawi, and winter trail rules",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽으며 사실도 신뢰할 수 있고 여행에 유용한 정보를 제공한다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T01:04:23.729Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seoraksan-national-park-from-seoul-the-express-bus-to-sokcho-the-cable-car-ulsanbawi-and-winter-trail-rules.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7b5a0135-6b1a-4111-95e0-261d1dbb7fc6",
+    "text": "Is Exit 4 at Seoul Forest Station really the fastest way to the deer enclosure?\n\nYes—Exit 4 puts you just a two‑minute walk from the Eco Forest, where the deer roam from 5:30 am to 9:30 pm.\n\nSeoul Forest is open 24 hours, free entry, and covers about 480,000 m² of parkland. Don’t bring deer feed—sales stopped in 2020, and feeding is no longer allowed. Which part of Seoul Forest did you explore first? Open the Land in Korea link in the profile for more tips.\n\n🇯🇵 Exit 4 は Seoul Forest Station からエコ フォレストまで 2 分でアクセスできるので、最速のルートだ。\n\n🇨🇳 Exit 4 确实是去到鹿笼最快的方式，仅需 2 分步行到生态森林，鹿在每天 5:30-21:30 可以看到。\n\n🇹🇼 Exit 4 實際上是去鹿笼最快的方式，只需 2 分步行到生態森林，鹿在每天 5:30-21:30 可以看到。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796173560662-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796173560662-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-02T04:36:45.553Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-02T01:06:02.388Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/ge3bce05cfad71854770ca29c75d3a5745fd887eb4ef7ccce89a216145d9ed4753a6b810ef15cf4e39c7937b9902488d633c048928b7cc7d52177b55ab933a256_1280.jpg#pixabay=2832269"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seongsu-dong and Seoul Forest: which station to use, how pop-up stores work, and the old factory cafes",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제에 맞게 성수동, 팝업 스토어, 공장 카페 내용이 없고 서울숲역 출구 안내만 다루어 엉뚱합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-02T01:05:49.386Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-02T01:06:02.372Z",
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
