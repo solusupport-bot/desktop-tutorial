@@ -68311,5 +68311,477 @@
     },
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-02T12:58:10.603Z"
+  },
+  {
+    "id": "aaf07fef-78ae-45ad-b6cc-e2ff69d0064c",
+    "text": "Don't place a delivery order on Baemin yet if you don’t have a Korean mobile number.\n\nBaemin, Coupang Eats and Yogiyo all require a Korean phone number to verify your account.\n\nIf you can use a Korean‑issued card or Kakao Pay, payment goes smoothly; foreign cards work only sometimes. Even with English UI, dish names stay Korean, so keep a translation app ready when you browse the menu. What workaround did you find when you first tried to sign up? Open the Land in Korea link in my profile for the full guide.\n\n🇯🇵 まず韓国電話番号が必要なので、バエミンはまだ注文しないでください。\n\n🇨🇳 如果没有韩国手机号，千万别在巴胤上下单。\n\n🇹🇼 如果沒有韓國手機號碼，千萬別在巴胤上點餐。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T03:54:59.919Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:29:17.449Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g760f9bb2374a2a61b49ee9443a7e6ef387c62b8e1212fe76a3aaa36a65f891f09b546d959e5a8cdcadc412da887b7e72fc4f8cb13185a36dcc08496e3a5dd9f0_1280.jpg#pixabay=1565735"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽고 사실도 과장 없이 정확하며 여행자에게 유용한 정보가 포함되어 있어 발행해도 좋다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:28:40.898Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "4c4838a2-b7ff-49f0-929e-8c39a12a1299",
+    "text": "Don't try to order on Baemin before you have a Korean phone number.\nAll three major apps—Baemin, Coupang Eats, Yogiyo—require Korean mobile verification to create an account.\nUsing a Korean card or Kakao Pay/Naver Pay avoids payment hiccups; foreign cards may be rejected.\nMenus stay Korean‑only, so a translation app is a must even if the UI is English.\nWhat hack helped you get past the sign‑up barrier? #KoreaTravel #Baemin\n\n🇯🇵 韓国電話番号が必要なので、バエミンはまだ注文しないでください。\n\n🇨🇳 如果没有韩国手机号，千万别在巴胤上下单。\n\n🇹🇼 如果沒有韓國手機號碼，千萬別在巴胤上點餐。",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-03T04:22:53.238Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:29:17.504Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g760f9bb2374a2a61b49ee9443a7e6ef387c62b8e1212fe76a3aaa36a65f891f09b546d959e5a8cdcadc412da887b7e72fc4f8cb13185a36dcc08496e3a5dd9f0_1280.jpg#pixabay=1565735"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽고 사실도 과장 없이 정확하며 여행자에게 유용한 정보가 포함되어 있어 발행해도 좋다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:28:40.898Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "92dc3da0-bb44-4729-a373-d17426e88e98",
+    "text": "Don’t place a delivery order on Baemin until you have a Korean mobile number.\nBaemin, Coupang Eats and Yogiyo all demand Korean phone verification before you can sign up.\nPayment works best with Korean‑issued cards or wallets like Kakao Pay or Naver Pay; foreign cards can be unreliable.\nEven when the app shows English, the menu items remain Korean—keep a translation app handy.\nWhat workaround did you discover for the sign‑up step? #KoreaTravel #Seoul #FoodDelivery #Baemin #TravelTips\n\n🇯🇵 まず韓国電話番号が必要なので、バエミンはまだ注文しないでください。\n\n🇨🇳 如果没有韩国手机号，千万别在巴胤上下单。\n\n🇹🇼 如果沒有韓國手機號碼，千萬別在巴胤上點餐。",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-03T04:54:00.729Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:29:17.549Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g760f9bb2374a2a61b49ee9443a7e6ef387c62b8e1212fe76a3aaa36a65f891f09b546d959e5a8cdcadc412da887b7e72fc4f8cb13185a36dcc08496e3a5dd9f0_1280.jpg#pixabay=1565735"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽고 사실도 과장 없이 정확하며 여행자에게 유용한 정보가 포함되어 있어 발행해도 좋다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:28:40.898Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "abf3f632-71bc-474e-bb48-453c6d90166f",
+    "text": "You can’t sign up for Korean food‑delivery apps like Baemin without a Korean mobile number.\n1. Payments work best with Korean‑issued cards or wallets such as Kakao Pay or Naver Pay; foreign cards sometimes fail.\n2. Menus remain in Korean even when the interface is English—keep a translation app handy.\n3. Selecting ‘포장’ (takeout) often skips the delivery fee entirely.\nSave this tip before your first order!\n\n🇯🇵 韓国食事宅配アプリのバエミンに登録するには、韓国電話番号が必要です。\n\n🇨🇳 如果想使用巴胤，必须先有韩国手机号。\n\n🇹🇼 如果想使用巴胤，必须先有韓國手機號碼。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-03T06:53:12.665Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:29:17.590Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g760f9bb2374a2a61b49ee9443a7e6ef387c62b8e1212fe76a3aaa36a65f891f09b546d959e5a8cdcadc412da887b7e72fc4f8cb13185a36dcc08496e3a5dd9f0_1280.jpg#pixabay=1565735"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽고 사실도 과장 없이 정확하며 여행자에게 유용한 정보가 포함되어 있어 발행해도 좋다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:28:40.898Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "497bbc59-aec6-4149-8f54-66d32703b382",
+    "text": "Planning to rent a car at Incheon Airport before heading into Seoul?\n\nDon’t – Seoul traffic, near‑zero street parking, and costly garages mean the subway is faster door‑to‑door.\n\nIf you need a car, take KTX or a bus to a regional hub (e.g., Busan, Gangneung) and rent for a day or two. Avoid rentals on the mainland unless you’re visiting Jeju, the Gangwon coast, or remote temples where buses are sparse. Did you ever waste time renting a car in Seoul? What’s your biggest car‑rental regret? Open the Land in Korea link in my profile.\n\n🇯🇵 インチョン空港でソウルへのレンタカーを計画している？ その場合はやめよう。ソウルの交通、通行止め、駐車場のコストが高いため、地下鉄がドア・トゥ・ドアで速い。\n\n🇨🇳 想在仁川机场租车进入首尔？那就别租了。首尔的交通、几乎没有街头停车场，停车场的费用高昂，地铁才是从出门到到达目的地更快。\n\n🇹🇼 想在仁川機場租車進入首爾？那就別租了。首爾的交通、幾乎沒有街頭停車場，停車場的費用高昂，地鐵才是從出門到到達目的地更快。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T16:24:32.359Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-02T21:32:02.614Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": false,
+      "reason": "렌탈 데스크가 요구하는 사항이 언급되지 않아 주제와 완전히 일치하지 않는다.",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:31:48.699Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-02T21:32:02.595Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "de98ebbf-ac12-496c-bf0a-0775e21d46ef",
+    "text": "Planning to rent a car at Incheon Airport before heading into Seoul?\nDon’t – Seoul traffic, near‑zero street parking, and costly garages mean the subway is faster door‑to‑door.\nIf you need a car, take KTX or a bus to a regional hub (e.g., Busan, Gangneung) and rent for a day or two.\nAvoid rentals on the mainland unless you’re visiting Jeju, the Gangwon coast, or remote temples where buses are sparse.\nDid you ever waste time renting a car in Seoul? #KoreaTravel #SeoulParking\n\n🇯🇵 インチョン空港でソウルへのレンタカーを計画している？ その場合はやめよう。ソウルの交通、通行止め、駐車場のコストが高いため、地下鉄がドア・トゥ・ドアで速い。\n\n🇨🇳 想在仁川机场租车进入首尔？那就别租了。首尔的交通、几乎没有街头停车场，停车场的费用高昂，地铁才是从出门到到达目的地更快。\n\n🇹🇼 想在仁川機場租車進入首爾？那就別租了。首爾的交通、幾乎沒有街頭停車場，停車場的費用高昂，地鐵才是從出門到到達目的地更快。",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-03T16:55:17.266Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-02T21:32:02.656Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": false,
+      "reason": "렌탈 데스크가 요구하는 사항이 언급되지 않아 주제와 완전히 일치하지 않는다.",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:31:48.699Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-02T21:32:02.637Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "e8598572-7e9d-4546-9894-4e321bb45d09",
+    "text": "Planning to rent a car at Incheon Airport before heading into Seoul?\nDon’t – Seoul traffic, near‑zero street parking, and costly garages mean the subway is faster door‑to‑door.\nIf you need a car, take KTX or a bus to a regional hub (e.g., Busan, Gangneung) and rent for a day or two.\nAvoid rentals on the mainland unless you’re visiting Jeju, the Gangwon coast, or remote temples where buses are sparse.\nDid you ever waste time renting a car in Seoul? What’s your biggest car‑rental regret?\n#KoreaTravel #TravelTips #SeoulParking #JejuCarRental #GangwonTravel\n\n🇯🇵 インチョン空港でソウルへのレンタカーを計画している？ その場合はやめよう。ソウルの交通、通行止め、駐車場のコストが高いため、地下鉄がドア・トゥ・ドアで速い。\n\n🇨🇳 想在仁川机场租车进入首尔？那就别租了。首尔的交通、几乎没有街头停车场，停车场的费用高昂，地铁才是从出门到到达目的地更快。\n\n🇹🇼 想在仁川機場租車進入首爾？那就別租了。首爾的交通、幾乎沒有街頭停車場，停車場的費用高昂，地鐵才是從出門到到達目的地更快。",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-03T17:28:01.289Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-02T21:32:02.695Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": false,
+      "reason": "렌탈 데스크가 요구하는 사항이 언급되지 않아 주제와 완전히 일치하지 않는다.",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:31:48.699Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-02T21:32:02.677Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "22ee3b96-5560-4684-9261-93ef074a5a55",
+    "text": "Thinking you need a rental car at Incheon Airport for Seoul? Skip it—Seoul’s traffic, zero street parking, and costly garages make the subway faster door‑to‑door.\n1. Rent a car in Jeju, the Gangwon coast, or rural temple areas where buses are sparse.\n2. If you need a car elsewhere, take KTX or a bus to a regional hub (e.g., Busan, Gangneung) and rent for a day or two.\nKeep this in mind before you book your ride in Korea.\n\n🇯🇵 ソウルでレンタカーを必要と感じる？ その場合はやめよう。ソウルの交通、通行止め、駐車場のコストが高いため、地下鉄がドア・トゥ・ドアで速い。\n\n🇨🇳 想在首尔租车？那就别租了。首尔的交通、几乎没有街头停车场，停车场的费用高昂，地铁才是从出门到到达目的地更快。\n\n🇹🇼 想在首爾租車？那就別租了。首爾的交通、幾乎沒有街頭停車場，停車場的費用高昂，地鐵才是從出門到到達目的地更快。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-03T19:25:34.093Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-02T21:32:02.735Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": false,
+      "reason": "렌탈 데스크가 요구하는 사항이 언급되지 않아 주제와 완전히 일치하지 않는다.",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:31:48.699Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-02T21:32:02.717Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "88366a31-f7c0-40f1-bd73-23d0d5b752dc",
+    "text": "Leaving a tip at a Seoul restaurant and the server suddenly rushes back for your money?\n\nIn Korea, tipping isn’t expected—service is already included in the price.\n\nIf you leave cash on the table, staff may think you forgot it and chase you down. Only hotels or a few tour guides quietly accept a small tip; it’s never required. Did this surprise you? Open the Land in Korea link in my profile for the full guide.\n\n🇯🇵 韓国ではサービスチージがメニュー価格に含まれているため、チップは期待されません。\n\n🇨🇳 在韩国时，不需要给服务员小费，因为服务已经在价格中包含了。\n\n🇹🇼 在韓國時，不需要給服務員小費，因為服務已經在價格中包含了。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T01:55:52.115Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:35:18.809Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Tipping in Korea: why you shouldn't and what to do instead",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook fails – first line \"Tipping isn’t part of Korean service culture—prices already include service.\" does not make a specific promise or name a specific confusion/mistake, it’s a generic statement",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-02T21:34:55.989Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-tipping-and-service-charges.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "957051a1-5fb4-42d5-b508-474a87917318",
+    "text": "About to slip a tip on the table at a Seoul eatery?\n\nKorea doesn’t expect tips; the service charge is built into menu prices.\n\nIf you do, staff often think you forgot your money and will come after you.\n\nOnly hotels and a few tour guides quietly accept a modest tip, never a requirement.\n\nHas a tip ever caused a funny moment for you in Korea? #KoreaTravel #NoTipping\n\n🇯🇵 韓国ではサービスチージがメニュー価格に含まれているため、チップは期待されません。メニュー価格に含まれているサービスチージなので、サービスを期待する必要はありません。\n\n🇨🇳 在韩国时，不需要给服务员小费，因为服务已经在价格中包含了。\n\n🇹🇼 在韓國時，不需要給服務員小費，因為服務已經在價格中包含了。",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-03T02:30:19.946Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:35:18.854Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Tipping in Korea: why you shouldn't and what to do instead",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook fails – first line \"Tipping isn’t part of Korean service culture—prices already include service.\" does not make a specific promise or name a specific confusion/mistake, it’s a generic statement",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-02T21:34:55.989Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-tipping-and-service-charges.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "4317618b-d7ce-4fe6-ad34-8d72669d98e8",
+    "text": "About to leave a tip at a Seoul restaurant and wonder if it’s polite?\n\nIn Korea, tipping isn’t customary—service is already covered in the price.\n\nLeaving cash can lead staff to chase you, thinking you forgot your payment.\n\nOnly hotels or select tour guides quietly accept a small tip; it’s never expected.\n\nDid you ever tip by mistake in Korea? #KoreaTravel #TravelTips #NoTipping\n\n🇯🇵 韓国ではサービスチージがメニュー価格に含まれているため、チップは期待されません。メニュー価格に含まれているサービスチージなので、サービスを期待する必要はありません。\n\n🇨🇳 在韩国时，不需要给服务员小费，因为服务已经在价格中包含了。\n\n🇹🇼 在韓國時，不需要給服務員小費，因為服務已經在價格中包含了。",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-03T02:59:39.645Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:35:18.894Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Tipping in Korea: why you shouldn't and what to do instead",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook fails – first line \"Tipping isn’t part of Korean service culture—prices already include service.\" does not make a specific promise or name a specific confusion/mistake, it’s a generic statement",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-02T21:34:55.989Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-tipping-and-service-charges.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "9c58b243-24d6-4a4d-b971-184b4e58c998",
+    "text": "Thinking you should tip at a Seoul restaurant? In Korea, tipping isn’t expected because service is included in the price.\n1. Leaving cash on the table often makes staff think you forgot it and they’ll chase you.\n2. Only hotels and a few tour guides quietly accept a small tip; it’s never required.\n3. Giving a tip can be seen as implying the staff isn’t paid properly, which may feel insulting.\nShare this if you want to avoid awkward tip moments in Korea.\n\n🇯🇵 韓国ではサービスチージがメニュー価格に含まれているため、チップは期待されません。メニュー価格に含まれているサービスチージなので、サービスを期待する必要はありません。\n1. 机の上に小銭を置くと、スタッフはお金を忘れたと思って追いかけてきます。\n2. ホテルや数少ないツアーガイドだけが静かに小銭を受け入れることがありますが、これも必須ではありません。\n3. 小銭を渡すことは、スタッフが正当に給料を受け取っていないことを示唆することになるため、失礼と感じることがあります。\n\n🇨🇳 在韩国时，不需要给服务员小费，因为服务已经在价格中包含了。\n1. 机上放置的钱会让服务员误以为你忘记了钱，会追着你。\n2. 只有酒店和少数的导游才会静静地接受小费，但这不是必须的。\n3. 给小费可能被误解为服务员不被合理支付薪水，这可能会让服务员感到不舒服。\n\n🇹🇼 在韓國時，不需要給服務員小費，因為服務已經在價格中包含了。\n1. 机上放置的錢會讓服務員誤以為你忘記了錢，會追著你。\n2. 只有飯店和少數的導遊才會靜靜地接受小費，但這不是必要的。\n3. 給小費可能被誤解為服務員不被合理支付薪水，這可能會讓服務員感到不舒服。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-03T04:58:44.636Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:35:18.935Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Tipping in Korea: why you shouldn't and what to do instead",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook fails – first line \"Tipping isn’t part of Korean service culture—prices already include service.\" does not make a specific promise or name a specific confusion/mistake, it’s a generic statement",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-02T21:34:55.989Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-tipping-and-service-charges.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "4535907d-e07e-4568-960a-93d382f52c1c",
+    "text": "Ready to belt out a song at a Seoul noraebang and expect a crowded stage?\n\nActually, a noraebang is a private room you rent by the hour with just your group.\n\nThe room’s song list includes English search, so you can pick any of thousands of English tracks. Don’t assume you’ll share the mic with strangers—bring your own drinks and set a time limit to avoid extra fees. What’s your favorite song to sing in a private karaoke room? Open the Land in Korea link in the profile.\n\n🇯🇵 ソウルのノラエバンで歌を歌おうと思ったら、混雑したステージを想像する？実際、ノラエバンは、グループのみで時給で借りるプライベートルームだ。\n\n🇨🇳 准备在首尔的歌舞伎场里演唱歌曲？实际上，歌舞伎场是一个私人房间，你可以每小时租借，仅限你的团队。\n\n🇹🇼 準備在首爾的歌舞伎場裡演唱歌曲？實際上，歌舞伎場是一個私人房間，你可以每小時租借，僅限你的團隊。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T03:17:51.216Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:36:03.351Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Noraebang etiquette: how Korean karaoke actually works for first-timers",
+    "qualityGate": {
+      "pass": true,
+      "reason": "관련 주제에 맞고, 문장도 자연스럽고 사실도 타당해 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:35:34.359Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "4ad143b7-368c-4683-b895-b36de788ae81",
+    "text": "Stepping into a karaoke venue in Hongdae and expecting a communal stage?\nIn Korea, a noraebang is a private room you rent by the hour for your own group.\nThe song catalog includes English search, giving you access to thousands of English tracks.\nDon’t bring outside drinks unless the room permits; extra fees can sneak up on you.\nWhat’s your go‑to karaoke hit for a private session? #KoreaTravel #Noraebang\n\n🇯🇵 韓国で歌舞伎場に行って、混雑したステージを想像する？実際、ノラエバンはプライベートルームを時給で借りるんだ。\n\n🇨🇳 走进韩国歌舞伎场的公共舞台？\n\n🇹🇼 走進韓國歌舞伎場的公共舞台？",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-03T03:46:27.793Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:36:03.394Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Noraebang etiquette: how Korean karaoke actually works for first-timers",
+    "qualityGate": {
+      "pass": true,
+      "reason": "관련 주제에 맞고, 문장도 자연스럽고 사실도 타당해 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:35:34.359Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7fd8488d-85cb-4885-b3b0-893c7dd1e8a2",
+    "text": "Thinking you’ll join a public karaoke stage in Myeong‑dong?\nA noraebang is actually a private room you rent by the hour for just your party.\nThe system lets you search in English, so you can choose from thousands of English songs.\nWatch out for hidden drink fees—check the room’s policy before ordering.\nWhich song will you belt out first in a private Korean karaoke room? #KoreaTravel #TravelTips #Noraebang\n\n🇯🇵 韓国で歌舞伎場に行って、混雑したステージを想像する？実際、ノラエバンはプライベートルームを時給で借りるんだ。\n\n🇨🇳 你在明洞想着加入公共歌舞伎场的舞台？\n\n🇹🇼 你在明洞想着加入公共歌舞伎場的舞台？",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-03T04:15:27.680Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:36:03.434Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Noraebang etiquette: how Korean karaoke actually works for first-timers",
+    "qualityGate": {
+      "pass": true,
+      "reason": "관련 주제에 맞고, 문장도 자연스럽고 사실도 타당해 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:35:34.359Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "bfcbaa36-2e6c-489a-8f2c-931339f348c8",
+    "text": "Think Korean karaoke means singing on a public stage? Actually, a noraebang is a private room you rent by the hour with just your friends.\n1. Split the hourly fee among a small group—it stays surprisingly cheap.\n2. English‑language search lets you pick from thousands of English tracks.\n3. Bring drinks only if the room allows, or you may face extra fees.\nWhich song will you belt out first?\n\n🇯🇵 韓国の歌舞伎は、公共のステージで歌うことと想像する？実際、ノラエバンは、友達と一緒に時給で借りるプライベートルームだ。\n\n🇨🇳 你以为韩国歌舞伎就是公共舞台？\n\n🇹🇼 你以为韓國歌舞伎就是公共舞台？",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-03T06:13:59.997Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-02T21:36:03.474Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Noraebang etiquette: how Korean karaoke actually works for first-timers",
+    "qualityGate": {
+      "pass": true,
+      "reason": "관련 주제에 맞고, 문장도 자연스럽고 사실도 타당해 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-02T21:35:34.359Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
   }
 ]
