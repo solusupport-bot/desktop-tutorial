@@ -67105,8 +67105,13 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-01T23:15:59.088Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "122134776585446391",
+        "post_id": "1288453561012463_122134776609446391"
+      }
+    },
     "createdAt": "2026-12-01T09:54:33.668Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67126,7 +67131,8 @@
       "checkedAt": "2026-12-01T09:53:58.814Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bukchon-hanok-village.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T01:53:36.639Z"
   },
   {
     "id": "ba97f1e8-1760-488d-ab51-05de0dc391df",
@@ -67465,8 +67471,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-02T01:04:09.689Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3nnoolose22",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3nnoolose22"
+      }
+    },
     "createdAt": "2026-12-01T16:04:41.695Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67485,7 +67496,8 @@
       ],
       "checkedAt": "2026-12-01T16:04:28.142Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T01:53:37.643Z"
   },
   {
     "id": "6bdb6686-6cad-4778-a56f-517b691fa599",
@@ -67495,8 +67507,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-02T01:31:30.225Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117714217750565836",
+        "url": "https://mastodon.social/@landinkorea/117714217750565836"
+      }
+    },
     "createdAt": "2026-12-01T16:04:41.737Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67515,7 +67532,8 @@
       ],
       "checkedAt": "2026-12-01T16:04:28.142Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T01:53:42.259Z"
   },
   {
     "id": "88514a0a-8a48-410a-be1f-9987e3cc532c",
