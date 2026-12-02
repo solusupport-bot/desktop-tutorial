@@ -65349,8 +65349,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-30T20:30:55.527Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18069802829517826"
+      }
+    },
     "createdAt": "2026-11-30T02:21:47.569Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65367,7 +65371,8 @@
       "checkedAt": "2026-11-30T02:21:31.838Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T15:51:47.486Z"
   },
   {
     "id": "4b400a98-1f0d-4355-bedb-3aedb21dcab7",
