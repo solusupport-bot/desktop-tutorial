@@ -1,36 +1,6 @@
 {
-  "lastIndex": 77,
+  "lastIndex": 24,
   "history": [
-    {
-      "index": 10,
-      "topic": "Airport transfer options",
-      "at": "2026-12-01T04:54:56.947Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 11,
-      "topic": "First-timer etiquette & common mistakes",
-      "at": "2026-12-01T04:54:59.032Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 58,
-      "topic": "Skiing near Seoul without a car: Konjiam, Elysian Gangchon, and shuttle buses",
-      "at": "2026-12-01T04:55:00.956Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 12,
-      "topic": "Currency & card payments",
-      "at": "2026-12-01T04:55:05.712Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 13,
-      "topic": "Emergency numbers & 24hr pharmacies",
-      "at": "2026-12-01T04:55:08.071Z",
-      "source": "instagram-fill"
-    },
     {
       "index": 14,
       "topic": "Useful travel apps",
@@ -1200,6 +1170,36 @@
       "topic": "Incheon Chinatown day trip: Line 1 to Incheon Station, jjajangmyeon's birthplace, and Songwol-dong Fairy Tale Village",
       "at": "2026-12-02T10:54:28.909Z",
       "source": "facebook-fill"
+    },
+    {
+      "index": 80,
+      "topic": "Gangneung day trip from Seoul: the KTX from Seoul Station, Anmok coffee street, Gyeongpo beach, and Ojukheon",
+      "at": "2026-12-02T12:53:27.442Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 81,
+      "topic": "Jagalchi Fish Market and Gukje Market in Busan: ordering raw fish upstairs, BIFF Square snacks, and the Nampo-dong walk",
+      "at": "2026-12-02T12:54:34.317Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 82,
+      "topic": "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
+      "at": "2026-12-02T12:55:46.950Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 78,
+      "topic": "Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below",
+      "at": "2026-12-02T12:57:05.547Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 24,
+      "topic": "Everland vs. Lotte World theme parks",
+      "at": "2026-12-02T12:58:10.713Z",
+      "source": "instagram-fill"
     }
   ],
   "recentImageUrls": [
@@ -2761,7 +2761,19 @@
     "https://pixabay.com/get/gb2e30c87d1589029e8e4fa5a00b730f35446a2644a771d8ee8c9526ceb045e0ccb66e56b32c2d41789cc556900c79ce7134c267f43508fd3d1e066874369b252_1280.jpg#pixabay=7095493",
     "https://images.unsplash.com/photo-1743941239474-4cc9a7294680?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjF8fHNvdXRoJTIwa29yZWElMjBneWVvbmdib2tndW5nJTIwcGFsYWNlJTIwc2VvdWwlMjBrb3JlYSUyMGd1YXJkJTIwY2VyZW1vbnl8ZW58MHwwfHx8MTc5NjE1MTE2N3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=GZxVRqK31sc",
     "https://images.unsplash.com/photo-1786259053242-27cf543a5d6d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjZ8fHNvdXRoJTIwa29yZWElMjBneWVvbmdib2tndW5nJTIwcGFsYWNlJTIwc2VvdWwlMjBrb3JlYSUyMGd1YXJkJTIwY2VyZW1vbnl8ZW58MHwwfHx8MTc5NjE1MTE2N3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=tDT4FqiA1e8",
-    "https://pixabay.com/get/g99aa4d92a08ddb91bcb056b00b2d66eb7008bde7ef24c20b2ddd15d985b5311eaff86a9bba84715cee6c7a19a4f3d12236648de26d3ba77212f38507d0917fe4_1280.jpg#pixabay=7143053"
+    "https://pixabay.com/get/g99aa4d92a08ddb91bcb056b00b2d66eb7008bde7ef24c20b2ddd15d985b5311eaff86a9bba84715cee6c7a19a4f3d12236648de26d3ba77212f38507d0917fe4_1280.jpg#pixabay=7143053",
+    "https://pixabay.com/get/gc95788c58343cacb97a0277ef8ce88c257162f5f1814c842ec29186089516eeb21febeb96c75d19696cc7c1f65ca4ae8053946f971ef9a1c09a06a0671129e04_1280.jpg#pixabay=2198026",
+    "https://pixabay.com/get/gf5f344fd1649650f08a217a14f2a1333eb8e92a9ec09e70101dcb95d8a42bb8ca971c78d7cf84812da0b2aead384ba658149c4cb9cc406033df7364fb91f219c_1280.jpg#pixabay=2340597",
+    "https://pixabay.com/get/g931296c866443d331dc8e678e4a29ecee9ee58021fc5db5962214784883d844e8f8a4e0ec7201e8ace897dd94b7e3682ddf0fb5ed71e3eb76990130f663256d5_1280.jpg#pixabay=3380596",
+    "https://pixabay.com/get/g4fcf8f585e237623400cd96784285d815e8c7d99a554db39afc454697c5e25e436b69a967cf9261c0f6207f6fed364b7a1b69c30db8810f21e592559777afde7_1280.jpg#pixabay=3205544",
+    "https://pixabay.com/get/gac300fb79d5132019ca987b69b45d5c39a68ba248d3b9feec8fac95c2938bd189faa1be8559cec0d82e5f7ee1f6a0194d3430e2f403aa125c008fdddee7dc52a_1280.jpg#pixabay=4649876",
+    "https://pixabay.com/get/g4985080f58c66efba37e38a5fc2533ef33116e1e1a364c5d01ab2a5b878446b94f151dbd9eb2a9dae1af3c5985424eae9bdcf661078c8d78c402258a3c8201a5_1280.jpg#pixabay=1971117",
+    "https://images.unsplash.com/photo-1726827534938-23bd73dda697?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8NHx8c291dGglMjBrb3JlYSUyMERvbmdkYWVtdW4lMjBEZXNpZ24lMjBQbGF6YSUyMEREUCUyMFNlb3VsJTIwS29yZWF8ZW58MHwwfHx8MTc5NjIxNjE0OHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=mkBrdJyt3I4",
+    "https://pixabay.com/get/g3cb705d1172dcf41d1065e067ec56b5f6b04ccecf6edfdf505dfe8db042d1e14f0ee304636c81b8dac1eca4498d63c60c3e4e1a363501bdb98afd1b3078f83c8_1280.jpg#pixabay=616312",
+    "https://images.unsplash.com/photo-1686062972257-b5114ed00822?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Nnx8c291dGglMjBrb3JlYSUyMERvbmdkYWVtdW4lMjBEZXNpZ24lMjBQbGF6YSUyMEREUCUyMFNlb3VsJTIwS29yZWF8ZW58MHwwfHx8MTc5NjIxNjE0OHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=mSxbKRlqrjw",
+    "https://pixabay.com/get/gb3a9bcd683dda6d85c045f6c033c80eee946431e0b08d9bb0d9a9f947f7ae57b2dc86f3c61ba42e86c2b19fe008b9e617ed8c58a87b2d19c4861382d48b7173d_1280.jpg#pixabay=7423600",
+    "https://pixabay.com/get/gb91073430d75840b1f65dd8022c79ddfc5cdce65fa0196ac477dd92e0fa4fc41ed118933016ff406ea082d1d3d7def7f2d8ee91aa31a998d7099c3ef832ac7c0_1280.jpg#pixabay=7762646",
+    "https://pixabay.com/get/gf7df0764ddafd55423f96844798f9b405667685f7c2ae6d646bd84ae51e7d9ea713162e8fb16a71ac82229e8efb90f229d6c8a55dfa0fc61dee2edeee7daea9f_1280.jpg#pixabay=7762645"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -3463,6 +3475,10 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32"
   ],
   "topicPhotographers": {
