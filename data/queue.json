@@ -65476,8 +65476,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-30T17:24:16.928Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18456879007130110"
+      }
+    },
     "createdAt": "2026-11-30T03:26:31.968Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65494,7 +65498,8 @@
       "checkedAt": "2026-11-30T03:26:23.260Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gwangjang-market-what-to-eat-when-stalls-close-and-how-to-avoid-overpaying.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gwangjang-market-what-to-eat-when-stalls-close-and-how-to-avoid-overpaying.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T12:53:10.229Z"
   },
   {
     "id": "7b203c22-666f-40af-b00d-1eac97d700be",
