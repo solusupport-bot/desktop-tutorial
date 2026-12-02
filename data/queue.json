@@ -66978,8 +66978,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-01T05:25:01.062Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17999243516840951"
+      }
+    },
     "createdAt": "2026-12-01T03:54:04.024Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66998,7 +67002,8 @@
       "checkedAt": "2026-12-01T03:53:42.866Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seoul-city-wall-hanyangdoseong-the-six-trail-sections-naksan-at-night-baegak-rules-and-the-free-wall-museum.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-city-wall-hanyangdoseong-the-six-trail-sections-naksan-at-night-baegak-rules-and-the-free-wall-museum.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T21:48:20.819Z"
   },
   {
     "id": "729fec46-213f-4d3f-b8a7-5ef2f584dcdd",
