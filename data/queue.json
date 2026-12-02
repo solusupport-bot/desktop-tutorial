@@ -65316,8 +65316,12 @@
       "threads"
     ],
     "scheduledAt": "2026-11-30T16:58:46.240Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17914880244307956"
+      }
+    },
     "createdAt": "2026-11-30T00:26:46.577Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -65334,7 +65338,8 @@
       "checkedAt": "2026-11-30T00:26:41.162Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-jjimjilbang-etiquette.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-jjimjilbang-etiquette.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-02T09:53:50.693Z"
   },
   {
     "id": "abee69eb-aa2f-4462-939b-d1c3c1c71935",
