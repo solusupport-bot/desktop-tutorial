@@ -67051,7 +67051,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-01T17:41:24.118Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-01T03:54:27.788Z",
     "approved": true,
@@ -68447,7 +68447,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-03T06:53:12.665Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-02T21:29:17.590Z",
     "approved": true,
