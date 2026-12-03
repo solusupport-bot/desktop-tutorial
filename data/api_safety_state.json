@@ -103,14 +103,15 @@
     },
     "instagram": {
       "attempts": [
-        "2026-12-03T16:53:31.386Z"
+        "2026-12-03T16:53:31.386Z",
+        "2026-12-03T19:53:36.675Z"
       ],
       "successes": [],
-      "consecutiveFailures": 1,
-      "blockedUntil": null,
-      "lastAttemptAt": "2026-12-03T16:53:31.386Z",
+      "consecutiveFailures": 2,
+      "blockedUntil": "2026-12-04T01:53:36.675Z",
+      "lastAttemptAt": "2026-12-03T19:53:36.675Z",
       "lastSuccessAt": "2026-12-01T04:54:41.591Z",
-      "lastFailureAt": "2026-12-03T16:53:31.386Z"
+      "lastFailureAt": "2026-12-03T19:53:36.675Z"
     },
     "bluesky_comment": {
       "attempts": [
