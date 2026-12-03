@@ -69230,5 +69230,46 @@
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-seoraksan-national-park-from-seoul-the-express-bus-to-sokcho-the-cable-car-ulsanbawi-and-winter-trail-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "processedAt": "2026-12-03T11:18:45.729Z"
+  },
+  {
+    "id": "57a6eb48-b03e-49a8-9722-5d92a16142b1",
+    "text": "🎟️ Regular tickets cost ₩33,000 for adults and ₩29,000 for kids, but the all‑ages Fast Pass is ₩62,000 and skips the line.\nThe Sky Shuttle double‑deck elevator rockets you to the 117th floor in about one minute, perfect for catching the sunset without the rush.\nSeoul Sky’s glass floor holds the Guinness World Record for the highest glass‑floor observatory, offering a view of Seokchon Lake below.\nWhich ticket option fits your Seoul Sky plan?\n📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🇯🇵 🎟️ 大人は₩33,000、子供は₩29,000の通常チケット、全員利用できるファストパスは₩62,000で列をスキップできます。Sky Shuttleの2階建てエレベーターは約1分で117階へと高速で上がり、急がずに夕日を楽しむのに最適です。Seoul Skyのガラス床は世界最高のガラス床展望台としてギネス世界記録を保持しており、下に広がる石村湖の眺めが楽しめます。どのチケットがあなたのSeoul Skyプランに合いますか？\n\n🇨🇳 🎟️ 常规票成人₩33,000，儿童₩29,000，全龄Fast Pass ₩62,000，可直接跳过排队。Sky Shuttle 双层电梯在约一分钟内将您送至第117层，是不慌不忙欣赏日落的最佳选择。Seoul Sky 的玻璃地板拥有最高玻璃地板观景台的吉尼斯世界纪录，可俯瞰石村湖全景。哪种票型最适合您的Seoul Sky 行程？\n\n🇹🇼 🎟️ 常規票成人₩33,000，兒童₩29,000，全齡 Fast Pass ₩62,000，可直接跳過排隊。Sky Shuttle 雙層電梯約在一分鐘內將您送至第117層，是不急不忙欣賞日落的最佳選擇。Seoul Sky 的玻璃地板擁有最高玻璃地板觀景台的吉尼斯世界紀錄，可俯瞰石村湖全景。哪種票種最適合您的Seoul Sky 行程？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796302511821-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796302511821-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-04T08:23:24.451Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-03T12:56:05.684Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/ge1f75f0944074ae962fd6d6f1b316c12078fc6d9a50e1137c8274d93cb8968978891d29626c8f832fda51a453cb9477106616eeca238b940097fbd3c6d8629be_1280.jpg#pixabay=7095498",
+      "https://pixabay.com/get/gff6a8354a7dec1801b6a3ff3ed3157c078063369e772dd66252292f8c31c0cf615ac49d0bd0df209642b655ed7ef3ba7699ceb16c98534e0161d2b9ddb8ae25d_1280.jpg#pixabay=7762665",
+      "https://pixabay.com/get/g4d50ee3f7220ef5cf8f6f284e06cfd4bb3b0576d1877cb4eab63d53c36bb596a076697f6613f6b1d8c7d6c3381aa23376f6a0c0b8e72552beb10f80c283dd92a_1280.jpg#pixabay=7762633"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed - first line \"🎟️ Regular tickets cost ₩33,000 for adults and ₩29,000 for kids, but the all‑ages Fast Pass is ₩62,000 and skips the line.\" does not make a specific promise or highlight a specific confusion or mistake. | facebook: payoff failed - the subsequent sentences do not deliver on a promised solution or count because the hook did not set such an expectation.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "B",
+      "checkedAt": "2026-12-03T12:55:03.442Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-03T12:56:05.652Z",
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
