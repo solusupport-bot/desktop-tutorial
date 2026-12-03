@@ -67357,8 +67357,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-01T16:36:23.305Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18136324765667963"
+      }
+    },
     "createdAt": "2026-12-01T16:04:08.369Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67377,7 +67381,8 @@
       ],
       "checkedAt": "2026-12-01T16:03:58.302Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T03:53:55.883Z"
   },
   {
     "id": "30add660-d66e-4393-932b-2c7631cec522",
@@ -68597,8 +68602,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-03T02:30:19.946Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3qeur25xj2z",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3qeur25xj2z"
+      }
+    },
     "createdAt": "2026-12-02T21:35:18.854Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68618,7 +68628,8 @@
       "pattern": "A",
       "checkedAt": "2026-12-02T21:34:55.989Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-tipping-and-service-charges.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-tipping-and-service-charges.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T03:53:57.421Z"
   },
   {
     "id": "4317618b-d7ce-4fe6-ad34-8d72669d98e8",
@@ -68628,8 +68639,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-03T02:59:39.645Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117720353222538304",
+        "url": "https://mastodon.social/@landinkorea/117720353222538304"
+      }
+    },
     "createdAt": "2026-12-02T21:35:18.894Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68649,7 +68665,8 @@
       "pattern": "A",
       "checkedAt": "2026-12-02T21:34:55.989Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-tipping-and-service-charges.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-tipping-and-service-charges.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T03:54:01.597Z"
   },
   {
     "id": "9c58b243-24d6-4a4d-b971-184b4e58c998",
