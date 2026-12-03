@@ -67028,8 +67028,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-01T19:52:17.890Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17945660241391997"
+      }
+    },
     "createdAt": "2026-12-01T03:54:12.647Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67046,7 +67050,8 @@
       "checkedAt": "2026-12-01T03:54:09.721Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-domestic-flights-vs-ktx-for-jeju-and-long-distance-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-domestic-flights-vs-ktx-for-jeju-and-long-distance-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T18:48:54.816Z"
   },
   {
     "id": "6a13a094-286c-470e-8cac-cc9b41e2d180",
