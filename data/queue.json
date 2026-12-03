@@ -66896,8 +66896,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-01T20:56:24.608Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18149917411603871"
+      }
+    },
     "createdAt": "2026-12-01T01:55:16.695Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66914,7 +66918,8 @@
       "checkedAt": "2026-12-01T01:55:09.045Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T21:49:20.369Z"
   },
   {
     "id": "4854bc32-ca54-4606-a63e-2c6c8fc7d6f5",
