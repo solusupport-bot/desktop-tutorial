@@ -67051,8 +67051,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-01T17:41:24.118Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18170549929488258"
+      }
+    },
     "createdAt": "2026-12-01T03:54:27.788Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67069,7 +67073,8 @@
       "checkedAt": "2026-12-01T03:54:20.743Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seoul-attraction-pass-comparison.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-attraction-pass-comparison.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T12:53:12.303Z"
   },
   {
     "id": "a69e92f5-55d0-4103-954a-5c663f0913d6",
@@ -68447,8 +68452,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-03T06:53:12.665Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "834983577626329088",
+        "url": "https://landinkorea.tumblr.com/post/834983577626329088"
+      }
+    },
     "createdAt": "2026-12-02T21:29:17.590Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68467,7 +68477,8 @@
       "checkedAt": "2026-12-02T21:28:40.898Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T12:53:12.916Z"
   },
   {
     "id": "497bbc59-aec6-4149-8f54-66d32703b382",
