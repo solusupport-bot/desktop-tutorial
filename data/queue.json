@@ -66919,8 +66919,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-01T16:51:10.719Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18121078967008777"
+      }
+    },
     "createdAt": "2026-12-01T01:55:26.960Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66937,7 +66941,8 @@
       "checkedAt": "2026-12-01T01:55:22.901Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hongdae-nightlife-and-youth-culture-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hongdae-nightlife-and-youth-culture-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T06:53:55.154Z"
   },
   {
     "id": "e7c06514-82d8-4525-869f-fa81c2402d06",
@@ -68676,8 +68681,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-03T04:58:44.636Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "834960973332905984",
+        "url": "https://landinkorea.tumblr.com/post/834960973332905984"
+      }
+    },
     "createdAt": "2026-12-02T21:35:18.935Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68697,7 +68707,8 @@
       "pattern": "A",
       "checkedAt": "2026-12-02T21:34:55.989Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-tipping-and-service-charges.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-tipping-and-service-charges.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T06:53:55.821Z"
   },
   {
     "id": "4535907d-e07e-4568-960a-93d382f52c1c",
@@ -68735,8 +68746,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-03T03:46:27.793Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3qowmrdx227",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3qowmrdx227"
+      }
+    },
     "createdAt": "2026-12-02T21:36:03.394Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68753,7 +68769,8 @@
       "checkedAt": "2026-12-02T21:35:34.359Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T06:53:57.085Z"
   },
   {
     "id": "7fd8488d-85cb-4885-b3b0-893c7dd1e8a2",
@@ -68763,8 +68780,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-03T04:15:27.680Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117721061044892946",
+        "url": "https://mastodon.social/@landinkorea/117721061044892946"
+      }
+    },
     "createdAt": "2026-12-02T21:36:03.434Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68781,7 +68803,8 @@
       "checkedAt": "2026-12-02T21:35:34.359Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T06:54:01.721Z"
   },
   {
     "id": "bfcbaa36-2e6c-489a-8f2c-931339f348c8",
