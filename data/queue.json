@@ -69281,5 +69281,40 @@
     "rejectedAt": "2026-12-03T12:56:05.652Z",
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body"
+  },
+  {
+    "id": "238a3992-ec1d-427a-b2cc-3fcfdc162351",
+    "text": "Taste Gwangjang’s iconic bites: bindaetteok, mayak gimbap, yukhoe, and kalguksu noodle soup.\nThe food alley is open daily from 9 a.m. to 11 p.m.\nEnter via Jongno 5‑ga Exit 8 or Euljiro 4‑ga Exit 4 to walk straight in and skip a taxi.\nWhich of these dishes are you most eager to try on your first market visit?\n📖 Full guide: https://landinkorea.com/posts/korea-gwangjang-market-what-to-eat-when-stalls-close-and-how-to-avoid-overpaying.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🇯🇵 グァンジャン市場の名物を味わってみませんか？ 　ビンダエテック、麻雀キンバプ、肉の血液、カルグクスー麺スープ。市場の食事の通路は毎日9時から11時まで営業しています。\n\n市場の入り口は、 Jongno 5-ga出口8番またはEuljiro 4-ga出口4番から直進してください。\n\n初めて市場を訪れるときに試したい料理はどれですか？\n\n🇨🇳 来到光阳市场，尝试一下这几道名菜：绑大肠饺、麻雀卷、血肉、カルグクスー面条汤。\n\n市场的食物通路是每天9点到11点营业。\n\n来到市场的入口是通过Jongno 5-ga出口8号或Euljiro 4-ga出口4号直接进入。\n\n初来市场的你最想尝试哪道菜?\n\n🇹🇼 來到光陽市場，嘗試一下這幾道名菜：綁大腸餅、麻雀卷、血肉、カルグクスー麵條湯。\n\n市場的食物通路是每天9點到11點營業。\n\n來到市場的入口是通過Jongno 5-ga出口8號或Euljiro 4-ga出口4號直接進入。\n\n初來市場的你最想嘗試哪道菜?",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796316883348-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796316883348-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-03T22:46:19.800Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-03T16:54:45.808Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1742734704375-af03a327e8b9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MXx8c291dGglMjBrb3JlYSUyMGd3YW5namFuZyUyMG1hcmtldCUyMGZvb2QlMjBhbGxleSUyMHNlb3VsfGVufDB8MHx8fDE3OTYzMTY4NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=HRi95K-PZ8s"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제인 과다 지불 방지 방법이 충분히 다뤄지지 않았고, 영업시간이 실제와 다를 가능성이 있어 신뢰성이 떨어집니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-03T16:54:40.631Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-03T16:54:45.787Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-gwangjang-market-what-to-eat-when-stalls-close-and-how-to-avoid-overpaying.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
