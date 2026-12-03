@@ -68910,5 +68910,89 @@
       "checkedAt": "2026-12-03T01:54:17.095Z",
       "pattern": "B"
     }
+  },
+  {
+    "id": "f09826ab-3053-45c0-a8d5-5f8de4628001",
+    "text": "Do I have to walk over a bridge to reach Nami Island from Gapyeong?\n\nNo—you board a short ferry (or zipline if adventurous) because the half‑moon island has no bridge.\n\nThe island’s ginkgo and metasequoia lanes, famous from 'Winter Sonata', are the real draw. Don’t assume a park entrance; buy your ferry ticket at the dock to avoid the surprise crowd. Did you picture a bridge too? Share your first‑day moments and tap the Land in Korea link in my profile.\n\n🇯🇵 Nami Islandには橋がありません。フェリーやジープライドで島に渡ります。\n\n🇨🇳 Nami岛没有桥梁，游客可以乘船或滑翔机到达岛上。\n\n🇹🇼 南海島沒有橋樑，游客可以乘船或滑翔機到達島上。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T04:30:51.492Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-03T01:55:12.434Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Nami Island and Petite France day trip",
+    "qualityGate": {
+      "pass": false,
+      "reason": "캡션에 나미섬 내용은 있으나 Petite France에 대한 언급이 없어 주제와 불일치합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-03T01:55:09.767Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-03T01:55:12.416Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-nami-island-and-petite-france-day-trip.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "64fbb148-6c07-4c2a-995b-af9933001552",
+    "text": "Buying bungeoppang at a Seoul winter market and getting surprised by the price?\n\nThree pieces now cost ₩2,000 at typical stalls.\n\nStalls are fewer now, but you’ll still find them in Myeongdong and Hongdae during winter. Tourist‑heavy spots may charge more—always double‑check the price before you buy. Which winter snack did you try first in Korea? Open the Land in Korea link in our profile for more.\n\n🇯🇵 韓国冬の市場でぶんごパンを買うのに驚いたことがありますか？通常の店では3個₩2,000です。店は少なくなっていますが、冬にミョンゴンとホンゲにまだ見つけることができます。観光客が多い場所では値段が高くなります—値段を確認すること、\n\n🇨🇳 在韩国冬季市场里买到布农泡糕被价格惊吓了吗？一般店家三块布农泡糕现在都只需2000韩元。现在市场里的店家已经减少了，但你还是可以在明洞和洪dae地区找到它们。商家数量减少后，旅游人潮多的地区可能会收取更高的价格—记得在购买前核实价格。\n\n🇹🇼 在韓國冬季市場買到布農泡糕被價格驚嚇了嗎？一般店家三塊布農泡糕現在都只需2000韓元。現在市場里的店家已經減少了，但你還是可以在明洞和洪dae地區找到它們。商家数量減少後，旅遊人潮多的地區可能會收取更高的價格—記得在購買前核實價格。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T14:02:33.293Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-03T01:55:53.522Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean winter street food: bungeoppang, hotteok, and where the stalls went",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련 있고 문장도 자연스럽으며 사실도 신뢰할 수 있어 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-03T01:55:36.084Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-winter-street-food-bungeoppang-hotteok-and-where-the-stalls-went.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "bbf9935e-02c4-48cb-a468-1359d28303c1",
+    "text": "You think you can just walk into any Korean post office and send your souvenirs home, but what if you can't even find a box to pack them in?\n\n1/5: That's because most post offices only sell boxes and tape at the counter, so you need to know which ones to go to.\n\n2/5: Luckily, many post offices sell boxes and tape at the counter, so you can pack and send your souvenirs the same day. 3/5: In fact, using a post office is often cheaper than an airline excess-bag fee. 4/5: EMS carries up to 30 kg to most countries, with English tracking, and the small packet service is cheaper for items up to 2 kg. 5/5: So, before you try to send your souvenirs home, save this for your trip and find a post office that sells boxes and tape at the counter. Open the Land in Korea link in our profile to learn more.\n\n🇯🇵 旅行中、郵便局でパッケージを買う方法がわかりませんか?\n\n🇨🇳 你在旅行中，想知道邮局哪些可以买包裹材料?\n\n🇹🇼 你在旅行中，想知道郵局哪些可以買包裹材料?",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T20:29:18.836Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-03T01:56:14.245Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Shipping souvenirs home from a Korean post office: EMS, small packets, and sea mail",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션은 주제와 관련이 있고 문장이 자연스럽게 완성되어 있으며, 구체적 사실 주장도 의심스럽지 않으며 여행 콘텐츠로서 유용성이 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-03T01:56:09.156Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-shipping-souvenirs-home-from-a-korean-post-office-ems-small-packets-and-sea-mail.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
