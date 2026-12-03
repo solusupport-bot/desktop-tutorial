@@ -69187,8 +69187,14 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-03T10:56:54.336Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "122135020329446391",
+        "post_id": "1288453561012463_122135020359446391",
+        "firstCommentId": "122135020359446391_1731453418543673"
+      }
+    },
     "createdAt": "2026-12-03T10:56:48.276Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -69211,6 +69217,7 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-seoraksan-national-park-from-seoul-the-express-bus-to-sokcho-the-cable-car-ulsanbawi-and-winter-trail-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
-    "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-seoraksan-national-park-from-seoul-the-express-bus-to-sokcho-the-cable-car-ulsanbawi-and-winter-trail-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment"
+    "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-seoraksan-national-park-from-seoul-the-express-bus-to-sokcho-the-cable-car-ulsanbawi-and-winter-trail-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
+    "processedAt": "2026-12-03T11:18:45.729Z"
   }
 ]
