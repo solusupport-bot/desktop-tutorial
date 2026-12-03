@@ -66947,8 +66947,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-01T09:49:07.023Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18112215461526075"
+      }
+    },
     "createdAt": "2026-12-01T01:55:56.245Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66965,7 +66969,8 @@
       "checkedAt": "2026-12-01T01:55:42.685Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-nami-island-and-petite-france-day-trip.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-nami-island-and-petite-france-day-trip.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-03T00:51:53.388Z"
   },
   {
     "id": "18aa8dc1-3663-46b8-b860-a0bf5f867440",
