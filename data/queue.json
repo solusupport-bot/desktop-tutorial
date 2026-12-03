@@ -69011,5 +69011,96 @@
       "checkedAt": "2026-12-03T01:56:09.156Z"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-shipping-souvenirs-home-from-a-korean-post-office-ems-small-packets-and-sea-mail.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "11440138-ec89-48d4-b7c3-ac3b6de3f5e1",
+    "text": "Grabbing a hotteok at Myeongdong market and wondering if you should worry about pickpockets?\n\nMyeongdong market is one of the few places where pickpocket reports rise noticeably among tourists.\n\nKeep your wallet in a front pocket and use a zippered bag that stays closed while you browse. Never leave your drink unattended in nightlife districts; a simple tap can prevent a common theft. Did you ever get caught off guard by a small theft in Korea? Share your story and open the Land in Korea link in our profile.\n\n🇯🇵 マヨンドン市場でホッテオクを食べながら、身を守るための注意事項を考えてみましょう。\n\n🇨🇳 在.Myeongdong市场吃热托克的时候，注意一下自己是否容易被小偷盯上。\n\n🇹🇼 在.Myeongdong市場吃熱托克的時候，注意一下自己是否容易被小偷盯上。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T16:51:55.526Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-03T03:54:48.210Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Travel advisories & safety notices",
+    "qualityGate": {
+      "pass": true,
+      "reason": "관련된 안전 안내이며 문장이 자연스럽고 과장된 주장 없이 유용한 팁을 제공합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-03T03:54:45.119Z",
+      "pattern": "E"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-travel-advisories-safety-notices.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7f1741fa-c90f-48ba-a7d2-df761e788563",
+    "text": "Do I need to book the Jogyesa temple day program before I arrive at 10:00?\n\nYes – book on templestay.com; the day program costs ₩10,000 and is fully refundable up to 7 days before.\n\nIt includes a tour and lotus‑lantern making, and no printed ticket is required. Bongeunsa overnight stays cost ₩120,000, open bookings one month ahead, and only refund up to 14 days prior. Did you ever miss a spot because you waited too long to book? Open the Land in Korea link in my profile.\n\n🇯🇵 予約する必要があるか？　はい、寺院に10時までに到着する前に、 templestay.comで予約する。1週間前までは全額返金可能で、 ₩10,000かかります。ツアーと蓮花ランタン作りが含まれる。紙のチケットは必要ない。\n\n🇨🇳 是否需要预订？是的，寺院在10点到达前预订 templestay.com。1周内全额退款，价格为¥10,000。包含游览和荷花烛台制作，不需要纸质票。\n\n🇹🇼 是否需要預訂？是的，在寺院10點到達前預訂 templestay.com。1週內全額退款，價格為¥10,000。包含遊覽及荷花燭台製作，不需要紙本票。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796270156322-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796270156322-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T15:28:38.307Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-03T03:55:57.832Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1632908717683-a94696d9c685?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8NHx8c291dGglMjBrb3JlYSUyMEtvcmVhbiUyMEJ1ZGRoaXN0JTIwdGVtcGxlJTIwbW9uayUyMGJvd2luZyUyMGtvcmVhfGVufDB8MHx8fDE3OTYyNzAxNDh8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=p_JbDUWJiUM"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples",
+    "qualityGate": {
+      "pass": false,
+      "reason": "캡션에 108절 기도 내용이 빠져 주제와 완전히 일치하지 않는다",
+      "model": "groq",
+      "checkedAt": "2026-12-03T03:55:46.724Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-03T03:55:57.808Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "2a26f57e-1d68-4fb6-8037-445eab553ee6",
+    "text": "Jeju Island has zero rail connection to the mainland — no KTX, no regular ferry option fast enough for most trip lengths — so flying is effectively the only practical way there, and the Gimpo-Jeju route is one of the busiest domestic air corridors in the world with frequent departures.\n\nFor mainland routes like Seoul-Busan, the calculation flips: KTX is often just as fast door-to-door once you factor in airport security, boarding buffers, and getting to/from airports versus city-center train stations.\n\nHow much did this actually cost you on your trip?\n\n🇯🇵 ジェジュ島への空路が世界で最も混雑する路線の1つです。\n\n🇨🇳 济州岛的飞行航班是世界上最繁忙的国内航线之一。\n\n🇹🇼 濟州島的飛行航班是世界上最繁忙的國內航線之一。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T21:41:43.744Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-03T03:56:07.723Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Domestic flights vs. KTX for Jeju and long-distance trips",
+    "qualityGate": {
+      "pass": false,
+      "reason": "캡션의 내용이 주제와 관련이 떨어져 있으며, 가격에 대한 구체적 사실 주장도 존재한다.",
+      "model": "groq",
+      "checkedAt": "2026-12-03T03:56:06.498Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-03T03:56:07.697Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-domestic-flights-vs-ktx-for-jeju-and-long-distance-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
