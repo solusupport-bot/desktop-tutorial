@@ -69102,5 +69102,32 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-03T03:56:07.697Z",
     "blogUrl": "https://landinkorea.com/posts/korea-domestic-flights-vs-ktx-for-jeju-and-long-distance-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "8e0b733f-6d16-4a23-be11-9d32305a4e48",
+    "text": "Konjiam Resort in Gwangju, Gyeonggi Province, is the closest large ski resort to Seoul, about 40-50 minutes by road from Gangnam, and you can reach it without a car on the Gyeonggang Line to Gonjiam Station plus the resort shuttle.\n\nElysian Gangchon sits near Baegyang-ri Station on the Gyeongchun Line.\n\nFor 2026/27, Phoenix Snow Park planned to open November 26, Oak Valley December 11, and Konjiam sometime in December - resorts move dates with the weather. Worth knowing before you land? Reply with what surprised you.\n\n🇯🇵 セオル近郊のスキー場の情報を知っておくべきこと？\n\n🇨🇳 你知道这些离首尔近的滑雪场的信息吗？\n\n🇹🇼 你知道這些離首爾近的滑雪場的信息嗎？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-03T06:37:01.505Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-03T04:55:31.753Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Skiing near Seoul without a car: Konjiam, Elysian Gangchon, and shuttle buses",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있고, 자연스럽고 완성된 문장으로, 가격/시간/운영 여부 등 구체적 사실 주장이 과장되지 않습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-03T04:54:46.299Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
