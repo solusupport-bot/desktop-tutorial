@@ -66919,7 +66919,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-01T16:51:10.719Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-01T01:55:26.960Z",
     "approved": true,
@@ -68676,7 +68676,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-03T04:58:44.636Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-02T21:35:18.935Z",
     "approved": true,
@@ -68735,7 +68735,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-03T03:46:27.793Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-02T21:36:03.394Z",
     "approved": true,
@@ -68763,7 +68763,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-03T04:15:27.680Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-02T21:36:03.434Z",
     "approved": true,
