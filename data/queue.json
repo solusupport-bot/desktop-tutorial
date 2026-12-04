@@ -69744,8 +69744,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-04T23:47:11.911Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3uy2rl5rf27",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3uy2rl5rf27"
+      }
+    },
     "createdAt": "2026-12-04T01:08:15.178Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -69766,7 +69771,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-04T01:07:47.995Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-04T23:47:59.644Z"
   },
   {
     "id": "89bf047e-2161-46ba-8a56-e92aba2cb34c",
