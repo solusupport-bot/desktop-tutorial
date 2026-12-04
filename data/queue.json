@@ -68140,8 +68140,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-02T07:51:20.693Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18107017130565938"
+      }
+    },
     "createdAt": "2026-12-02T03:53:57.723Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68158,7 +68162,8 @@
       "checkedAt": "2026-12-02T03:53:41.618Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-national-museum-of-korea-free-entry-the-galleries-to-see-first-and-the-room-of-quiet-contemplation.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-national-museum-of-korea-free-entry-the-galleries-to-see-first-and-the-room-of-quiet-contemplation.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-04T18:52:32.941Z"
   },
   {
     "id": "9d5e6ba3-51a1-499b-90a4-d7608aee28c2",
@@ -69668,8 +69673,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-04T17:49:09.131Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835096782427062272",
+        "url": "https://landinkorea.tumblr.com/post/835096782427062272"
+      }
+    },
     "createdAt": "2026-12-04T01:05:12.815Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -69686,7 +69696,8 @@
       "checkedAt": "2026-12-04T01:04:36.795Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-04T18:52:33.426Z"
   },
   {
     "id": "7f72efdd-8358-42dc-9baf-cf12e183b1a9",
