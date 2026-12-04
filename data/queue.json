@@ -69332,5 +69332,95 @@
     "rejectedAt": "2026-12-03T16:54:45.787Z",
     "blogUrl": "https://landinkorea.com/posts/korea-gwangjang-market-what-to-eat-when-stalls-close-and-how-to-avoid-overpaying.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body"
+  },
+  {
+    "id": "917a48e3-6e48-423e-81b6-f01dc1d9839d",
+    "text": "I'm at Seoul Station and see a blue bus—do I just board it?\n\nBlue buses in Seoul run long trunk routes across the whole city.\n\nGreen buses are short feeders that connect directly to nearby subway stations. Red express buses cost more and often require all passengers to be seated, so allow extra time. Which bus color confused you the most? Open the Land in Korea link in our profile for more.\n\n🇯🇵  Seoul Stationで青いバスを見て、乗り降りはどうする？\n\n🇨🇳 我在首尔站看到一辆蓝色公交车，应该怎么办？\n\n🇹🇼 我在首爾站看到一輛藍色公交車，應該怎麼辦？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-04T01:51:36.720Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T00:53:14.561Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Bus travel inside Korean cities: color codes, tag-off transfers, and why you must flag the bus",
+    "qualityGate": {
+      "pass": false,
+      "reason": "색상 코드는 다루었지만 태그오프 환승과 버스 손짓 요령 등 핵심 주제가 빠져 있어 주제와 충분히 연결되지 않는다.",
+      "model": "groq",
+      "checkedAt": "2026-12-04T00:53:04.238Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T00:53:14.544Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "155348c2-af67-4abf-80b4-683d60d0d884",
+    "text": "Trying to book a dinner at a trendy Gangnam restaurant and the app says ‘phone number required’ – is that normal?\n\nBoth Naver Place and Catch Table require a Korean phone number to confirm any reservation.\n\nGrab a free temporary Korean number via a prepaid SIM/eSIM or ask a local friend to lend theirs. Without a Korean number you’ll lose the slot instantly or be turned away at the door. What reservation hurdle have you hit in Korea? Open the Land in Korea link in my profile for more.\n\n🇯🇵 韓国で予約するのに電話番号が必要なのは普通？ナバープレイスやキャッチテーブルは予約の確認で韓国電話番号が必要です。\n\n🇨🇳 在韩国预订餐厅时，为什么需要韩国电话号码？\n\n🇹🇼 在韓國預訂餐廳時，為什麼需要韓國電話號碼？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-04T19:57:16.662Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T00:53:47.502Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Reserving restaurants and joining waitlists in Korea: Catch Table, Naver booking, and the Tabling tablet",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스러우며 사실도 신뢰 가능해 여행자에게 유용함",
+      "model": "groq",
+      "checkedAt": "2026-12-04T00:53:36.172Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d09b3067-e9ce-454e-96c7-08d5887e4bac",
+    "text": "Should I take KTX from Seoul to Chuncheon for a one‑day trip?\n\nNo – Mugunghwa or ITX trains are cheaper and just as fast once you add travel to the KTX station.\n\nMugunghwa stops at almost every station; ITX‑Saemaeul shaves 20‑30 min and still costs far less than KTX. Avoid KTX on holidays; slower‑train tickets rarely sell out, so you can book last‑minute without stress. What’s your go‑to day‑trip train? Open the Land in Korea link in my profile for more tips.\n\n🇯🇵 KTXではなく、ムグンファやITXを利用することをおすすめします。\n\n🇨🇳 KTX不建议使用，考虑乘坐ムグンファ或ITX列车。\n\n🇹🇼 建議不要選擇KTX，MUUGUNHWA或ITX列車的票價較便宜。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796345664035-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796345664035-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-04T04:51:05.265Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T00:54:25.342Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gd93ef71f6f4310b3f681740480d9f0b73e18e17495d685c778106ac8347d7cfce2c79b3045f3d8121d6db3bf1ad468492cb764d4422504922f68cf49dac702e4_1280.jpg#pixabay=5952026"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션은 정규열차인 무궁화·ITX‑새마을을 강조하며 KTX보다 저렴하고 실용적이라는 점을 설명해 주제와 부합하고, 문장은 자연스럽고 사실도 크게 과장되지 않아 여행 콘텐츠로 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-04T00:54:12.728Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
