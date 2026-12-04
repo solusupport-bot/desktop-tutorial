@@ -66786,8 +66786,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-01T21:37:00.368Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17922456099465874"
+      }
+    },
     "createdAt": "2026-12-01T00:56:07.330Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -66804,7 +66808,8 @@
       "checkedAt": "2026-12-01T00:56:00.303Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-shipping-souvenirs-home-from-a-korean-post-office-ems-small-packets-and-sea-mail.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-shipping-souvenirs-home-from-a-korean-post-office-ems-small-packets-and-sea-mail.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-04T00:51:53.029Z"
   },
   {
     "id": "6caeffc9-ccc2-42b9-b8ae-c6e07a5b8c8c",
