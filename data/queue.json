@@ -68102,8 +68102,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-02T06:52:38.125Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18130058326922912"
+      }
+    },
     "createdAt": "2026-12-02T03:53:09.300Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68120,7 +68124,8 @@
       "checkedAt": "2026-12-02T03:53:02.164Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seoul-attraction-pass-comparison.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-attraction-pass-comparison.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-04T12:52:30.007Z"
   },
   {
     "id": "124674c4-ef2f-48a8-abd9-4e718ec9e7bf",
