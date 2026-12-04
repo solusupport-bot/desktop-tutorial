@@ -69951,5 +69951,37 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-04T01:10:14.558Z",
     "blogUrl": "https://landinkorea.com/posts/korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "e57d1a63-f0c8-4e2e-a20b-9964081252f8",
+    "text": "Don't head for Exit 3 at Dongdaemun History & Culture Park Station if you want the free museum.\nThe right exit and timing can save you a wasted walk and a closed door.\nUse Exit 1 or 2 to reach DDP, where general admission is free and the on‑site Dongdaemun History Museum (showing the Seoul City Wall and Joseon relics) is open every day except Mondays. On the last Wednesday of each month, all paid exhibitions and performances are 50 % off, and the DDP 365 Light shows run every 30 minutes from 18:00‑22:00 in winter.\nSave this for your Korea trip.\n#KoreaTravel #Seoul #SeoulTrip #DongdaemunDesignPlaza #DDP\n\n📖 Open the Land in Korea link in our profile and search “Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours”.\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 DDPへのアクセスにはExit 1または2を使うことをお勧めします。\n\n🇨🇳 如果你想免費入場，请不要走到东大门历史文化公园站的Exit 3。\n\n🇹🇼 如果你想免費入場，请不要走到東大門歷史文化公園站的Exit 3。",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796349280481-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-04T21:33:23.665Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:54:42.130Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g51fc8bec497c27022cc42c48fe58f351cf4e264369bd89b879fc1a4970377412c6dbf08636e7e92c08e36c4cbb192a439ebace730b016393c47ea454a99d8e63_1280.jpg#pixabay=1898945",
+      "https://pixabay.com/get/g4d30aae841ef43ecde2b6600061181a99ed55e17893f45e667997cdbf555b3befe3ebe2c8dac695d99953d8d70bac37ade2eb4182f4f3ef6e9328c77f6fd7cfb_1280.jpg#pixabay=6561393"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제 중 밤 패션 몰의 도매·소매 시간 언급이 없고, 일부 정보가 사실과 다를 가능성이 있어 품질 기준을 충족하지 못함",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:54:23.535Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:54:42.101Z"
   }
 ]
