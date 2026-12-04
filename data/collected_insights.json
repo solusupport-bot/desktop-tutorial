@@ -5157,7 +5157,7 @@
     "pattern": "C",
     "publishedAt": "2026-11-04T07:04:05.099Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:36:11.687Z"
+    "collectedAt": "2026-12-04T01:10:19.783Z"
   },
   "mastodon:117556893887269450": {
     "platform": "mastodon",
@@ -5170,7 +5170,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:13.350Z"
+    "collectedAt": "2026-12-04T01:10:20.899Z"
   },
   "threads:18101370446535187": {
     "platform": "threads",
@@ -5185,7 +5185,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:14.185Z"
+    "collectedAt": "2026-12-04T01:10:21.813Z"
   },
   "facebook:122128974153446391": {
     "platform": "facebook",
@@ -5194,7 +5194,7 @@
     "pattern": "A",
     "publishedAt": "2026-11-04T16:57:01.111Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:36:14.923Z"
+    "collectedAt": "2026-12-04T01:10:22.704Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzhry73ipg2r": {
     "platform": "bluesky",
@@ -5208,7 +5208,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:15.493Z"
+    "collectedAt": "2026-12-04T01:10:23.311Z"
   },
   "mastodon:117558162302993888": {
     "platform": "mastodon",
@@ -5221,7 +5221,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:16.257Z"
+    "collectedAt": "2026-12-04T01:10:24.000Z"
   },
   "threads:18054222557817169": {
     "platform": "threads",
@@ -5236,7 +5236,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:16.945Z"
+    "collectedAt": "2026-12-04T01:10:24.797Z"
   },
   "facebook:122129002023446391": {
     "platform": "facebook",
@@ -5245,7 +5245,7 @@
     "pattern": "A",
     "publishedAt": "2026-11-04T19:53:43.178Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:36:17.704Z"
+    "collectedAt": "2026-12-04T01:10:25.558Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzidz2d7ow22": {
     "platform": "bluesky",
@@ -5259,7 +5259,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:18.286Z"
+    "collectedAt": "2026-12-04T01:10:26.171Z"
   },
   "mastodon:117558573427267430": {
     "platform": "mastodon",
@@ -5272,7 +5272,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:19.071Z"
+    "collectedAt": "2026-12-04T01:10:26.873Z"
   },
   "instagram:18048404684837568": {
     "platform": "instagram",
@@ -5284,7 +5284,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:36:19.763Z"
+    "collectedAt": "2026-12-04T01:10:27.600Z"
   },
   "instagram:17888487657687623": {
     "platform": "instagram",
@@ -5296,7 +5296,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:36:20.330Z"
+    "collectedAt": "2026-12-04T01:10:28.203Z"
   },
   "threads:18102069689093720": {
     "platform": "threads",
@@ -5311,7 +5311,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:21.145Z"
+    "collectedAt": "2026-12-04T01:10:29.020Z"
   },
   "instagram:18181869136434202": {
     "platform": "instagram",
@@ -5323,7 +5323,7 @@
       "likes": 2,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:36:21.717Z"
+    "collectedAt": "2026-12-04T01:10:29.652Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzkkcmwit424": {
     "platform": "bluesky",
@@ -5337,7 +5337,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:22.291Z"
+    "collectedAt": "2026-12-04T01:10:30.250Z"
   },
   "mastodon:117563109681844594": {
     "platform": "mastodon",
@@ -5350,7 +5350,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:23.156Z"
+    "collectedAt": "2026-12-04T01:10:30.978Z"
   },
   "threads:18026427608923578": {
     "platform": "threads",
@@ -5365,7 +5365,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:23.935Z"
+    "collectedAt": "2026-12-04T01:10:31.740Z"
   },
   "facebook:122129033055446391": {
     "platform": "facebook",
@@ -5374,7 +5374,7 @@
     "pattern": "C",
     "publishedAt": "2026-11-04T22:53:49.136Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:36:24.707Z"
+    "collectedAt": "2026-12-04T01:10:32.478Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzinypcazb2t": {
     "platform": "bluesky",
@@ -5388,7 +5388,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:25.277Z"
+    "collectedAt": "2026-12-04T01:10:33.068Z"
   },
   "mastodon:117559225466323794": {
     "platform": "mastodon",
@@ -5401,7 +5401,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:26.003Z"
+    "collectedAt": "2026-12-04T01:10:33.839Z"
   },
   "facebook:122129073951446391": {
     "platform": "facebook",
@@ -5410,7 +5410,7 @@
     "pattern": "C",
     "publishedAt": "2026-11-05T04:53:31.086Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:36:26.793Z"
+    "collectedAt": "2026-12-04T01:10:34.514Z"
   },
   "instagram:17973580545159947": {
     "platform": "instagram",
@@ -5436,7 +5436,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:27.967Z"
+    "collectedAt": "2026-12-04T01:10:35.774Z"
   },
   "mastodon:117561335133013401": {
     "platform": "mastodon",
@@ -5449,7 +5449,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:28.746Z"
+    "collectedAt": "2026-12-04T01:10:36.781Z"
   },
   "threads:17937749991147553": {
     "platform": "threads",
@@ -5464,7 +5464,7 @@
       "reposts": 1,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:29.594Z"
+    "collectedAt": "2026-12-04T01:10:37.472Z"
   },
   "instagram:18336934684273706": {
     "platform": "instagram",
@@ -5476,7 +5476,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:36:30.161Z"
+    "collectedAt": "2026-12-04T01:10:38.093Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzka7wjazt2m": {
     "platform": "bluesky",
@@ -5490,7 +5490,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:30.739Z"
+    "collectedAt": "2026-12-04T01:10:38.680Z"
   },
   "mastodon:117562400037461245": {
     "platform": "mastodon",
@@ -5503,7 +5503,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:31.495Z"
+    "collectedAt": "2026-12-04T01:10:39.387Z"
   },
   "threads:17865611352693174": {
     "platform": "threads",
@@ -5518,7 +5518,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:32.608Z"
+    "collectedAt": "2026-12-04T01:10:40.222Z"
   },
   "facebook:122129051151446391": {
     "platform": "facebook",
@@ -5527,7 +5527,7 @@
     "pattern": "D",
     "publishedAt": "2026-11-05T01:53:40.696Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:36:33.409Z"
+    "collectedAt": "2026-12-04T01:10:40.862Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzit4ipzrb2m": {
     "platform": "bluesky",
@@ -5541,7 +5541,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:33.975Z"
+    "collectedAt": "2026-12-04T01:10:41.451Z"
   },
   "mastodon:117559920261288062": {
     "platform": "mastodon",
@@ -5554,7 +5554,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:34.776Z"
+    "collectedAt": "2026-12-04T01:10:42.147Z"
   },
   "threads:18351928831270001": {
     "platform": "threads",
@@ -5569,7 +5569,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:35.442Z"
+    "collectedAt": "2026-12-04T01:10:42.891Z"
   },
   "facebook:122129113881446391": {
     "platform": "facebook",
@@ -5578,7 +5578,7 @@
     "pattern": "A",
     "publishedAt": "2026-11-05T07:53:34.482Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:36:36.196Z"
+    "collectedAt": "2026-12-04T01:10:43.487Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzjw65dtbi2b": {
     "platform": "bluesky",
@@ -5592,7 +5592,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:36.775Z"
+    "collectedAt": "2026-12-04T01:10:44.080Z"
   },
   "mastodon:117561692461697916": {
     "platform": "mastodon",
@@ -5605,7 +5605,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:37.649Z"
+    "collectedAt": "2026-12-04T01:10:44.905Z"
   },
   "threads:18126404537316044": {
     "platform": "threads",
@@ -5614,13 +5614,13 @@
     "pattern": "B",
     "publishedAt": "2026-11-04T18:26:13.197Z",
     "metrics": {
-      "views": 454,
+      "views": 455,
       "likes": 0,
       "replies": 6,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:38.396Z"
+    "collectedAt": "2026-12-04T01:10:45.561Z"
   },
   "threads:17927282295430454": {
     "platform": "threads",
@@ -5635,7 +5635,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:39.141Z"
+    "collectedAt": "2026-12-04T01:10:46.204Z"
   },
   "threads:17997061020030320": {
     "platform": "threads",
@@ -5650,7 +5650,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:39.922Z"
+    "collectedAt": "2026-12-04T01:10:46.824Z"
   },
   "threads:17877310497636580": {
     "platform": "threads",
@@ -5665,7 +5665,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:40.656Z"
+    "collectedAt": "2026-12-04T01:10:47.623Z"
   },
   "instagram:18226187098340604": {
     "platform": "instagram",
@@ -5677,7 +5677,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:36:41.265Z"
+    "collectedAt": "2026-12-04T01:10:48.289Z"
   },
   "threads:18170642176470511": {
     "platform": "threads",
@@ -5692,7 +5692,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:42.820Z"
+    "collectedAt": "2026-12-04T01:10:50.043Z"
   },
   "threads:17925798627444322": {
     "platform": "threads",
@@ -5722,7 +5722,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:42.063Z"
+    "collectedAt": "2026-12-04T01:10:49.294Z"
   },
   "threads:18038517296853588": {
     "platform": "threads",
@@ -5767,7 +5767,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:43.617Z"
+    "collectedAt": "2026-12-04T01:10:50.885Z"
   },
   "threads:18174728662459584": {
     "platform": "threads",
@@ -5782,7 +5782,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:44.378Z"
+    "collectedAt": "2026-12-04T01:10:51.655Z"
   },
   "threads:18218932279348279": {
     "platform": "threads",
@@ -5797,7 +5797,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:45.205Z"
+    "collectedAt": "2026-12-04T01:10:52.326Z"
   },
   "threads:18149365987576030": {
     "platform": "threads",
@@ -5812,7 +5812,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:45.972Z"
+    "collectedAt": "2026-12-04T01:10:52.980Z"
   },
   "threads:18377366389241965": {
     "platform": "threads",
@@ -5821,13 +5821,13 @@
     "pattern": "C",
     "publishedAt": "2026-11-08T03:25:30.225Z",
     "metrics": {
-      "views": 879,
+      "views": 890,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:46.750Z"
+    "collectedAt": "2026-12-04T01:10:53.700Z"
   },
   "threads:17955047847321089": {
     "platform": "threads",
@@ -5842,7 +5842,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:48.319Z"
+    "collectedAt": "2026-12-04T01:10:55.964Z"
   },
   "facebook:122129604195446391": {
     "platform": "facebook",
@@ -5851,7 +5851,7 @@
     "pattern": "A",
     "publishedAt": "2026-11-07T16:53:38.868Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:36:51.877Z"
+    "collectedAt": "2026-12-04T01:10:59.450Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzq7ggbv6j24": {
     "platform": "bluesky",
@@ -5865,7 +5865,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:52.508Z"
+    "collectedAt": "2026-12-04T01:11:00.050Z"
   },
   "mastodon:117575854757230655": {
     "platform": "mastodon",
@@ -5878,7 +5878,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:53.685Z"
+    "collectedAt": "2026-12-04T01:11:02.731Z"
   },
   "facebook:122129659377446391": {
     "platform": "facebook",
@@ -5887,7 +5887,7 @@
     "pattern": "C",
     "publishedAt": "2026-11-08T01:53:30.743Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:36:55.172Z"
+    "collectedAt": "2026-12-04T01:11:04.014Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzrcigwhuf2v": {
     "platform": "bluesky",
@@ -5901,7 +5901,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:55.738Z"
+    "collectedAt": "2026-12-04T01:11:04.602Z"
   },
   "mastodon:117578322097988803": {
     "platform": "mastodon",
@@ -5914,7 +5914,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:36:56.881Z"
+    "collectedAt": "2026-12-04T01:11:06.062Z"
   },
   "facebook:122129679573446391": {
     "platform": "facebook",
@@ -5923,7 +5923,7 @@
     "pattern": "A",
     "publishedAt": "2026-11-08T04:53:29.458Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:36:58.452Z"
+    "collectedAt": "2026-12-04T01:11:07.491Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzrhmwvc562w": {
     "platform": "bluesky",
@@ -5937,7 +5937,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:59.021Z"
+    "collectedAt": "2026-12-04T01:11:08.098Z"
   },
   "mastodon:117578683818164611": {
     "platform": "mastodon",
@@ -5950,7 +5950,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:37:00.297Z"
+    "collectedAt": "2026-12-04T01:11:10.107Z"
   },
   "threads:18061952324549072": {
     "platform": "threads",
@@ -5959,13 +5959,13 @@
     "pattern": "C",
     "publishedAt": "2026-11-08T07:54:40.791Z",
     "metrics": {
-      "views": 221,
+      "views": 223,
       "likes": 0,
       "replies": 2,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:47.513Z"
+    "collectedAt": "2026-12-04T01:10:54.365Z"
   },
   "threads:17912651817489290": {
     "platform": "threads",
@@ -5980,7 +5980,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:49.061Z"
+    "collectedAt": "2026-12-04T01:10:56.668Z"
   },
   "threads:18111727610194231": {
     "platform": "threads",
@@ -5995,7 +5995,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:49.797Z"
+    "collectedAt": "2026-12-04T01:10:57.334Z"
   },
   "threads:18090578252301262": {
     "platform": "threads",
@@ -6010,7 +6010,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:50.452Z"
+    "collectedAt": "2026-12-04T01:10:57.997Z"
   },
   "threads:18015126263760674": {
     "platform": "threads",
@@ -6025,7 +6025,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:51.087Z"
+    "collectedAt": "2026-12-04T01:10:58.652Z"
   },
   "threads:17917769526536882": {
     "platform": "threads",
@@ -6040,7 +6040,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:54.434Z"
+    "collectedAt": "2026-12-04T01:11:03.382Z"
   },
   "threads:17958262104259443": {
     "platform": "threads",
@@ -6055,7 +6055,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:36:57.702Z"
+    "collectedAt": "2026-12-04T01:11:06.849Z"
   },
   "threads:17996925731841072": {
     "platform": "threads",
@@ -6064,13 +6064,13 @@
     "pattern": "O",
     "publishedAt": "2026-11-08T19:54:57.232Z",
     "metrics": {
-      "views": 800,
+      "views": 804,
       "likes": 1,
       "replies": 3,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:01.059Z"
+    "collectedAt": "2026-12-04T01:11:10.776Z"
   },
   "threads:18134065618689920": {
     "platform": "threads",
@@ -6130,7 +6130,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:01.800Z"
+    "collectedAt": "2026-12-04T01:11:11.586Z"
   },
   "threads:17904370779377113": {
     "platform": "threads",
@@ -6145,7 +6145,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:02.558Z"
+    "collectedAt": "2026-12-04T01:11:12.247Z"
   },
   "threads:18154171690548487": {
     "platform": "threads",
@@ -6169,7 +6169,7 @@
     "pattern": "D",
     "publishedAt": "2026-11-09T06:24:25.280Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:04.092Z"
+    "collectedAt": "2026-12-04T01:11:13.722Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzuc3ruw272v": {
     "platform": "bluesky",
@@ -6183,7 +6183,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:04.686Z"
+    "collectedAt": "2026-12-04T01:11:14.319Z"
   },
   "mastodon:117585049713832010": {
     "platform": "mastodon",
@@ -6196,7 +6196,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:37:05.415Z"
+    "collectedAt": "2026-12-04T01:11:15.572Z"
   },
   "threads:17921297745462993": {
     "platform": "threads",
@@ -6292,7 +6292,7 @@
     "pattern": null,
     "publishedAt": "2026-11-09T09:24:23.216Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:06.937Z"
+    "collectedAt": "2026-12-04T01:11:17.000Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzum5lgkmy2u": {
     "platform": "bluesky",
@@ -6306,7 +6306,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:07.513Z"
+    "collectedAt": "2026-12-04T01:11:17.590Z"
   },
   "mastodon:117585757298151428": {
     "platform": "mastodon",
@@ -6319,7 +6319,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:37:08.249Z"
+    "collectedAt": "2026-12-04T01:11:18.437Z"
   },
   "threads:18074852978756015": {
     "platform": "threads",
@@ -6334,7 +6334,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:08.889Z"
+    "collectedAt": "2026-12-04T01:11:19.237Z"
   },
   "facebook:122129977893446391": {
     "platform": "facebook",
@@ -6352,7 +6352,7 @@
     "pattern": null,
     "publishedAt": "2026-11-09T18:24:29.213Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:11.454Z"
+    "collectedAt": "2026-12-04T01:11:21.194Z"
   },
   "facebook:122130058053446391": {
     "platform": "facebook",
@@ -6379,7 +6379,7 @@
     "pattern": null,
     "publishedAt": "2026-11-10T03:24:20.277Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:12.967Z"
+    "collectedAt": "2026-12-04T01:11:22.562Z"
   },
   "threads:18108229919321309": {
     "platform": "threads",
@@ -6394,7 +6394,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:03.333Z"
+    "collectedAt": "2026-12-04T01:11:13.055Z"
   },
   "threads:18116505185027315": {
     "platform": "threads",
@@ -6409,7 +6409,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:06.184Z"
+    "collectedAt": "2026-12-04T01:11:16.397Z"
   },
   "threads:18643192678048002": {
     "platform": "threads",
@@ -6424,7 +6424,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:09.964Z"
+    "collectedAt": "2026-12-04T01:11:19.895Z"
   },
   "threads:18082250141441793": {
     "platform": "threads",
@@ -6439,7 +6439,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:10.711Z"
+    "collectedAt": "2026-12-04T01:11:20.556Z"
   },
   "threads:18419590540084600": {
     "platform": "threads",
@@ -6454,7 +6454,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:12.223Z"
+    "collectedAt": "2026-12-04T01:11:21.908Z"
   },
   "threads:18349953358286303": {
     "platform": "threads",
@@ -6469,7 +6469,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:13.687Z"
+    "collectedAt": "2026-12-04T01:11:23.274Z"
   },
   "facebook:122130141987446391": {
     "platform": "facebook",
@@ -6478,7 +6478,7 @@
     "pattern": null,
     "publishedAt": "2026-11-10T07:53:39.018Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:14.438Z"
+    "collectedAt": "2026-12-04T01:11:23.866Z"
   },
   "facebook:122130319341446391": {
     "platform": "facebook",
@@ -6487,7 +6487,7 @@
     "pattern": null,
     "publishedAt": "2026-11-10T22:53:28.304Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:15.194Z"
+    "collectedAt": "2026-12-04T01:11:24.503Z"
   },
   "facebook:122130363279446391": {
     "platform": "facebook",
@@ -6496,7 +6496,7 @@
     "pattern": null,
     "publishedAt": "2026-11-11T04:53:40.815Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:15.939Z"
+    "collectedAt": "2026-12-04T01:11:25.139Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3mzz5xetav22g": {
     "platform": "bluesky",
@@ -6510,7 +6510,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:16.540Z"
+    "collectedAt": "2026-12-04T01:11:25.736Z"
   },
   "mastodon:117596017510986270": {
     "platform": "mastodon",
@@ -6523,7 +6523,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:37:17.705Z"
+    "collectedAt": "2026-12-04T01:11:27.278Z"
   },
   "facebook:122130335913446391": {
     "platform": "facebook",
@@ -6532,7 +6532,7 @@
     "pattern": null,
     "publishedAt": "2026-11-11T01:53:31.241Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:18.433Z"
+    "collectedAt": "2026-12-04T01:11:27.973Z"
   },
   "threads:17973310272191112": {
     "platform": "threads",
@@ -6547,7 +6547,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:19.169Z"
+    "collectedAt": "2026-12-04T01:11:28.835Z"
   },
   "threads:17945708658372021": {
     "platform": "threads",
@@ -6562,7 +6562,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:19.928Z"
+    "collectedAt": "2026-12-04T01:11:29.687Z"
   },
   "threads:17992728812867413": {
     "platform": "threads",
@@ -6577,7 +6577,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:20.671Z"
+    "collectedAt": "2026-12-04T01:11:30.484Z"
   },
   "threads:18202366540384478": {
     "platform": "threads",
@@ -6592,7 +6592,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:21.329Z"
+    "collectedAt": "2026-12-04T01:11:31.121Z"
   },
   "facebook:122130497271446391": {
     "platform": "facebook",
@@ -6601,7 +6601,7 @@
     "pattern": "C",
     "publishedAt": "2026-11-11T18:24:25.793Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:22.069Z"
+    "collectedAt": "2026-12-04T01:11:31.703Z"
   },
   "facebook:122130515181446391": {
     "platform": "facebook",
@@ -6610,7 +6610,7 @@
     "pattern": null,
     "publishedAt": "2026-11-11T21:16:13.378Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:23.597Z"
+    "collectedAt": "2026-12-04T01:11:33.031Z"
   },
   "threads:18118754162599886": {
     "platform": "threads",
@@ -6625,7 +6625,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:24.977Z"
+    "collectedAt": "2026-12-04T01:11:34.295Z"
   },
   "facebook:122130429351446391": {
     "platform": "facebook",
@@ -6634,7 +6634,7 @@
     "pattern": null,
     "publishedAt": "2026-11-11T10:53:35.459Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:25.754Z"
+    "collectedAt": "2026-12-04T01:11:34.925Z"
   },
   "facebook:122130549183446391": {
     "platform": "facebook",
@@ -6643,7 +6643,7 @@
     "pattern": null,
     "publishedAt": "2026-11-12T02:50:38.737Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:27.317Z"
+    "collectedAt": "2026-12-04T01:11:36.321Z"
   },
   "facebook:122130535047446391": {
     "platform": "facebook",
@@ -6652,7 +6652,7 @@
     "pattern": null,
     "publishedAt": "2026-11-12T00:24:25.498Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:28.071Z"
+    "collectedAt": "2026-12-04T01:11:36.915Z"
   },
   "threads:18123920533942712": {
     "platform": "threads",
@@ -6667,7 +6667,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:28.825Z"
+    "collectedAt": "2026-12-04T01:11:37.554Z"
   },
   "facebook:122130458739446391": {
     "platform": "facebook",
@@ -6676,7 +6676,7 @@
     "pattern": "C",
     "publishedAt": "2026-11-11T13:53:28.924Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:29.594Z"
+    "collectedAt": "2026-12-04T01:11:38.202Z"
   },
   "threads:18221327881349451": {
     "platform": "threads",
@@ -6691,7 +6691,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:24.214Z"
+    "collectedAt": "2026-12-04T01:11:33.705Z"
   },
   "threads:18100766399424597": {
     "platform": "threads",
@@ -6700,13 +6700,13 @@
     "pattern": null,
     "publishedAt": "2026-11-12T07:55:42.398Z",
     "metrics": {
-      "views": 33,
+      "views": 34,
       "likes": 0,
       "replies": 2,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:26.538Z"
+    "collectedAt": "2026-12-04T01:11:35.726Z"
   },
   "threads:18200970181343401": {
     "platform": "threads",
@@ -6721,7 +6721,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:30.428Z"
+    "collectedAt": "2026-12-04T01:11:38.876Z"
   },
   "threads:18039382055848221": {
     "platform": "threads",
@@ -6736,7 +6736,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:31.241Z"
+    "collectedAt": "2026-12-04T01:11:39.743Z"
   },
   "threads:18092883956306056": {
     "platform": "threads",
@@ -6751,7 +6751,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:31.880Z"
+    "collectedAt": "2026-12-04T01:11:40.413Z"
   },
   "threads:18026516135717806": {
     "platform": "threads",
@@ -6766,7 +6766,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:32.987Z"
+    "collectedAt": "2026-12-04T01:11:41.036Z"
   },
   "facebook:122130610089446391": {
     "platform": "facebook",
@@ -6775,7 +6775,7 @@
     "pattern": null,
     "publishedAt": "2026-11-12T12:24:25.600Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:33.765Z"
+    "collectedAt": "2026-12-04T01:11:41.692Z"
   },
   "threads:18100962683539798": {
     "platform": "threads",
@@ -6790,7 +6790,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:34.514Z"
+    "collectedAt": "2026-12-04T01:11:42.562Z"
   },
   "facebook:122130735225446391": {
     "platform": "facebook",
@@ -6799,7 +6799,7 @@
     "pattern": null,
     "publishedAt": "2026-11-13T03:24:26.004Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:35.301Z"
+    "collectedAt": "2026-12-04T01:11:43.206Z"
   },
   "facebook:122130712713446391": {
     "platform": "facebook",
@@ -6808,7 +6808,7 @@
     "pattern": null,
     "publishedAt": "2026-11-13T00:07:36.176Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:36.031Z"
+    "collectedAt": "2026-12-04T01:11:43.855Z"
   },
   "threads:18113897750191157": {
     "platform": "threads",
@@ -6823,7 +6823,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:36.782Z"
+    "collectedAt": "2026-12-04T01:11:44.521Z"
   },
   "facebook:122130590469446391": {
     "platform": "facebook",
@@ -6832,7 +6832,7 @@
     "pattern": null,
     "publishedAt": "2026-11-12T09:25:03.767Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:37.555Z"
+    "collectedAt": "2026-12-04T01:11:45.111Z"
   },
   "threads:18135463045664607": {
     "platform": "threads",
@@ -6847,7 +6847,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:38.315Z"
+    "collectedAt": "2026-12-04T01:11:45.910Z"
   },
   "facebook:122130641919446391": {
     "platform": "facebook",
@@ -6856,7 +6856,7 @@
     "pattern": null,
     "publishedAt": "2026-11-12T15:24:32.923Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:39.084Z"
+    "collectedAt": "2026-12-04T01:11:46.502Z"
   },
   "threads:18082010177453786": {
     "platform": "threads",
@@ -6871,7 +6871,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:39.897Z"
+    "collectedAt": "2026-12-04T01:11:47.447Z"
   },
   "facebook:1288453561012463_122130686577446391": {
     "platform": "facebook",
@@ -6880,7 +6880,7 @@
     "pattern": null,
     "publishedAt": "2026-11-12T21:24:23.339Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:40.559Z"
+    "collectedAt": "2026-12-04T01:11:48.063Z"
   },
   "threads:18088896587526588": {
     "platform": "threads",
@@ -6895,7 +6895,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:41.403Z"
+    "collectedAt": "2026-12-04T01:11:48.712Z"
   },
   "facebook:122130668583446391": {
     "platform": "facebook",
@@ -6904,7 +6904,7 @@
     "pattern": null,
     "publishedAt": "2026-11-12T18:24:37.015Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:42.156Z"
+    "collectedAt": "2026-12-04T01:11:49.339Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n24wpqmg5t24": {
     "platform": "bluesky",
@@ -6918,7 +6918,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:42.803Z"
+    "collectedAt": "2026-12-04T01:11:49.934Z"
   },
   "mastodon:117604868414566533": {
     "platform": "mastodon",
@@ -6931,7 +6931,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:37:43.739Z"
+    "collectedAt": "2026-12-04T01:11:50.605Z"
   },
   "threads:17956476786275402": {
     "platform": "threads",
@@ -6946,7 +6946,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:44.392Z"
+    "collectedAt": "2026-12-04T01:11:51.245Z"
   },
   "facebook:122130784149446391": {
     "platform": "facebook",
@@ -6955,7 +6955,7 @@
     "pattern": null,
     "publishedAt": "2026-11-13T09:24:25.048Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:45.144Z"
+    "collectedAt": "2026-12-04T01:11:51.887Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n25zvmvvbl2c": {
     "platform": "bluesky",
@@ -6969,7 +6969,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:45.718Z"
+    "collectedAt": "2026-12-04T01:11:52.481Z"
   },
   "mastodon:117607351284276373": {
     "platform": "mastodon",
@@ -6982,7 +6982,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:37:46.706Z"
+    "collectedAt": "2026-12-04T01:11:53.161Z"
   },
   "instagram:18120859535089773": {
     "platform": "instagram",
@@ -6994,7 +6994,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:37:48.114Z"
+    "collectedAt": "2026-12-04T01:11:54.561Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n26dx7xz4d2c": {
     "platform": "bluesky",
@@ -7008,7 +7008,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:48.701Z"
+    "collectedAt": "2026-12-04T01:11:55.154Z"
   },
   "mastodon:117608048738402695": {
     "platform": "mastodon",
@@ -7021,7 +7021,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:37:49.655Z"
+    "collectedAt": "2026-12-04T01:11:55.795Z"
   },
   "threads:18354779488282565": {
     "platform": "threads",
@@ -7036,7 +7036,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:50.325Z"
+    "collectedAt": "2026-12-04T01:11:56.570Z"
   },
   "threads:18168547438472107": {
     "platform": "threads",
@@ -7051,7 +7051,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:51.091Z"
+    "collectedAt": "2026-12-04T01:11:57.316Z"
   },
   "threads:18155311324551571": {
     "platform": "threads",
@@ -7066,7 +7066,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:51.833Z"
+    "collectedAt": "2026-12-04T01:11:58.055Z"
   },
   "facebook:122130764217446391": {
     "platform": "facebook",
@@ -7075,7 +7075,7 @@
     "pattern": null,
     "publishedAt": "2026-11-13T06:24:23.520Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:52.602Z"
+    "collectedAt": "2026-12-04T01:11:58.689Z"
   },
   "threads:18124869623288216": {
     "platform": "threads",
@@ -7090,7 +7090,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:53.314Z"
+    "collectedAt": "2026-12-04T01:11:59.507Z"
   },
   "facebook:122130859413446391": {
     "platform": "facebook",
@@ -7099,7 +7099,7 @@
     "pattern": null,
     "publishedAt": "2026-11-13T18:24:28.969Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:54.049Z"
+    "collectedAt": "2026-12-04T01:12:00.157Z"
   },
   "facebook:122130881103446391": {
     "platform": "facebook",
@@ -7108,7 +7108,7 @@
     "pattern": null,
     "publishedAt": "2026-11-13T21:24:32.699Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:54.781Z"
+    "collectedAt": "2026-12-04T01:12:00.858Z"
   },
   "threads:18304073533305232": {
     "platform": "threads",
@@ -7123,7 +7123,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:55.440Z"
+    "collectedAt": "2026-12-04T01:12:01.611Z"
   },
   "facebook:122130831735446391": {
     "platform": "facebook",
@@ -7132,7 +7132,7 @@
     "pattern": null,
     "publishedAt": "2026-11-13T15:18:00.681Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:56.181Z"
+    "collectedAt": "2026-12-04T01:12:02.207Z"
   },
   "threads:18353477740267408": {
     "platform": "threads",
@@ -7147,7 +7147,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:56.948Z"
+    "collectedAt": "2026-12-04T01:12:02.937Z"
   },
   "facebook:122130899079446391": {
     "platform": "facebook",
@@ -7156,7 +7156,7 @@
     "pattern": null,
     "publishedAt": "2026-11-14T00:24:27.080Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:37:57.691Z"
+    "collectedAt": "2026-12-04T01:12:03.591Z"
   },
   "threads:18177896356455798": {
     "platform": "threads",
@@ -7171,7 +7171,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:58.374Z"
+    "collectedAt": "2026-12-04T01:12:04.276Z"
   },
   "threads:18072114053685538": {
     "platform": "threads",
@@ -7186,7 +7186,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:59.119Z"
+    "collectedAt": "2026-12-04T01:12:05.133Z"
   },
   "threads:18143769808617891": {
     "platform": "threads",
@@ -7201,7 +7201,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:59.848Z"
+    "collectedAt": "2026-12-04T01:12:05.765Z"
   },
   "facebook:122131116411446391": {
     "platform": "facebook",
@@ -7210,7 +7210,7 @@
     "pattern": null,
     "publishedAt": "2026-11-14T21:20:34.162Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:00.595Z"
+    "collectedAt": "2026-12-04T01:12:06.490Z"
   },
   "threads:18103905200552866": {
     "platform": "threads",
@@ -7225,7 +7225,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:01.367Z"
+    "collectedAt": "2026-12-04T01:12:07.144Z"
   },
   "facebook:122130914895446391": {
     "platform": "facebook",
@@ -7234,7 +7234,7 @@
     "pattern": null,
     "publishedAt": "2026-11-14T03:24:30.126Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:02.105Z"
+    "collectedAt": "2026-12-04T01:12:07.798Z"
   },
   "facebook:122130988659446391": {
     "platform": "facebook",
@@ -7243,7 +7243,7 @@
     "pattern": null,
     "publishedAt": "2026-11-14T06:24:28.526Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:02.843Z"
+    "collectedAt": "2026-12-04T01:12:08.420Z"
   },
   "threads:17892156927468838": {
     "platform": "threads",
@@ -7258,7 +7258,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:03.598Z"
+    "collectedAt": "2026-12-04T01:12:09.172Z"
   },
   "threads:18083311664726963": {
     "platform": "threads",
@@ -7273,7 +7273,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:05.272Z"
+    "collectedAt": "2026-12-04T01:12:10.374Z"
   },
   "facebook:122131038753446391": {
     "platform": "facebook",
@@ -7282,7 +7282,7 @@
     "pattern": null,
     "publishedAt": "2026-11-14T12:24:34.050Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:06.022Z"
+    "collectedAt": "2026-12-04T01:12:11.039Z"
   },
   "threads:18124292917825612": {
     "platform": "threads",
@@ -7297,7 +7297,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:06.664Z"
+    "collectedAt": "2026-12-04T01:12:11.666Z"
   },
   "facebook:122131135869446391": {
     "platform": "facebook",
@@ -7306,7 +7306,7 @@
     "pattern": null,
     "publishedAt": "2026-11-15T00:24:23.622Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:07.425Z"
+    "collectedAt": "2026-12-04T01:12:12.257Z"
   },
   "threads:18122698184079623": {
     "platform": "threads",
@@ -7321,7 +7321,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:08.205Z"
+    "collectedAt": "2026-12-04T01:12:12.876Z"
   },
   "facebook:122131067163446391": {
     "platform": "facebook",
@@ -7330,7 +7330,7 @@
     "pattern": null,
     "publishedAt": "2026-11-14T15:24:30.988Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:08.934Z"
+    "collectedAt": "2026-12-04T01:12:13.513Z"
   },
   "threads:18175239910474490": {
     "platform": "threads",
@@ -7345,7 +7345,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:09.668Z"
+    "collectedAt": "2026-12-04T01:12:14.170Z"
   },
   "threads:18137435075495233": {
     "platform": "threads",
@@ -7360,7 +7360,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:10.419Z"
+    "collectedAt": "2026-12-04T01:12:14.906Z"
   },
   "threads:17998137453052291": {
     "platform": "threads",
@@ -7375,7 +7375,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:11.085Z"
+    "collectedAt": "2026-12-04T01:12:15.756Z"
   },
   "threads:18023009378730286": {
     "platform": "threads",
@@ -7390,7 +7390,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:11.785Z"
+    "collectedAt": "2026-12-04T01:12:16.576Z"
   },
   "facebook:122131334925446391": {
     "platform": "facebook",
@@ -7399,7 +7399,7 @@
     "pattern": null,
     "publishedAt": "2026-11-16T03:24:27.046Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:12.533Z"
+    "collectedAt": "2026-12-04T01:12:17.213Z"
   },
   "threads:17982523353155662": {
     "platform": "threads",
@@ -7414,7 +7414,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:13.224Z"
+    "collectedAt": "2026-12-04T01:12:17.832Z"
   },
   "threads:18151999378603441": {
     "platform": "threads",
@@ -7429,7 +7429,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:13.898Z"
+    "collectedAt": "2026-12-04T01:12:18.640Z"
   },
   "threads:18253484752311051": {
     "platform": "threads",
@@ -7444,7 +7444,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:14.665Z"
+    "collectedAt": "2026-12-04T01:12:19.326Z"
   },
   "facebook:122131316097446391": {
     "platform": "facebook",
@@ -7453,7 +7453,7 @@
     "pattern": null,
     "publishedAt": "2026-11-16T00:24:25.510Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:15.424Z"
+    "collectedAt": "2026-12-04T01:12:19.962Z"
   },
   "facebook:1288453561012463_122131357923446391": {
     "platform": "facebook",
@@ -7462,7 +7462,7 @@
     "pattern": null,
     "publishedAt": "2026-11-16T06:24:51.754Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:16.094Z"
+    "collectedAt": "2026-12-04T01:12:20.574Z"
   },
   "threads:18136750249578047": {
     "platform": "threads",
@@ -7477,7 +7477,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:16.813Z"
+    "collectedAt": "2026-12-04T01:12:21.235Z"
   },
   "facebook:122131498083446391": {
     "platform": "facebook",
@@ -7486,7 +7486,7 @@
     "pattern": null,
     "publishedAt": "2026-11-16T18:24:31.896Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:17.553Z"
+    "collectedAt": "2026-12-04T01:12:21.879Z"
   },
   "facebook:122131523583446391": {
     "platform": "facebook",
@@ -7495,7 +7495,7 @@
     "pattern": null,
     "publishedAt": "2026-11-16T21:24:28.667Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:18.283Z"
+    "collectedAt": "2026-12-04T01:12:22.591Z"
   },
   "facebook:122131568607446391": {
     "platform": "facebook",
@@ -7504,7 +7504,7 @@
     "pattern": null,
     "publishedAt": "2026-11-17T03:24:37.146Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:19.046Z"
+    "collectedAt": "2026-12-04T01:12:23.235Z"
   },
   "threads:18102305918187785": {
     "platform": "threads",
@@ -7519,7 +7519,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:19.780Z"
+    "collectedAt": "2026-12-04T01:12:24.058Z"
   },
   "facebook:122131380561446391": {
     "platform": "facebook",
@@ -7528,7 +7528,7 @@
     "pattern": null,
     "publishedAt": "2026-11-16T09:24:24.597Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:20.458Z"
+    "collectedAt": "2026-12-04T01:12:24.698Z"
   },
   "threads:18127405957914657": {
     "platform": "threads",
@@ -7543,7 +7543,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:21.224Z"
+    "collectedAt": "2026-12-04T01:12:25.697Z"
   },
   "threads:17913670587306590": {
     "platform": "threads",
@@ -7558,7 +7558,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:21.989Z"
+    "collectedAt": "2026-12-04T01:12:26.540Z"
   },
   "facebook:122131473831446391": {
     "platform": "facebook",
@@ -7567,7 +7567,7 @@
     "pattern": null,
     "publishedAt": "2026-11-16T15:24:49.028Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:22.679Z"
+    "collectedAt": "2026-12-04T01:12:27.190Z"
   },
   "threads:18400901173204502": {
     "platform": "threads",
@@ -7582,7 +7582,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:23.436Z"
+    "collectedAt": "2026-12-04T01:12:27.924Z"
   },
   "facebook:122131412847446391": {
     "platform": "facebook",
@@ -7591,7 +7591,7 @@
     "pattern": null,
     "publishedAt": "2026-11-16T12:57:45.964Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:24.214Z"
+    "collectedAt": "2026-12-04T01:12:28.577Z"
   },
   "threads:18470256412191839": {
     "platform": "threads",
@@ -7606,7 +7606,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:25.668Z"
+    "collectedAt": "2026-12-04T01:12:29.971Z"
   },
   "threads:18199906045388012": {
     "platform": "threads",
@@ -7621,7 +7621,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:27.242Z"
+    "collectedAt": "2026-12-04T01:12:31.309Z"
   },
   "facebook:122131539645446391": {
     "platform": "facebook",
@@ -7630,7 +7630,7 @@
     "pattern": null,
     "publishedAt": "2026-11-17T00:24:33.272Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:27.992Z"
+    "collectedAt": "2026-12-04T01:12:31.968Z"
   },
   "threads:18134676892688579": {
     "platform": "threads",
@@ -7645,7 +7645,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:25.016Z"
+    "collectedAt": "2026-12-04T01:12:29.317Z"
   },
   "threads:18039677354894493": {
     "platform": "threads",
@@ -7660,7 +7660,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:26.416Z"
+    "collectedAt": "2026-12-04T01:12:30.627Z"
   },
   "facebook:122131746999446391": {
     "platform": "facebook",
@@ -7669,7 +7669,7 @@
     "pattern": null,
     "publishedAt": "2026-11-17T22:53:43.059Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:29.244Z"
+    "collectedAt": "2026-12-04T01:12:33.128Z"
   },
   "threads:18139142410710128": {
     "platform": "threads",
@@ -7684,7 +7684,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:30.508Z"
+    "collectedAt": "2026-12-04T01:12:34.776Z"
   },
   "facebook:122131727151446391": {
     "platform": "facebook",
@@ -7693,7 +7693,7 @@
     "pattern": null,
     "publishedAt": "2026-11-17T19:53:45.525Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:31.287Z"
+    "collectedAt": "2026-12-04T01:12:35.408Z"
   },
   "threads:18359264434270805": {
     "platform": "threads",
@@ -7708,7 +7708,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:32.043Z"
+    "collectedAt": "2026-12-04T01:12:36.108Z"
   },
   "facebook:122131840275446391": {
     "platform": "facebook",
@@ -7717,7 +7717,7 @@
     "pattern": null,
     "publishedAt": "2026-11-18T04:53:34.743Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:32.780Z"
+    "collectedAt": "2026-12-04T01:12:36.688Z"
   },
   "facebook:1288453561012463_122131633887446391": {
     "platform": "facebook",
@@ -7726,7 +7726,7 @@
     "pattern": null,
     "publishedAt": "2026-11-17T10:53:35.821Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:33.441Z"
+    "collectedAt": "2026-12-04T01:12:37.295Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2kh5hgwbl2s": {
     "platform": "bluesky",
@@ -7740,7 +7740,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:35.616Z"
+    "collectedAt": "2026-12-04T01:12:39.302Z"
   },
   "mastodon:117635307940523888": {
     "platform": "mastodon",
@@ -7753,7 +7753,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:38:36.418Z"
+    "collectedAt": "2026-12-04T01:12:40.218Z"
   },
   "facebook:122131697223446391": {
     "platform": "facebook",
@@ -7762,7 +7762,7 @@
     "pattern": null,
     "publishedAt": "2026-11-17T16:53:41.392Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:37.876Z"
+    "collectedAt": "2026-12-04T01:12:41.524Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2je34swly2o": {
     "platform": "bluesky",
@@ -7776,7 +7776,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:38.469Z"
+    "collectedAt": "2026-12-04T01:12:42.119Z"
   },
   "mastodon:117632476744416219": {
     "platform": "mastodon",
@@ -7789,7 +7789,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:38:39.188Z"
+    "collectedAt": "2026-12-04T01:12:42.812Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2kmcrz5be2r": {
     "platform": "bluesky",
@@ -7803,7 +7803,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:40.424Z"
+    "collectedAt": "2026-12-04T01:12:44.152Z"
   },
   "mastodon:117636085065193222": {
     "platform": "mastodon",
@@ -7816,7 +7816,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:38:41.783Z"
+    "collectedAt": "2026-12-04T01:12:44.823Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2kxe74ndv22": {
     "platform": "bluesky",
@@ -7830,7 +7830,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:43.074Z"
+    "collectedAt": "2026-12-04T01:12:46.071Z"
   },
   "mastodon:117636085429760421": {
     "platform": "mastodon",
@@ -7843,7 +7843,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:38:44.072Z"
+    "collectedAt": "2026-12-04T01:12:46.755Z"
   },
   "facebook:122131766907446391": {
     "platform": "facebook",
@@ -7852,7 +7852,7 @@
     "pattern": null,
     "publishedAt": "2026-11-18T01:53:40.608Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:45.504Z"
+    "collectedAt": "2026-12-04T01:12:48.279Z"
   },
   "threads:17990704494122169": {
     "platform": "threads",
@@ -7867,7 +7867,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:47.729Z"
+    "collectedAt": "2026-12-04T01:12:50.419Z"
   },
   "facebook:122131865673446391": {
     "platform": "facebook",
@@ -7876,7 +7876,7 @@
     "pattern": null,
     "publishedAt": "2026-11-18T07:53:34.621Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:48.467Z"
+    "collectedAt": "2026-12-04T01:12:51.127Z"
   },
   "threads:17918902827500388": {
     "platform": "threads",
@@ -7891,7 +7891,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:34.200Z"
+    "collectedAt": "2026-12-04T01:12:38.064Z"
   },
   "facebook:122132010759446391": {
     "platform": "facebook",
@@ -7900,7 +7900,7 @@
     "pattern": null,
     "publishedAt": "2026-11-18T16:53:40.880Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:34.967Z"
+    "collectedAt": "2026-12-04T01:12:38.698Z"
   },
   "threads:18147734887570729": {
     "platform": "threads",
@@ -7915,7 +7915,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:39.827Z"
+    "collectedAt": "2026-12-04T01:12:43.565Z"
   },
   "threads:18483565972117954": {
     "platform": "threads",
@@ -7930,7 +7930,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:42.500Z"
+    "collectedAt": "2026-12-04T01:12:45.472Z"
   },
   "threads:18081067103734783": {
     "platform": "threads",
@@ -7945,7 +7945,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:46.345Z"
+    "collectedAt": "2026-12-04T01:12:49.091Z"
   },
   "facebook:122131917651446391": {
     "platform": "facebook",
@@ -7954,7 +7954,7 @@
     "pattern": null,
     "publishedAt": "2026-11-18T10:53:37.447Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:47.083Z"
+    "collectedAt": "2026-12-04T01:12:49.813Z"
   },
   "threads:18060327254801355": {
     "platform": "threads",
@@ -7969,7 +7969,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:49.152Z"
+    "collectedAt": "2026-12-04T01:12:51.798Z"
   },
   "threads:18134370580702768": {
     "platform": "threads",
@@ -7984,7 +7984,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:49.889Z"
+    "collectedAt": "2026-12-04T01:12:52.594Z"
   },
   "facebook:122131979061446391": {
     "platform": "facebook",
@@ -7993,7 +7993,7 @@
     "pattern": null,
     "publishedAt": "2026-11-18T13:53:35.945Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:50.678Z"
+    "collectedAt": "2026-12-04T01:12:53.322Z"
   },
   "threads:18062980511643988": {
     "platform": "threads",
@@ -8008,7 +8008,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:53.332Z"
+    "collectedAt": "2026-12-04T01:12:57.858Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2nbruwui22s": {
     "platform": "bluesky",
@@ -8022,7 +8022,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:57.522Z"
+    "collectedAt": "2026-12-04T01:13:02.250Z"
   },
   "mastodon:117641322770804372": {
     "platform": "mastodon",
@@ -8035,7 +8035,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:38:58.345Z"
+    "collectedAt": "2026-12-04T01:13:02.946Z"
   },
   "facebook:122132088507446391": {
     "platform": "facebook",
@@ -8044,7 +8044,7 @@
     "pattern": null,
     "publishedAt": "2026-11-19T06:06:11.267Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:59.726Z"
+    "collectedAt": "2026-12-04T01:13:04.450Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2lukwsa3e2r": {
     "platform": "bluesky",
@@ -8058,7 +8058,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:00.314Z"
+    "collectedAt": "2026-12-04T01:13:05.035Z"
   },
   "mastodon:117638141014411670": {
     "platform": "mastodon",
@@ -8071,7 +8071,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:01.274Z"
+    "collectedAt": "2026-12-04T01:13:05.674Z"
   },
   "facebook:122132033499446391": {
     "platform": "facebook",
@@ -8080,7 +8080,7 @@
     "pattern": null,
     "publishedAt": "2026-11-18T19:53:34.688Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:39:02.677Z"
+    "collectedAt": "2026-12-04T01:13:07.145Z"
   },
   "facebook:1288453561012463_122132049165446391": {
     "platform": "facebook",
@@ -8089,7 +8089,7 @@
     "pattern": null,
     "publishedAt": "2026-11-18T22:53:36.320Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:39:04.081Z"
+    "collectedAt": "2026-12-04T01:13:08.625Z"
   },
   "threads:18135648436748698": {
     "platform": "threads",
@@ -8098,13 +8098,13 @@
     "pattern": null,
     "publishedAt": "2026-11-19T07:55:22.190Z",
     "metrics": {
-      "views": 120,
+      "views": 121,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:51.395Z"
+    "collectedAt": "2026-12-04T01:12:54.086Z"
   },
   "facebook:1288453561012463_122132151615446391": {
     "platform": "facebook",
@@ -8113,7 +8113,7 @@
     "pattern": null,
     "publishedAt": "2026-11-19T12:24:22.538Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:52.091Z"
+    "collectedAt": "2026-12-04T01:12:54.748Z"
   },
   "facebook:122132158425446391": {
     "platform": "facebook",
@@ -8131,7 +8131,7 @@
     "pattern": null,
     "publishedAt": "2026-11-19T09:24:33.104Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:54.101Z"
+    "collectedAt": "2026-12-04T01:12:58.572Z"
   },
   "threads:18049116482821207": {
     "platform": "threads",
@@ -8146,7 +8146,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:54.866Z"
+    "collectedAt": "2026-12-04T01:12:59.294Z"
   },
   "threads:18103134836396168": {
     "platform": "threads",
@@ -8161,7 +8161,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:55.625Z"
+    "collectedAt": "2026-12-04T01:13:00.113Z"
   },
   "threads:18147925147681374": {
     "platform": "threads",
@@ -8176,7 +8176,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:56.239Z"
+    "collectedAt": "2026-12-04T01:13:00.979Z"
   },
   "facebook:1288453561012463_122132194263446391": {
     "platform": "facebook",
@@ -8185,7 +8185,7 @@
     "pattern": null,
     "publishedAt": "2026-11-19T15:24:44.101Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:38:56.907Z"
+    "collectedAt": "2026-12-04T01:13:01.648Z"
   },
   "threads:18171951817485835": {
     "platform": "threads",
@@ -8200,7 +8200,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:38:58.993Z"
+    "collectedAt": "2026-12-04T01:13:03.708Z"
   },
   "threads:18136619938741243": {
     "platform": "threads",
@@ -8215,7 +8215,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:01.935Z"
+    "collectedAt": "2026-12-04T01:13:06.442Z"
   },
   "threads:18400220452207978": {
     "platform": "threads",
@@ -8230,7 +8230,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:03.413Z"
+    "collectedAt": "2026-12-04T01:13:07.902Z"
   },
   "facebook:122132260635446391": {
     "platform": "facebook",
@@ -8248,7 +8248,7 @@
     "pattern": "B",
     "publishedAt": "2026-11-19T18:25:28.812Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:39:08.712Z"
+    "collectedAt": "2026-12-04T01:13:13.678Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2oksjz45l27": {
     "platform": "bluesky",
@@ -8262,7 +8262,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:09.329Z"
+    "collectedAt": "2026-12-04T01:13:14.271Z"
   },
   "mastodon:117644209292182817": {
     "platform": "mastodon",
@@ -8275,7 +8275,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:10.098Z"
+    "collectedAt": "2026-12-04T01:13:15.003Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2pxd7psmg23": {
     "platform": "bluesky",
@@ -8289,7 +8289,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:12.163Z"
+    "collectedAt": "2026-12-04T01:13:16.969Z"
   },
   "mastodon:117647342318798313": {
     "platform": "mastodon",
@@ -8302,7 +8302,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:14.032Z"
+    "collectedAt": "2026-12-04T01:13:17.686Z"
   },
   "instagram:18487578655116597": {
     "platform": "instagram",
@@ -8314,7 +8314,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:17.861Z"
+    "collectedAt": "2026-12-04T01:13:21.657Z"
   },
   "instagram:18145715212526343": {
     "platform": "instagram",
@@ -8326,7 +8326,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:18.429Z"
+    "collectedAt": "2026-12-04T01:13:22.262Z"
   },
   "threads:18112092170628628": {
     "platform": "threads",
@@ -8341,7 +8341,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:37:22.851Z"
+    "collectedAt": "2026-12-04T01:11:32.451Z"
   },
   "facebook:122132358033446391": {
     "platform": "facebook",
@@ -8365,7 +8365,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:04.771Z"
+    "collectedAt": "2026-12-04T01:13:09.409Z"
   },
   "threads:17958261270319362": {
     "platform": "threads",
@@ -8380,7 +8380,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:05.433Z"
+    "collectedAt": "2026-12-04T01:13:10.067Z"
   },
   "facebook:122132414631446391": {
     "platform": "facebook",
@@ -8389,7 +8389,7 @@
     "pattern": "B",
     "publishedAt": "2026-11-20T18:24:34.727Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:39:07.383Z"
+    "collectedAt": "2026-12-04T01:13:12.144Z"
   },
   "threads:18198680470394398": {
     "platform": "threads",
@@ -8404,7 +8404,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:08.042Z"
+    "collectedAt": "2026-12-04T01:13:12.960Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2qbf6om5q2a": {
     "platform": "bluesky",
@@ -8418,7 +8418,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:15.944Z"
+    "collectedAt": "2026-12-04T01:13:19.720Z"
   },
   "mastodon:117648050358565045": {
     "platform": "mastodon",
@@ -8431,7 +8431,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:16.696Z"
+    "collectedAt": "2026-12-04T01:13:20.385Z"
   },
   "threads:18107485070334983": {
     "platform": "threads",
@@ -8446,7 +8446,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:19.202Z"
+    "collectedAt": "2026-12-04T01:13:23.044Z"
   },
   "threads:17941677444123265": {
     "platform": "threads",
@@ -8461,7 +8461,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:22.037Z"
+    "collectedAt": "2026-12-04T01:13:25.744Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2scpoe4jg2j": {
     "platform": "bluesky",
@@ -8475,7 +8475,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:24.940Z"
+    "collectedAt": "2026-12-04T01:13:28.536Z"
   },
   "mastodon:117652647442559062": {
     "platform": "mastodon",
@@ -8488,7 +8488,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:25.755Z"
+    "collectedAt": "2026-12-04T01:13:29.194Z"
   },
   "threads:17947728051089521": {
     "platform": "threads",
@@ -8503,7 +8503,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:10.867Z"
+    "collectedAt": "2026-12-04T01:13:15.730Z"
   },
   "threads:17914543191487829": {
     "platform": "threads",
@@ -8518,7 +8518,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:14.641Z"
+    "collectedAt": "2026-12-04T01:13:18.407Z"
   },
   "threads:18123151514078098": {
     "platform": "threads",
@@ -8533,7 +8533,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:21.378Z"
+    "collectedAt": "2026-12-04T01:13:25.092Z"
   },
   "facebook:122132668335446391": {
     "platform": "facebook",
@@ -8542,7 +8542,7 @@
     "pattern": null,
     "publishedAt": "2026-11-22T04:53:33.166Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:39:24.273Z"
+    "collectedAt": "2026-12-04T01:13:27.929Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2ut3aieaq2m": {
     "platform": "bluesky",
@@ -8556,7 +8556,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:30.214Z"
+    "collectedAt": "2026-12-04T01:13:33.562Z"
   },
   "mastodon:117658302272906939": {
     "platform": "mastodon",
@@ -8569,7 +8569,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:31.346Z"
+    "collectedAt": "2026-12-04T01:13:34.287Z"
   },
   "facebook:1288453561012463_122132763117446391": {
     "platform": "facebook",
@@ -8578,7 +8578,7 @@
     "pattern": "E",
     "publishedAt": "2026-11-22T12:24:23.366Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:39:19.893Z"
+    "collectedAt": "2026-12-04T01:13:23.709Z"
   },
   "facebook:1288453561012463_122132873475446391": {
     "platform": "facebook",
@@ -8587,7 +8587,7 @@
     "pattern": null,
     "publishedAt": "2026-11-23T00:10:54.283Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:39:26.466Z"
+    "collectedAt": "2026-12-04T01:13:29.862Z"
   },
   "facebook:1288453561012463_122132859213446391": {
     "platform": "facebook",
@@ -8596,7 +8596,7 @@
     "pattern": "E",
     "publishedAt": "2026-11-22T21:24:20.506Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:39:27.137Z"
+    "collectedAt": "2026-12-04T01:13:30.538Z"
   },
   "facebook:1288453561012463_122132913951446391": {
     "platform": "facebook",
@@ -8605,7 +8605,7 @@
     "pattern": "D",
     "publishedAt": "2026-11-23T06:24:21.471Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:39:29.598Z"
+    "collectedAt": "2026-12-04T01:13:32.906Z"
   },
   "threads:18117446243150363": {
     "platform": "threads",
@@ -8620,7 +8620,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:27.889Z"
+    "collectedAt": "2026-12-04T01:13:31.415Z"
   },
   "threads:18117722852125375": {
     "platform": "threads",
@@ -8635,7 +8635,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:28.909Z"
+    "collectedAt": "2026-12-04T01:13:32.233Z"
   },
   "facebook:122133026871446391": {
     "platform": "facebook",
@@ -8644,7 +8644,7 @@
     "pattern": null,
     "publishedAt": "2026-11-23T16:53:36.950Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:39:32.129Z"
+    "collectedAt": "2026-12-04T01:13:35.017Z"
   },
   "instagram:17926233387225123": {
     "platform": "instagram",
@@ -8656,7 +8656,7 @@
       "likes": 6,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:32.727Z"
+    "collectedAt": "2026-12-04T01:13:35.805Z"
   },
   "threads:17894794260454472": {
     "platform": "threads",
@@ -8671,7 +8671,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:33.541Z"
+    "collectedAt": "2026-12-04T01:13:36.619Z"
   },
   "instagram:18604460818070710": {
     "platform": "instagram",
@@ -8683,7 +8683,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:34.840Z"
+    "collectedAt": "2026-12-04T01:13:37.917Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n32i4wde752b": {
     "platform": "bluesky",
@@ -8697,7 +8697,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:35.466Z"
+    "collectedAt": "2026-12-04T01:13:38.507Z"
   },
   "mastodon:117671042844003319": {
     "platform": "mastodon",
@@ -8710,7 +8710,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:36.278Z"
+    "collectedAt": "2026-12-04T01:13:39.176Z"
   },
   "threads:18131845019479481": {
     "platform": "threads",
@@ -8725,7 +8725,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:36.969Z"
+    "collectedAt": "2026-12-04T01:13:39.991Z"
   },
   "threads:18106430441629867": {
     "platform": "threads",
@@ -8740,7 +8740,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:37.801Z"
+    "collectedAt": "2026-12-04T01:13:40.850Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2zozqn2iu2b": {
     "platform": "bluesky",
@@ -8754,7 +8754,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:38.379Z"
+    "collectedAt": "2026-12-04T01:13:41.456Z"
   },
   "mastodon:117669627358406152": {
     "platform": "mastodon",
@@ -8767,7 +8767,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:39.159Z"
+    "collectedAt": "2026-12-04T01:13:42.148Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n2ylrqb62n2f": {
     "platform": "bluesky",
@@ -8781,7 +8781,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:39.762Z"
+    "collectedAt": "2026-12-04T01:13:42.744Z"
   },
   "mastodon:117666795942524502": {
     "platform": "mastodon",
@@ -8794,7 +8794,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:40.482Z"
+    "collectedAt": "2026-12-04T01:13:43.491Z"
   },
   "instagram:18361990714223795": {
     "platform": "instagram",
@@ -8806,7 +8806,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:41.081Z"
+    "collectedAt": "2026-12-04T01:13:44.209Z"
   },
   "instagram:17958609465269683": {
     "platform": "instagram",
@@ -8818,7 +8818,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:41.650Z"
+    "collectedAt": "2026-12-04T01:13:44.943Z"
   },
   "threads:17999460354059714": {
     "platform": "threads",
@@ -8833,7 +8833,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:42.397Z"
+    "collectedAt": "2026-12-04T01:13:45.735Z"
   },
   "threads:18115692116271597": {
     "platform": "threads",
@@ -8848,7 +8848,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:43.135Z"
+    "collectedAt": "2026-12-04T01:13:46.529Z"
   },
   "threads:17920436856265568": {
     "platform": "threads",
@@ -8857,13 +8857,13 @@
     "pattern": null,
     "publishedAt": "2026-11-24T09:34:47.932Z",
     "metrics": {
-      "views": 144,
+      "views": 145,
       "likes": 1,
       "replies": 2,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:44.548Z"
+    "collectedAt": "2026-12-04T01:13:48.034Z"
   },
   "instagram:18152741572562916": {
     "platform": "instagram",
@@ -8875,7 +8875,7 @@
       "likes": 7,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:45.126Z"
+    "collectedAt": "2026-12-04T01:13:48.652Z"
   },
   "threads:18652815019014772": {
     "platform": "threads",
@@ -8890,7 +8890,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:46.236Z"
+    "collectedAt": "2026-12-04T01:13:49.397Z"
   },
   "instagram:18121203610820392": {
     "platform": "instagram",
@@ -8902,7 +8902,7 @@
       "likes": 2,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:46.805Z"
+    "collectedAt": "2026-12-04T01:13:50.019Z"
   },
   "threads:18120725993051032": {
     "platform": "threads",
@@ -8917,7 +8917,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:47.651Z"
+    "collectedAt": "2026-12-04T01:13:50.922Z"
   },
   "instagram:18124117450985289": {
     "platform": "instagram",
@@ -8929,7 +8929,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:48.224Z"
+    "collectedAt": "2026-12-04T01:13:51.547Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n34jkagxro2z": {
     "platform": "bluesky",
@@ -8943,7 +8943,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:49.496Z"
+    "collectedAt": "2026-12-04T01:13:52.923Z"
   },
   "mastodon:117675645905828223": {
     "platform": "mastodon",
@@ -8956,7 +8956,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:50.605Z"
+    "collectedAt": "2026-12-04T01:13:53.618Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n342g2ei272u": {
     "platform": "bluesky",
@@ -8970,7 +8970,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:51.836Z"
+    "collectedAt": "2026-12-04T01:13:55.037Z"
   },
   "mastodon:117674581184415138": {
     "platform": "mastodon",
@@ -8983,7 +8983,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:53.006Z"
+    "collectedAt": "2026-12-04T01:13:55.732Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n34ehze7xg25": {
     "platform": "bluesky",
@@ -8997,7 +8997,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:54.291Z"
+    "collectedAt": "2026-12-04T01:13:57.025Z"
   },
   "mastodon:117675289190001800": {
     "platform": "mastodon",
@@ -9010,7 +9010,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:39:55.038Z"
+    "collectedAt": "2026-12-04T01:13:57.699Z"
   },
   "threads:17907915681671206": {
     "platform": "threads",
@@ -9025,7 +9025,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:55.835Z"
+    "collectedAt": "2026-12-04T01:13:58.474Z"
   },
   "threads:17957409510280129": {
     "platform": "threads",
@@ -9040,7 +9040,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:56.481Z"
+    "collectedAt": "2026-12-04T01:13:59.235Z"
   },
   "instagram:18233502031334325": {
     "platform": "instagram",
@@ -9052,7 +9052,7 @@
       "likes": 2,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:57.084Z"
+    "collectedAt": "2026-12-04T01:13:59.917Z"
   },
   "instagram:18206722294377485": {
     "platform": "instagram",
@@ -9064,7 +9064,7 @@
       "likes": 4,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:39:59.797Z"
+    "collectedAt": "2026-12-04T01:14:03.078Z"
   },
   "threads:17899851321420865": {
     "platform": "threads",
@@ -9079,7 +9079,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:00.560Z"
+    "collectedAt": "2026-12-04T01:14:03.797Z"
   },
   "threads:17955001497301520": {
     "platform": "threads",
@@ -9094,7 +9094,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:48.885Z"
+    "collectedAt": "2026-12-04T01:13:52.325Z"
   },
   "threads:17913028101597141": {
     "platform": "threads",
@@ -9109,7 +9109,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:51.243Z"
+    "collectedAt": "2026-12-04T01:13:54.448Z"
   },
   "threads:18406385239201303": {
     "platform": "threads",
@@ -9124,7 +9124,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:53.691Z"
+    "collectedAt": "2026-12-04T01:13:56.432Z"
   },
   "threads:18025959167724005": {
     "platform": "threads",
@@ -9139,7 +9139,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:57.773Z"
+    "collectedAt": "2026-12-04T01:14:00.820Z"
   },
   "threads:18505395646096229": {
     "platform": "threads",
@@ -9154,7 +9154,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:58.416Z"
+    "collectedAt": "2026-12-04T01:14:01.570Z"
   },
   "threads:18134511052699731": {
     "platform": "threads",
@@ -9169,7 +9169,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:39:59.230Z"
+    "collectedAt": "2026-12-04T01:14:02.475Z"
   },
   "threads:18091018073512623": {
     "platform": "threads",
@@ -9184,7 +9184,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:01.202Z"
+    "collectedAt": "2026-12-04T01:14:04.595Z"
   },
   "instagram:18656791201012912": {
     "platform": "instagram",
@@ -9196,7 +9196,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:40:01.782Z"
+    "collectedAt": "2026-12-04T01:14:05.219Z"
   },
   "threads:18111176972189136": {
     "platform": "threads",
@@ -9211,7 +9211,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:02.421Z"
+    "collectedAt": "2026-12-04T01:14:05.955Z"
   },
   "threads:18151295695573756": {
     "platform": "threads",
@@ -9220,13 +9220,13 @@
     "pattern": "A",
     "publishedAt": "2026-11-26T12:49:42.111Z",
     "metrics": {
-      "views": 9,
-      "likes": 0,
-      "replies": 4,
-      "reposts": 0,
+      "views": 12,
+      "likes": 1,
+      "replies": 5,
+      "reposts": 1,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:03.127Z"
+    "collectedAt": "2026-12-04T01:14:06.702Z"
   },
   "threads:18137403218500007": {
     "platform": "threads",
@@ -9241,7 +9241,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:03.935Z"
+    "collectedAt": "2026-12-04T01:14:07.546Z"
   },
   "instagram:18340830949276983": {
     "platform": "instagram",
@@ -9253,7 +9253,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:40:04.511Z"
+    "collectedAt": "2026-12-04T01:14:08.188Z"
   },
   "threads:18111160319251263": {
     "platform": "threads",
@@ -9268,7 +9268,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:05.192Z"
+    "collectedAt": "2026-12-04T01:14:08.925Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n35ihvbrjj2r": {
     "platform": "bluesky",
@@ -9282,7 +9282,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:05.820Z"
+    "collectedAt": "2026-12-04T01:14:09.547Z"
   },
   "mastodon:117677822174361543": {
     "platform": "mastodon",
@@ -9295,7 +9295,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:40:06.774Z"
+    "collectedAt": "2026-12-04T01:14:10.325Z"
   },
   "threads:18078915947585369": {
     "platform": "threads",
@@ -9310,7 +9310,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:07.544Z"
+    "collectedAt": "2026-12-04T01:14:11.090Z"
   },
   "instagram:17917677264541383": {
     "platform": "instagram",
@@ -9322,7 +9322,7 @@
       "likes": 3,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:40:08.110Z"
+    "collectedAt": "2026-12-04T01:14:11.698Z"
   },
   "instagram:18096559283693528": {
     "platform": "instagram",
@@ -9334,7 +9334,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:40:08.678Z"
+    "collectedAt": "2026-12-04T01:14:12.315Z"
   },
   "facebook:122133582207446391": {
     "platform": "facebook",
@@ -9343,7 +9343,7 @@
     "pattern": "C",
     "publishedAt": "2026-11-26T01:53:37.703Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:40:10.416Z"
+    "collectedAt": "2026-12-04T01:14:13.897Z"
   },
   "threads:18201401098400430": {
     "platform": "threads",
@@ -9358,7 +9358,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:12.706Z"
+    "collectedAt": "2026-12-04T01:14:16.259Z"
   },
   "threads:18087899828359647": {
     "platform": "threads",
@@ -9373,7 +9373,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:13.372Z"
+    "collectedAt": "2026-12-04T01:14:17.118Z"
   },
   "threads:17917733526553101": {
     "platform": "threads",
@@ -9388,7 +9388,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:14.168Z"
+    "collectedAt": "2026-12-04T01:14:17.929Z"
   },
   "threads:17969522493220839": {
     "platform": "threads",
@@ -9403,7 +9403,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:15.544Z"
+    "collectedAt": "2026-12-04T01:14:19.260Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3blyeyad322": {
     "platform": "bluesky",
@@ -9417,7 +9417,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:18.336Z"
+    "collectedAt": "2026-12-04T01:14:22.158Z"
   },
   "mastodon:117687076757893681": {
     "platform": "mastodon",
@@ -9430,7 +9430,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:40:19.143Z"
+    "collectedAt": "2026-12-04T01:14:24.224Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3advc3ri32i": {
     "platform": "bluesky",
@@ -9444,7 +9444,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:20.491Z"
+    "collectedAt": "2026-12-04T01:14:25.589Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3bbxv63ks2i": {
     "platform": "bluesky",
@@ -9458,7 +9458,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:21.752Z"
+    "collectedAt": "2026-12-04T01:14:26.940Z"
   },
   "mastodon:117686613324332875": {
     "platform": "mastodon",
@@ -9471,7 +9471,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:40:22.482Z"
+    "collectedAt": "2026-12-04T01:14:28.783Z"
   },
   "threads:18119752574273437": {
     "platform": "threads",
@@ -9486,7 +9486,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:11.858Z"
+    "collectedAt": "2026-12-04T01:14:15.492Z"
   },
   "threads:18113780159265936": {
     "platform": "threads",
@@ -9501,7 +9501,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:14.894Z"
+    "collectedAt": "2026-12-04T01:14:18.572Z"
   },
   "threads:18111748076300436": {
     "platform": "threads",
@@ -9516,7 +9516,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:16.299Z"
+    "collectedAt": "2026-12-04T01:14:19.940Z"
   },
   "threads:18068418185519165": {
     "platform": "threads",
@@ -9531,7 +9531,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:16.962Z"
+    "collectedAt": "2026-12-04T01:14:20.752Z"
   },
   "threads:18111867698251892": {
     "platform": "threads",
@@ -9546,7 +9546,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:17.721Z"
+    "collectedAt": "2026-12-04T01:14:21.561Z"
   },
   "threads:18179390449454415": {
     "platform": "threads",
@@ -9561,7 +9561,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:19.917Z"
+    "collectedAt": "2026-12-04T01:14:25.004Z"
   },
   "threads:17883556482553401": {
     "platform": "threads",
@@ -9576,7 +9576,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:21.158Z"
+    "collectedAt": "2026-12-04T01:14:26.352Z"
   },
   "threads:18127692172926212": {
     "platform": "threads",
@@ -9591,7 +9591,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:23.250Z"
+    "collectedAt": "2026-12-04T01:14:29.577Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3dqvn7i362v": {
     "platform": "bluesky",
@@ -9605,7 +9605,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:28.275Z"
+    "collectedAt": "2026-12-04T01:14:34.878Z"
   },
   "mastodon:117691926159624679": {
     "platform": "mastodon",
@@ -9618,7 +9618,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:40:29.080Z"
+    "collectedAt": "2026-12-04T01:14:35.822Z"
   },
   "instagram:18099832829146570": {
     "platform": "instagram",
@@ -9630,7 +9630,7 @@
       "likes": 1,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:40:29.714Z"
+    "collectedAt": "2026-12-04T01:14:36.437Z"
   },
   "threads:18018500939965140": {
     "platform": "threads",
@@ -9645,7 +9645,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:24.036Z"
+    "collectedAt": "2026-12-04T01:14:30.371Z"
   },
   "threads:18028056476941032": {
     "platform": "threads",
@@ -9660,7 +9660,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:24.781Z"
+    "collectedAt": "2026-12-04T01:14:31.188Z"
   },
   "threads:18652480954011067": {
     "platform": "threads",
@@ -9675,7 +9675,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:25.468Z"
+    "collectedAt": "2026-12-04T01:14:32.018Z"
   },
   "threads:18429574183152991": {
     "platform": "threads",
@@ -9690,7 +9690,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:26.250Z"
+    "collectedAt": "2026-12-04T01:14:32.861Z"
   },
   "threads:18083414819721699": {
     "platform": "threads",
@@ -9705,7 +9705,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:26.897Z"
+    "collectedAt": "2026-12-04T01:14:33.562Z"
   },
   "threads:18111901049305336": {
     "platform": "threads",
@@ -9720,7 +9720,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:27.687Z"
+    "collectedAt": "2026-12-04T01:14:34.278Z"
   },
   "threads:18130303307482015": {
     "platform": "threads",
@@ -9735,7 +9735,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:31.123Z"
+    "collectedAt": "2026-12-04T01:14:38.191Z"
   },
   "threads:17983774278176054": {
     "platform": "threads",
@@ -9750,7 +9750,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:31.843Z"
+    "collectedAt": "2026-12-04T01:14:39.122Z"
   },
   "threads:18091619960299382": {
     "platform": "threads",
@@ -9765,7 +9765,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:32.621Z"
+    "collectedAt": "2026-12-04T01:14:39.932Z"
   },
   "threads:18122538092067712": {
     "platform": "threads",
@@ -9780,7 +9780,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:33.272Z"
+    "collectedAt": "2026-12-04T01:14:40.762Z"
   },
   "threads:18131029144666814": {
     "platform": "threads",
@@ -9795,7 +9795,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:34.062Z"
+    "collectedAt": "2026-12-04T01:14:41.687Z"
   },
   "threads:18132929491863717": {
     "platform": "threads",
@@ -9810,7 +9810,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:34.715Z"
+    "collectedAt": "2026-12-04T01:14:42.409Z"
   },
   "threads:18059461442813626": {
     "platform": "threads",
@@ -9825,7 +9825,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:35.361Z"
+    "collectedAt": "2026-12-04T01:14:43.261Z"
   },
   "threads:17876946114695549": {
     "platform": "threads",
@@ -9840,7 +9840,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:36.067Z"
+    "collectedAt": "2026-12-04T01:14:44.131Z"
   },
   "threads:18115147886180779": {
     "platform": "threads",
@@ -9855,7 +9855,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:36.862Z"
+    "collectedAt": "2026-12-04T01:14:45.013Z"
   },
   "instagram:18115100435335267": {
     "platform": "instagram",
@@ -9867,7 +9867,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:40:37.472Z"
+    "collectedAt": "2026-12-04T01:14:45.659Z"
   },
   "threads:18081039518439113": {
     "platform": "threads",
@@ -9882,7 +9882,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:30.470Z"
+    "collectedAt": "2026-12-04T01:14:37.387Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3j5iatruh2p": {
     "platform": "bluesky",
@@ -9896,7 +9896,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:53.836Z"
+    "collectedAt": "2026-12-04T01:15:02.923Z"
   },
   "mastodon:117704070525716064": {
     "platform": "mastodon",
@@ -9909,7 +9909,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:40:54.869Z"
+    "collectedAt": "2026-12-04T01:15:05.390Z"
   },
   "threads:17957299758042595": {
     "platform": "threads",
@@ -9924,7 +9924,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:38.226Z"
+    "collectedAt": "2026-12-04T01:14:46.512Z"
   },
   "threads:18662617021054379": {
     "platform": "threads",
@@ -9933,13 +9933,13 @@
     "pattern": "O",
     "publishedAt": "2026-11-30T18:51:31.918Z",
     "metrics": {
-      "views": 76,
+      "views": 77,
       "likes": 0,
       "replies": 2,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:38.861Z"
+    "collectedAt": "2026-12-04T01:14:47.232Z"
   },
   "threads:18287068498294866": {
     "platform": "threads",
@@ -9954,7 +9954,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:39.639Z"
+    "collectedAt": "2026-12-04T01:14:48.197Z"
   },
   "threads:18061420850564792": {
     "platform": "threads",
@@ -9969,7 +9969,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:40.718Z"
+    "collectedAt": "2026-12-04T01:14:49.010Z"
   },
   "threads:18203038114383501": {
     "platform": "threads",
@@ -9984,7 +9984,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:41.512Z"
+    "collectedAt": "2026-12-04T01:14:49.774Z"
   },
   "threads:18076391714622531": {
     "platform": "threads",
@@ -9999,7 +9999,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:42.278Z"
+    "collectedAt": "2026-12-04T01:14:50.508Z"
   },
   "threads:17992176075094753": {
     "platform": "threads",
@@ -10014,7 +10014,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:43.040Z"
+    "collectedAt": "2026-12-04T01:14:51.247Z"
   },
   "threads:18110264981376871": {
     "platform": "threads",
@@ -10029,7 +10029,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:43.683Z"
+    "collectedAt": "2026-12-04T01:14:51.926Z"
   },
   "threads:18434387257144583": {
     "platform": "threads",
@@ -10044,7 +10044,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:44.457Z"
+    "collectedAt": "2026-12-04T01:14:52.797Z"
   },
   "facebook:122134495647446391": {
     "platform": "facebook",
@@ -10053,7 +10053,7 @@
     "pattern": "A",
     "publishedAt": "2026-11-30T10:53:37.391Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:40:45.165Z"
+    "collectedAt": "2026-12-04T01:14:53.636Z"
   },
   "threads:17932475799432627": {
     "platform": "threads",
@@ -10068,7 +10068,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:46.571Z"
+    "collectedAt": "2026-12-04T01:14:55.222Z"
   },
   "threads:17955766035051298": {
     "platform": "threads",
@@ -10083,7 +10083,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:53.175Z"
+    "collectedAt": "2026-12-04T01:15:02.263Z"
   },
   "facebook:122134525365446391": {
     "platform": "facebook",
@@ -10092,7 +10092,7 @@
     "pattern": "D",
     "publishedAt": "2026-11-30T13:53:33.854Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:40:56.274Z"
+    "collectedAt": "2026-12-04T01:15:07.076Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3k3ltsohe2p": {
     "platform": "bluesky",
@@ -10106,7 +10106,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:56.839Z"
+    "collectedAt": "2026-12-04T01:15:07.670Z"
   },
   "mastodon:117706189609079041": {
     "platform": "mastodon",
@@ -10119,7 +10119,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:40:57.558Z"
+    "collectedAt": "2026-12-04T01:15:08.415Z"
   },
   "instagram:18398942725162332": {
     "platform": "instagram",
@@ -10131,7 +10131,7 @@
       "likes": 4,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:41:00.216Z"
+    "collectedAt": "2026-12-04T01:15:11.333Z"
   },
   "facebook:122134671303446391": {
     "platform": "facebook",
@@ -10140,7 +10140,7 @@
     "pattern": "A",
     "publishedAt": "2026-12-01T10:41:12.042Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:41:00.908Z"
+    "collectedAt": "2026-12-04T01:15:12.069Z"
   },
   "facebook:122134590603446391": {
     "platform": "facebook",
@@ -10149,7 +10149,7 @@
     "pattern": null,
     "publishedAt": "2026-11-30T22:53:36.690Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:41:01.610Z"
+    "collectedAt": "2026-12-04T01:15:12.815Z"
   },
   "instagram:18480163138143694": {
     "platform": "instagram",
@@ -10161,7 +10161,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:41:02.178Z"
+    "collectedAt": "2026-12-04T01:15:13.516Z"
   },
   "facebook:122134608177446391": {
     "platform": "facebook",
@@ -10170,7 +10170,7 @@
     "pattern": null,
     "publishedAt": "2026-12-01T01:53:30.844Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:41:02.868Z"
+    "collectedAt": "2026-12-04T01:15:14.248Z"
   },
   "instagram:18506245501099713": {
     "platform": "instagram",
@@ -10182,7 +10182,7 @@
       "likes": 0,
       "replies": 0
     },
-    "collectedAt": "2026-12-02T21:41:03.433Z"
+    "collectedAt": "2026-12-04T01:15:14.830Z"
   },
   "facebook:122134699221446391": {
     "platform": "facebook",
@@ -10191,7 +10191,7 @@
     "pattern": "C",
     "publishedAt": "2026-12-01T13:53:40.077Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:41:04.127Z"
+    "collectedAt": "2026-12-04T01:15:17.273Z"
   },
   "threads:18081353408750390": {
     "platform": "threads",
@@ -10206,7 +10206,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:45.821Z"
+    "collectedAt": "2026-12-04T01:14:54.428Z"
   },
   "threads:17914880244307956": {
     "platform": "threads",
@@ -10215,13 +10215,13 @@
     "pattern": "D",
     "publishedAt": "2026-12-02T09:53:50.693Z",
     "metrics": {
-      "views": 349,
+      "views": 596,
       "likes": 0,
       "replies": 2,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:47.257Z"
+    "collectedAt": "2026-12-04T01:14:55.967Z"
   },
   "threads:18069802829517826": {
     "platform": "threads",
@@ -10230,13 +10230,13 @@
     "pattern": "O",
     "publishedAt": "2026-12-02T15:51:47.486Z",
     "metrics": {
-      "views": 59,
+      "views": 64,
       "likes": 0,
       "replies": 3,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:47.889Z"
+    "collectedAt": "2026-12-04T01:14:56.659Z"
   },
   "threads:18122436631965739": {
     "platform": "threads",
@@ -10245,13 +10245,13 @@
     "pattern": "O",
     "publishedAt": "2026-12-02T18:51:52.958Z",
     "metrics": {
-      "views": 107,
+      "views": 129,
       "likes": 0,
       "replies": 2,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:48.657Z"
+    "collectedAt": "2026-12-04T01:14:57.554Z"
   },
   "threads:18164255917511558": {
     "platform": "threads",
@@ -10266,7 +10266,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:49.430Z"
+    "collectedAt": "2026-12-04T01:14:58.339Z"
   },
   "threads:17950898691358691": {
     "platform": "threads",
@@ -10275,13 +10275,13 @@
     "pattern": "C",
     "publishedAt": "2026-12-01T18:51:41.560Z",
     "metrics": {
-      "views": 7,
+      "views": 8,
       "likes": 0,
       "replies": 2,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:50.092Z"
+    "collectedAt": "2026-12-04T01:14:59.160Z"
   },
   "threads:18456879007130110": {
     "platform": "threads",
@@ -10290,13 +10290,13 @@
     "pattern": "O",
     "publishedAt": "2026-12-02T12:53:10.229Z",
     "metrics": {
-      "views": 97,
+      "views": 105,
       "likes": 0,
       "replies": 1,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:50.949Z"
+    "collectedAt": "2026-12-04T01:14:59.861Z"
   },
   "threads:18456162853135628": {
     "platform": "threads",
@@ -10305,13 +10305,13 @@
     "pattern": null,
     "publishedAt": "2026-12-02T00:53:16.989Z",
     "metrics": {
-      "views": 13,
+      "views": 14,
       "likes": 0,
       "replies": 4,
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:51.730Z"
+    "collectedAt": "2026-12-04T01:15:00.744Z"
   },
   "threads:17867385390696803": {
     "platform": "threads",
@@ -10326,7 +10326,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:40:55.599Z"
+    "collectedAt": "2026-12-04T01:15:06.268Z"
   },
   "facebook:122134724535446391": {
     "platform": "facebook",
@@ -10335,7 +10335,7 @@
     "pattern": "B",
     "publishedAt": "2026-12-01T16:53:45.079Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:41:04.820Z"
+    "collectedAt": "2026-12-04T01:15:18.062Z"
   },
   "facebook:122134776585446391": {
     "platform": "facebook",
@@ -10344,7 +10344,7 @@
     "pattern": "A",
     "publishedAt": "2026-12-02T01:53:36.639Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:41:05.437Z"
+    "collectedAt": "2026-12-04T01:15:24.260Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3nxqrhbie2m": {
     "platform": "bluesky",
@@ -10358,7 +10358,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:41:06.030Z"
+    "collectedAt": "2026-12-04T01:15:24.856Z"
   },
   "mastodon:117714926038176168": {
     "platform": "mastodon",
@@ -10371,7 +10371,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:41:07.201Z"
+    "collectedAt": "2026-12-04T01:15:25.659Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3mw4adfvp2v": {
     "platform": "bluesky",
@@ -10385,7 +10385,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:41:07.804Z"
+    "collectedAt": "2026-12-04T01:15:26.971Z"
   },
   "mastodon:117712558691676005": {
     "platform": "mastodon",
@@ -10398,7 +10398,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:41:08.535Z"
+    "collectedAt": "2026-12-04T01:15:27.675Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3nnoolose22": {
     "platform": "bluesky",
@@ -10412,7 +10412,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:41:09.102Z"
+    "collectedAt": "2026-12-04T01:15:28.269Z"
   },
   "mastodon:117714217750565836": {
     "platform": "mastodon",
@@ -10425,7 +10425,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:41:09.830Z"
+    "collectedAt": "2026-12-04T01:15:29.058Z"
   },
   "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3o6b5gl6f22": {
     "platform": "bluesky",
@@ -10439,7 +10439,7 @@
       "reposts": 0,
       "quotes": 0
     },
-    "collectedAt": "2026-12-02T21:41:10.407Z"
+    "collectedAt": "2026-12-04T01:15:29.637Z"
   },
   "mastodon:117715384238830243": {
     "platform": "mastodon",
@@ -10452,7 +10452,7 @@
       "replies": 1,
       "reposts": 0
     },
-    "collectedAt": "2026-12-02T21:41:11.273Z"
+    "collectedAt": "2026-12-04T01:15:30.273Z"
   },
   "facebook:122134814937446391": {
     "platform": "facebook",
@@ -10461,6 +10461,246 @@
     "pattern": "C",
     "publishedAt": "2026-12-02T04:53:57.791Z",
     "metrics": {},
-    "collectedAt": "2026-12-02T21:41:12.109Z"
+    "collectedAt": "2026-12-04T01:15:31.085Z"
+  },
+  "threads:18074137223787616": {
+    "platform": "threads",
+    "postId": "18074137223787616",
+    "topic": "DMZ and JSA tours",
+    "pattern": "O",
+    "publishedAt": "2026-12-03T15:53:48.583Z",
+    "metrics": {
+      "views": 109,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:15.606Z"
+  },
+  "threads:17922456099465874": {
+    "platform": "threads",
+    "postId": "17922456099465874",
+    "topic": "Shipping souvenirs home from a Korean post office: EMS, small packets, and sea mail",
+    "pattern": "O",
+    "publishedAt": "2026-12-04T00:51:53.029Z",
+    "metrics": {
+      "views": 26,
+      "likes": 0,
+      "replies": 3,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:16.541Z"
+  },
+  "threads:18149917411603871": {
+    "platform": "threads",
+    "postId": "18149917411603871",
+    "topic": "Everland vs. Lotte World theme parks",
+    "pattern": "O",
+    "publishedAt": "2026-12-03T21:49:20.369Z",
+    "metrics": {
+      "views": 33,
+      "likes": 0,
+      "replies": 4,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:18.929Z"
+  },
+  "threads:18121078967008777": {
+    "platform": "threads",
+    "postId": "18121078967008777",
+    "topic": "Hongdae nightlife and youth culture district",
+    "pattern": "C",
+    "publishedAt": "2026-12-03T06:53:55.154Z",
+    "metrics": {
+      "views": 109,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:19.694Z"
+  },
+  "threads:18112215461526075": {
+    "platform": "threads",
+    "postId": "18112215461526075",
+    "topic": "Nami Island and Petite France day trip",
+    "pattern": "O",
+    "publishedAt": "2026-12-03T00:51:53.388Z",
+    "metrics": {
+      "views": 59,
+      "likes": 0,
+      "replies": 3,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:20.443Z"
+  },
+  "threads:17999243516840951": {
+    "platform": "threads",
+    "postId": "17999243516840951",
+    "topic": "Seoul City Wall (Hanyangdoseong): the six trail sections, Naksan at night, Baegak rules, and the free wall museum",
+    "pattern": "D",
+    "publishedAt": "2026-12-02T21:48:20.819Z",
+    "metrics": {
+      "views": 88,
+      "likes": 0,
+      "replies": 6,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:21.205Z"
+  },
+  "threads:17945660241391997": {
+    "platform": "threads",
+    "postId": "17945660241391997",
+    "topic": "Domestic flights vs. KTX for Jeju and long-distance trips",
+    "pattern": "O",
+    "publishedAt": "2026-12-03T18:48:54.816Z",
+    "metrics": {
+      "views": 23,
+      "likes": 0,
+      "replies": 5,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:21.974Z"
+  },
+  "threads:18170549929488258": {
+    "platform": "threads",
+    "postId": "18170549929488258",
+    "topic": "Seoul attraction pass comparison",
+    "pattern": "A",
+    "publishedAt": "2026-12-03T12:53:12.303Z",
+    "metrics": {
+      "views": 33,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:22.772Z"
+  },
+  "threads:18083551379725069": {
+    "platform": "threads",
+    "postId": "18083551379725069",
+    "topic": "Useful travel apps",
+    "pattern": "O",
+    "publishedAt": "2026-12-03T09:51:57.425Z",
+    "metrics": {
+      "views": 43,
+      "likes": 0,
+      "replies": 3,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:23.496Z"
+  },
+  "threads:18136324765667963": {
+    "platform": "threads",
+    "postId": "18136324765667963",
+    "topic": "Airport transfer options",
+    "pattern": null,
+    "publishedAt": "2026-12-03T03:53:55.883Z",
+    "metrics": {
+      "views": 323,
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:26.375Z"
+  },
+  "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3qyuxghpy2z": {
+    "platform": "bluesky",
+    "postId": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3qyuxghpy2z",
+    "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
+    "pattern": "A",
+    "publishedAt": "2026-12-03T09:51:58.773Z",
+    "metrics": {
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:31.670Z"
+  },
+  "mastodon:117721761005660604": {
+    "platform": "mastodon",
+    "postId": "117721761005660604",
+    "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
+    "pattern": "A",
+    "publishedAt": "2026-12-03T09:52:00.831Z",
+    "metrics": {
+      "likes": 0,
+      "replies": 2,
+      "reposts": 0
+    },
+    "collectedAt": "2026-12-04T01:15:32.529Z"
+  },
+  "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3qeur25xj2z": {
+    "platform": "bluesky",
+    "postId": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3qeur25xj2z",
+    "topic": "Tipping in Korea: why you shouldn't and what to do instead",
+    "pattern": "A",
+    "publishedAt": "2026-12-03T03:53:57.421Z",
+    "metrics": {
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:33.116Z"
+  },
+  "mastodon:117720353222538304": {
+    "platform": "mastodon",
+    "postId": "117720353222538304",
+    "topic": "Tipping in Korea: why you shouldn't and what to do instead",
+    "pattern": "A",
+    "publishedAt": "2026-12-03T03:54:01.597Z",
+    "metrics": {
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0
+    },
+    "collectedAt": "2026-12-04T01:15:33.772Z"
+  },
+  "bluesky:at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3qowmrdx227": {
+    "platform": "bluesky",
+    "postId": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3qowmrdx227",
+    "topic": "Noraebang etiquette: how Korean karaoke actually works for first-timers",
+    "pattern": "C",
+    "publishedAt": "2026-12-03T06:53:57.085Z",
+    "metrics": {
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0,
+      "quotes": 0
+    },
+    "collectedAt": "2026-12-04T01:15:34.365Z"
+  },
+  "mastodon:117721061044892946": {
+    "platform": "mastodon",
+    "postId": "117721061044892946",
+    "topic": "Noraebang etiquette: how Korean karaoke actually works for first-timers",
+    "pattern": "C",
+    "publishedAt": "2026-12-03T06:54:01.721Z",
+    "metrics": {
+      "likes": 0,
+      "replies": 1,
+      "reposts": 0
+    },
+    "collectedAt": "2026-12-04T01:15:35.140Z"
+  },
+  "facebook:122135020329446391": {
+    "platform": "facebook",
+    "postId": "122135020329446391",
+    "topic": "Seoraksan National Park from Seoul: the express bus to Sokcho, the cable car, Ulsanbawi, and winter trail rules",
+    "pattern": "A",
+    "publishedAt": "2026-12-03T11:18:45.729Z",
+    "metrics": {},
+    "collectedAt": "2026-12-04T01:15:36.203Z"
   }
 }
