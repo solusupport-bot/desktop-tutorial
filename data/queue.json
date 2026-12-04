@@ -68997,7 +68997,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-03T16:12:27.900Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "publish failed"
@@ -69024,7 +69024,7 @@
       "pattern": "B"
     },
     "processedAt": "2026-12-04T03:51:39.818Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "id": "f09826ab-3053-45c0-a8d5-5f8de4628001",
