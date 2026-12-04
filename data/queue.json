@@ -69983,5 +69983,92 @@
     },
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-04T01:54:42.101Z"
+  },
+  {
+    "id": "37bd3edc-232e-43f4-a37c-6673a4d0e872",
+    "text": "Do I need a Fast Pass to skip the line at Seoul Sky's 117th‑floor observatory?\n\nYes – the Fast Pass costs ₩62,000 and lets you bypass the queue, while regular tickets are ₩33,000 for adults and ₩29,000 for kids.\n\nThe double‑deck Sky Shuttle lifts you to floor 117 in about one minute, so you’ll be up fast. Buy the Fast Pass early online; the line can double after sunset, especially on weekends. Did this confuse you too? Open the Land in Korea link in the profile for more details.\n\n🇯🇵 🚀 117階の展望台で待ち時間を省くには、フラストパスを購入する必要があります。価格は62,000ウォンです。\n\n🇨🇳 🚀 117楼的观景台需要买快票才能跳过等待的人流，价格是62,000韩元。\n\n🇹🇼 🚀 117樓的觀景台需要買快票才能跳過等待的人流，價格是62,000韓元。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-04T06:23:12.910Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T01:56:09.466Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gaa074b61900611207b3ff0ef5dd54568670a7810651cc76294b90772a13ac91809a08efa09feae563b9bca28b9a51450d2d1cb9a195d71772eaca36dc44ecab3_1280.jpg#pixabay=7762672",
+      "https://pixabay.com/get/g35f01ab0f6e9938ec86fadb6b8d9038f45dbc585380914cca9653668e4f434a53e0a753b0b8412611bfc212d9e598643a634f9af0bff9eb0322f2ef1749c7fce_1280.jpg#pixabay=7459163"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 티켓 정보와 시간대 언급이 충분히 포함돼 있어 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:55:33.513Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "27b6b713-e8ab-4a17-9e0a-6d0d632fd441",
+    "text": "Should I go to Everland in Yongin or Lotte World in Jamsil for my first day in Seoul?\n\nPick Lotte World if you only have a half‑day—subway drops you at Jamsil in minutes. Everland needs a 1‑hour bus, losing half a day.\n\nLotte World blends an indoor park with the outdoor Magic Island and sits right by Lotte Tower’s observation deck. Only schedule Everland when you have a full day and want its zoo/safari; otherwise you’ll waste precious travel time. Which park would you choose for a tight itinerary? Check the Land in Korea link in our profile for more details.\n\n🇯🇵 ヨンインのエバーランドかジャムシルのロッテワールドで初日をどうする？\n\n🇨🇳 在首尔的第一天，去永登浦的埃버兰还是锦江的乐天世界？\n\n🇹🇼 首爾的第一天，去永登浦的艾佛蘭還是新設洞的樂天世界？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-04T12:39:35.393Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T01:56:25.088Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Everland vs. Lotte World theme parks",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 부합하고 문장이 자연스러우며 사실도 신뢰할 수 있어 여행 콘텐츠로 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:56:19.189Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "46933a88-5d28-4b0a-a510-d9e119b4d2bf",
+    "text": "Does a passport alone get me through a DMZ tour, or do I need extra steps for the JSA at Panmunjom?\n\nA DMZ tour only needs the passport at the gate; a JSA tour requires booking at least a week early and submitting passport details for eligibility.\n\nTip: the tour title that mentions ‘Joint Security Area’ or ‘Mdl Line’ is the JSA – it’s the one with the advance reservation rule. Rule of thumb: never rely on a photocopy or photo ID at any checkpoint – only a physical passport works. Did you ever show up with a copy and get turned away? Open the Land in Korea link in my profile for the full guide.\n\n🇯🇵 パスポートだけでDMZツアーに参加できるか？JSAツアーは別の手順が必要\n\n🇨🇳 护照是否足够参加DMZ游？JSA游需要提前预订并提交护照信息\n\n🇹🇼 護照是否足夠參加DMZ旅？JSA旅需要提前預訂並提交護照資料",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-04T11:17:35.767Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T01:56:55.972Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "DMZ and JSA tours",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant, clear, factually sound and useful information",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:56:41.999Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-dmz-and-jsa-tours.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
