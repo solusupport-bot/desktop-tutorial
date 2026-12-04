@@ -69422,5 +69422,534 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "23ed92c5-73ed-42d8-84fb-1ed4f9f5e414",
+    "text": "Booked a Monday palace tour in Seoul and surprised to find most gates locked?\n\nGyeongbokgung stays open on Monday (it only closes on Tuesday), while Changdeokgung, Changgyeonggung, Deoksugung and Jongmyo all shut their doors on Mondays.\n\nTicket booths stop selling about an hour before the gates close, so grab your tickets early. Jongmyo limits free‑roaming to a few special days; most visits require a timed guided tour. How do you plan your palace days? Open the Land in Korea link in my profile for the full schedule.\n\n🇯🇵 金剛宝宮の入館は月曜日は開いているのに、他の五宮は閉鎖されるの？\n\n🇨🇳 发现所有宫殿都关闭了？\n\n🇹🇼 發現所有宮殿都關閉了？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-04T04:08:32.608Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:02:55.024Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Deoksugung is not closed on Mondays, so the factual claim about its schedule is inaccurate.",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:02:52.838Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:02:54.993Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "4310a27f-6066-49a6-ad39-7102c872dbd1",
+    "text": "Planning a Monday palace hop in Seoul and wondering why most sites are closed?\n\nGyeongbokgung is the only main palace open on Mondays; Changdeokgung, Changgyeonggung, Deoksugung and Jongmyo close that day, and Gyeongbokgung itself shuts on Tuesdays.\n\nTicket booths stop selling about an hour before the gates close, so buy tickets early to avoid missing out.\n\nJongmyo’s free‑roaming access is limited to a few designated days—most visits need a timed guided tour.\n\nHow do you schedule your palace visits? #KoreaTravel #Gyeongbokgung\n\n🇯🇵 月曜日を利用して、ソウルの宮殿を回る計画を立てていますが、ほとんどの宮殿が閉鎖されています。?\n\n🇨🇳 在计划周游首尔的宫殿时，发现大多数宫殿都关闭了？\n\n🇹🇼 在計畫周遊首爾的宮殿時，發現大多數宮殿都關閉了？",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-04T04:34:38.878Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:02:55.087Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Deoksugung is not closed on Mondays, so the factual claim about its schedule is inaccurate.",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:02:52.838Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:02:55.053Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "23db3321-a92c-4471-a5c2-6829612fc35f",
+    "text": "Planning a Monday palace hop in Seoul and wondering why most sites are closed?\n\nGyeongbokgung is the only main palace open on Mondays; Changdeokgung, Changgyeonggung, Deoksugung and Jongmyo close that day, and Gyeongbokgung itself shuts on Tuesdays.\n\nTicket booths stop selling about an hour before the gates close, so buy tickets early to avoid missing out.\n\nJongmyo’s free‑roaming access is limited to a few designated days—most visits need a timed guided tour.\n\nWhat’s your go‑to palace day? #KoreaTravel #Seoul #Gyeongbokgung\n\n🇯🇵 月曜日を利用して、ソウルの宮殿を回る計画を立てていますが、ほとんどの宮殿が閉鎖されています。?\n\n🇨🇳 在计划周游首尔的宫殿时，发现大多数宫殿都关闭了？\n\n🇹🇼 在計畫周遊首爾的宮殿時，發現大多數宮殿都關閉了？",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-04T05:05:16.746Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:02:55.129Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Deoksugung is not closed on Mondays, so the factual claim about its schedule is inaccurate.",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:02:52.838Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:02:55.105Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c51eb119-4794-44c3-8d5d-9ebaac854e72",
+    "text": "If you plan a Monday palace tour in Seoul, only Gyeongbokgung stays open while Changdeokgung, Changgyeonggung, Deoksugung and Jongmyo close that day.\n1. Gyeongbokgung closes on Tuesdays, so avoid scheduling it then.\n2. Ticket booths stop selling roughly an hour before gates shut—arrive early.\n3. Jongmyo limits free‑roaming to designated days; otherwise join a timed guided tour.\nKeep this schedule handy to dodge closed doors on your first visit.\n\n🇯🇵 ソウルの宮殿を訪れる場合、月曜日は金剛宝宮がのみ開いているのに、他の五宮は閉鎖される。\n\n🇨🇳 在首尔宫殿游览时，发现所有宫殿都关闭了？\n\n🇹🇼 在首爾宮殿遊覽時，發現所有宮殿都關閉了？",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-04T07:06:57.844Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:02:55.170Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Deoksugung is not closed on Mondays, so the factual claim about its schedule is inaccurate.",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:02:52.838Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:02:55.148Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "fd3644cb-573a-45aa-979c-572c3b2606cb",
+    "text": "At Incheon Airport and you want to hike Bukhansan, but think you need a rental car?\n\nYou can take subway Line 3 to Gupabal, then a short bus – the summit is reachable without a car.\n\nTrailheads show distance to the top and numbered emergency markers you can quote for rescue. Weekends, especially October foliage, draw crowds; start early to beat the summit scramble queues. What’s your favorite Seoul‑side mountain to escape the city? Open the Land in Korea link in my profile for the full guide.\n\n🇯🇵 インチョン空港で、ブッハンサンをハイキングしたいがレンタル車が必要なのかな？ subway Line3のグパバルまで、そこから短距離バスで登山口に着く。\n\n🇨🇳 在仁川机场想去爬韩国著名的峰顶如武汉山，但觉得需要租车？ subway Line3的古帕巴尔站到武汉山的登山口仅需短距离公交车。\n\n🇹🇼 在仁川機場想去爬韓國著名的峰頂如武漢山，但覺得需要租車？ subway Line3的古帕巴爾站到武漢山的登山口僅需短距離公交車。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-04T14:49:27.511Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T01:05:12.693Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 실용적인 내용이며 문장도 자연스럽고 사실도 신뢰할 수 있어 발행해도 좋습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:04:36.795Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7ed24656-8a54-4c33-8e6c-9bcf8a19ec0c",
+    "text": "Just arrived at Incheon and think you need a rental car to hike Bukhansan? Think again.\n\nYou can hop on subway Line 3 to Gupabal, then a short bus ride—Bukhansan’s trailhead is subway‑accessible.\n\nTrailheads clearly show distance to the summit and have numbered emergency markers you can quote if you need rescue.\n\nOctober weekends get crowded at the summit scramble; start early and wear grippy shoes to avoid injuries on the granite descent.\n\nWhich subway‑linked peak are you adding to your itinerary? #KoreaTravel #Bukhansan\n\n🇯🇵 仁川に着いて、武漢山をハイキングしたいがレンタル車が必要なのかな？ 思い直して！ subway Line3のグパバルまで、そこから短距離バスで登山口に着く。登山口には距離と緊急時助けの番号が記載されている。\n\n🇨🇳 刚到仁川机场，想爬韩国著名的峰顶如武汉山，但觉得需要租车？ 想想就知道不需要！ subway Line3的古帕巴尔站到武汉山的登山口仅需短距离公交车。登山口会标注出距离和紧急救援的电话号码。\n\n🇹🇼 剛到仁川機場，想爬韓國著名的峰頂如武漢山，但覺得需要租車？ 想想就知道不需要！ subway Line3的古帕巴爾站到武漢山的登山口僅需短距離公交車。登山口會標注出距離和緊急救援的電話號碼。",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-04T15:19:44.443Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T01:05:12.738Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 실용적인 내용이며 문장도 자연스럽고 사실도 신뢰할 수 있어 발행해도 좋습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:04:36.795Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "5bc6b610-0457-41d3-aba6-ff2a88851587",
+    "text": "Just arrived at Incheon and think you need a rental car to hike Bukhansan? Think again.\n\nYou can hop on subway Line 3 to Gupabal, then a short bus ride—Bukhansan’s trailhead is subway‑accessible.\n\nTrailheads clearly show distance to the summit and have numbered emergency markers you can quote if you need rescue.\n\nOctober weekends get crowded at the summit scramble; start early and wear grippy shoes to avoid injuries on the granite descent.\n\nWhich subway‑linked peak are you adding to your itinerary? #KoreaTravel #Seoul #Bukhansan\n\n🇯🇵 仁川に着いて、武漢山をハイキングしたいがレンタル車が必要なのかな？ 思い直して！ subway Line3のグパバルまで、そこから短距離バスで登山口に着く。登山口には距離と緊急時助けの番号が記載されている。\n\n🇨🇳 刚到仁川机场，想爬韩国著名的峰顶如武汉山，但觉得需要租车？ 想想就知道不需要！ subway Line3的古帕巴尔站到武汉山的登山口仅需短距离公交车。登山口会标注出距离和紧急救援的电话号码。\n\n🇹🇼 剛到仁川機場，想爬韓國著名的峰頂如武漢山，但覺得需要租車？ 想想就知道不需要！ subway Line3的古帕巴爾站到武漢山的登山口僅需短距離公交車。登山口會標注出距離和緊急救援的電話號碼。",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-04T15:46:40.053Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T01:05:12.777Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 실용적인 내용이며 문장도 자연스럽고 사실도 신뢰할 수 있어 발행해도 좋습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:04:36.795Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "3e830d22-4657-41d2-b1f1-ac1ecb463108",
+    "text": "You can reach Korea’s famous peaks like Bukhansan, Dobongsan, Inwangsan and Gwanaksan straight from central Seoul by subway or city bus.\n1. Trailheads are signposted with distance to the summit and numbered emergency markers for rescue.\n2. October weekends draw crowds; start early to beat the queues.\n3. Granite descents cause most injuries—wear grippy shoes.\nWhich peak will you hike first?\n\n🇯🇵 韓国の有名な山々は、中央のソウルから地下鉄や市バスで直接行くことができます。\n\n🇨🇳 韩国著名的峰顶如武汉山、多宝山、仁王山、关南山，均可从首尔市中心通过地铁或公交车直接到达。\n\n🇹🇼 韓國著名的峰頂如武漢山、多寶山、仁王山、關南山，均可從首爾市中心通過地鐵或公交車直接到達。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-04T17:49:09.131Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T01:05:12.815Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 실용적인 내용이며 문장도 자연스럽고 사실도 신뢰할 수 있어 발행해도 좋습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:04:36.795Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7f72efdd-8358-42dc-9baf-cf12e183b1a9",
+    "text": "Think you should hit the big supermarket for every cheap household item in Seoul? Not the locals' first stop.\n\nLocals head straight to Daiso – multi‑floor stores near major stations sell hangers, slippers, kitchen tools, phone cables, travel bottles at fixed low tiers.\n\nBecause Daiso’s price tiers are uniform, you can grab a whole set of basics without hunting for bargains. Don’t assume Olive Young sells these items; it focuses on skincare and OTC stuff, and actual medicines need a pharmacy. Did you ever buy a basic item at a hypermarket and wish you’d tried Daiso first? Open the Land in Korea link in profile.\n\n🇯🇵 駅近のダイソーは、同一の低価格でハンガーやスリッパなど日用品をまとめて買える。\n\n🇨🇳 站旁的Daiso统一低价，可一次性买齐衣架、拖鞋等生活必需品。\n\n🇹🇼 站旁的Daiso統一低價，可一次性買齊衣架、拖鞋等生活必需品。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-04T23:16:48.326Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T01:08:15.130Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Where Koreans actually buy everyday stuff: Daiso vs. Olive Young vs. hypermarkets vs. the traditional market",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed – the first line \"Daiso stores near major stations stock hangers, slippers, kitchen tools, phone cables and travel bottles at low, fixed price tiers.\" does not make a specific promise or name a confusion/mistake. | tumblr: reaction failed – the closing line \"Next time you shop, start at Daiso to save time and money.\" does not give readers a real reason to comment, save, or share.",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "C",
+      "checkedAt": "2026-12-04T01:07:47.995Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "ebf54e5c-d4fa-4081-9a59-811b3c8a55f5",
+    "text": "Think the cheapest household basics in Seoul are only at big supermarkets? Locals disagree.\n\nThey head to Daiso – multi‑floor stores by major stations selling hangers, slippers, kitchen tools, phone cables, travel bottles at uniform low tiers.\n\nUniform pricing means you can grab everything you need in one trip without price‑hunting.\n\nOlive Young isn’t the place for those basics; it focuses on skincare, cosmetics, and OTC items, while medicines require a pharmacy.\n\nWhat’s the first thing you’d buy at Daiso on arrival? #KoreaTravel #Daiso\n\n🇯🇵 Daisoは主要駅近くで統一低価格の生活必需品を取り扱っています。#KoreaTravel #Daiso\n\n🇨🇳 Daiso在主要站点提供统一低价的生活必需品。#KoreaTravel #Daiso\n\n🇹🇼 Daiso在主要站點提供統一低價的生活必需品。#KoreaTravel #Daiso",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-04T23:47:11.911Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T01:08:15.178Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Where Koreans actually buy everyday stuff: Daiso vs. Olive Young vs. hypermarkets vs. the traditional market",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed – the first line \"Daiso stores near major stations stock hangers, slippers, kitchen tools, phone cables and travel bottles at low, fixed price tiers.\" does not make a specific promise or name a confusion/mistake. | tumblr: reaction failed – the closing line \"Next time you shop, start at Daiso to save time and money.\" does not give readers a real reason to comment, save, or share.",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "C",
+      "checkedAt": "2026-12-04T01:07:47.995Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "89bf047e-2161-46ba-8a56-e92aba2cb34c",
+    "text": "Think you need a big supermarket for cheap basics in Seoul? Actually, Daiso near every major station sells hangers, slippers, kitchen tools, phone cables, and travel bottles all at the same low tier.\n\nOlive Young is the go‑to for skincare, sunscreen, cosmetics, masks, and OTC items like hangover drinks—not for household basics.\n\nUniform price tiers let you pick up everything in one stop, saving time and effort.\n\nBeware: medicines aren’t sold at Olive Young; you must visit a pharmacy for any prescriptions.\n\nWhich Daiso item will you grab first on your Korean adventure? #KoreaTravel #TravelTips #Daiso #OliveYoung\n\n🇯🇵 Daisoは主要駅で統一低価格の生活用品を取り扱い、時間と手間を節約できます。#KoreaTravel #TravelTips #Daiso #OliveYoung\n\n🇨🇳 Daiso在各大站点统一低价销售生活用品，省时省力。#KoreaTravel #TravelTips #Daiso #OliveYoung\n\n🇹🇼 Daiso在各大站點統一低價銷售生活用品，省時省力。#KoreaTravel #TravelTips #Daiso #OliveYoung",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-05T00:18:47.593Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-04T01:08:15.218Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Where Koreans actually buy everyday stuff: Daiso vs. Olive Young vs. hypermarkets vs. the traditional market",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed – the first line \"Daiso stores near major stations stock hangers, slippers, kitchen tools, phone cables and travel bottles at low, fixed price tiers.\" does not make a specific promise or name a confusion/mistake. | tumblr: reaction failed – the closing line \"Next time you shop, start at Daiso to save time and money.\" does not give readers a real reason to comment, save, or share.",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "C",
+      "checkedAt": "2026-12-04T01:07:47.995Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "6e8f6b68-28f5-480a-b74b-60fefb80fd10",
+    "text": "Think you need a big supermarket for cheap basics in Seoul? Actually, Daiso near every major station sells hangers, slippers, kitchen tools, phone cables, and travel bottles all at the same low tier.\n1. Olive Young is best for skincare, sunscreen, cosmetics, masks, and OTC items like hangover drinks, not for household basics.\n2. For Korea’s 220 V round two‑pin sockets, Daiso offers cheap plug adapters.\n3. Medicines must be bought at a pharmacy, not at Olive Young.\nNext time you shop, start at Daiso to save time and money.\n\n🇯🇵 ソウルで安い日用品を手に入れるなら、大型スーパーマーケットではなく、主要駅近くのダイソーへ。\\n1. ダイソーはハンガー、スリッパ、キッチンツール、電話ケーブル、トラベルボトルなどを同一の低価格で販売しています。\\n2. Olive Youngはスキンケア、日焼け止め、コスメ、マスク、二日酔い用ドリンクなどのOTC商品が得意で、日用品の購入には向きません。\\n3. 韓国の220V二極丸形ソケット用に、ダイソーでは安価なプラグアダプターが手に入ります。\\n4. 薬はOlive Youngでは購入できず、必ず薬局で購入してください。\\n次回のショッピングはダイソーから始めて、時間とお金を節約しましょう。\n\n🇨🇳 在首尔想买便宜的生活必需品，不要去大型超市，而是去每个主要车站附近的Daiso。\\n1. Daiso以统一的低价出售衣架、拖鞋、厨房用具、手机线、旅行瓶等。\\n2. Olive Young专注于护肤、防晒、彩妆、面膜和二日酔酒等OTC商品，不适合购买日常生活用品。\\n3. 对于韩国220 V圆形两脚插座，Daiso提供便宜的插头适配器。\\n4. 药品必须在药店购买，Olive Young不售药品。\\n下次购物请先去Daiso，省时省钱。\n\n🇹🇼 在首爾想買便宜的生活必需品，不要去大型超市，而是去每個主要車站附近的Daiso。\\n1. Daiso以統一的低價出售衣架、拖鞋、廚房用具、手機線、旅行瓶等。\\n2. Olive Young專注於護膚、防曬、彩妝、面膜和二日酔酒等OTC商品，不適合購買日常生活用品。\\n3. 對於韓國220 V圓形兩腳插座，Daiso提供便宜的插頭適配器。\\n4. 藥品必須在藥店購買，Olive Young不售藥品。\\n下次購物請先去Daiso，省時省錢。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-05T02:16:05.117Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:08:15.259Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Where Koreans actually buy everyday stuff: Daiso vs. Olive Young vs. hypermarkets vs. the traditional market",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed – the first line \"Daiso stores near major stations stock hangers, slippers, kitchen tools, phone cables and travel bottles at low, fixed price tiers.\" does not make a specific promise or name a confusion/mistake. | tumblr: reaction failed – the closing line \"Next time you shop, start at Daiso to save time and money.\" does not give readers a real reason to comment, save, or share.",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "C",
+      "checkedAt": "2026-12-04T01:07:47.995Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:08:15.238Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "09d05161-6680-454d-a49c-69ba4947f77d",
+    "text": "Trying to order solo at a Korean BBQ restaurant in Seoul and getting turned away?\n\nThe house rule is a minimum of 2 servings (1인분) before they light the grill.\n\nA serving is about 150‑200 g of pork, so two servings give you 300‑400 g to grill. Menus also must display the meat’s origin, like whether the beef is premium hanwoo. Did this rule surprise you? Open the Land in Korea link in my profile for the full guide.\n\n🇯🇵 ソロで韓国BBQを楽しもうとすると、2品分の注文が必要なのか?\n\n🇨🇳 韩国BBQ店里的服务员为什么会拒绝你的单人点餐?\n\n🇹🇼 韓國BBQ店里的服務員為什麼會拒絕你的單人點餐?",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796346611210-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796346611210-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-04T03:23:13.649Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:10:14.418Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gcee392b4ae65ce9c23c157e4e0b8050b8a4414548e8b6b498db6b51e0b0b906cbb671da8f54eadf97621c9cb047b84aa3fde5efc7eaf8f90046ab8daf9643063_1280.jpg#pixabay=3284702"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제에 포함돼야 할 '그릴링 담당자', '쌈', '볶음밥 마무리' 내용이 빠져 있어 전체 주제와 충분히 관련되지 않음",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:10:09.335Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:10:14.396Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "872d20bf-7a98-4eb1-bf2d-9ec20acff0ab",
+    "text": "Korean BBQ spots require at least 2 servings (1인분) before you can start grilling.\nEach serving is roughly 150‑200 g of pork, so you’ll be cooking 300‑400 g total.\nBy law, the menu must show where the beef or pork comes from, e.g., if the beef is hanwoo.\nHave you ever been turned away for ordering just one serving?\n📖 Full guide: https://landinkorea.com/posts/korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🇯🇵 韓国BBQスポットでは、少なくとも2品分の注文が必要です。1品分は約150-200gの肉です。\n\n🇨🇳 韩国BBQ店里的服务员为什么会拒绝你的单人点餐？每个服务员都需要大约150-200克的肉才能点餐。\n\n🇹🇼 韓國BBQ店里的服務員為什麼會拒絕你的單人點餐？每個服務員都需要大約150-200克的肉才能點餐。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796346611210-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796346611210-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-04T23:35:46.062Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:10:14.463Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gcee392b4ae65ce9c23c157e4e0b8050b8a4414548e8b6b498db6b51e0b0b906cbb671da8f54eadf97621c9cb047b84aa3fde5efc7eaf8f90046ab8daf9643063_1280.jpg#pixabay=3284702"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제에 포함돼야 할 '그릴링 담당자', '쌈', '볶음밥 마무리' 내용이 빠져 있어 전체 주제와 충분히 관련되지 않음",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:10:09.335Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:10:14.440Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
+  },
+  {
+    "id": "3170706f-9987-4e3c-a91f-0f34c123de05",
+    "text": "Waiting to grill solo at a Korean BBQ restaurant in Seoul and the staff says no?\nThe house policy demands a minimum of 2 servings (1인분) before lighting the grill.\nA serving weighs about 150‑200 g of pork, so two servings give you 300‑400 g to cook.\nMenus must list the meat’s origin, such as whether beef is premium hanwoo.\nDid you know about this rule? #KoreaTravel #KoreanBBQ\n\n🇯🇵 ソロで韓国BBQを楽しもうとすると、2品分の注文が必要なのか?\n\n🇨🇳 韩国BBQ店里的服务员为什么会拒绝你的单人点餐?\n\n🇹🇼 韓國BBQ店里的服務員為什麼會拒絕你的單人點餐?",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796346611210-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796346611210-v0-0.jpg"
+    ],
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-04T03:58:20.726Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:10:14.502Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gcee392b4ae65ce9c23c157e4e0b8050b8a4414548e8b6b498db6b51e0b0b906cbb671da8f54eadf97621c9cb047b84aa3fde5efc7eaf8f90046ab8daf9643063_1280.jpg#pixabay=3284702"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제에 포함돼야 할 '그릴링 담당자', '쌈', '볶음밥 마무리' 내용이 빠져 있어 전체 주제와 충분히 관련되지 않음",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:10:09.335Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:10:14.480Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "69a484a8-531f-43a7-a5fa-1e0de8aa6fc5",
+    "text": "Standing at a Korean BBQ spot in Seoul, hoping to order just one serving, and getting turned away?\nThe restaurant’s rule: you need at least 2 servings (1인분) to fire up the grill.\nEach serving is about 150‑200 g of pork, so you’ll end up with 300‑400 g total on the table.\nBy law, the menu must indicate the meat’s source, for example if the beef is hanwoo.\nHas this surprise you on your first visit? #KoreaTravel #TravelTips #KoreanBBQ #Samgyeopsal\n\n🇯🇵 ソロで韓国BBQを楽しもうとすると、2品分の注文が必要なのか?\n\n🇨🇳 韩国BBQ店里的服务员为什么会拒绝你的单人点餐?\n\n🇹🇼 韓國BBQ店里的服務員為什麼會拒絕你的單人點餐?",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796346611210-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796346611210-v0-0.jpg"
+    ],
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-04T04:22:49.474Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:10:14.541Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gcee392b4ae65ce9c23c157e4e0b8050b8a4414548e8b6b498db6b51e0b0b906cbb671da8f54eadf97621c9cb047b84aa3fde5efc7eaf8f90046ab8daf9643063_1280.jpg#pixabay=3284702"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제에 포함돼야 할 '그릴링 담당자', '쌈', '볶음밥 마무리' 내용이 빠져 있어 전체 주제와 충분히 관련되지 않음",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:10:09.335Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:10:14.519Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "6e38769a-febc-45a7-bec7-6ba121f539e4",
+    "text": "Korean BBQ restaurants in Seoul won’t start grilling until you order at least 2 servings (1인분 each). 1. Each serving is roughly 150‑200 g of pork, so two servings give you 300‑400 g to cook. 2. The minimum rule is a house policy, not a law, which often turns solo diners away. 3. Menus must disclose the meat’s origin, e.g., whether beef is premium hanwoo. Keep this in mind to avoid an awkward wait next time you’re hungry for BBQ.\n\n🇯🇵 韓国BBQ店では、少なくとも2品分の注文が必要です。1品分は約150-200gの肉です。\n\n🇨🇳 韩国BBQ店里的服务员为什么会拒绝你的单人点餐？每个服务员都需要大约150-200克的肉才能点餐。\n\n🇹🇼 韓國BBQ店里的服務員為什麼會拒絕你的單人點餐？每個服務員都需要大約150-200克的肉才能點餐。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796346611210-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796346611210-v0-0.jpg"
+    ],
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-04T06:26:24.328Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-04T01:10:14.580Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gcee392b4ae65ce9c23c157e4e0b8050b8a4414548e8b6b498db6b51e0b0b906cbb671da8f54eadf97621c9cb047b84aa3fde5efc7eaf8f90046ab8daf9643063_1280.jpg#pixabay=3284702"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제에 포함돼야 할 '그릴링 담당자', '쌈', '볶음밥 마무리' 내용이 빠져 있어 전체 주제와 충분히 관련되지 않음",
+      "model": "groq",
+      "checkedAt": "2026-12-04T01:10:09.335Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-04T01:10:14.558Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
   }
 ]
