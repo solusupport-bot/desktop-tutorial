@@ -103,14 +103,15 @@
       "attempts": [
         "2026-12-03T16:53:31.386Z",
         "2026-12-03T19:53:36.675Z",
-        "2026-12-04T03:51:39.818Z"
+        "2026-12-04T03:51:39.818Z",
+        "2026-12-04T10:53:35.697Z"
       ],
       "successes": [],
-      "consecutiveFailures": 3,
-      "blockedUntil": "2026-12-04T09:51:39.818Z",
-      "lastAttemptAt": "2026-12-04T03:51:39.818Z",
+      "consecutiveFailures": 4,
+      "blockedUntil": "2026-12-04T16:53:35.697Z",
+      "lastAttemptAt": "2026-12-04T10:53:35.697Z",
       "lastSuccessAt": "2026-12-01T04:54:41.591Z",
-      "lastFailureAt": "2026-12-04T03:51:39.818Z"
+      "lastFailureAt": "2026-12-04T10:53:35.697Z"
     },
     "bluesky_comment": {
       "attempts": [
