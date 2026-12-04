@@ -132,15 +132,17 @@
     },
     "mastodon_comment": {
       "attempts": [
-        "2026-12-03T19:38:24.791Z"
+        "2026-12-03T19:38:24.791Z",
+        "2026-12-04T10:19:39.559Z"
       ],
       "successes": [
-        "2026-12-03T19:38:24.791Z"
+        "2026-12-03T19:38:24.791Z",
+        "2026-12-04T10:19:39.559Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-03T19:38:24.791Z",
-      "lastSuccessAt": "2026-12-03T19:38:24.791Z"
+      "lastAttemptAt": "2026-12-04T10:19:39.559Z",
+      "lastSuccessAt": "2026-12-04T10:19:39.559Z"
     },
     "threads_reply": {
       "attempts": [
