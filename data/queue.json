@@ -68220,8 +68220,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-02T06:35:02.513Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18662518717018192"
+      }
+    },
     "createdAt": "2026-12-02T05:04:35.896Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68238,7 +68242,8 @@
       "checkedAt": "2026-12-02T05:04:28.600Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-convenience-store-hacks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-convenience-store-hacks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-04T09:53:23.788Z"
   },
   {
     "id": "2e82baaa-3437-4fb5-876e-e5f0b6793d33",
