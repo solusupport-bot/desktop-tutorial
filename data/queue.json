@@ -70469,5 +70469,483 @@
       "pattern": "E"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "8479d5fe-2201-4784-9dbc-0378f2d7a5e3",
+    "text": "Trying to join a waitlist at a Seoul restaurant and worried you’ll miss your turn?\n\nThe tablet (Tabling or Catch Table) will text you when it’s your turn, but you must stay close—miss the call and you’re dropped.\n\nJust input party size and phone number, then you can wander nearby while you wait. Can’t type a number? Ask staff to add you manually, otherwise you lose the spot. Has a waitlist tablet ever saved you time in Korea?\n\n🇯🇵 待ち時間を短縮するためのテーブルが連絡を入れてくれるか?\n\n🇨🇳 等待期间会不会错过?\n\n🇹🇼 等待期間會不會錯過?",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-06T03:22:09.314Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:37:24.512Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Reserving restaurants and joining waitlists in Korea: Catch Table, Naver booking, and the Tabling tablet",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed because the opening line \"Many Korean eateries without reservations have a tablet stand outside (Tabling or Catch Table).\" is generic information rather than a specific promise, confusion, or mistake as required.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-05T07:37:21.668Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "a668819b-453a-4f05-ac98-10643cf3caee",
+    "text": "Signing up on a waitlist tablet at a Seoul restaurant and wondering if you can leave the spot?\n\nThe tablet (Tabling or Catch Table) will text you when it’s your turn, but you must stay close—miss the call and you’re dropped.\n\nEnter party size and phone number, then you’re free to explore nearby while you wait.\n\nIf you can’t input a number, ask staff to add you manually, or you’ll lose your spot.\n\nHas a waitlist tablet ever helped you skip a line? #KoreaTravel #RestaurantWaitlist\n\n🇯🇵 待ち時間を短縮するためのテーブルが連絡を入れてくれるか?\n\n🇨🇳 等待期间会不会错过?\n\n🇹🇼 等待期間會不會錯過?",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-06T03:52:49.599Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:37:24.591Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Reserving restaurants and joining waitlists in Korea: Catch Table, Naver booking, and the Tabling tablet",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed because the opening line \"Many Korean eateries without reservations have a tablet stand outside (Tabling or Catch Table).\" is generic information rather than a specific promise, confusion, or mistake as required.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-05T07:37:21.668Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "aeb881ad-519d-42c1-b1b2-d4ee687bdf57",
+    "text": "Trying to join a waitlist tablet at a Seoul restaurant and unsure whether you can wander off while waiting?\n\nThe stand – usually Tabling or Catch Table – lets you enter party size and phone; it sends a text or app alert the moment your turn comes up, but you have to stay within earshot or you’ll be dropped from the list.\n\nThat means you can stroll nearby cafes or shops while you wait, as long as you’re ready to answer the call promptly.\n\nIf the tablet won’t accept your number, simply ask a staff member to add you manually; otherwise you’ll miss out on the reservation slot.\n\nDid you ever get caught off‑guard by a missed call? #KoreaTravel #Seoul #RestaurantWaitlist\n\n🇯🇵 待ち時間を短縮するためのテーブルが連絡を入れてくれるか?\n\n🇨🇳 等待期间会不会错过?\n\n🇹🇼 等待期間會不會錯過?",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-06T04:23:33.662Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:37:24.661Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Reserving restaurants and joining waitlists in Korea: Catch Table, Naver booking, and the Tabling tablet",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed because the opening line \"Many Korean eateries without reservations have a tablet stand outside (Tabling or Catch Table).\" is generic information rather than a specific promise, confusion, or mistake as required.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-05T07:37:21.668Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "19be9719-4ba2-4f9d-87a2-cde443637a5a",
+    "text": "You can skip the line at many Seoul restaurants without reservations by using the tablet stand (Tabling or Catch Table) right outside the door.\n1. Input party size and phone number; you’ll receive a text or app alert when it’s your turn.\n2. Stay nearby—missing the call drops you from the list.\n3. If you can’t enter a number, ask staff to add you manually.\nTry it next time you’re hungry in Seoul!\n\n🇯🇵 ソウルのレストランで待ち時間を短縮するためのテーブルを試してみましょう!\n\n🇨🇳 试试在韩国首尔的餐厅使用等待时间减少的设备！\n\n🇹🇼 試試在韓國首爾的餐廳使用等待時間減少的設備！",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-06T06:17:45.859Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:37:24.709Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Reserving restaurants and joining waitlists in Korea: Catch Table, Naver booking, and the Tabling tablet",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed because the opening line \"Many Korean eateries without reservations have a tablet stand outside (Tabling or Catch Table).\" is generic information rather than a specific promise, confusion, or mistake as required.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-05T07:37:21.668Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "5a9bfd53-128f-4adf-9e7e-8221b3a98a51",
+    "text": "Planning a day trip from Seoul and assuming the KTX is your only fast option?\n\nActually, Mugunghwa‑ho is the cheapest and stops at almost every town, while ITX‑Saemaeul & ITX‑Cheongchun run faster and stay far cheaper than KTX.\n\nFor spots like Chuncheon or Jeongdongjin, KTX either doesn’t serve them or the time saved vanishes once you add travel to the KTX station. You can book these tickets on Korail’s website or the Talk app, and they rarely sell out except during holidays. Which train have you tried for a quick Seoul day‑trip? Open the Land in Korea link in my profile.\n\n🇯🇵 KTX以外の高速オプションとして、ムンクンファ号が最も安価でほぼ全町で停車します。\n\n🇨🇳 KTX以外的高速选择，木兰号是最便宜的，几乎所有小站都有停靠。\n\n🇹🇼 KTX以外的高速選擇，木蘭號是最便宜的，幾乎所有小站都有停靠。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-05T15:01:30.009Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-05T07:40:32.500Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Gyeongui‑Jungang line이 언급되지 않아 주제와 완전 일치하지 않는다",
+      "model": "groq",
+      "checkedAt": "2026-12-05T07:40:25.950Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-05T07:40:32.472Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "92127614-6dce-47c2-8066-54a91aced0fd",
+    "text": "Planning a Seoul day‑trip and thinking you must take the KTX?\nMugunghwa‑ho is the cheapest and stops everywhere; ITX‑Saemaeul & ITX‑Cheongchun are quicker and still far cheaper than KTX.\nFor places like Chuncheon or Jeongdongjin, KTX either doesn’t go there or the saved minutes vanish after traveling to the KTX station.\nBook tickets on Korail’s website or Talk app – they rarely sell out except holidays.\nWhich slower train have you used? #KoreaTravel #Mugunghwa\n\n🇯🇵 ソウルの1日旅行を計画中で、KTXしか高速オプションがないと思っている？\n\n🇨🇳 在计划一天游 Seoul 时，认为 KTX 是唯一的快速选择？\n\n🇹🇼 在计划一天遊 Seoul 時，認為 KTX 是唯一的快速選擇？",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-05T15:32:17.730Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-05T07:40:32.553Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Gyeongui‑Jungang line이 언급되지 않아 주제와 완전 일치하지 않는다",
+      "model": "groq",
+      "checkedAt": "2026-12-05T07:40:25.950Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-05T07:40:32.527Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c6b5b694-283b-431d-8ca8-2d33e04b9ab1",
+    "text": "Planning a Seoul day‑trip and assuming the KTX is your only fast choice?\nMugunghwa‑ho offers the lowest fare and stops at nearly every town, while ITX‑Saemaeul and ITX‑Cheongchun run faster and stay much cheaper than KTX.\nDestinations such as Chuncheon or Jeongdongjin aren’t served by KTX, and any time saved disappears once you factor in the ride to the KTX station.\nTickets can be booked via Korail’s website or the Talk app, and they rarely sell out except during holidays.\nWhich of these slower trains have you tried on a day‑trip? #KoreaTravel #Seoul #Mugunghwa\n\n🇯🇵 ソウルの1日旅行を計画中で、KTXしか高速オプションがないと思っている？\n\n🇨🇳 在计划一天游 Seoul 时，认为 KTX 是唯一的快速选择？\n\n🇹🇼 在计划一天遊 Seoul 時，認為 KTX 是唯一的快速選擇？",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-05T16:01:19.594Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-05T07:40:32.600Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Gyeongui‑Jungang line이 언급되지 않아 주제와 완전 일치하지 않는다",
+      "model": "groq",
+      "checkedAt": "2026-12-05T07:40:25.950Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-05T07:40:32.574Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "3d5c7c32-31b0-46d6-bc86-e3e74a589c3c",
+    "text": "The cheapest and most flexible way to day‑trip from Seoul isn’t the KTX—it’s the Mugunghwa‑ho, with ITX‑Saemaeul and ITX‑Cheongchun as faster, still cheap alternatives.\n1. Mugunghwa‑ho stops at almost every town, perfect for spontaneous hops.\n2. ITX‑Saemaeul & ITX‑Cheongchun cut travel time while keeping fares far below KTX.\n3. KTX skips places like Chuncheon and Jeongdongjin, and any saved minutes disappear after reaching the KTX station.\nTry booking on Korail’s site or Talk app and enjoy a stress‑free day trip.\n\n🇯🇵 ソウルから1日旅行する最安価で最も柔軟な方法は、ムンクンファ号です。\n\n🇨🇳 从 Seoul 日游的最便宜和最灵活的方法是木兰号。\n\n🇹🇼 從 Seoul 日遊的最便宜和最靈活的方法是木蘭號。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-05T18:01:46.121Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-05T07:40:32.646Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
+    "qualityGate": {
+      "pass": false,
+      "reason": "Gyeongui‑Jungang line이 언급되지 않아 주제와 완전 일치하지 않는다",
+      "model": "groq",
+      "checkedAt": "2026-12-05T07:40:25.950Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-05T07:40:32.620Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "01c67b6d-740a-405d-aa7e-9d79a7ae8f21",
+    "text": "About to unpack in your new Seoul officetel and assume there’s a dryer?\n\nMost Korean apartments only include a washer – no dryer at all.\n\nUse the 표준 (standard) cold‑water cycle and add detergent in the left slot, softener in the flower‑marked slot. For blankets or suits, avoid the costly hotel service and drop them at a nearby 세탁소 or app‑based pickup instead. Did you expect a dryer? Let us know and open the Land in Korea link in the profile for more.\n\n🇯🇵 新しいソウルオフィス텔で洗濯機だけが入っていることに気づいた？\n\n🇨🇳 你准备在首尔新搬家时发现洗衣机只有一个？\n\n🇹🇼 你在首爾新搬家時發現洗衣機只有一个？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-05T23:52:16.398Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:41:15.472Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Doing laundry in Korea: coin laundromats, the dryer problem, and neighborhood dry cleaners",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련되고 문장이 자연스럽고 사실에 근거해 여행자에게 유용한 정보를 제공함",
+      "model": "groq",
+      "checkedAt": "2026-12-05T07:41:07.619Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "5adc89fd-83f5-47e0-8c1e-a7504b790882",
+    "text": "Unpacking in a Seoul officetel and looking for a dryer?\nYou’ll find only a washer – Korean rentals don’t include dryers.\nRun the 표준 (standard) cold‑water cycle and load detergent left, softener in the flower‑marked slot.\nAvoid pricey hotel laundry; use a local 세탁소 or app‑based pickup for blankets and suits.\nWhat laundry method saved you time in Korea? #KoreaTravel #KoreanLaundry\n\n🇯🇵 ソウルオフィス텔で洗濯機だけが入っていることに気づいた？\n\n🇨🇳 你在首尔新搬家时发现洗衣机只有一个？\n\n🇹🇼 你在首爾新搬家時發現洗衣機只有一个？",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-06T00:24:24.876Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:41:15.522Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Doing laundry in Korea: coin laundromats, the dryer problem, and neighborhood dry cleaners",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련되고 문장이 자연스럽고 사실에 근거해 여행자에게 유용한 정보를 제공함",
+      "model": "groq",
+      "checkedAt": "2026-12-05T07:41:07.619Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7563b0f0-6c76-488e-b5da-a80fc4dbba8e",
+    "text": "Just arrived at your Seoul officetel and wondering where the dryer is?\nMost Korean rentals only provide a washer – no dryer is installed.\nSet the machine to 표준 (standard) cold‑water, detergent goes in the left compartment and softener in the flower‑marked one.\nFor heavy items like blankets, skip hotel laundry fees and drop them at a nearby 세탁소 or request app‑based doorstep pickup.\nWhich laundry tip will you try first? #KoreaTravel #TravelTips #KoreanLaundry\n\n🇯🇵 ソウルオフィス텔で洗濯機だけが入っていることに気づいた？\n\n🇨🇳 你在首尔新搬家时发现洗衣机只有一个？\n\n🇹🇼 你在首爾新搬家時發現洗衣機只有一个？",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-06T00:55:15.795Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:41:15.575Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Doing laundry in Korea: coin laundromats, the dryer problem, and neighborhood dry cleaners",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련되고 문장이 자연스럽고 사실에 근거해 여행자에게 유용한 정보를 제공함",
+      "model": "groq",
+      "checkedAt": "2026-12-05T07:41:07.619Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "f099e1de-4e60-4123-962f-e10a3b2924be",
+    "text": "Don't assume your Korean apartment has a dryer – most only provide a washer, so you’ll need to hang clothes or use a local 세탁소.\n1. Use the 표준 (standard) cold‑water cycle; detergent in the left slot, softener in the flower‑marked slot.\n2. Hang laundry on a folding rack indoors or on the balcony to dry.\n3. For bulky items, drop them off at a neighborhood 세탁소 or use app‑based pickup for cheap door‑to‑door service.\nKeep this guide handy for hassle‑free laundry in Korea.\n\n🇯🇵 ソウルでの生活で洗濯機がなかったらどうする？\n\n🇨🇳 你在首尔新搬家时发现洗衣机只有一个？\n\n🇹🇼 你在首爾新搬家時發現洗衣機只有一个？",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-06T02:52:39.210Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:41:15.622Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Doing laundry in Korea: coin laundromats, the dryer problem, and neighborhood dry cleaners",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련되고 문장이 자연스럽고 사실에 근거해 여행자에게 유용한 정보를 제공함",
+      "model": "groq",
+      "checkedAt": "2026-12-05T07:41:07.619Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "55151ceb-a980-49dd-af1c-815ad5489a98",
+    "text": "Planning a Monday palace tour in Seoul? Don't book it yet if you think Gyeongbokgung is open that day.\n\nGyeongbokgung actually closes on Tuesdays; all the other main palaces—Changdeokgung, Changgyeonggung, Deoksugung, Jongmyo—shut on Mondays.\n\nMost city‑run museums also close Monday, and ticket booths stop selling about an hour before gates close. Jongmyo Shrine only offers free‑roaming on its special days; otherwise you need a timed guided tour. Which palace will you reschedule for? Check the full guide in my profile link.\n\n🇯🇵 月曜日、ソウルの宮殿ツアー計画？\n\n🇨🇳 周一，首尔宫殿游览计划？\n\n🇹🇼 週一，首爾宮殿遊覽計畫？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-06T02:20:35.510Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:44:04.573Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: tumblr: reaction missing – closing does not give a clear reason to comment, save, or share",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-05T07:44:02.988Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "16295df7-2405-40e3-bc54-5ae3e40a9280",
+    "text": "Planning a Monday palace visit in Seoul? Don't book it yet if you assume Gyeongbokgung is open that day. #KoreaTravel\n\nGyeongbokgung actually closes on Tuesdays; the other main palaces—Changdeokgung, Changgyeonggung, Deoksugung, Jongmyo—close on Mondays. #Jongmyo\n\nMost city‑run museums also shut Monday, and ticket booths stop selling about an hour before gates close.\n\nJongmyo Shrine only offers free‑roaming on special days; otherwise you must join a timed guided tour.\n\nWhich palace will you move to a different day? Let me know!\n\n🇯🇵 ソウルの宮殿を月曜日訪問計画？\n\n🇨🇳 首尔宫殿周一游览计划？\n\n🇹🇼 首爾宮殿週一遊覽計畫？",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-06T02:51:52.616Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:44:04.626Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: tumblr: reaction missing – closing does not give a clear reason to comment, save, or share",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-05T07:44:02.988Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d0a4f16f-46b1-42de-aa9f-1d059f12cca2",
+    "text": "Planning a Monday palace visit in Seoul? Don't book it yet if you think Gyeongbokgung is open that day.\n\nGyeongbokgung actually closes on Tuesdays; the other main palaces—Changdeokgung, Changgyeonggung, Deoksugung, Jongmyo—close on Mondays.\n\nMost city‑run museums also close Monday, and ticket booths stop selling about an hour before the gates shut.\n\nJongmyo Shrine only allows free‑roaming on its designated days; otherwise you need a timed guided tour.\n\nWhich palace will you shift in your itinerary? #KoreaTravel #TravelTips #Gyeongbokgung #Jongmyo\n\n🇯🇵 ソウルの宮殿を月曜日訪問計画？\n\n🇨🇳 首尔宫殿周一游览计划？\n\n🇹🇼 首爾宮殿週一遊覽計畫？",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-06T03:19:06.263Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T07:44:04.670Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: tumblr: reaction missing – closing does not give a clear reason to comment, save, or share",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-05T07:44:02.988Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "fa32ff5d-63be-4c33-9850-5615a310328b",
+    "text": "Don't schedule a Monday palace tour assuming Gyeongbokgung is open—it actually closes on Tuesdays, and all other main palaces close on Mondays.\n1. Gyeongbokgung: open Monday, closed Tuesday.\n2. Changdeokgung, Changgyeonggung, Deoksugung, Jongmyo: closed Monday.\n3. Most museums also close Monday; ticket booths stop selling an hour before gates, and Jongmyo only allows free roaming on designated days.\nPlan ahead and keep your itinerary flexible for a smooth Seoul adventure.\n\n🇯🇵 ソウルの宮殿ツアーを月曜日計画するのは間違っているか？\n\n🇨🇳 首尔宫殿游览计划周一？\n\n🇹🇼 首爾宮殿遊覽計畫周一？",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-06T05:19:45.049Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-05T07:44:04.722Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: tumblr: reaction missing – closing does not give a clear reason to comment, save, or share",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-05T07:44:02.988Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-05T07:44:04.696Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
   }
 ]
