@@ -68415,8 +68415,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-03T03:54:59.919Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18139930999729002"
+      }
+    },
     "createdAt": "2026-12-02T21:29:17.449Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68435,7 +68439,8 @@
       "checkedAt": "2026-12-02T21:28:40.898Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-05T12:53:02.246Z"
   },
   {
     "id": "4c4838a2-b7ff-49f0-929e-8c39a12a1299",
