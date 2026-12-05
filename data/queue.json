@@ -67889,7 +67889,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-02T10:42:11.778Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-02T01:04:10.550Z",
     "approved": true,
@@ -69782,7 +69782,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-05T00:18:47.593Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-04T01:08:15.218Z",
     "approved": true,
