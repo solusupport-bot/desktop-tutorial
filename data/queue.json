@@ -68956,8 +68956,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-03T15:06:05.175Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18196054135408944"
+      }
+    },
     "createdAt": "2026-12-03T00:53:13.451Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -68974,7 +68978,8 @@
       "checkedAt": "2026-12-03T00:53:08.397Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-ktx-vs-srt-vs-intercity-bus-for-long-distance-travel.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-ktx-vs-srt-vs-intercity-bus-for-long-distance-travel.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-05T21:53:57.591Z"
   },
   {
     "id": "a17500b2-1293-42a0-98a7-4c6aba9e57d4",
