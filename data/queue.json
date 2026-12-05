@@ -70947,5 +70947,40 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-05T07:44:04.696Z",
     "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "e64fb18f-6ea8-47a1-ae58-6cb54356de44",
+    "text": "Thinking you can wander into DDP any way? Use Exit 1 or 2 at Dongdaemun History & Culture Park Station (Lines 2, 4, 5).\nGeneral admission is free, but each exhibition or performance sets its own price – and you get 50% off on the last Wednesday of every month.\nThe free Dongdaemun History Museum (closed Mondays) and the DDP 365 Light shows (every 30 min, 18:00‑22:00 in winter) are must‑sees.\n💭 Which DDP highlight are you planning to check out first?\n📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🇯🇵 DDP に入る方法はありますか？ドンゲダムン歴史文化公園駅（2, 4, 5号線）から出口1または2を利用しましょう。一般入場は無料ですが、各展示やパフォーマンスは個別の料金設定となっており、毎月最終水曜日に50％オフになります。ドンゲダムン歴史博物館（月曜日休館）やDDP 365 ライトショー（冬期は18:00から22:00まで30分おき）も見逃せません。💭 最初にチェックしたいDDPのハイライトは何ですか？\n\n🇨🇳 你想随便进DDP吗？从东大门历史文化公园站（2, 4, 5号线）出站1或2。一般入场免费，但每个展览或表演自行设置价格，月底每周四还可以享受50%的折扣。东大门历史博物馆（周一休馆）和DDP365光景秀（冬季18:00-22:00每30分钟）是必看的。💭 你想先看哪个DDP亮点？\n\n🇹🇼 你想隨便進DDP嗎？從東大門歷史文化公園站（2, 4, 5號線）出站1或2。一般入場免費，但每個展覽或表演自行設定價格，月底每週四還可以享受50%的折扣。東大門歷史博物館（星期一休館）和DDP365光景秀（冬季18:00-22:00每30分鐘）是必看的。💭 你想先看哪個DDP亮點？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796457271904-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796457271904-v0-0.jpg"
+    ],
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-05T09:31:58.873Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-05T07:54:34.502Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gc6b2af3d1cabc16e308c72f9810b0dd051f33b7fc83ad2c73ac76ae6fbd778c9b06c2e667cc39feb707b5830d5942a57f0498c175c0e10c7c11b7828256e490a_1280.jpg#pixabay=4653276"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
+    "qualityGate": {
+      "pass": false,
+      "reason": "주제 중 밤 패션몰의 도매·소매 운영 시간 언급이 빠져 있어 내용이 불완전합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-05T07:54:24.011Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-05T07:54:34.487Z",
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
