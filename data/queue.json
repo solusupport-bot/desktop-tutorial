@@ -67889,8 +67889,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-02T10:42:11.778Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18652848160047995"
+      }
+    },
     "createdAt": "2026-12-02T01:04:10.550Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -67907,7 +67911,8 @@
       "checkedAt": "2026-12-02T01:04:07.684Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-trash-and-recycling-rules-for-residents.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-trash-and-recycling-rules-for-residents.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-05T00:51:47.991Z"
   },
   {
     "id": "0b202ceb-53cf-4f43-8b6c-205259468c7b",
@@ -69782,8 +69787,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-05T00:18:47.593Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117730961588998649",
+        "url": "https://mastodon.social/@landinkorea/117730961588998649"
+      }
+    },
     "createdAt": "2026-12-04T01:08:15.218Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -69804,7 +69814,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-04T01:07:47.995Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-05T00:51:53.294Z"
   },
   {
     "id": "6e8f6b68-28f5-480a-b74b-60fefb80fd10",
