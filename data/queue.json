@@ -70286,5 +70286,89 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-national-museum-of-korea-free-entry-the-galleries-to-see-first-and-the-room-of-quiet-contemplation.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7e2c9dda-e266-4cc8-8aa6-c0e5aeacf984",
+    "text": "Do I need to reserve the Secret Garden tour at Changdeokgung before I even step foot in the palace?\n\nBooking opens at 10 a.m. KST, six days ahead, and exactly half the slots are sold online.\n\nThe garden ticket costs ₩5,000 (adults) on top of the ₩3,000 palace fee, and you walk through the palace to get there. Only 100 people per session, so if you wait you’ll likely miss out—book the moment the 10 a.m. window opens. Did you ever miss the Secret Garden because you waited? Open the Land in Korea link in my profile for details.\n\n🇯🇵 予約は10時KSTから6日前から始まります。秘密の庭園のチケットは ₩5,000（大人）に加えて ₩3,000の宮殿料金です。\n\n🇨🇳 预订时间为10点KST，六天前开始。秘密花园门票额外收费 ₩5,000（成人）加上 ₩3,000宫殿费用。\n\n🇹🇼 預訂時間為10點KST，六天前開始。秘密花園門票額外收費 ₩5,000（成人）加上 ₩3,000宮殿費用。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-05T17:57:30.533Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T01:54:07.619Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Changdeokgung Secret Garden: how the timed Huwon tickets actually work",
+    "qualityGate": {
+      "pass": true,
+      "reason": "관련성 높고 문장 흐름도 자연하며 사실도 정확해 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-05T01:54:00.898Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "9d30a7f0-4fd5-4deb-a313-87fcf4dec8fd",
+    "text": "Is taking a taxi from ICN after midnight really going to cost me over ₩60,000?\n\nA regular airport taxi starts at ₩4,800 and totals ₩65,000‑₩80,000 to central Seoul, vs the all‑stop train at ₩4,000.\n\nKakao T shows fares upfront and often beats curbside taxis, especially late‑night when trains have stopped. If you’re alone late‑night, a licensed airport taxi or pre‑booked private transfer is safer than unmarked cars in the arrivals hall. Did this cost surprise you too? Open the Land in Korea link in my profile for the full guide.\n\n🇯🇵 ICNから深夜にタクシーを利用すると、60,000円以上かかるの本当？\n\n🇨🇳 深夜从ICN乘坐出租车真的会超过6,000元？\n\n🇹🇼 深夜從ICN乘坐計程車真的會超過6,000元？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-05T18:23:09.953Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T01:54:42.640Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Airport transfer options",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련 있고 문장이 자연스럽고, 사실도 신뢰할 수 있으며 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-05T01:54:37.079Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "cb0e0565-8ac8-468d-997d-399a11eedd22",
+    "text": "Leaving a tip at a small restaurant in Seoul and confusing the server?\nKoreans don’t expect tips; handing cash often makes staff think you made a mistake.\nMost eateries prefer cash, some accept only cards, and splitting the bill isn’t a local habit.\nWhen in doubt, pay the exact total and say thank you – you’ll avoid any awkwardness.\nWhat awkward tip moment have you had in Korea? Open the Land in Korea link in our profile.\n\n🇯🇵 韓国で手形を渡してお店のスタッフを混乱させる?\n\n🇨🇳 在韩国的小餐厅里留下小费，服务员会怎么反应?\n\n🇹🇼 韓國小餐廳裡，給小費時，服務生會怎麼反應?",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-05T07:07:42.188Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-05T01:55:09.126Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "First-timer etiquette & common mistakes",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련 있고 문장이 자연스럽게 구성돼 있어 여행자에게 유용한 정보가 포함돼 있습니다",
+      "model": "groq",
+      "checkedAt": "2026-12-05T01:55:03.197Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-first-timer-etiquette-common-mistakes.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
