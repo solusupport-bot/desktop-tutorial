@@ -70117,8 +70117,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-04T06:23:12.910Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18111245620969258"
+      }
+    },
     "createdAt": "2026-12-04T01:56:09.466Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70138,7 +70142,8 @@
       "checkedAt": "2026-12-04T01:55:33.513Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T12:50:22.007Z"
   },
   {
     "id": "27b6b713-e8ab-4a17-9e0a-6d0d632fd441",
