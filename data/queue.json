@@ -70776,7 +70776,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-06T00:24:24.876Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-05T07:41:15.522Z",
     "approved": true,
@@ -70804,7 +70804,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-06T00:55:15.795Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-05T07:41:15.575Z",
     "approved": true,
