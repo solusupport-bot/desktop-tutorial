@@ -71831,5 +71831,38 @@
       "checkedAt": "2026-12-06T12:52:57.797Z",
       "pattern": "D"
     }
+  },
+  {
+    "id": "0fe7872e-c34a-4fe2-a1eb-3a9a41a788bc",
+    "text": "Don't book a temple stay without checking the refund rule first – Jogyesa refunds fully up to 7 days before, Bongeunsa up to 14 days.\nJogyesa's foreigner‑focused day program starts at 10:00, costs ₩10,000 and includes a temple tour plus lotus‑lantern making.\nBongeunsa’s overnight stay costs ₩120,000, opens bookings one month ahead, and lets you experience a night in a Korean temple.\nWhich refund policy would save you more money on your first templestay?\n📖 Full guide: https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 テンプルスタイの予約は、キャンセルルールを確認する前に行わないでください。 – 7日以内に完璧に返金されます。ジョジェサ、14日以内に完璧に返金されます。ボンゲンサ。ジョジェサの外国人向けの1日プログラムは10:00から始まり、₩10,000で、寺院ツアーと蓮花ランタンを作ることが含まれます。ボンゲンサのオーバーナイトスタイは₩120,000で、1か月前から予約を受け付けており、朝鮮の寺院で1晩を過ごすことができます。最初のテンプルスタイでどのキャンセルポリシーがあなたに多くの金銭を節約するでしょうか？\n\n🇨🇳 不建议在未确认退款规则的情况下预订寺庙体验 – Jogyesa在7天前退款全额，Bongeunsa在14天前退款全额。Jogyesa的外国人专场一天活动从10:00开始，费用为10,000韩元，包括寺庙游览和莲花灯制作。Bongeunsa的overnight体验费用为12万韩元，开启预订一月前，让您体验一下朝鲜寺庙一夜。哪一个退款政策能在您第一次寺庙体验中节省更多的钱？\n\n🇹🇼 不建議在未確認退款規則的情況下預訂寺廟體驗 – Jogyesa在7天前退款全額，Bongeunsa在14天前退款全額。Jogyesa的外國人專場一天活動從10:00開始，費用為10,000韓元，包括寺廟游覽和蓮花燈製作。Bongeunsa的overnight體驗費用為12萬韓元，開啟預訂一月前，讓您體驗一下朝鮮寺廟一夜。哪一個退款政策能在您第一次寺廟體驗中節省更多的錢？",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796561928768-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-06T22:55:15.695Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-06T12:58:51.931Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g0ee0cb156faa1a5a16ec0331024e29582653e010f9fa3f50e207e4aa08ea10bcc3764e50d6148dc0fca7f2d4916a686e302be18bb80ce0ce629785b095c12c90_1280.jpg#pixabay=3417239",
+      "https://images.unsplash.com/photo-1591325494384-f9f8e31322f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTN8fHNvdXRoJTIwa29yZWElMjBLb3JlYW4lMjBCdWRkaGlzdCUyMHRlbXBsZSUyMG1vbmslMjBib3dpbmclMjBrb3JlYXxlbnwwfDB8fHwxNzk2NTYxOTE4fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=M6kPiOJ6sE4"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용(예약, 데이/오버나이트 프로그램, 환불 정책)을 담고 있어 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-06T12:58:35.829Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
