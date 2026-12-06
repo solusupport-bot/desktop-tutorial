@@ -1,24 +1,6 @@
 {
-  "lastIndex": 34,
+  "lastIndex": 16,
   "history": [
-    {
-      "index": 29,
-      "topic": "Seoul attraction pass comparison",
-      "at": "2026-12-05T13:53:44.073Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 30,
-      "topic": "Korean public holidays that disrupt travel plans",
-      "at": "2026-12-05T13:53:47.153Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 10,
-      "topic": "Airport transfer options",
-      "at": "2026-12-05T13:53:49.828Z",
-      "source": "instagram-fill"
-    },
     {
       "index": 11,
       "topic": "First-timer etiquette & common mistakes",
@@ -1200,6 +1182,24 @@
       "topic": "Reserving restaurants and joining waitlists in Korea: Catch Table, Naver booking, and the Tabling tablet",
       "at": "2026-12-06T18:56:12.967Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 24,
+      "topic": "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
+      "at": "2026-12-06T18:56:36.631Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 33,
+      "topic": "Han River picnics in Seoul: ramyeon machines, delivery zones, tent hours, and where the trash goes",
+      "at": "2026-12-06T18:57:59.959Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 16,
+      "topic": "Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying",
+      "at": "2026-12-06T19:00:01.130Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -2823,7 +2823,12 @@
     "https://pixabay.com/get/gad8cc38bad92f5ba004c12f021527fe9aa2fc3056be0a60e522b52f9eddfc9a79847296960384d057679a0682ebfb12b449b1c95f003921436971e3d8a710239_1280.jpg#pixabay=7095476",
     "https://pixabay.com/get/gd4c0d42cb9df23eb16243098e21391783df53a1c4458f38e54c9b8840ffa1c97c53c03610a76fa42e91428807078dca936e3a2c8232d1b9db9e348bcd9e8f188_1280.jpg#pixabay=820913",
     "https://images.unsplash.com/photo-1769672085948-2df5861ea01e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTR8fHNvdXRoJTIwa29yZWElMjBsYXB0b3AlMjBjYWZlJTIwc2VvdWwlMjBrb3JlYXxlbnwwfDB8fHwxNzk2NTgzMzE3fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=kW6h8Cz_Sto",
-    "https://images.unsplash.com/photo-1793721043019-62ba5c6ca382?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Nnx8c291dGglMjBrb3JlYSUyMGtvcmVhJTIwcmVzdGF1cmFudCUyMHRhYmxldCUyMHdhaXRsaXN0JTIwY291bnRlcnxlbnwwfDB8fHwxNzk2NTgzMzczfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=CVEZoHIO6n4"
+    "https://images.unsplash.com/photo-1793721043019-62ba5c6ca382?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Nnx8c291dGglMjBrb3JlYSUyMGtvcmVhJTIwcmVzdGF1cmFudCUyMHRhYmxldCUyMHdhaXRsaXN0JTIwY291bnRlcnxlbnwwfDB8fHwxNzk2NTgzMzczfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=CVEZoHIO6n4",
+    "https://pixabay.com/get/g98e0a33c39cc5288ed853671135637ea3aabc8e67ced936db9148e52830328b67173c45edcb9094aea07208ed2f4000cc98828e7d48b5d4e2559f93fcf6668a5_1280.jpg#pixabay=7586802",
+    "https://images.unsplash.com/photo-1762440133164-efddc8aacd9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mnx8c291dGglMjBrb3JlYSUyMEtvcmVhbiUyMEJCUSUyMHNzYW0lMjBsZXR0dWNlJTIwd3JhcCUyMGdyaWxsJTIwS29yZWElMjByZXN0YXVyYW50fGVufDB8MHx8fDE3OTY1ODM0NTl8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=UAh5DRV_4pI",
+    "https://pixabay.com/get/g26791d068927ebd4286d4386a54ec60733e6d1bfbfa9a057fee45bebed0d38b63c7e1b0c387e38f1bca666909bda22a2a826bff79014a1c51b30602f2e7c2b16_1280.jpg#pixabay=2836948",
+    "https://pixabay.com/get/g52c05a51b4b887f9c612b22d991cb4fa8dc1bc2d20d3d302af058292a8494be033950f193b90496385cb85696881848d0cabde336d41f322200f736d22d46668_1280.jpg#pixabay=1214950",
+    "https://pixabay.com/get/gec7bdf63dbb51290f65e8ce29c7e74b2bde62f1fa2c39b523ac09a585f05f7c1cfb03e94ccff03d01ccb0f6448c558e4fa2cd30ab570aa1c753e2f5c73640619_1280.jpg#pixabay=7467688"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -3370,7 +3375,9 @@
     "https://cdn.pixabay.com/video/2023/03/28/156466-812591993_large.mp4",
     "https://cdn.pixabay.com/video/2020/05/30/40618-425837279_large.mp4",
     "https://cdn.pixabay.com/video/2020/05/30/40629-425837332_large.mp4",
-    "https://cdn.pixabay.com/video/2020/05/30/40616-425837271_large.mp4"
+    "https://cdn.pixabay.com/video/2020/05/30/40616-425837271_large.mp4",
+    "https://cdn.pixabay.com/video/2025/12/11/321203_large.mp4",
+    "https://cdn.pixabay.com/video/2026/10/02/380254_large.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -3531,6 +3538,8 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
