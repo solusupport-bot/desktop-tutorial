@@ -71826,8 +71826,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-06T16:29:27.394Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "18018138752972834"
+      }
+    },
     "createdAt": "2026-12-06T12:53:24.549Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -71847,7 +71851,8 @@
       "model": "groq",
       "checkedAt": "2026-12-06T12:52:57.797Z",
       "pattern": "D"
-    }
+    },
+    "processedAt": "2026-12-06T16:54:39.046Z"
   },
   {
     "id": "0fe7872e-c34a-4fe2-a1eb-3a9a41a788bc",
