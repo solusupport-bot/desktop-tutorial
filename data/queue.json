@@ -71215,5 +71215,33 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "78853745-f191-46e9-93a1-036b2844446b",
+    "text": "Does a solo traveler get turned away when ordering budae jjigae at a busy Seoul lunch spot?\n\nYes – most stew houses list ‘2인분부터’ on the menu, meaning they only serve from two servings onward.\n\nThat’s why locals and foreigners alike may be politely refused a single seat during peak hours. Tip: seek ‘honbap’ restaurants or order extra side dishes to meet the two‑serving rule. Have you ever been asked to leave a table for being alone? Share your story and open the Land in Korea link in our profile.\n\n🇯🇵 ソロの旅行者は、繁忙期のソウルのランチスポットで、بود엥 찌개を注文したときに拒否されるか？\n\n🇨🇳 单身游客在繁忙的首尔午餐点进食泡椒炒时会被拒绝吗？\n\n🇹🇼 單身旅客在繁忙的首爾午餐點點泡椒炒時會被拒絕嗎？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-06T18:17:15.871Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-06T03:52:49.427Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Eating alone in Korea: which restaurants refuse solo diners and where honbap works",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일관되고 자연스러운 문장으로 과장된 주장 없이 여행자에게 유용한 정보를 제공하고 있어 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-06T03:52:45.744Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
