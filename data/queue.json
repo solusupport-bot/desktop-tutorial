@@ -69151,8 +69151,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-03T20:29:18.836Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18233868895328484"
+      }
+    },
     "createdAt": "2026-12-03T01:56:14.245Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -69168,7 +69172,8 @@
       "model": "groq",
       "checkedAt": "2026-12-03T01:56:09.156Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-shipping-souvenirs-home-from-a-korean-post-office-ems-small-packets-and-sea-mail.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-shipping-souvenirs-home-from-a-korean-post-office-ems-small-packets-and-sea-mail.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T06:52:46.942Z"
   },
   {
     "id": "11440138-ec89-48d4-b7c3-ac3b6de3f5e1",
@@ -70544,8 +70549,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-06T03:52:49.599Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3yabdmpte2t",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3yabdmpte2t"
+      }
+    },
     "createdAt": "2026-12-05T07:37:24.591Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70565,7 +70575,8 @@
       "pattern": "O",
       "checkedAt": "2026-12-05T07:37:21.668Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T06:52:49.036Z"
   },
   {
     "id": "aeb881ad-519d-42c1-b1b2-d4ee687bdf57",
@@ -70575,8 +70586,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-06T04:23:33.662Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117738043458485626",
+        "url": "https://mastodon.social/@landinkorea/117738043458485626"
+      }
+    },
     "createdAt": "2026-12-05T07:37:24.661Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70596,7 +70612,8 @@
       "pattern": "O",
       "checkedAt": "2026-12-05T07:37:21.668Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T06:52:53.012Z"
   },
   {
     "id": "19be9719-4ba2-4f9d-87a2-cde443637a5a",
@@ -70606,8 +70623,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-06T06:17:45.859Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835232699035926528",
+        "url": "https://landinkorea.tumblr.com/post/835232699035926528"
+      }
+    },
     "createdAt": "2026-12-05T07:37:24.709Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70627,7 +70649,8 @@
       "pattern": "O",
       "checkedAt": "2026-12-05T07:37:21.668Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T06:52:53.641Z"
   },
   {
     "id": "5a9bfd53-128f-4adf-9e7e-8221b3a98a51",
