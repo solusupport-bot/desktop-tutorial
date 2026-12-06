@@ -70181,8 +70181,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-04T11:17:35.767Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18047924129831228"
+      }
+    },
     "createdAt": "2026-12-04T01:56:55.972Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70199,7 +70203,8 @@
       "checkedAt": "2026-12-04T01:56:41.999Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-dmz-and-jsa-tours.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-dmz-and-jsa-tours.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T15:52:28.552Z"
   },
   {
     "id": "311309da-295d-4a74-a628-4286f168eb9d",
@@ -71437,8 +71442,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-06T14:33:01.570Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3z6gf4hbs2e",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3z6gf4hbs2e"
+      }
+    },
     "createdAt": "2026-12-06T07:28:29.843Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -71455,7 +71465,8 @@
       "checkedAt": "2026-12-06T07:28:14.988Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T15:52:30.100Z"
   },
   {
     "id": "605bab53-6cb6-47bb-9882-aebc469777ac",
@@ -71465,8 +71476,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-06T15:03:37.346Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117740165591654862",
+        "url": "https://mastodon.social/@landinkorea/117740165591654862"
+      }
+    },
     "createdAt": "2026-12-06T07:28:29.887Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -71483,7 +71499,8 @@
       "checkedAt": "2026-12-06T07:28:14.988Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T15:52:34.421Z"
   },
   {
     "id": "fa663b1b-0e46-4fca-ab3a-3e39488e3330",
