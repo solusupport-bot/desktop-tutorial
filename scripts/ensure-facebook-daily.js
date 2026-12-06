@@ -9,6 +9,7 @@ const { createBudget } = require('../lib/scheduler/backfill_budget');
 const { loadQueue } = require('../lib/scheduler/queue');
 const { fetchKoreaTravelTopics } = require('../lib/ingestion/korea_travel');
 const { pickNextTopic, loadState, saveState } = require('../lib/scheduler/topic_rotation');
+const { withoutRecentTopics, REPEAT_WINDOW_DAYS } = require('../lib/scheduler/platform_topic_history');
 const { queueOneTopic } = require('../lib/scheduler/queue_topic');
 
 // api_safety.js의 facebook dailyMax(12)보다 낮게 둬서 그 안전장치가 먼저 걸리지 않게 한다.
@@ -65,7 +66,14 @@ const main = async () => {
     return;
   }
 
-  const topics = await fetchKoreaTravelTopics();
+  // 2026-12-06 사용자 지시("중복없이"): 이 플랫폼에 최근 {REPEAT_WINDOW_DAYS}일 안에 올렸거나 올릴 예정인 주제는 뺀다.
+  const allTopics = await fetchKoreaTravelTopics();
+  const topics = withoutRecentTopics(allTopics, 'facebook');
+  log.ok(`최근 ${REPEAT_WINDOW_DAYS}일 facebook 주제 제외: 후보 ${topics.length}/${allTopics.length}개`);
+  if (!topics.length) {
+    log.warn('최근에 안 올린 주제가 없어 이번 실행은 건너뜁니다 — 중복 발행 금지.');
+    return;
+  }
   let attempts = 0;
   const budget = createBudget(15);
   let timedOut = false;
@@ -74,7 +82,7 @@ const main = async () => {
     const historyLengthBefore = loadState().history.length;
     // 생활 정보 주제는 직전 페이스북 글이 장소 주제였고 이번 실행의 첫 시도일 때만 허용한다
     // (그 시도가 사진 없음으로 떨어지면 나머지 시도는 장소 주제로).
-    const allowLifeTopic = attempts === 1 && lastFacebookTopicWasPlace(topics);
+    const allowLifeTopic = attempts === 1 && lastFacebookTopicWasPlace(allTopics);
     const topicAndSeed = pickNextTopic(topics, 'facebook-fill', allowLifeTopic ? {} : { prefer: isPlaceTopic });
     log.ok(`시도 ${attempts}/${MAX_ATTEMPTS}${isPlaceTopic(topicAndSeed.topic) ? ' [장소]' : ' [생활 정보]'}: ${topicAndSeed.topic.source}`);
     try {
