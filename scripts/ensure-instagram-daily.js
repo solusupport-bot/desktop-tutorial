@@ -15,6 +15,7 @@ const { createBudget } = require('../lib/scheduler/backfill_budget');
 const { loadQueue } = require('../lib/scheduler/queue');
 const { fetchKoreaTravelTopics } = require('../lib/ingestion/korea_travel');
 const { pickNextTopic, loadState, saveState } = require('../lib/scheduler/topic_rotation');
+const { withoutRecentTopics, REPEAT_WINDOW_DAYS } = require('../lib/scheduler/platform_topic_history');
 const { queueOneTopic } = require('../lib/scheduler/queue_topic');
 const { hasUnusedPartnerMedia } = require('../lib/ingestion/partner_media');
 const { getRecentImageUrls, getRecentVideoUrls } = require('../lib/scheduler/topic_rotation');
@@ -62,7 +63,14 @@ const main = async () => {
     return;
   }
 
-  const topics = await fetchKoreaTravelTopics();
+  // 2026-12-06 사용자 지시("중복없이"): 이 플랫폼에 최근 {REPEAT_WINDOW_DAYS}일 안에 올렸거나 올릴 예정인 주제는 뺀다.
+  const allTopics = await fetchKoreaTravelTopics();
+  const topics = withoutRecentTopics(allTopics, 'instagram');
+  log.ok(`최근 ${REPEAT_WINDOW_DAYS}일 instagram 주제 제외: 후보 ${topics.length}/${allTopics.length}개`);
+  if (!topics.length) {
+    log.warn('최근에 안 올린 주제가 없어 이번 실행은 건너뜁니다 — 중복 발행 금지.');
+    return;
+  }
   let attempts = 0;
   const budget = createBudget(20);
   let timedOut = false;
