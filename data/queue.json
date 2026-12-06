@@ -70776,8 +70776,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-06T00:24:24.876Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3xpk7so3m2z",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3xpk7so3m2z"
+      }
+    },
     "createdAt": "2026-12-05T07:41:15.522Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70794,7 +70799,8 @@
       "checkedAt": "2026-12-05T07:41:07.619Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T01:53:33.066Z"
   },
   {
     "id": "7563b0f0-6c76-488e-b5da-a80fc4dbba8e",
@@ -70804,8 +70810,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-06T00:55:15.795Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117736866681291389",
+        "url": "https://mastodon.social/@landinkorea/117736866681291389"
+      }
+    },
     "createdAt": "2026-12-05T07:41:15.575Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70822,7 +70833,8 @@
       "checkedAt": "2026-12-05T07:41:07.619Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T01:53:35.083Z"
   },
   {
     "id": "f099e1de-4e60-4123-962f-e10a3b2924be",
