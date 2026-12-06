@@ -71946,8 +71946,12 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-06T22:15:43.257Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "1142904651790637"
+      }
+    },
     "createdAt": "2026-12-06T18:57:59.877Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -71968,7 +71972,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
-    "linkVariant": "body"
+    "linkVariant": "body",
+    "processedAt": "2026-12-06T22:53:40.266Z"
   },
   {
     "id": "70589958-dc4c-4bad-8341-db73c7252712",
