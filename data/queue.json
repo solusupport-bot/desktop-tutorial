@@ -70153,8 +70153,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-04T12:39:35.393Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17963443398314982"
+      }
+    },
     "createdAt": "2026-12-04T01:56:25.088Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70171,7 +70175,8 @@
       "checkedAt": "2026-12-04T01:56:19.189Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T18:54:02.822Z"
   },
   {
     "id": "46933a88-5d28-4b0a-a510-d9e119b4d2bf",
@@ -71510,8 +71515,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-06T17:04:27.857Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835278070572351488",
+        "url": "https://landinkorea.tumblr.com/post/835278070572351488"
+      }
+    },
     "createdAt": "2026-12-06T07:28:29.925Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -71528,7 +71538,8 @@
       "checkedAt": "2026-12-06T07:28:14.988Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T18:54:03.313Z"
   },
   {
     "id": "5eb9cb73-5462-4367-9d9f-5f89f00f9e61",
