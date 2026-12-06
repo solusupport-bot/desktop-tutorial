@@ -69178,8 +69178,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-03T16:51:55.526Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18110702321139171"
+      }
+    },
     "createdAt": "2026-12-03T03:54:48.210Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -69196,7 +69200,8 @@
       "checkedAt": "2026-12-03T03:54:45.119Z",
       "pattern": "E"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-travel-advisories-safety-notices.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-travel-advisories-safety-notices.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T03:52:03.519Z"
   },
   {
     "id": "7f1741fa-c90f-48ba-a7d2-df761e788563",
@@ -70844,8 +70849,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-06T02:52:39.210Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835221322444488704",
+        "url": "https://landinkorea.tumblr.com/post/835221322444488704"
+      }
+    },
     "createdAt": "2026-12-05T07:41:15.622Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70862,7 +70872,8 @@
       "checkedAt": "2026-12-05T07:41:07.619Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T03:52:04.039Z"
   },
   {
     "id": "55151ceb-a980-49dd-af1c-815ad5489a98",
@@ -70903,8 +70914,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-06T02:51:52.616Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n3xw66rkik2t",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n3xw66rkik2t"
+      }
+    },
     "createdAt": "2026-12-05T07:44:04.626Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70924,7 +70940,8 @@
       "pattern": "A",
       "checkedAt": "2026-12-05T07:44:02.988Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T03:52:05.846Z"
   },
   {
     "id": "d0a4f16f-46b1-42de-aa9f-1d059f12cca2",
@@ -70934,8 +70951,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-06T03:19:06.263Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117737332824351477",
+        "url": "https://mastodon.social/@landinkorea/117737332824351477"
+      }
+    },
     "createdAt": "2026-12-05T07:44:04.670Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70955,7 +70977,8 @@
       "pattern": "A",
       "checkedAt": "2026-12-05T07:44:02.988Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-06T03:52:08.849Z"
   },
   {
     "id": "fa32ff5d-63be-4c33-9850-5615a310328b",
