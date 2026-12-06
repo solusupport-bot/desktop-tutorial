@@ -71012,5 +71012,89 @@
     "rejectedAt": "2026-12-05T07:54:34.487Z",
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body"
+  },
+  {
+    "id": "6c51dcef-85ac-42a5-9929-b261a8247216",
+    "text": "At the Gyeongbokgung ticket window, should I buy a Seoul attraction pass for my day of sightseeing?\n\nThe pass activates the moment you scan at Gyeongbokgung, starting the 24‑hour window.\n\nIf you plan a light day with one or two sites, buying tickets individually is cheaper. Only buy a pass for a heavy sightseeing day—make sure you’ll hit several paid attractions before it expires. What’s your go‑to strategy for day‑trip passes? Open the Land in Korea link in our profile for the full guide.\n\n🇯🇵 京城広場のチケット窓口で、ソウル観光パスの購入はどうでしょうか?\n\n🇨🇳 在光化门广场的门票窗口，是否应该购买一天的 Seoul 观光通票？\n\n🇹🇼 在光化門廣場的門票窗口，是否該購買一天的 首爾觀光通票？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-06T15:28:59.804Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-06T00:54:43.044Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seoul attraction pass comparison",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스러우며 과장된 주장 없이 유용한 정보가 포함돼 있어 발행에 적합합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-06T00:54:40.228Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-attraction-pass-comparison.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "b942a6a6-523b-4388-a9e6-4e6f1330145b",
+    "text": "Can I book a KTX from Seoul to Busan on the day before Chuseok and still get a seat?\n\nNo—KTX seats fill up weeks ahead of Chuseok, Korea’s biggest holiday travel surge.\n\nCheck the Korean holiday calendar; Chuseok and Seollal shift each year, so dates change. If you wait, you risk crowded highways or sold‑out flights, ruining your itinerary. Did you ever get stuck in a holiday travel jam? Open the Land in Korea link in our profile for more.\n\n🇯🇵 チースョク前の日、ソウルから釜山までのKTXを予約できるか？ない—チースョク前のKTXの席は数週間前から売り切れ。\n\n🇨🇳 我可以在农历中秋前一天从首尔到釜山的KTX票吗？不能—KTX票几周前就卖完了。\n\n🇹🇼 我可以在中秋節前一天從首爾到釜山的KTX票嗎？不能—KTX票幾週前就賣完了。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-06T17:37:38.523Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-06T00:55:08.691Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean public holidays that disrupt travel plans",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽으며 사실 주장도 과장되지 않아 여행에 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-06T00:54:48.259Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-public-holidays-that-disrupt-travel-plans.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "beecf51f-c71c-4601-8b23-5e5251f8b9cb",
+    "text": "Should I jump on the AREX express train from Incheon Airport with my oversized suitcase?\n\nThe express costs ₩13,000 and gets you to Seoul Station in 43 minutes. The all‑stop train is ₩4,150‑₩4,750 but takes 59 minutes.\n\nBuses like N6701 drop near hotels for ₩18,000, and taxis accept cards—handy if you’re juggling bags. If your luggage is heavy, remember the AREX stairs and possible extra time; buses or taxis may save you hassle. What’s your go‑to airport ride when you have big bags? Open the Land in Korea link in my profile.\n\n🇯🇵 インチョン空港から大きな荷物を持ってAREX急行列車に乗る？\n\n🇨🇳 在仁机场是否应该乘坐AREX快速列车带大行李？\n\n🇹🇼 仁川機場是否應該乘坐AREX快速列車帶大行李？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-06T14:00:08.563Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-06T00:55:33.522Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Airport transfer options",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션이 공항 교통 옵션과 정확히 연관돼 있으며 문장이 자연스럽고 사실도 의심되지 않아 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-06T00:55:25.502Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
