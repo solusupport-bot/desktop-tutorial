@@ -69782,8 +69782,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-04T23:16:48.326Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18033107984926881"
+      }
+    },
     "createdAt": "2026-12-04T01:08:15.130Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -69804,7 +69808,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-04T01:07:47.995Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-07T09:52:57.365Z"
   },
   {
     "id": "ebf54e5c-d4fa-4081-9a59-811b3c8a55f5",
@@ -71383,8 +71388,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-07T05:21:08.320Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117744414090839787",
+        "url": "https://mastodon.social/@landinkorea/117744414090839787"
+      }
+    },
     "createdAt": "2026-12-06T07:25:52.887Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -71404,7 +71414,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-06T07:25:34.374Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-07T09:53:01.470Z"
   },
   {
     "id": "fc06581a-87a1-4fb3-898f-3a411a8d1fb3",
