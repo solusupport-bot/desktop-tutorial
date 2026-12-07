@@ -2347,7 +2347,15 @@
         "url": "https://www.thetraveler.org/2027-south-korea-k-eta-eligibility-guide-after-the-2026-waiver/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "d0b95352c7c31d6d6c699e79268f1798c838375f16b2ba3f2e8f1f161f9a4982",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-07T08:13:24.890Z"
+      }
+    ]
   },
   "Hallasan summit hike: reserving Seongpanak or Gwaneumsa, winter cut-off times, and the trails that need no booking": {
     "title": "Hallasan Summit Hike - Reservations, Winter Cut-offs, Routes",

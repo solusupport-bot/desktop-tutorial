@@ -2,54 +2,6 @@
   "lastIndex": 48,
   "history": [
     {
-      "index": 19,
-      "topic": "Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths",
-      "at": "2026-12-07T03:53:32.878Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Gyeongbokgung Palace",
-      "at": "2026-12-07T00:52:50.181Z",
-      "source": "threads-fill"
-    },
-    {
-      "index": 13,
-      "topic": "Skiing near Seoul without a car: Konjiam, Elysian Gangchon, and shuttle buses",
-      "at": "2026-12-07T01:56:17.434Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Bukchon Hanok Village",
-      "at": "2026-12-07T03:18:14.677Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 9,
-      "topic": "Currency & card payments",
-      "at": "2026-12-07T03:18:18.345Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 10,
-      "topic": "Emergency numbers & 24hr pharmacies",
-      "at": "2026-12-07T03:18:21.131Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 11,
-      "topic": "Useful travel apps",
-      "at": "2026-12-07T03:51:34.628Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 12,
-      "topic": "Convenience store hacks",
-      "at": "2026-12-07T03:51:37.948Z",
-      "source": "instagram-fill"
-    },
-    {
       "index": 1,
       "topic": "Seasonal packing & weather tips",
       "at": "2026-12-07T03:19:43.398Z",
@@ -118,7 +70,7 @@
     {
       "index": 23,
       "topic": "Insadong traditional culture street",
-      "at": "2026-12-07T07:53:51.057Z",
+      "at": "2026-12-07T08:09:36.293Z",
       "source": "daily"
     },
     {
@@ -142,7 +94,7 @@
     {
       "index": 38,
       "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
-      "at": "2026-12-07T07:57:40.171Z",
+      "at": "2026-12-07T08:10:52.145Z",
       "source": "daily"
     },
     {
@@ -160,7 +112,7 @@
     {
       "index": 39,
       "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
-      "at": "2026-12-07T08:01:33.382Z",
+      "at": "2026-12-07T08:11:35.420Z",
       "source": "daily"
     },
     {
@@ -262,7 +214,7 @@
     {
       "index": 48,
       "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
-      "at": "2026-12-07T08:02:42.460Z",
+      "at": "2026-12-07T08:12:30.870Z",
       "source": "daily"
     },
     {
@@ -440,6 +392,12 @@
       "source": "facebook-fill"
     },
     {
+      "index": 19,
+      "topic": "Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths",
+      "at": "2026-12-07T03:53:32.878Z",
+      "source": "facebook-fill"
+    },
+    {
       "index": 6,
       "topic": "Travel advisories & safety notices",
       "at": "2026-12-07T01:54:23.540Z",
@@ -482,6 +440,42 @@
       "source": "instagram-fill"
     },
     {
+      "index": 13,
+      "topic": "Skiing near Seoul without a car: Konjiam, Elysian Gangchon, and shuttle buses",
+      "at": "2026-12-07T01:56:17.434Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Bukchon Hanok Village",
+      "at": "2026-12-07T03:18:14.677Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 9,
+      "topic": "Currency & card payments",
+      "at": "2026-12-07T03:18:18.345Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 10,
+      "topic": "Emergency numbers & 24hr pharmacies",
+      "at": "2026-12-07T03:18:21.131Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 11,
+      "topic": "Useful travel apps",
+      "at": "2026-12-07T03:51:34.628Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 12,
+      "topic": "Convenience store hacks",
+      "at": "2026-12-07T03:51:37.948Z",
+      "source": "instagram-fill"
+    },
+    {
       "index": 20,
       "topic": "Seoul Winter Festival 2026: Cheonggyecheon lanterns, the Gwanghwamun market, and the Seoul Plaza ice rink",
       "at": "2026-12-07T07:55:01.401Z",
@@ -491,6 +485,12 @@
       "index": 62,
       "topic": "Changdeokgung Secret Garden: how the timed Huwon tickets actually work",
       "at": "2026-12-07T00:52:32.290Z",
+      "source": "threads-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Gyeongbokgung Palace",
+      "at": "2026-12-07T00:52:50.181Z",
       "source": "threads-fill"
     }
   ],
@@ -2154,7 +2154,14 @@
     "https://pixabay.com/get/g3e675835860ac1f1ccabc5d094feb182d4d7f8ecfd5cc232e727881c733b3ae2ff84bb0ac8da160929d3b285ce1ad695e1b8f11293a71ec2f4ba7092e63c6217_1280.jpg#pixabay=4761578",
     "https://images.unsplash.com/photo-1732444810652-3a48c4d416ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjh8fHNvdXRoJTIwa29yZWElMjBidWtoYW5zYW4lMjBtb3VudGFpbiUyMGhpa2luZyUyMHNlb3VsJTIwa29yZWF8ZW58MHwwfHx8MTc5NjYzMDU2Mnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=-ToxWPyWJgA",
     "https://images.unsplash.com/photo-1727269155466-ed2a9860b485?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMG1vdW50YWluJTIwdHJhaWwlMjBoaWtlcnMlMjBhdXR1bW58ZW58MHwwfHx8MTc5NjYzMDU4N3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=PYUOsZzo4J4",
-    "https://pixabay.com/get/gd3cade4c6bacc07ef8e9a00cbefdbc7ed6cffa4a918609383bc1bea545b19669a022d3a0d0ec5b795818010b67ca775b5f448853ceeb877934fa0cab4d5be795_1280.jpg#pixabay=7506743"
+    "https://pixabay.com/get/gd3cade4c6bacc07ef8e9a00cbefdbc7ed6cffa4a918609383bc1bea545b19669a022d3a0d0ec5b795818010b67ca775b5f448853ceeb877934fa0cab4d5be795_1280.jpg#pixabay=7506743",
+    "https://pixabay.com/get/g7b81d4e8cf13f10d4d47b2651d61a0e6c6fc970219b0ac0bf6a3dd06af23c272b3e648d8049713fced4a7449f43e9c7a3cbf6860b2ff8149e478d6a83c9b1a9c_1280.jpg#pixabay=2660438",
+    "https://images.unsplash.com/photo-1744792423515-0ec94d0c0eae?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8N3x8c291dGglMjBrb3JlYSUyMGtvcmVhJTIwaGlnaHdheSUyMHJvYWQlMjB0cmlwJTIwY2FyfGVufDB8MHx8fDE3OTY2MzEwNzR8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=abFYlMBDcVs",
+    "https://images.unsplash.com/photo-1796383396340-d86dcd6fb439?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMGF1dHVtbiUyMGZvbGlhZ2UlMjByZWQlMjBtYXBsZXxlbnwwfDB8fHwxNzk2NjMxMDk1fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=g7ImiNk_wCY",
+    "https://pixabay.com/get/g55b2a55972b68e86d56757f0c877c662185e1507fe968741be833a15bddcc67e12d79a712875c28693278d039224dd3e6022bf033c389da350b674a8ddb14e43_1280.jpg#pixabay=4761578",
+    "https://images.unsplash.com/photo-1732444810652-3a48c4d416ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjh8fHNvdXRoJTIwa29yZWElMjBidWtoYW5zYW4lMjBtb3VudGFpbiUyMGhpa2luZyUyMHNlb3VsJTIwa29yZWF8ZW58MHwwfHx8MTc5NjYzMTE1MXww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=-ToxWPyWJgA",
+    "https://images.unsplash.com/photo-1727269155466-ed2a9860b485?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMG1vdW50YWluJTIwdHJhaWwlMjBoaWtlcnMlMjBhdXR1bW58ZW58MHwwfHx8MTc5NjYzMTE3MHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=PYUOsZzo4J4",
+    "https://pixabay.com/get/g5cb250fca6c5a8a3e9ff8aecc7d669e567a3ed17c19d30d94e2366c54113c0cf21dddc9927f46d041fcf8898274976509426d3350fcc00dc545e410aa7526d71_1280.jpg#pixabay=7506743"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -2884,6 +2891,7 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=1076593&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32"
   ],
   "topicPhotographers": {
