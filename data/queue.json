@@ -70232,7 +70232,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-04T21:55:11.667Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-04T04:04:09.239Z",
     "approved": true,
@@ -71341,7 +71341,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-07T04:52:35.671Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-06T07:25:52.853Z",
     "approved": true,
@@ -71772,7 +71772,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-07T04:56:20.074Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-06T07:34:48.422Z",
     "approved": true,
