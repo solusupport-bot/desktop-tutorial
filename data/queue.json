@@ -72121,5 +72121,105 @@
       "checkedAt": "2026-12-07T00:52:00.411Z",
       "pattern": "D"
     }
+  },
+  {
+    "id": "ee4fdd57-0d9a-4cae-9bec-4834890f6c19",
+    "text": "Do I need to reserve the Secret Garden tour before I even reach Changdeokgung?\n\nYou can only book online at 10 a.m. KST, six days ahead, and only half of the 100 slots are sold then.\n\nThe garden ticket is ₩5,000 (adults) on top of the ₩3,000 palace admission; you walk through the palace to get there. On-site tickets sell out fast, so arrive early; the window opens at the palace entrance on the day. Did you ever miss the online slot? Tell us and open the Land in Korea link in our profile.\n\n🇯🇵 Secret Gardenツアーは予約が必要ですか?オンライン予約は朝10時に6日前から可能です。\n\n🇨🇳 需要预订秘密花园游吗?在线预订时间是每天早上10点，6天前预订，仅有50个名额可售。\n\n🇹🇼 需要預訂秘密花園遊嗎?網路預訂時間是每天早上10點，六天前預訂，僅有50個名額可售。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796604768512-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796604768512-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-07T13:24:55.702Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T00:52:50.114Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g898ff539712c03787ef69ab26b52caf9cddf894b842cc67d1edb16f26ce0d658e1793f4efd2811b1697b6d724e8298c8bc20f1a5b9cf905d77d325e0d63d0e94_1280.jpg#pixabay=5707010"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Changdeokgung Secret Garden: how the timed Huwon tickets actually work",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련 있고 문장이 자연스럽게 구성되어 있으며, 사실 주장도 타당해 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-07T00:52:39.958Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "fdb6714a-155f-40eb-8139-13d1d086b6a4",
+    "text": "Is Gyeongbokgung Palace open on Tuesdays for first‑time visitors?\n\nSince 1395, Gyeongbokgung closes every Tuesday—the detail that trips up most newcomers.\n\nWear a hanbok and you get free entry, one of Seoul’s few genuine tourist discounts. The royal guard ceremony only runs at set times; show up early or you’ll miss it. Did this confuse you too? Open the Land in Korea link in my profile for more.\n\n🇯🇵 金大館は火曜日初めて訪れる人には開放されますか？ 1395年から、金大館は火曜日を休みにします。\n\n🇨🇳 吉庆宫是否在星期二对第一次游客开放？自1395年以来，吉庆宫每星期二都闭馆。\n\n🇹🇼 景福宮是否在星期二對第一次遊客開放？自1395年以來，景福宮每星期二都閉館。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796604787807-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796604787807-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-07T10:39:12.466Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T00:53:19.661Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g8fdb8c0437b5bd7787d5fa24d7a0a3399387ee6ed16482873cb372365644e3da553e51ed22223a080f5a79bc722417290f3fe4402462b3f8b581dd22f5a93508_1280.jpg#pixabay=1214953",
+      "https://pixabay.com/get/gd4b76ebfe2b432e5548b983b05190f2c8b18b5b313329af3af47b0d421cb3e0ae378d5b28e77954fa4ea87e0da5b02f21465cd58342dbd18db2a6d8cd5e7d5bf_1280.jpg#pixabay=3313512"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gyeongbokgung Palace",
+    "qualityGate": {
+      "pass": true,
+      "reason": "내용이 주제와 일치하고 자연스럽게 작성됐으며 사실도 신뢰할 만해 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-07T00:53:00.170Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "50ede337-3c02-4ca2-9a2d-68be92b0a1f4",
+    "text": "At N Seoul Tower, should I buy the observation deck ticket or just enjoy the free view?\n\nYou can get a great Seoul panorama for free from the plaza at the tower’s summit—no ticket needed.\n\nThe marked hiking trail from Myeongdong reaches the summit in 30‑40 minutes, so you can skip the cable car. Visit early afternoon or right after opening to dodge the sunset crowd surge. Did you ever waste money on the deck, or already knew the free spot? Open the Land in Korea link in the profile.\n\n🇯🇵 N 서울타워에서 관측대 티켓을 살지, 무료뷰를 즐기는게 좋을까요?\n\n🇨🇳 在N 서울塔上, 是否应该购买观景台门票, 或者只是享受免费视角?\n\n🇹🇼 在N 首爾塔上, 是否應該購買觀景台門票, 或是只是享受免費視角? ",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796604838112-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796604838112-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-07T03:35:19.710Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T00:53:59.336Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g77cdeb1272ba8d69b93c3ae89a2d904dd2ecb688fc6c5161c6089e71d69ee335dcf463bf747a50e0eac263952f0aac6e0acd43c2cc1d8db1fcfe00a46d7dc163_1280.jpg#pixabay=7143046"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "N Seoul Tower (Namsan)",
+    "qualityGate": {
+      "pass": true,
+      "reason": "내용이 N서울타워와 관련되고 문장이 자연스럽고 사실도 적절합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-07T00:53:44.172Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
