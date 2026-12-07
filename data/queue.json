@@ -70232,8 +70232,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-04T21:55:11.667Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18122192837095209"
+      }
+    },
     "createdAt": "2026-12-04T04:04:09.239Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70253,7 +70257,8 @@
       "checkedAt": "2026-12-04T04:03:28.018Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-jeonju-hanok-village-from-seoul-ktx-vs-express-bus-the-station-to-village-bus-and-day-trip-vs-hanok-stay.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-jeonju-hanok-village-from-seoul-ktx-vs-express-bus-the-station-to-village-bus-and-day-trip-vs-hanok-stay.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-07T06:30:33.400Z"
   },
   {
     "id": "b55adef2-65ef-4512-ad7b-cde7795a4e2e",
@@ -71341,8 +71346,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-07T04:52:35.671Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n42piiwkog2g",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n42piiwkog2g"
+      }
+    },
     "createdAt": "2026-12-06T07:25:52.853Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -71362,7 +71372,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-06T07:25:34.374Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-07T06:30:34.600Z"
   },
   {
     "id": "20f6361e-8744-41a7-bb80-20efcf1eac5f",
@@ -71772,8 +71783,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-07T04:56:20.074Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117743618316413825",
+        "url": "https://mastodon.social/@landinkorea/117743618316413825"
+      }
+    },
     "createdAt": "2026-12-06T07:34:48.422Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -71794,7 +71810,8 @@
       "pattern": "D",
       "checkedAt": "2026-12-06T07:34:27.798Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-07T06:30:39.671Z"
   },
   {
     "id": "1e933f40-700c-4d1e-a38e-b8d3bf953277",
