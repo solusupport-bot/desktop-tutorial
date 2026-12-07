@@ -160,17 +160,17 @@
     },
     "threads_reply": {
       "attempts": [
-        "2026-12-06T01:11:00.725Z",
         "2026-12-06T09:26:15.639Z",
         "2026-12-06T18:10:21.671Z",
-        "2026-12-07T00:35:06.562Z"
+        "2026-12-07T00:35:06.562Z",
+        "2026-12-07T08:53:58.253Z"
       ],
       "successes": [],
-      "consecutiveFailures": 4,
-      "blockedUntil": "2026-12-07T06:35:06.562Z",
-      "lastAttemptAt": "2026-12-07T00:35:06.562Z",
+      "consecutiveFailures": 5,
+      "blockedUntil": "2026-12-07T14:53:58.253Z",
+      "lastAttemptAt": "2026-12-07T08:53:58.253Z",
       "lastSuccessAt": "2026-12-04T09:17:09.525Z",
-      "lastFailureAt": "2026-12-07T00:35:06.562Z"
+      "lastFailureAt": "2026-12-07T08:53:58.253Z"
     },
     "facebook_reply": {
       "attempts": [
