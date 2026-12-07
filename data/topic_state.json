@@ -1,5 +1,5 @@
 {
-  "lastIndex": 4,
+  "lastIndex": 31,
   "history": [
     {
       "index": 1,
@@ -737,6 +737,24 @@
       "index": 4,
       "topic": "Namdaemun Market",
       "at": "2026-12-07T19:54:09.799Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 7,
+      "topic": "Hospital vs. clinic vs. pharmacy in Korea: where to actually go when you get sick",
+      "at": "2026-12-07T21:53:11.167Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 33,
+      "topic": "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
+      "at": "2026-12-07T21:53:17.130Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 31,
+      "topic": "Hallasan summit hike: reserving Seongpanak or Gwaneumsa, winter cut-off times, and the trails that need no booking",
+      "at": "2026-12-07T21:53:20.863Z",
       "source": "facebook-fill"
     }
   ],
