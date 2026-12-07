@@ -73634,5 +73634,39 @@
       "checkedAt": "2026-12-07T12:54:03.330Z",
       "pattern": "E"
     }
+  },
+  {
+    "id": "402f258e-8d0c-4aa3-9108-440058197525",
+    "text": "Don’t assume the Garden of Morning Calm lights are on all year— they’re only from Dec 4, 2026 to Mar 14, 2027 🌟\nOn weekdays it closes at 21:00, but Saturday evenings stay lit until 23:00.\nTicket prices are ₩11,000 for adults, ₩8,500 for youth, and ₩7,500 for children.\nWhich night’s illumination are you most excited to see?\n📖 Full guide in the comments 👇\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 朝の静寂の庭のライトは年中見るのではなく、12月4日から3月14日までの期間に限られます 🌟\n平日は21:00まで閉園ですが、土曜日の夜は23:00までライトアップされます。\n大人は11,000ウォン、若者は8,500ウォン、子供は7,500ウォンです。\nあなたはどの夜のライトアップを楽しみにしているのでしょうか？\n📖 フルガイドはコメント欄にあります 👇\n\n🇨🇳 不要假设朝的清晨之园的灯光会一直开着——它们只会从12月4日到3月14日才会亮起 🌟\n周日它关闭的时间是21:00，但周六的夜晚却会一直亮到23:00。\n票价是₩11,000成人，₩8,500青少年，和₩7,500儿童。\n哪一夜的照明你最期待？\n📖 全部指南在评论中 👇\n\n🇹🇼 不要假設清晨之園的燈光會一直開著——它們只會從12月4日到3月14日才會亮起 🌟\n星期日它關閉的時間是21:00，但星期六的夜晚卻會一直亮到23:00。\n票價是₩11,000成人，₩8,500青少年，和₩7,500兒童。\n哪一夜的照明你最期待？\n📖 全部指南在留言中 👇",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796662547030-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-08T10:57:35.033Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T16:55:50.641Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g130680a02ad0fd368d3f0739e97c254b023c15a2097f962f5da75f10df4e36fa03d58d43c98c4a338b6f9cd01d0391aa47bc25b1fd2d0872dbbf5df852798314_1280.jpg#pixabay=4589326",
+      "https://pixabay.com/get/g3a083d30bd99ea7d4698dfdc9ed8efa6e69d4d1115019b169e6d1eb73cdec80f7f41beca6ac40d1ab5107e4de7f60a1916874283a474f281635fe257e14d2d96_1280.jpg#pixabay=4924049"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Garden of Morning Calm light festival: season dates, the Cheongpyeong bus, and why the last bus leaves before closing",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 시즌 날짜와 운영 시간 정보를 담고 있어 내용이 적절하고 문장이 자연스럽습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-07T16:55:22.419Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
+    "linkVariant": "comment",
+    "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment"
   }
 ]
