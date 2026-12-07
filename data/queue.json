@@ -70362,8 +70362,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-05T02:31:08.482Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17967704808213393"
+      }
+    },
     "createdAt": "2026-12-05T00:53:31.234Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70380,7 +70384,8 @@
       "checkedAt": "2026-12-05T00:53:21.983Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-national-museum-of-korea-free-entry-the-galleries-to-see-first-and-the-room-of-quiet-contemplation.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-national-museum-of-korea-free-entry-the-galleries-to-see-first-and-the-room-of-quiet-contemplation.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-07T12:51:46.884Z"
   },
   {
     "id": "7e2c9dda-e266-4cc8-8aa6-c0e5aeacf984",
