@@ -71884,8 +71884,12 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-06T22:55:15.695Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "1326196149644954"
+      }
+    },
     "createdAt": "2026-12-06T12:58:51.931Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -71906,7 +71910,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
-    "linkVariant": "body"
+    "linkVariant": "body",
+    "processedAt": "2026-12-07T01:53:44.341Z"
   },
   {
     "id": "dadec6fd-9e29-46e3-90e3-034bbdd54d0e",
