@@ -71989,8 +71989,13 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-07T10:37:26.647Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "3956817734484302",
+        "firstCommentId": "3956817734484302_1479897586830287"
+      }
+    },
     "createdAt": "2026-12-06T13:18:03.243Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -72012,7 +72017,8 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
-    "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment"
+    "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
+    "processedAt": "2026-12-07T13:54:00.929Z"
   },
   {
     "id": "e898ac69-5c1a-4856-90de-1c9a0403b53c",
