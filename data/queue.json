@@ -70306,8 +70306,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-05T08:16:45.955Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18138097624667693"
+      }
+    },
     "createdAt": "2026-12-05T00:52:47.836Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70324,7 +70328,8 @@
       "checkedAt": "2026-12-05T00:52:37.366Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-t-money-transit-card.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-t-money-transit-card.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-07T21:52:07.030Z"
   },
   {
     "id": "b150f3b3-0dc0-4218-b2e2-4791ec0db2f0",
@@ -72194,8 +72199,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-07T19:47:35.405Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "17982260070157456"
+      }
+    },
     "createdAt": "2026-12-07T00:52:23.041Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -72214,7 +72223,8 @@
       "model": "groq",
       "checkedAt": "2026-12-07T00:52:00.411Z",
       "pattern": "D"
-    }
+    },
+    "processedAt": "2026-12-07T21:52:42.670Z"
   },
   {
     "id": "ee4fdd57-0d9a-4cae-9bec-4834890f6c19",
