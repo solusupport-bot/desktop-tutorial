@@ -72328,5 +72328,44 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "cfc5ea4f-846d-4615-8f61-30a91a2b342c",
+    "text": "Seoul’s Hangang River boasts 11 official parks – from Yeouido to Ttukseom.\nAt Yeouido, Banpo, Mangwon and Ttukseom you’ll find convenience stores with instant‑ramyeon cooking machines (scan barcode, press start).\nNear each park entrance rental stalls let you borrow picnic mats, tables and battery packs so you can set up hassle‑free.\nWhich Hangang park is your favorite spot for a quick ramen fix?\n📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 서울의 한강강변은 11개 공원으로 구성되어 있습니다. 예우이도부터 탁섬까지 Convenience store에서 즉석라면을 조리할 수 있는 기계가 구비되어 있습니다. 공원 입구 근처의 임대점에서 매트, 테이블, 배터리 팩을 대여하여 편리한 식사 시간을 보낼 수 있습니다. 한강 공원 중에 당신이 가장 좋아하는 급식 장소는 무엇인가요?\n\n🇨🇳 首尔的汉강河畔共有11个官方公园，从延世岛到德山岛。延世岛、半坡岛、망원岛和德山岛处有便利店，设有即食拉面烹饪机（扫码，启动即可）。公园入口附近的租赁点让你可以借用野餐垫、桌子和电池包，方便地享受美食。哪个汉江公园是你最喜欢的快速拉面餐厅？\n\n🇹🇼 首爾的漢江河畔共有11個官方公園，從延世島到德山島。延世島、半坡島、望遠島和德山島處有便利店，設有即食拉麵烹飪機（掃碼，啟動即可）。公園入口附近的租賃點讓你可以借用野餐垫、桌子和電池包，方便地享受美食。哪個漢江公園是你最喜歡的快速拉麵餐廳？",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796613785905-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-07T22:42:53.066Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-07T03:23:08.698Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gcb60dbaaed1f91aa369123c2d0a3581e3bb0601ae218854b6964eebc9c2dc4389804c21c92568ece39f1a0257709bc870ad9fe2980f720eec9efe3ce81604bb7_1280.jpg#pixabay=3729565",
+      "https://pixabay.com/get/geb948927f1c77d5562bec0e4fd58356c1376d09e2061bdc00787d77870aa2ec6a388439df7e8943e8906126257ce10e9eb6a87c9fa058bc327b95fa511baf14f_1280.jpg#pixabay=3845034",
+      "https://pixabay.com/get/gf99e96dde429b1ff52d63634e8e7b70f7fa3e7e08d5fee4eb18445255554b299ef67dd6fedb0792c5ba29271206e3bac9dc6466e3cd5297ccec0070e2efc7549_1280.jpg#pixabay=1016994"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Han River picnics in Seoul: ramyeon machines, delivery zones, tent hours, and where the trash goes",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook fails – first line “Seoul’s Hangang River boasts 11 official parks – from Yeouido to Ttukseom.” is just a fact, not a specific promise or confusion/mistake; payoff fails – rest of copy doesn’t deliver on the “11 parks” claim (only four parks described) | facebook: payoff fails – promised count of 11 parks isn’t covered",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-07T03:21:46.586Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-07T03:23:08.674Z",
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
