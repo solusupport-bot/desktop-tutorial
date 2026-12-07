@@ -72412,5 +72412,555 @@
     "rejectedAt": "2026-12-07T03:23:08.674Z",
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body"
+  },
+  {
+    "id": "5554ae7a-074e-4dab-b712-006ea26ba4e6",
+    "text": "Everyone thinks Insadong is just a tourist souvenir strip, but it's actually Seoul's real art hub.\n\nOn Sundays the main street is car‑free, turning the whole area into a pedestrian zone with street performers.\n\nJust off the road, the spiral‑shaped Ssamziegil packs dozens of design studios and craft shops in one building. Don’t rush through the side alleys—traditional tea houses there serve tea the old way, so plan a sit‑down pause. Did you expect Insadong to be a quiet shopping lane, or was it already on your list? Open the Land in Korea link in the profile.\n\n🇯🇵 インサドンは観光客の思い出の道とばかり思われますが、実はソウルのアートの中心地です。\n\n🇨🇳 大家都以为 Insadong 是一条旅游商品街，但实际上它是首尔真正的艺术中心。\n\n🇹🇼 大家都以为 Insadong 是一條旅遊商品街，但實際上它是首爾真正的藝術中心。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796630255767-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796630255767-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-08T04:56:36.311Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T07:57:40.035Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1650229382504-b0eb3f9e8386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjV8fHNvdXRoJTIwa29yZWElMjBpbnNhZG9uZyUyMHNlb3VsJTIwa29yZWElMjBwZWRlc3RyaWFuJTIwc3RyZWV0JTIwY3JhZnQlMjBzaG9wc3xlbnwwfDB8fHwxNzk2NjMwMjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=EDMW9ugRBXc"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Insadong traditional culture street",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook missing - first line states a fact instead of a specific promise or confusion, e.g., \"Every Sunday the main Insadong street bans cars...\"; reaction missing - closing only provides a link without an engagement prompt | tumblr: reaction missing - closing line does not ask for comment, save, or share, e.g., \"Next time you visit, pause and soak in the real culture.\"",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "C",
+      "checkedAt": "2026-12-07T07:57:27.046Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "0016c6f5-36cd-4e13-83c9-560de0cfef31",
+    "text": "Everyone assumes Insadong is just a souvenir strip, but it’s Seoul’s authentic art district. #KoreaTravel\n\nEvery Sunday the main street closes to cars, turning it into a pedestrian zone filled with street performers. #Insadong\n\nJust off the road, the spiral‑shaped Ssamziegil packs dozens of design studios and craft shops under one roof.\n\nDon’t treat the side‑alley tea houses like a coffee stop—order tea and enjoy the traditional sit‑down experience.\n\nDid you picture Insadong differently before visiting? #TravelTips\n\n🇯🇵 Insadongは観光客の思い出の道とばかり思われますが、実はソウルのアートの中心地です。#KoreaTravel\n\n🇨🇳 大家都以为 Insadong 是一条旅游商品街，但实际上它是首尔真正的艺术中心。#KoreaTravel\n\n🇹🇼 大家都以为 Insadong 是一條旅遊商品街，但實際上它是首爾真正的藝術中心。#KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796630255767-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796630255767-v0-0.jpg"
+    ],
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-08T05:22:29.326Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T07:57:40.083Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1650229382504-b0eb3f9e8386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjV8fHNvdXRoJTIwa29yZWElMjBpbnNhZG9uZyUyMHNlb3VsJTIwa29yZWElMjBwZWRlc3RyaWFuJTIwc3RyZWV0JTIwY3JhZnQlMjBzaG9wc3xlbnwwfDB8fHwxNzk2NjMwMjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=EDMW9ugRBXc"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Insadong traditional culture street",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook missing - first line states a fact instead of a specific promise or confusion, e.g., \"Every Sunday the main Insadong street bans cars...\"; reaction missing - closing only provides a link without an engagement prompt | tumblr: reaction missing - closing line does not ask for comment, save, or share, e.g., \"Next time you visit, pause and soak in the real culture.\"",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "C",
+      "checkedAt": "2026-12-07T07:57:27.046Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "55930c60-3e02-4d23-8dd6-08f1cb38f8e6",
+    "text": "Everyone assumes Insadong is just a souvenir strip, but it’s Seoul’s authentic art district.\n\nEvery Sunday the main street closes to cars, turning it into a pedestrian zone filled with street performers.\n\nJust off the road, the spiral‑shaped Ssamziegil packs dozens of design studios and craft shops under one roof.\n\nDon’t treat the side‑alley tea houses like a coffee stop—order tea and enjoy the traditional sit‑down experience.\n\nDid you picture Insadong differently before visiting? #KoreaTravel #Insadong\n\n🇯🇵 Insadongは観光客の思い出の道とばかり思われますが、実はソウルのアートの中心地です。#KoreaTravel #Insadong\n\n🇨🇳 大家都以为 Insadong 是一条旅游商品街，但实际上它是首尔真正的艺术中心。#KoreaTravel #Insadong\n\n🇹🇼 大家都以为 Insadong 是一條旅遊商品街，但實際上它是首爾真正的藝術中心。#KoreaTravel #Insadong",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796630255767-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796630255767-v0-0.jpg"
+    ],
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-08T05:54:54.789Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T07:57:40.124Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1650229382504-b0eb3f9e8386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjV8fHNvdXRoJTIwa29yZWElMjBpbnNhZG9uZyUyMHNlb3VsJTIwa29yZWElMjBwZWRlc3RyaWFuJTIwc3RyZWV0JTIwY3JhZnQlMjBzaG9wc3xlbnwwfDB8fHwxNzk2NjMwMjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=EDMW9ugRBXc"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Insadong traditional culture street",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook missing - first line states a fact instead of a specific promise or confusion, e.g., \"Every Sunday the main Insadong street bans cars...\"; reaction missing - closing only provides a link without an engagement prompt | tumblr: reaction missing - closing line does not ask for comment, save, or share, e.g., \"Next time you visit, pause and soak in the real culture.\"",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "C",
+      "checkedAt": "2026-12-07T07:57:27.046Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "3664386d-4970-48a7-a20a-2a30d86c9d37",
+    "text": "Everyone thinks Insadong is just a tourist souvenir lane, but on Sundays the main street becomes a car‑free pedestrian zone packed with street performers, Ssamziegil’s spiral market, and traditional tea houses where you linger.\n1. Sunday car ban: no vehicles, walk freely.\n2. Ssamziegil: spiral building with dozens of design studios and craft shops.\n3. Alley tea houses: order tea, sit and enjoy the old‑style experience.\nNext time you visit, pause and soak in the real culture.\n\n🇯🇵 インサドンは観光客の思い出の道とばかり思われますが、実はソウルのアートの中心地です。\n\n🇨🇳 大家都以为 Insadong 是一条旅游商品街，但实际上它是首尔真正的艺术中心。\n\n🇹🇼 大家都以为 Insadong 是一條旅遊商品街，但實際上它是首爾真正的藝術中心。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796630255767-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796630255767-v0-0.jpg"
+    ],
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-08T07:54:40.697Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-07T07:57:40.153Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1650229382504-b0eb3f9e8386?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjV8fHNvdXRoJTIwa29yZWElMjBpbnNhZG9uZyUyMHNlb3VsJTIwa29yZWElMjBwZWRlc3RyaWFuJTIwc3RyZWV0JTIwY3JhZnQlMjBzaG9wc3xlbnwwfDB8fHwxNzk2NjMwMjQ4fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=EDMW9ugRBXc"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Insadong traditional culture street",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook missing - first line states a fact instead of a specific promise or confusion, e.g., \"Every Sunday the main Insadong street bans cars...\"; reaction missing - closing only provides a link without an engagement prompt | tumblr: reaction missing - closing line does not ask for comment, save, or share, e.g., \"Next time you visit, pause and soak in the real culture.\"",
+      "failedPlatforms": [
+        "facebook",
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "C",
+      "checkedAt": "2026-12-07T07:57:27.046Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-07T07:57:40.139Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "5ad2169f-dd74-457e-bc83-cb50cff47c37",
+    "text": "Do I need to rent a car right after landing at Jeju Airport to see the island?\n\nOnly if you’re heading to Jeju’s rural temples, Gangwon’s coast, or small‑town markets—bus service drops off sharply there.\n\nA common workaround: take the KTX or an intercity bus to a regional hub, then rent a car for a day or two. In Seoul, heavy traffic, near‑nonexistent street parking, and pricey lots mean the subway beats a car door‑to‑door. What’s your biggest car‑rental doubt in Korea? Open the Land in Korea link in the profile.\n\n🇯🇵 Jeju空港で車をレンタルする必要はありますか？\n\n🇨🇳 到达济州岛机场后是否需要租车？\n\n🇹🇼 抵達濟州島機場後是否需要租車？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-07T14:54:44.257Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T08:01:33.238Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g35085c875b2d14ed5d8cbaa51764c9c4c47aa2ebec351e0dddc3c25ff9d4a936f4eb6173de66c0cdbfd1380733ac8df53c85dc4908a7e1f3f262948037b196ac_1280.jpg#pixabay=2660438",
+      "https://images.unsplash.com/photo-1591866403429-f6f97b7bf2fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMGhpZ2h3YXklMjByb2FkJTIwdHJpcCUyMGNhcnxlbnwwfDB8fHwxNzk2NjMwNDY2fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=VY6wMi8YLjY"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: tumblr: reaction missing explicit engagement prompt; closing does not ask readers to comment, save, or share.",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-07T08:01:06.071Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "b02b56e0-3c93-477a-b193-7a26f5d3b9c9",
+    "text": "Don’t rent a car in Seoul before checking traffic and parking reality.\nIn Seoul, heavy congestion and near‑zero street parking make the subway faster door‑to‑door.\nRenting shines on Jeju, the Gangwon coast, or remote temples where buses run rarely.\nIf you still need a car, plan to pick it up at a regional hub like Gwangju after a KTX ride, and keep it for just a day or two.\nWill you rent a car only outside Seoul? #KoreaTravel #JejuCarRental\n\n🇯🇵 ソウルで車をレンタルする前に交通量と駐車の現実を確認しましょう！\n\n🇨🇳 到达首尔之前先检查交通状况和停车情况！\n\n🇹🇼 抵達首爾之前先檢查交通狀況和停車情況！",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-07T15:20:41.595Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T08:01:33.279Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g35085c875b2d14ed5d8cbaa51764c9c4c47aa2ebec351e0dddc3c25ff9d4a936f4eb6173de66c0cdbfd1380733ac8df53c85dc4908a7e1f3f262948037b196ac_1280.jpg#pixabay=2660438",
+      "https://images.unsplash.com/photo-1591866403429-f6f97b7bf2fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMGhpZ2h3YXklMjByb2FkJTIwdHJpcCUyMGNhcnxlbnwwfDB8fHwxNzk2NjMwNDY2fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=VY6wMi8YLjY"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: tumblr: reaction missing explicit engagement prompt; closing does not ask readers to comment, save, or share.",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-07T08:01:06.071Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "a2215b88-aff1-45a5-a20c-37a3b8982c51",
+    "text": "Avoid renting a car in Seoul unless you’re prepared for gridlock and pricey garages.\nSeoul’s subway will beat you door‑to‑door almost every time, while street parking is virtually nonexistent.\nA car is a real upgrade on Jeju Island, the Gangwon coast, rural temples and small‑town markets where buses are sparse.\nA common compromise: take the KTX to a hub like Gwangju, then rent a car for a day or two.\nWhat’s your go‑to transport for Korean road trips? #KoreaTravel #TravelTips #JejuCarRental\n\n🇯🇵 ソウルで車をレンタルする場合は、渋滞と高額の駐車場に準備してください！\n\n🇨🇳 到达首尔之前先准备好堵车和高额停车费用！\n\n🇹🇼 抵達首爾之前先準備好堵車和高額停車費用！",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-07T15:53:45.034Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T08:01:33.320Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g35085c875b2d14ed5d8cbaa51764c9c4c47aa2ebec351e0dddc3c25ff9d4a936f4eb6173de66c0cdbfd1380733ac8df53c85dc4908a7e1f3f262948037b196ac_1280.jpg#pixabay=2660438",
+      "https://images.unsplash.com/photo-1591866403429-f6f97b7bf2fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMGhpZ2h3YXklMjByb2FkJTIwdHJpcCUyMGNhcnxlbnwwfDB8fHwxNzk2NjMwNDY2fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=VY6wMi8YLjY"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: tumblr: reaction missing explicit engagement prompt; closing does not ask readers to comment, save, or share.",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-07T08:01:06.071Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "bab69386-f3d0-49f2-aa29-f472c0a96f0e",
+    "text": "Thinking a car is always needed in Korea? You only need one on Jeju, the Gangwon coast, and remote temples—Seoul’s subway is faster.\n1. Rent a car on Jeju, Gangwon or for countryside markets where buses run rarely.\n2. Skip a car in Seoul: traffic, no street parking, expensive lots.\n3. Rental desks require a foreign driver’s license, passport and credit card for deposit.\nPlan your ride wisely and enjoy hassle‑free travel.\n\n🇯🇵 ソウルで車をレンタルする必要はありません。\n\n🇨🇳 在首尔不需要租车。\n\n🇹🇼 在首爾不需要租車。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-07T17:54:00.504Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-07T08:01:33.355Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g35085c875b2d14ed5d8cbaa51764c9c4c47aa2ebec351e0dddc3c25ff9d4a936f4eb6173de66c0cdbfd1380733ac8df53c85dc4908a7e1f3f262948037b196ac_1280.jpg#pixabay=2660438",
+      "https://images.unsplash.com/photo-1591866403429-f6f97b7bf2fd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMGhpZ2h3YXklMjByb2FkJTIwdHJpcCUyMGNhcnxlbnwwfDB8fHwxNzk2NjMwNDY2fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=VY6wMi8YLjY"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: tumblr: reaction missing explicit engagement prompt; closing does not ask readers to comment, save, or share.",
+      "failedPlatforms": [
+        "tumblr"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-07T08:01:06.071Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-07T08:01:33.339Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d3f92c8e-ff1f-4991-b2d5-4368838905b4",
+    "text": "Don't book a Seoul cherry blossom tour in early April yet if you want to avoid the crowds; the blooms actually start in the far south around late March, then sweep northward.\n\nThe reveal: Jeju, Busan, and Changwon see the first blooms around late March, while Seoul waits until early April.\n\nOne practical observation: check the Korea Meteorological Administration's bloom forecast maps a couple of weeks out to plan your trip. One caution: booking months ahead can mean missing out on the best views. Did this confuse you too?\n\n🇯🇵 早い4月にソウル cherry blossomツアーを予約するのをやめよう。\n\n🇨🇳 别在4月初旬预订首尔樱花观光，樱花实际上是在3月下旬在南部地区开始，然后向北延伸。\n\n🇹🇼 別在4月初旬預訂首爾櫻花觀光，櫻花實際上是在3月下旬在南部地區開始，然後向北延伸。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-08T03:00:25.213Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T08:02:42.334Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1796383396340-d86dcd6fb439?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMGF1dHVtbiUyMGZvbGlhZ2UlMjByZWQlMjBtYXBsZXxlbnwwfDB8fHwxNzk2NjMwNDkzfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=g7ImiNk_wCY",
+      "https://pixabay.com/get/g3e675835860ac1f1ccabc5d094feb182d4d7f8ecfd5cc232e727881c733b3ae2ff84bb0ac8da160929d3b285ce1ad695e1b8f11293a71ec2f4ba7092e63c6217_1280.jpg#pixabay=4761578"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있는 내용이고 자연스럽게 연결된 문장이 나열되어 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-07T08:02:05.966Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "3ff69cae-1da4-413b-83f7-5da63bf6c0e2",
+    "text": "Don't book a Seoul cherry blossom tour in early April yet if you want to avoid the crowds; the blooms actually start in the far south around late March, then sweep northward. \n\nThe reveal: Jeju, Busan, and Changwon see the first blooms around late March, while Seoul waits until early April. \n\nOne practical observation: check the Korea Meteorological Administration's bloom forecast maps a couple of weeks out to plan your trip. \n\nOne caution: booking months ahead can mean missing out on the best views. \n\nDid this confuse you too?\n\n🇯🇵 早い4月にソウル cherry blossomツアーを予約するのをやめよう。実際に樱花は3月下旬に南部地区で始まり、北方に向かって広がります。\n\n🇨🇳 别在4月初旬预订首尔樱花观光，樱花实际上是在3月下旬在南部地区开始，然后向北延伸。\n\n🇹🇼 别在4月初旬預訂首爾櫻花觀光，櫻花實際上是在3月下旬在南部地區開始，然後向北延伸。",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-08T03:27:46.607Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T08:02:42.378Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1796383396340-d86dcd6fb439?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMGF1dHVtbiUyMGZvbGlhZ2UlMjByZWQlMjBtYXBsZXxlbnwwfDB8fHwxNzk2NjMwNDkzfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=g7ImiNk_wCY",
+      "https://pixabay.com/get/g3e675835860ac1f1ccabc5d094feb182d4d7f8ecfd5cc232e727881c733b3ae2ff84bb0ac8da160929d3b285ce1ad695e1b8f11293a71ec2f4ba7092e63c6217_1280.jpg#pixabay=4761578"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있는 내용이고 자연스럽게 연결된 문장이 나열되어 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-07T08:02:05.966Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "e5d9e2e2-9b09-45f3-a7ea-10df1bb78f7d",
+    "text": "Want to see cherry blossoms in Korea without the crowds?\n\nThe blooms start in the far south around late March, then sweep northward to Seoul in early April.\n\nJeju, Busan, and Changwon are your best bets for early blooms.\n\nOne practical observation: check the Korea Meteorological Administration's bloom forecast maps a couple of weeks out to plan your trip.\n\nOne caution: booking months ahead can mean missing out on the best views. #KoreaTravel #TravelTips #CherryBlossom #Seoul #KoreaTourism\n\n🇯🇵 韓国で cherry blossomを見ようとしますか？実際には樱花は3月下旬に南部地区で始まり、4月初旬にソウルに到達します。\n\n🇨🇳 韩国樱花观光想要避免人群？樱花实际上是在3月下旬在南部地区开始，然后向北延伸到4月初旬的首尔。\n\n🇹🇼 韓國櫻花觀光想要避免人群？櫻花實際上是在3月下旬在南部地區開始，然後向北延伸到4月初旬的首爾。",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-08T03:59:07.502Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T08:02:42.411Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1796383396340-d86dcd6fb439?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMGF1dHVtbiUyMGZvbGlhZ2UlMjByZWQlMjBtYXBsZXxlbnwwfDB8fHwxNzk2NjMwNDkzfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=g7ImiNk_wCY",
+      "https://pixabay.com/get/g3e675835860ac1f1ccabc5d094feb182d4d7f8ecfd5cc232e727881c733b3ae2ff84bb0ac8da160929d3b285ce1ad695e1b8f11293a71ec2f4ba7092e63c6217_1280.jpg#pixabay=4761578"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있는 내용이고 자연스럽게 연결된 문장이 나열되어 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-07T08:02:05.966Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d17db710-3185-4a57-ace4-c79095448db5",
+    "text": "Want to see cherry blossoms in Korea without the crowds? The blooms start in the far south around late March, then sweep northward to Seoul in early April. Here are some specifics: Jeju, Busan, and Changwon see the first blooms around late March, while Seoul waits until early April. You can check the Korea Meteorological Administration's bloom forecast maps a couple of weeks out to plan your trip. Don't book months ahead if you want to avoid missing out on the best views.\n\n🇯🇵 韓国で cherry blossomを見ようとしますか？実際には樱花は3月下旬に南部地区で始まり、4月初旬にソウルに到達します。\n\n🇨🇳 韩国樱花观光想要避免人群？樱花实际上是在3月下旬在南部地区开始，然后向北延伸到4月初旬的首尔。\n\n🇹🇼 韓國櫻花觀光想要避免人群？櫻花實際上是在3月下旬在南部地區開始，然後向北延伸到4月初旬的首爾。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-08T05:59:56.190Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T08:02:42.440Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1796383396340-d86dcd6fb439?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMGF1dHVtbiUyMGZvbGlhZ2UlMjByZWQlMjBtYXBsZXxlbnwwfDB8fHwxNzk2NjMwNDkzfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=g7ImiNk_wCY",
+      "https://pixabay.com/get/g3e675835860ac1f1ccabc5d094feb182d4d7f8ecfd5cc232e727881c733b3ae2ff84bb0ac8da160929d3b285ce1ad695e1b8f11293a71ec2f4ba7092e63c6217_1280.jpg#pixabay=4761578"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있는 내용이고 자연스럽게 연결된 문장이 나열되어 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-07T08:02:05.966Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "ad1e278d-76bd-44ca-9287-f714ce2cc8fa",
+    "text": "Hiking is a mainstream national pastime, not a niche hobby, and several serious peaks sit at the end of a subway or city bus ride — Bukhansan, Dobongsan, Inwangsan and Gwanaksan are all reachable from central Seoul without a car.\n\nTrails are heavily signposted with distance to the summit and numbered emergency markers you can quote to rescue services if something goes wrong.\n\nWeekends, especially in October foliage season, bring serious crowds and queues at summit rock scrambles, so early starts are genuinely worth it. How much did this actually cost you on your trip?\n\n🇯🇵 どこの山でも、緊急時には救助サービスに番号を伝えれば助かる!\n\n🇨🇳 哪座山都可以告诉救援服务员编号!\n\n🇹🇼 哪座山都可以告诉救援服務員編號!",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-08T03:19:22.369Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-07T08:03:40.634Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1732444810652-3a48c4d416ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjh8fHNvdXRoJTIwa29yZWElMjBidWtoYW5zYW4lMjBtb3VudGFpbiUyMGhpa2luZyUyMHNlb3VsJTIwa29yZWF8ZW58MHwwfHx8MTc5NjYzMDU2Mnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=-ToxWPyWJgA",
+      "https://images.unsplash.com/photo-1727269155466-ed2a9860b485?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMG1vdW50YWluJTIwdHJhaWwlMjBoaWtlcnMlMjBhdXR1bW58ZW58MHwwfHx8MTc5NjYzMDU4N3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=PYUOsZzo4J4",
+      "https://pixabay.com/get/gd3cade4c6bacc07ef8e9a00cbefdbc7ed6cffa4a918609383bc1bea545b19669a022d3a0d0ec5b795818010b67ca775b5f448853ceeb877934fa0cab4d5be795_1280.jpg#pixabay=7506743"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-07T08:03:07.196Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-07T08:03:40.614Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "cdcec07d-3fb0-49cb-b37a-5d3ff0b97b91",
+    "text": "Hiking is a mainstream national pastime, not a niche hobby, and several serious peaks sit at the end of a subway or city bus ride — Bukhansan, Dobongsan, Inwangsan and Gwanaksan are all reachable from central Seoul without a car.\n\nTrails are heavily signposted with distance to the summit and numbered emergency markers you can quote to rescue services if something goes wrong.\n\nWeekends, especially in October foliage season, bring serious crowds and queues at summit rock scrambles, so early starts are genuinely worth it.\n\nHow much did this actually cost you on your trip?\n\n🇯🇵 登山はメインストリームの国民の趣味であり、バスや地下鉄で行く山もあります。\n\n🇨🇳 登山是一项主流的国民爱好，很多山可以坐公交或地铁就能到达。\n\n🇹🇼 登山是一項主流的國民愛好，很多山可以坐公交或地鐵就能到達。",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-08T03:49:32.384Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T08:03:40.670Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1732444810652-3a48c4d416ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjh8fHNvdXRoJTIwa29yZWElMjBidWtoYW5zYW4lMjBtb3VudGFpbiUyMGhpa2luZyUyMHNlb3VsJTIwa29yZWF8ZW58MHwwfHx8MTc5NjYzMDU2Mnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=-ToxWPyWJgA",
+      "https://images.unsplash.com/photo-1727269155466-ed2a9860b485?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMG1vdW50YWluJTIwdHJhaWwlMjBoaWtlcnMlMjBhdXR1bW58ZW58MHwwfHx8MTc5NjYzMDU4N3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=PYUOsZzo4J4",
+      "https://pixabay.com/get/gd3cade4c6bacc07ef8e9a00cbefdbc7ed6cffa4a918609383bc1bea545b19669a022d3a0d0ec5b795818010b67ca775b5f448853ceeb877934fa0cab4d5be795_1280.jpg#pixabay=7506743"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-07T08:03:07.196Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1ca8c93f-d8e9-4d6a-97c8-f0893450d401",
+    "text": "Hiking is a mainstream national pastime, not a niche hobby, and several serious peaks sit at the end of a subway or city bus ride — Bukhansan, Dobongsan, Inwangsan and Gwanaksan are all reachable from central Seoul without a car.\n\nTrails are heavily signposted with distance to the summit and numbered emergency markers you can quote to rescue services if something goes wrong.\n\nWeekends, especially in October foliage season, bring serious crowds and queues at summit rock scrambles, so early starts are genuinely worth it.\n\nHow much did this actually cost you on your trip?\n\n🇯🇵 登山はメインストリームの国民の趣味であり、バスや地下鉄で行く山もあります。\n\n🇨🇳 登山是一项主流的国民爱好，很多山可以坐公交或地铁就能到达。\n\n🇹🇼 登山是一項主流的國民愛好，很多山可以坐公交或地鐵就能到達。",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-08T04:23:42.799Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T08:03:40.712Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1732444810652-3a48c4d416ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjh8fHNvdXRoJTIwa29yZWElMjBidWtoYW5zYW4lMjBtb3VudGFpbiUyMGhpa2luZyUyMHNlb3VsJTIwa29yZWF8ZW58MHwwfHx8MTc5NjYzMDU2Mnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=-ToxWPyWJgA",
+      "https://images.unsplash.com/photo-1727269155466-ed2a9860b485?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMG1vdW50YWluJTIwdHJhaWwlMjBoaWtlcnMlMjBhdXR1bW58ZW58MHwwfHx8MTc5NjYzMDU4N3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=PYUOsZzo4J4",
+      "https://pixabay.com/get/gd3cade4c6bacc07ef8e9a00cbefdbc7ed6cffa4a918609383bc1bea545b19669a022d3a0d0ec5b795818010b67ca775b5f448853ceeb877934fa0cab4d5be795_1280.jpg#pixabay=7506743"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-07T08:03:07.196Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "6184e40a-b8d7-4b0b-a5d7-c320819aa56d",
+    "text": "Hiking is a mainstream national pastime, not a niche hobby, and several serious peaks sit at the end of a subway or city bus ride — Bukhansan, Dobongsan, Inwangsan and Gwanaksan are all reachable from central Seoul without a car.\n\n1. Trails are heavily signposted with distance to the summit and numbered emergency markers you can quote to rescue services if something goes wrong.\n2. Weekends, especially in October foliage season, bring serious crowds and queues at summit rock scrambles, so early starts are genuinely worth it.\n3. Descents on granite are where most injuries happen, so grippy shoes matter more than fitness on a lot of these mountains.\n\n🇯🇵 登山はメインストリームの国民の趣味であり、バスや地下鉄で行く山もあります。\n\n🇨🇳 登山是一项主流的国民爱好，很多山可以坐公交或地铁就能到达。\n\n🇹🇼 登山是一項主流的國民愛好，很多山可以坐公交或地鐵就能到達。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-08T06:22:42.571Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T08:03:40.745Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1732444810652-3a48c4d416ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjh8fHNvdXRoJTIwa29yZWElMjBidWtoYW5zYW4lMjBtb3VudGFpbiUyMGhpa2luZyUyMHNlb3VsJTIwa29yZWF8ZW58MHwwfHx8MTc5NjYzMDU2Mnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=-ToxWPyWJgA",
+      "https://images.unsplash.com/photo-1727269155466-ed2a9860b485?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMG1vdW50YWluJTIwdHJhaWwlMjBoaWtlcnMlMjBhdXR1bW58ZW58MHwwfHx8MTc5NjYzMDU4N3ww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=PYUOsZzo4J4",
+      "https://pixabay.com/get/gd3cade4c6bacc07ef8e9a00cbefdbc7ed6cffa4a918609383bc1bea545b19669a022d3a0d0ec5b795818010b67ca775b5f448853ceeb877934fa0cab4d5be795_1280.jpg#pixabay=7506743"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-07T08:03:07.196Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
   }
 ]
