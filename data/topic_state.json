@@ -1,5 +1,5 @@
 {
-  "lastIndex": 23,
+  "lastIndex": 71,
   "history": [
     {
       "index": 1,
@@ -588,6 +588,30 @@
       "topic": "National Museum of Korea: free entry, the galleries to see first, and the Room of Quiet Contemplation",
       "at": "2026-12-07T10:54:40.380Z",
       "source": "facebook-fill"
+    },
+    {
+      "index": 68,
+      "topic": "Garden of Morning Calm light festival: season dates, the Cheongpyeong bus, and why the last bus leaves before closing",
+      "at": "2026-12-07T12:52:19.995Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 69,
+      "topic": "Starfield Library at COEX Mall: free entry, which subway exit, and how to pair it with Bongeunsa Temple",
+      "at": "2026-12-07T12:53:08.111Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 70,
+      "topic": "Ikseon-dong hanok alley: Jongno 3-ga exits, cafe hours, and when the lanes empty out",
+      "at": "2026-12-07T12:53:25.751Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 71,
+      "topic": "Wearing a hanbok to the royal palaces: which five palaces waive admission, rental time limits, and what to wear underneath",
+      "at": "2026-12-07T12:53:55.099Z",
+      "source": "instagram-fill"
     }
   ],
   "recentImageUrls": [
@@ -2257,7 +2281,17 @@
     "https://pixabay.com/get/g55b2a55972b68e86d56757f0c877c662185e1507fe968741be833a15bddcc67e12d79a712875c28693278d039224dd3e6022bf033c389da350b674a8ddb14e43_1280.jpg#pixabay=4761578",
     "https://images.unsplash.com/photo-1732444810652-3a48c4d416ec?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjh8fHNvdXRoJTIwa29yZWElMjBidWtoYW5zYW4lMjBtb3VudGFpbiUyMGhpa2luZyUyMHNlb3VsJTIwa29yZWF8ZW58MHwwfHx8MTc5NjYzMTE1MXww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=-ToxWPyWJgA",
     "https://images.unsplash.com/photo-1727269155466-ed2a9860b485?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBrb3JlYSUyMG1vdW50YWluJTIwdHJhaWwlMjBoaWtlcnMlMjBhdXR1bW58ZW58MHwwfHx8MTc5NjYzMTE3MHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=PYUOsZzo4J4",
-    "https://pixabay.com/get/g5cb250fca6c5a8a3e9ff8aecc7d669e567a3ed17c19d30d94e2366c54113c0cf21dddc9927f46d041fcf8898274976509426d3350fcc00dc545e410aa7526d71_1280.jpg#pixabay=7506743"
+    "https://pixabay.com/get/g5cb250fca6c5a8a3e9ff8aecc7d669e567a3ed17c19d30d94e2366c54113c0cf21dddc9927f46d041fcf8898274976509426d3350fcc00dc545e410aa7526d71_1280.jpg#pixabay=7506743",
+    "https://images.unsplash.com/photo-1583833008338-31a6657917ab?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MXx8c291dGglMjBrb3JlYSUyMEdhcmRlbiUyMG9mJTIwTW9ybmluZyUyMENhbG0lMjBsaWdodHMlMjBmZXN0aXZhbCUyMEdhcHllb25nJTIwS29yZWElMjB3aW50ZXJ8ZW58MHwwfHx8MTc5NjY0Nzk0MXww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=1Tf8X648BfA",
+    "https://images.unsplash.com/photo-1790245382696-71a1ba62442f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjh8fHNvdXRoJTIwa29yZWElMjBHYXJkZW4lMjBvZiUyME1vcm5pbmclMjBDYWxtJTIwbGlnaHRzJTIwZmVzdGl2YWwlMjBHYXB5ZW9uZyUyMEtvcmVhJTIwd2ludGVyfGVufDB8MHx8fDE3OTY2NDc5NDF8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=D2rTDaxcM9g",
+    "https://pixabay.com/get/g68f921a916889219bed13e6a7b6c78273582af5291161ff06cdf8f10befccfd8eb96f55f3b225a2dfbeca2bae71de3dceab3810a69ddf22c6a3402dd38ad021f_1280.jpg#pixabay=3543416",
+    "https://pixabay.com/get/g6537884241faad7c7f1f8a96ffddb692a654cd045345fe408e927884b2a46f415b43fbfb3bd3b7bd33d14cf43a6970543e9d3484cb2481322703001c6e787916_1280.jpg#pixabay=3782657",
+    "https://pixabay.com/get/ga03a8a725674aa15e335fa6064176653bc11319ebb3d3ef32d974af06a4a9268399a166d6221d5a7fcfac8c9b4a1f0ed5f486d4fa72c0426d627862175703a7e_1280.jpg#pixabay=2832540",
+    "https://images.unsplash.com/photo-1692300797624-068a0ae8e10c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjZ8fHNvdXRoJTIwa29yZWElMjBKb25nbm8lMjBTZW91bCUyMHRyYWRpdGlvbmFsJTIwaGFub2slMjByb29mcyUyMGFsbGV5fGVufDB8MHx8fDE3OTY2NDgwMTR8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=lXOS0u3hMcI",
+    "https://pixabay.com/get/ga621cf7f772e3dcd3c0ec7175b7d8213cc430114a59a8532d651233c98eb7088ef297ee16131257c25da5bc20f7308f97a555903403664cce5882005c2095952_1280.jpg#pixabay=344611",
+    "https://images.unsplash.com/photo-1522641822358-27a612a80290?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTR8fHNvdXRoJTIwa29yZWElMjBoYW5ib2slMjBHeWVvbmdib2tndW5nJTIwUGFsYWNlJTIwU2VvdWwlMjB2aXNpdG9ycyUyMHRyYWRpdGlvbmFsJTIwZHJlc3N8ZW58MHwwfHx8MTc5NjY0ODAzNnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=0Vbld4DdqGM",
+    "https://pixabay.com/get/g35c382b984515481459c99ac13ec4f2130af662dcc18f229d108322c3e556684f99f9853aae5c37c7aaaa471be64658316d09d3b57dfe89aa805ac3d1c05468a_1280.jpg#pixabay=3302802",
+    "https://pixabay.com/get/g4f1b0c2429ab8aad68b9b1e36439b9a39af6e371de06cb4f2f944f4860ffd7bdcd6bf78b34422e190d914dfdc5b73c7f0938cf5cfef66db838c2379c5dd3c924_1280.jpg#pixabay=4111201"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -2987,6 +3021,7 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=1076593&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32"
   ],

@@ -73574,5 +73574,37 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1a6d44cd-5772-4ba2-9bb9-1b45faa93c9b",
+    "text": "Thinking you can return a rented hanbok anytime at Gyeongbokgung?\n\nDon’t risk a surprise bill—here’s what you need to double‑check before you leave the shop.\n\nBasic rentals cost up to ₩20,000 for a few hours, but many shops charge extra by the minute if you’re late—one charges ₩1,000 per 10 minutes. Always note the exact return deadline to avoid that extra fee.\n\nSave this tip for your palace visit and never get caught off‑guard!\n\n📖 Open the Land in Korea link in our profile and search “Wearing a hanbok to the royal palaces: which five palaces waive admission, rental time limits, and what to wear underneath”.\n\n#KoreaTravel #VisitKorea #SeoulTrip #HanbokRental #Gyeongbokgung\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 旅行中、当てはまるかもしれない質問があります。\n\n🇨🇳 在韩国游玩时，注意一下这些细节，\n\n🇹🇼 在韓國旅遊時，注意一下這些細節，",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796648058281-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-07T19:57:10.807Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-07T12:54:19.519Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1522641822358-27a612a80290?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTR8fHNvdXRoJTIwa29yZWElMjBoYW5ib2slMjBHeWVvbmdib2tndW5nJTIwUGFsYWNlJTIwU2VvdWwlMjB2aXNpdG9ycyUyMHRyYWRpdGlvbmFsJTIwZHJlc3N8ZW58MHwwfHx8MTc5NjY0ODAzNnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=0Vbld4DdqGM",
+      "https://pixabay.com/get/g35c382b984515481459c99ac13ec4f2130af662dcc18f229d108322c3e556684f99f9853aae5c37c7aaaa471be64658316d09d3b57dfe89aa805ac3d1c05468a_1280.jpg#pixabay=3302802",
+      "https://pixabay.com/get/g4f1b0c2429ab8aad68b9b1e36439b9a39af6e371de06cb4f2f944f4860ffd7bdcd6bf78b34422e190d914dfdc5b73c7f0938cf5cfef66db838c2379c5dd3c924_1280.jpg#pixabay=4111201"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Wearing a hanbok to the royal palaces: which five palaces waive admission, rental time limits, and what to wear underneath",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제의 'hanbok 대여 시간 제한'과 관련돼 자연스럽고 사실성에 문제 없으며, 다른 항목을 모두 다루지 않아도 되므로 통과",
+      "model": "groq",
+      "checkedAt": "2026-12-07T12:54:03.330Z",
+      "pattern": "E"
+    }
   }
 ]
