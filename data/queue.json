@@ -70438,7 +70438,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-05T18:23:09.953Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-05T01:54:42.640Z",
     "approved": true,
@@ -70456,7 +70456,8 @@
       "checkedAt": "2026-12-05T01:54:37.079Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "cb0e0565-8ac8-468d-997d-399a11eedd22",
@@ -70568,7 +70569,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-05T22:48:21.753Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-05T03:52:14.790Z",
     "approved": true,
@@ -72884,7 +72885,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-08T05:59:56.190Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-07T08:02:42.440Z",
     "approved": true,
@@ -72905,7 +72906,8 @@
       "checkedAt": "2026-12-07T08:02:05.966Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "ad1e278d-76bd-44ca-9287-f714ce2cc8fa",
@@ -73149,7 +73151,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-08T06:19:21.893Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-07T08:10:52.126Z",
     "approved": true,
