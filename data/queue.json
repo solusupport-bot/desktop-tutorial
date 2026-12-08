@@ -74469,5 +74469,33 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-08T11:06:48.656Z",
     "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "97e08ce3-0919-42c8-8e4d-8dc7c45a400b",
+    "text": "Korea’s subway network actually reaches Chuncheon without buying a separate ticket.\nThat means you can hop on the regular line from Seoul and explore the city’s outskirts hassle‑free.\nJust tap your T‑money card on the Gyeongui‑Jungang line (or Suin‑Bundang, Gyeongchun) and you’ll arrive at places like Paju’s Heyri, Yangpyeong, or Chuncheon – no reservation needed. The trade‑off is travel time: these all‑stop commuter trains often take over an hour each way. If you spot an ITX express on the same track, remember it requires an extra ticket even though it shares the line, so double‑check the schedule.\nIs it like this where you’re from? Share your longest ‘subway‑only’ day trip!\n#KoreaTravel #VisitKorea #KoreaTrip #Chuncheon #GyeonguiJungangLine\n\n📖 Open the Land in Korea link in our profile and search “Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line”.\n\n🎬 Video source: Pixabay\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 Koreaの地下鉄ネットワークは実はチュンチョンまで別の切符を買わなくても行けます。つまり、ソウルから普通の路線に乗って街の郊外を手軽に探検できます。T‑moneyカードを京義中央線（または水仁・盆唐、京春線）にタップすれば、パジュのヘイリやヤンピョン、チュンチョンなどに予約不要で到着できます。ただし、所要時間はトレードオフです。これらの各駅停車通勤電車は往復で1時間以上かかることが多いです。同じ線路でITX特急を見かけたら、別料金が必要であることを忘れずに、スケジュールを確認してください。あなたの国でも同じですか？最も長い「地下鉄だけ」の日帰り旅行をシェアしてください！ #KoreaTravel #VisitKorea #KoreaTrip #Chuncheon #GyeonguiJungangLine 📖 プロフィールのLand in Koreaリンクを開き、“Day‑tripping from Seoul by regular train: Mugunghwa, ITX‑Saemaeul, and the Gyeongui‑Jungang line” を検索してください。\n\n🇨🇳 Korea的地铁网络实际上可以直达春川，无需单独购票。这意味着你可以从首尔乘坐普通线路，轻松探索城市郊区。只要在京义中央线（或水仁-盆唐、京春线）刷T‑money卡，就能抵达坡州的海利、杨平或春川等地，且无需预约。唯一的代价是时间：这些全站停靠的通勤列车往返通常需要超过一小时。如果在同一路线上看到ITX快车，请记得它需要额外票价，务必核对时刻表。你所在的地方也是这样吗？分享你最长的“仅地铁”一日游吧！ #KoreaTravel #VisitKorea #KoreaTrip #Chuncheon #GyeonguiJungangLine 📖 打开我们个人资料中的Land in Korea链接，搜索“Day‑tripping from Seoul by regular train: Mugunghwa, ITX‑Saemaeul, and the Gyeongui‑Jungang line”。\n\n🇹🇼 Korea的地鐵網路實際上可以直達春川，無需另買票。這表示你可以從首爾搭乘普通線路，輕鬆探索城市郊區。只要在京義中線（或水仁‑盆唐、京春線）刷T‑money卡，就能抵達坡州的海里、楊平或春川等地，且無需預約。唯一的代價是時間：這些全站停靠的通勤列車往返通常需超過一小時。若在同一路線看到ITX快車，請記得它需要額外票價，務必確認時刻表。你那裡也是這樣嗎？分享你最長的「僅地鐵」一日遊吧！ #KoreaTravel #VisitKorea #KoreaTrip #Chuncheon #GyeonguiJungangLine 📖 打開我們個人檔案中的Land in Korea連結，搜尋“Day‑tripping from Seoul by regular train: Mugunghwa, ITX‑Saemaeul, and the Gyeongui‑Jungang line”。",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796750286421-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-08T22:22:43.697Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-08T17:18:14.185Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2017/01/24/7503-200794609_large.mp4",
+    "videoAttribution": "Pixabay",
+    "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장도 자연스럽고 여행 정보로 활용 가능해 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-08T17:17:45.641Z",
+      "pattern": "D"
+    }
   }
 ]
