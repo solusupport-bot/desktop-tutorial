@@ -73558,8 +73558,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-08T01:34:46.738Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n44qia34cg27",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n44qia34cg27"
+      }
+    },
     "createdAt": "2026-12-07T08:13:23.339Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -73580,7 +73585,8 @@
       "checkedAt": "2026-12-07T08:12:49.798Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-08T01:53:38.907Z"
   },
   {
     "id": "13428aa8-d6a3-4387-ac79-8162fc61b9fd",
@@ -73655,8 +73661,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-07T19:57:10.807Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "18488036491143708"
+      }
+    },
     "createdAt": "2026-12-07T12:54:19.519Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -73676,7 +73686,8 @@
       "model": "groq",
       "checkedAt": "2026-12-07T12:54:03.330Z",
       "pattern": "E"
-    }
+    },
+    "processedAt": "2026-12-08T01:54:19.261Z"
   },
   {
     "id": "402f258e-8d0c-4aa3-9108-440058197525",
