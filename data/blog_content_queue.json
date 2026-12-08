@@ -2390,7 +2390,17 @@
         "url": "https://www.ad-hoc-news.de/unterhaltung/reisen/hallasan-applies-winter-trail-rules-from-1-october/70222021"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "14ef5761bf7b13c7cd0d500f51e9dff8b83676cde04122055ec76a9795e1678c",
+        "pass": false,
+        "issues": [
+          "Fact accuracy issue: The post states 'Seongpanak is the more popular route. It is about 9.6 km one way'. This is factually wrong. The Seongpanak trail to the summit is widely cited as approximately 4.8 km one-way (total round trip ~9.6 km). A 9.6 km one-way distance would make the total trip nearly 20 km, which contradicts the standard difficulty and duration profiles. The post likely confused the round-trip distance with the one-way distance, leading to a significant error in the key statistic for the main subject of the article."
+        ],
+        "at": "2026-12-08T11:06:51.421Z"
+      }
+    ]
   },
   "Han River picnics in Seoul: ramyeon machines, delivery zones, tent hours, and where the trash goes": {
     "title": "Han River Picnic in Seoul - Ramyeon, Delivery and Tent Rules",
