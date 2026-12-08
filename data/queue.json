@@ -73645,8 +73645,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-08T04:08:25.255Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835403913476898816",
+        "url": "https://landinkorea.tumblr.com/post/835403913476898816"
+      }
+    },
     "createdAt": "2026-12-07T08:13:23.422Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -73667,7 +73672,8 @@
       "checkedAt": "2026-12-07T08:12:49.798Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-08T04:14:16.372Z"
   },
   {
     "id": "1a6d44cd-5772-4ba2-9bb9-1b45faa93c9b",
