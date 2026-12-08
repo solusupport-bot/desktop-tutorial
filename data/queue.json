@@ -74580,5 +74580,39 @@
       "pattern": "A"
     },
     "processedAt": "2026-12-08T21:54:49.769Z"
+  },
+  {
+    "id": "6c394b55-7f83-419d-a91d-dac112f94cf6",
+    "text": "Wear a hanbok and skip the ₩3,000 entrance fee at Gyeongbokgung 🎉\nEnjoy free entry at Changdeokgung, Deoksugung, Changgyeonggung, and Gyeonghuigung too\nAvoid renting a hanbok on Tuesdays—Gyeongbokgung is closed, so the free‑ticket won’t work\nWhich palace are you most excited to explore in your hanbok?\n📖 Full guide in the comments 👇\n\n🎬 Video source: Pixabay\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 한복을 입고 경복궁 입장료 ₩3,000을 면제받으세요 🎉\n창덕궁·덕수궁·창경궁·경희궁도 무료 입장이 가능합니다\n화요일에는 한복 대여를 피하세요—경복궁이 휴관이라 무료 티켓이 사용되지 않아요\n한복 입고 가장 탐험하고 싶은 궁은 어디인가요?\n📖 댓글에 전체 가이드가 있어요 👇\n\n🇨🇳 穿韩服可免 ₩3,000 的景福宫门票 🎉\n昌德宫、德寿宫、昌庆宫、景惠宫也可免费入场\n周二不要租韩服——景福宫闭馆，免费票无法使用\n你最想穿韩服探索哪座宫殿？\n📖 完整指南在评论区 👇\n\n🇹🇼 穿韓服可免 ₩3,000 的景福宮門票 🎉\n昌德宮、德壽宮、昌慶宮、景惠宮也可免費入場\n週二不要租韓服——景福宮閉館，免費票無法使用\n你最想穿韓服探索哪座宮殿？\n📖 完整指南在留言中 👇",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796770587203-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-09T10:33:08.786Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-08T22:56:29.800Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gcde30bc78771cca906925811f822fb8393b92ad03e1a42d3781c6bcaefe73f5c5ebd61f238d0bd1a374a3c9dcf7fcb887a241cf4f8b95815b892ba8da5d95370_1280.jpg#pixabay=775512",
+      "https://pixabay.com/get/gaf70ca25e65e825b41a9e3471ad355cd17f3fc692132d7b18b74a24fe90f537afc6236012ac4908d77e36f4136965210ba07e41f595f5ff10f9ece50639a1aa5_1280.jpg#pixabay=3978354"
+    ],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2020/11/27/57566-484931193_large.mp4",
+    "videoAttribution": "Pixabay",
+    "topic": "Wearing a hanbok to the royal palaces: which five palaces waive admission, rental time limits, and what to wear underneath",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 부합하고 사실도 정확하며 문장이 자연스럽다",
+      "model": "groq",
+      "checkedAt": "2026-12-08T22:54:32.870Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
+    "linkVariant": "comment",
+    "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment"
   }
 ]

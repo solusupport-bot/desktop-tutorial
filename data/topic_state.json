@@ -1,5 +1,5 @@
 {
-  "lastIndex": 0,
+  "lastIndex": 25,
   "history": [
     {
       "index": 25,
@@ -882,6 +882,24 @@
       "topic": "Bukchon Hanok Village",
       "at": "2026-12-08T22:54:03.000Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Emergency numbers & 24hr pharmacies",
+      "at": "2026-12-08T22:54:08.920Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 35,
+      "topic": "Wearing a hanbok to the royal palaces: which five palaces waive admission, rental time limits, and what to wear underneath",
+      "at": "2026-12-08T22:54:12.021Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 25,
+      "topic": "Seongsu-dong and Seoul Forest: which station to use, how pop-up stores work, and the old factory cafes",
+      "at": "2026-12-08T22:56:29.888Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -2577,7 +2595,9 @@
     "https://pixabay.com/get/g711804a5122ea1d5dc53136e2dbb78bb7d5f1baf6889e9e96793fb79de53c97d0adc0769b93e8ed0d84c43ea68c8fb2ea755c1f379f51dfa3aaf552db2af9377_1280.jpg#pixabay=5921159",
     "https://images.unsplash.com/photo-1796404951307-e7c4fafd00cf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MjZ8fHNvdXRoJTIwa29yZWElMjBneWVvbmdqdSUyMGtvcmVhJTIwYnVsZ3Vrc2ElMjB0ZW1wbGV8ZW58MHwwfHx8MTc5NjcyMzYxOHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=P17a9jZ3e58",
     "https://pixabay.com/get/g293865ee0b6eb074709e3c03c691daa0c0c8320bdcbad9904ed4e2be4ca11da4d1ddf5ab109f15875fba8a87182488e0b0c9461af49ae188eaec929d6b0e3fac_1280.jpg#pixabay=8049048",
-    "https://pixabay.com/get/g697d9c0b99451a6ddbb2ea518809a97e50086e3ee6ee9f6f9f50bf07acdf7952ebaf4c95ef27cd45bfc4732eb2e63f6e9fc7725a807cd7df463ffb07bd61b451_1280.jpg#pixabay=140420"
+    "https://pixabay.com/get/g697d9c0b99451a6ddbb2ea518809a97e50086e3ee6ee9f6f9f50bf07acdf7952ebaf4c95ef27cd45bfc4732eb2e63f6e9fc7725a807cd7df463ffb07bd61b451_1280.jpg#pixabay=140420",
+    "https://pixabay.com/get/gcde30bc78771cca906925811f822fb8393b92ad03e1a42d3781c6bcaefe73f5c5ebd61f238d0bd1a374a3c9dcf7fcb887a241cf4f8b95815b892ba8da5d95370_1280.jpg#pixabay=775512",
+    "https://pixabay.com/get/gaf70ca25e65e825b41a9e3471ad355cd17f3fc692132d7b18b74a24fe90f537afc6236012ac4908d77e36f4136965210ba07e41f595f5ff10f9ece50639a1aa5_1280.jpg#pixabay=3978354"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -3134,7 +3154,9 @@
     "https://cdn.pixabay.com/video/2020/05/09/38590-418590043_large.mp4",
     "https://cdn.pixabay.com/video/2017/01/24/7503-200794609_large.mp4",
     "https://cdn.pixabay.com/video/2020/04/10/35629-407701600_large.mp4",
-    "https://cdn.pixabay.com/video/2019/12/21/30423-381526071_large.mp4"
+    "https://cdn.pixabay.com/video/2019/12/21/30423-381526071_large.mp4",
+    "https://cdn.pixabay.com/video/2020/11/27/57566-484931193_large.mp4",
+    "https://cdn.pixabay.com/video/2018/07/30/17562-282616388_large.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -3321,6 +3343,7 @@
     "https://prod-1.storage.jamendo.com/?trackid=171147&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=2040809&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32"
   ],
   "topicPhotographers": {
