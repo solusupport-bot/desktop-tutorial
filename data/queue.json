@@ -70569,8 +70569,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-05T22:48:21.753Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18231922930327979"
+      }
+    },
     "createdAt": "2026-12-05T03:52:14.790Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -70589,7 +70593,8 @@
       "checkedAt": "2026-12-05T03:52:02.160Z",
       "pattern": "E"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-08T09:52:45.207Z"
   },
   {
     "id": "8479d5fe-2201-4784-9dbc-0378f2d7a5e3",
@@ -73151,8 +73156,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-08T06:19:21.893Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835425209290014720",
+        "url": "https://landinkorea.tumblr.com/post/835425209290014720"
+      }
+    },
     "createdAt": "2026-12-07T08:10:52.126Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -73169,7 +73179,8 @@
       "checkedAt": "2026-12-07T08:10:41.709Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-08T09:52:45.645Z"
   },
   {
     "id": "8e15c505-9a42-4fe6-bc09-0d8a16d00e62",
