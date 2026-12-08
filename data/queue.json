@@ -73744,5 +73744,96 @@
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body"
+  },
+  {
+    "id": "66aafa4f-5fd5-43ce-8524-1fcbed485ef5",
+    "text": "Do I have to buy a ticket for the N Seoul Tower observation deck to get a great view?\n\nNo—you can enjoy a stunning Seoul view for free from the plaza at the top of Namsan, no deck ticket needed.\n\nTake the marked hiking trail from Myeongdong; it reaches the summit in 30‑40 minutes, and the cable car is optional. Sunset draws crowds, so visit early afternoon or right after opening to avoid the busiest times. Which free spot at N Seoul Tower impressed you most? Open the Land in Korea link in my profile for more.\n\n🇯🇵 N 서울타워の展望台のチケットは必要ですか? いいえ、無料のナムサンの広場から素晴らしいソウル景色を楽しむことができます。\n\n🇨🇳 是否需要购买N 서울塔观景台的门票才能看到美景? 不需要，免费的南山广场可以看到很棒的景色。\n\n🇹🇼 是否需要購買N 韓國塔觀景台門票才能看到美景? 不需要，免費的南山廣場可以看到很棒的景色。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-08T10:47:00.015Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-08T00:53:59.074Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "N Seoul Tower (Namsan)",
+    "qualityGate": {
+      "pass": true,
+      "reason": "관련 내용이며 문장이 자연스럽고 사실도 신뢰할 수 있어 통과",
+      "model": "groq",
+      "checkedAt": "2026-12-08T00:53:53.374Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1f698c12-5b44-47cf-9909-b84423f2e3fd",
+    "text": "Can I visit Haeundae Beach and Gamcheon Culture Village in a single day after arriving from Seoul?\n\nNo – they sit at opposite ends of Busan, so a realistic one‑day plan forces you to choose just one.\n\nHaeundae offers a long seafront of restaurants, while Gamcheon’s colorful hillside homes are reached via many stairs. If you try both, you’ll lose time on the 2.5‑3 h KTX ride and get exhausted on steep slopes; book ahead in summer. Which would you pick for a day trip, beach or art? Open the Land in Korea link in my profile for the full guide.\n\n🇯🇵 バスンで1日で海雲台と甘川文化村を訪れるのは難しい?\n\n🇨🇳 在韩国旅游时，是否可以在一天内从首尔到达并游览海云台和甘川文化村?\n\n🇹🇼 在韓國旅遊時，是否可以在一天內從首爾到達並遊覽海雲台和甘川文化村?",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796691262041-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796691262041-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-08T05:16:19.469Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-08T00:54:41.294Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g805c6d58db509858d55f38aabb300a037345895911bc843be01046f90c4104739ec3993fd7e4eae633be644c481c70f3018545a60ab3ac47450ba6fef23b1dd4_1280.jpg#pixabay=3228264",
+      "https://images.unsplash.com/photo-1777970464085-f446572e231f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8OXx8c291dGglMjBrb3JlYSUyMGdhbWNoZW9uJTIwY3VsdHVyZSUyMHZpbGxhZ2UlMjBidXNhbiUyMGtvcmVhJTIwY29sb3JmdWwlMjBob3VzZXN8ZW58MHwwfHx8MTc5NjY5MTI1Mnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=OYhj6NJB4kY",
+      "https://pixabay.com/get/g711804a5122ea1d5dc53136e2dbb78bb7d5f1baf6889e9e96793fb79de53c97d0adc0769b93e8ed0d84c43ea68c8fb2ea755c1f379f51dfa3aaf552db2af9377_1280.jpg#pixabay=5921159"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 사실도 합리적이라 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-08T00:54:09.532Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "a3d8dd94-ce4a-4cb6-bad0-c63b7687db8d",
+    "text": "Can I open a bank account at a Seoul branch right after landing at Incheon Airport without my ARC?\n\nSeoul branches will ask for your Alien Registration Card first; without it you only get a limited passport‑only account.\n\nYou also need a Korean phone number in your name to activate online banking and pass identity verification. Head to a foreign‑customer desk—often near Hongdae or other university areas—and bring passport, ARC receipt, address proof, and phone. What surprised you most when opening your first Korean bank account? Open the Land in Korea link in my profile for more.\n\n🇯🇵 インチョン空港で着陸したあとに、ソウル支店で銀行口座を開くことはできるか？ソウル支店は、外国人登録証明書がなければ限定されたパスポート専用口座しか開けられない。オンライン銀行を活用したり、ID認証を通過するには、自分の名前で電話番号が必要だ。外国人専用窓口に進むとよい。一般的に、弘大や大学のあるエリア近くにあり、パスポート、外国人登録証明書の受領証明書、住所の証明書、電話番号を持って行け。\n\n🇨🇳 我在仁川机场着陆后，在首尔 branch 开通银行账户是可以的吗？首尔 branch 会要求你的外国人注册证书，如果没有的话， 只能开通一个有限的护照账户。为了激活在线银行和通过身份验证，需要在你的名字里有一个韩国电话号码。去外国客户窗口（通常在弘大或其他大学区附近）带上护照、外国人注册证书的收据、地址证明和电话。\n\n🇹🇼 我在仁川機場着陸後，在首爾 branch 開通銀行帳戶是可以的嗎？首爾 branch 會要求你的外國人註冊證書，如果沒有的話， 只能開通一個有限的護照帳戶。為了激活線上銀行和通過身份驗證，需要在你的名字裡有一個韓國電話號碼。去外國客戶窗口（通常在弘大或其他大學區附近）帶上護照、外國人註冊證書的收據、地址證明和電話。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-08T01:07:51.640Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-08T00:54:53.471Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Opening a Korean bank account as a foreigner — and why your ARC and phone number come first",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 자연스러운 문장으로 유용한 정보를 제공하고 있다",
+      "model": "groq",
+      "checkedAt": "2026-12-08T00:54:47.521Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
