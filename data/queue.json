@@ -71379,8 +71379,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-07T04:23:39.171Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18100605986676555"
+      }
+    },
     "createdAt": "2026-12-06T07:25:52.795Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -71400,7 +71404,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-06T07:25:34.374Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-08T21:54:13.356Z"
   },
   {
     "id": "f2735a3c-8aa3-44ef-91ac-1b63542b75d3",
@@ -74552,8 +74557,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-08T21:07:47.983Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "18121939441791332"
+      }
+    },
     "createdAt": "2026-12-08T19:55:03.188Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -74569,6 +74578,7 @@
       "model": "groq",
       "checkedAt": "2026-12-08T19:54:45.447Z",
       "pattern": "A"
-    }
+    },
+    "processedAt": "2026-12-08T21:54:49.769Z"
   }
 ]
