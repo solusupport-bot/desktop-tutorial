@@ -73081,8 +73081,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-08T03:48:56.605Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n45hhf3y3z2e",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n45hhf3y3z2e"
+      }
+    },
     "createdAt": "2026-12-07T08:10:52.052Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -73099,7 +73104,8 @@
       "checkedAt": "2026-12-07T08:10:41.709Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-08T08:44:46.759Z"
   },
   {
     "id": "dbba8db3-ba5e-4573-8532-6ff2bde91be6",
@@ -73109,8 +73115,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-08T04:22:07.655Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117749808359405482",
+        "url": "https://mastodon.social/@landinkorea/117749808359405482"
+      }
+    },
     "createdAt": "2026-12-07T08:10:52.091Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -73127,7 +73138,8 @@
       "checkedAt": "2026-12-07T08:10:41.709Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-08T08:44:54.542Z"
   },
   {
     "id": "fc70cdca-5c64-4647-932d-3f17dc302d6c",
