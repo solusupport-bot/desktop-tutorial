@@ -72530,7 +72530,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-08T05:22:29.326Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-07T07:57:40.083Z",
     "approved": true,
@@ -72554,7 +72554,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-07T07:57:27.046Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "55930c60-3e02-4d23-8dd6-08f1cb38f8e6",
@@ -72567,7 +72568,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-08T05:54:54.789Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-07T07:57:40.124Z",
     "approved": true,
@@ -72591,7 +72592,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-07T07:57:27.046Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "3664386d-4970-48a7-a20a-2a30d86c9d37",
@@ -72958,7 +72960,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-08T03:49:32.384Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-07T08:03:40.670Z",
     "approved": true,
@@ -72982,7 +72984,8 @@
       ],
       "checkedAt": "2026-12-07T08:03:07.196Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "1ca8c93f-d8e9-4d6a-97c8-f0893450d401",
@@ -72992,7 +72995,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-08T04:23:42.799Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-07T08:03:40.712Z",
     "approved": true,
@@ -73016,7 +73019,8 @@
       ],
       "checkedAt": "2026-12-07T08:03:07.196Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "6184e40a-b8d7-4b0b-a5d7-c320819aa56d",
