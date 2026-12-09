@@ -73493,7 +73493,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-08T01:15:20.129Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-07T08:12:30.678Z",
     "approved": true,
@@ -73644,7 +73644,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-08T01:07:23.968Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-07T08:13:23.291Z",
     "approved": true,
@@ -73666,7 +73666,8 @@
       "checkedAt": "2026-12-07T08:12:49.798Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "9d307c77-5d5e-44d2-8d14-e5e290eb4f57",
@@ -73957,7 +73958,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-08T01:07:51.640Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-08T00:54:53.471Z",
     "approved": true,
@@ -73975,7 +73976,8 @@
       "checkedAt": "2026-12-08T00:54:47.521Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "6302a4b7-b502-41fd-b238-285200516bec",
