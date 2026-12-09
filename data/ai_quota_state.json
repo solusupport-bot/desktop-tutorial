@@ -20,8 +20,8 @@
     "markedAt": "2026-12-08T00:54:55.376Z"
   },
   "cloudflare": {
-    "until": "2026-12-09T00:00:00.000Z",
-    "reason": "@cf/google/gemma-4-26b-a4b-it: [{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Work",
-    "markedAt": "2026-12-08T12:52:59.136Z"
+    "until": "2026-12-10T00:00:00.000Z",
+    "reason": "AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue ",
+    "markedAt": "2026-12-09T00:51:22.617Z"
   }
 }
