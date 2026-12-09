@@ -74884,5 +74884,515 @@
     "rejectedAt": "2026-12-09T03:54:50.941Z",
     "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body"
+  },
+  {
+    "id": "07b0ccef-1277-4ca7-b43b-92a1e5b7f57c",
+    "text": "Lotte World Tower (롯데월드타워) in Jamsil is Korea's tallest building at 555 m and 123 floors, and it has drawn visitors since its observatory opened in April 2017.\n\nSeoul Sky (서울스카이) fills floors 117 to 123: the Sky Shuttle double-deck elevator reaches the 117th floor in about one minute, and the Sky Deck glass floor is listed by Guinness World Records as the highest glass-floor observatory.\n\nOfficial prices are 33,000 won for adults (13+), 29,000 won for children, and 62,000 won for an all-ages Fast Pass that skips the line.\n\nHow much did this actually cost you on your trip?\n\n📷 AI-generated image",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796814565335-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796814565335-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T04:09:29.182Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:09:26.093Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796814559721.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:09:23.484Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:09:26.072Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1ee88cf4-83b0-4714-a4e4-14726dea4ec0",
+    "text": "Lotte World Tower (롯데월드타워) in Jamsil is Korea's tallest building at 555 m and 123 floors, and it has drawn visitors since its observatory opened in April 2017.\n\nSeoul Sky (서울스카이) fills floors 117 to 123: the Sky Shuttle double-deck elevator reaches the 117th floor in about one minute, and the Sky Deck glass floor is listed by Guinness World Records as the highest glass-floor observatory.\n\nOfficial prices are 33,000 won for adults (13+), 29,000 won for children, and 62,000 won for an all-ages Fast Pass that skips the line.\n\nHow much did this actually cost you on your trip?\n\n📷 AI-generated image",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796814565335-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796814565335-v0-0.jpg"
+    ],
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-10T04:38:29.023Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:09:26.147Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796814559721.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:09:23.484Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:09:26.124Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "4e642141-dd66-4e25-8eaa-600a059c94bb",
+    "text": "Lotte World Tower (롯데월드타워) in Jamsil is Korea's tallest building at 555 m and 123 floors, and it has drawn visitors since its observatory opened in April 2017.\n\nSeoul Sky (서울스카이) fills floors 117 to 123: the Sky Shuttle double-deck elevator reaches the 117th floor in about one minute, and the Sky Deck glass floor is listed by Guinness World Records as the highest glass-floor observatory.\n\nOfficial prices are 33,000 won for adults (13+), 29,000 won for children, and 62,000 won for an all-ages Fast Pass that skips the line.\n\nHow much did this actually cost you on your trip?\n\n📷 AI-generated image",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796814565335-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796814565335-v0-0.jpg"
+    ],
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-10T05:12:05.005Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:09:26.237Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796814559721.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:09:23.484Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:09:26.216Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "ece3bc85-78e4-4647-8ec6-361085567fcb",
+    "text": "Lotte World Tower (롯데월드타워) in Jamsil is Korea's tallest building at 555 m and 123 floors, and it has drawn visitors since its observatory opened in April 2017.\n\n1. Seoul Sky (서울스카이) fills floors 117 to 123: the Sky Shuttle double-deck elevator reaches the 117th floor in about one minute, and the Sky Deck glass floor is listed by Guinness World Records as the highest glass-floor observatory.\n2. Official prices are 33,000 won for adults (13+), 29,000 won for children, and 62,000 won for an all-ages Fast Pass that skips the line.\n\n📷 AI-generated image",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796814565335-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796814565335-v0-0.jpg"
+    ],
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-10T07:10:52.605Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:09:26.274Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796814559721.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:09:23.484Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:09:26.255Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d1f7370f-5db2-4f04-a521-d608da9ac4b7",
+    "text": "Hwaseong Fortress isn't a ruin you view from outside — it's a UNESCO World Heritage fortress wall you actually walk along, built in 1796 and still encircling much of old Suwon city.\n\nThe full wall walk covers several kilometers with gates, command posts, and watchtowers along the way, and most visitors underestimate how long the full loop takes.\n\nHwaseong Haenggung, a temporary palace within the fortress grounds, hosts historical reenactment ceremonies on select days worth checking before you go.\n\nHow much did this actually cost you on your trip?",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T16:25:57.881Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:09:50.195Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Suwon Hwaseong Fortress",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-09T11:09:48.680Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:09:50.175Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "a832ed0f-6e6f-414d-924c-b4b21744502b",
+    "text": "Hwaseong Fortress isn't a ruin you view from outside — it's a UNESCO World Heritage fortress wall you actually walk along, built in 1796 and still encircling much of old Suwon city.\n\nThe full wall walk covers several kilometers with gates, command posts, and watchtowers along the way, and most visitors underestimate how long the full loop takes.\n\nHwaseong Haenggung, a temporary palace within the fortress grounds, hosts historical reenactment ceremonies on select days worth checking before you go.\n\nHow much did this actually cost you on your trip?",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-09T16:59:34.191Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T11:09:50.233Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Suwon Hwaseong Fortress",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-09T11:09:48.680Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "8270fca1-88d1-46dd-b5bc-0d484f427870",
+    "text": "Hwaseong Fortress isn't a ruin you view from outside — it's a UNESCO World Heritage fortress wall you actually walk along, built in 1796 and still encircling much of old Suwon city.\n\nThe full wall walk covers several kilometers with gates, command posts, and watchtowers along the way, and most visitors underestimate how long the full loop takes.\n\nHwaseong Haenggung, a temporary palace within the fortress grounds, hosts historical reenactment ceremonies on select days worth checking before you go.\n\nHow much did this actually cost you on your trip?",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-09T17:26:34.149Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T11:09:50.271Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Suwon Hwaseong Fortress",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-09T11:09:48.680Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "37f31a57-493a-4557-b37d-0848f0f8a063",
+    "text": "Hwaseong Fortress isn't a ruin you view from outside — it's a UNESCO World Heritage fortress wall you actually walk along, built in 1796 and still encircling much of old Suwon city.\n\n1. The full wall walk covers several kilometers with gates, command posts, and watchtowers along the way, and most visitors underestimate how long the full loop takes.\n2. Hwaseong Haenggung, a temporary palace within the fortress grounds, hosts historical reenactment ceremonies on select days worth checking before you go.",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-09T19:30:23.785Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T11:09:50.309Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Suwon Hwaseong Fortress",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-09T11:09:48.680Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "3d3039ed-7908-4a91-8e88-354dbfa7663a",
+    "text": "Hahoe Village sits in an S-shaped bend of the Nakdonggang River in Andong.\n\nIt is a Pungsan Ryu clan village where tiled yangban houses and thatched commoners' homes still stand side by side and many are still lived in.\n\nUNESCO listed it in 2010 together with Yangdong as the Historic Villages of Korea. How much did this actually cost you on your trip? 📷 AI-generated image\n\n🇯🇵 河回（ハフェ）村は、安東（アンドン）にある洛東江（ナクトンガン）のS字型の湾曲部に位置しています。ここは豊山柳氏の氏族村で、瓦葺きの両班の家々と茅葺きの庶民の家々が今でも隣り合って建っており、その多くが今でも住まわれています。ユネスコは2010年に、この村を良洞村とともに韓国の歴史村として登録しました。この旅行で実際にいくらかかりましたか？\n\n🇨🇳 河回村坐落在安东洛东江的S形弯道处。这是一个丰山柳氏宗族村落，青瓦屋顶的两班宅邸和茅草屋顶的平民住宅仍然毗邻而立，其中许多至今仍有人居住。2010年，联合国教科文组织将它与良洞村一起列为韩国历史村落。这次旅行你实际花了多少钱？\n\n🇹🇼 河回村坐落在安東洛東江的 S 形彎道上。這裡是一個豐山柳氏宗族的村落，瓦頂的兩班房屋與茅草屋頂的平民住宅仍毗鄰而立，其中許多至今仍有人居住。2010 年，聯合國教科文組織將它與良洞村一同列為韓國歷史村落。這次旅行實際上花費了多少錢？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796814601995-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796814601995-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T02:17:08.274Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:10:18.328Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796814594836.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Andong Hahoe Village from Seoul: the KTX-Eum, the bus to the village, and the mask dance schedule",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:09:58.312Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:10:18.308Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d4892ce3-1143-41d4-a556-322054e897b3",
+    "text": "Hahoe Village sits in an S-shaped bend of the Nakdonggang River in Andong.\n\nIt is a Pungsan Ryu clan village where tiled yangban houses and thatched commoners' homes still stand side by side and many are still lived in.\n\nUNESCO listed it in 2010 together with Yangdong as the Historic Villages of Korea.\n\nHow much did this actually cost you on your trip?\n\n📷 AI-generated image\n\n🇯🇵 河回（ハフェ）村は、安東（アンドン）の洛東江（ナクトンガン）がS字型に蛇行する湾曲部に位置しています。ここは豊山柳氏の氏族村で、瓦葺きの両班の家々と茅葺きの庶民の家屋が今も隣り合って建っており、その多くが今も住居として使われています。ユネスコは2010年に、この村を良洞村とともに韓国の歴史村として登録しました。この旅行で実際にいくらかかりましたか？\n\n🇨🇳 河回村坐落在安东洛东江的S形弯道处。这是一个丰山柳氏宗族村落，青瓦屋顶的两班住宅和茅草屋顶的平民住宅仍然毗邻而立，其中许多仍有人居住。2010年，联合国教科文组织将它与阳东村一起列为韩国历史村落。这次旅行你实际花了多少钱？\n\n🇹🇼 河回村位於安東洛東江的 S 形彎道上。這裡是一個豐山柳氏家族的村落，瓦頂的兩班住宅與茅草屋頂的平民住宅仍然並排而立，其中許多至今仍有人居住。2010 年，聯合國教科文組織將它與良洞村一同列為韓國歷史村落。這趟旅程實際上花費了多少錢？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796814601995-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796814601995-v0-0.jpg"
+    ],
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-10T02:48:09.328Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:10:18.376Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796814594836.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Andong Hahoe Village from Seoul: the KTX-Eum, the bus to the village, and the mask dance schedule",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:09:58.312Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:10:18.348Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "44543afb-b20e-4eb0-85f3-15a6563c4b29",
+    "text": "Hahoe Village sits in an S-shaped bend of the Nakdonggang River in Andong.\n\nIt is a Pungsan Ryu clan village where tiled yangban houses and thatched commoners' homes still stand side by side and many are still lived in.\n\nUNESCO listed it in 2010 together with Yangdong as the Historic Villages of Korea.\n\nHow much did this actually cost you on your trip?\n\n📷 AI-generated image\n\n🇯🇵 河回（ハフェ）村は、安東（アンドン）の洛東江（ナクトンガン）がS字型に蛇行する場所に位置しています。ここは豊山柳氏の氏族村で、瓦葺きの両班の家々と茅葺きの庶民の家々が今でも隣り合って建っており、その多くが今でも住まわれています。ユネスコは2010年に、この村を良洞村とともに韓国の歴史村として登録しました。この旅行で実際にいくらかかりましたか？\n\n🇨🇳 河回村坐落在安东洛东江的S形弯道处。这是一个丰山柳氏宗族村落，这里仍有瓦顶的两班住宅和茅草屋顶的平民住宅并排而立，其中许多仍有人居住。2010年，联合国教科文组织将它与良洞村一起列为韩国历史村落。这次旅行你实际花了多少钱？\n\n🇹🇼 河回村坐落在安東洛東江的 S 形彎道上。這裡是一個豐山柳氏家族的村落，瓦頂的兩班房屋與茅草屋頂的平民住宅仍並排而立，其中許多至今仍有人居住。2010 年，聯合國教科文組織將它與良洞村一同列為韓國歷史村落。這趟旅程實際上花費了多少錢？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796814601995-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796814601995-v0-0.jpg"
+    ],
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-10T03:16:08.889Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:10:18.420Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796814594836.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Andong Hahoe Village from Seoul: the KTX-Eum, the bus to the village, and the mask dance schedule",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:09:58.312Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:10:18.391Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "0dfb6677-2dca-4237-b270-585acb17d71f",
+    "text": "Hahoe Village sits in an S-shaped bend of the Nakdonggang River in Andong.\n\n1. It is a Pungsan Ryu clan village where tiled yangban houses and thatched commoners' homes still stand side by side and many are still lived in.\n2. UNESCO listed it in 2010 together with Yangdong as the Historic Villages of Korea.\n3. For the classic view of the whole river bend, go to Buyongdae Cliff on the opposite bank.\n\n📷 AI-generated image\n\n🇯🇵 河回（ハフェ）村は、安東（アンドン）にある洛東江（ナクトンガン）のS字型の湾曲部に位置しています。\n\n1. ここは豊山柳氏の氏族の村で、瓦葺きの両班の家々と茅葺きの庶民の家々が今も隣り合って建っており、その多くが今も住居として使われています。\n2. 2010年にユネスコは、この村を良洞村とともに韓国の歴史村として登録しました。\n3. 川の湾曲部全体を定番の角度から見るには、対岸の芙蓉台（プヨンデ）の崖に向かいましょう。\n\n🇨🇳 河回村坐落在安东洛东江的S形弯道处。\n\n1. 这里是丰山柳氏家族的村庄，青瓦屋顶的两班住宅和茅草屋顶的平民住宅仍然毗邻而立，其中许多仍有人居住。\n2. 2010年，联合国教科文组织将河回村与良洞村一同列为韩国历史村落。\n3. 若想欣赏整个河湾的经典景观，请前往对岸的芙蓉台崖。\n\n🇹🇼 河回村位於安東洛東江的 S 形彎道上。\n\n1. 這是一個豐山柳氏宗族村落，瓦頂的兩班住宅與茅草屋頂的平民住宅仍並排而立，其中許多仍有人居住。\n2. 2010 年，聯合國教科文組織將河回村與良洞村一同列為韓國歷史村落。\n3. 若想欣賞整個河灣的經典景觀，請前往對岸的芙蓉臺懸崖。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796814601995-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796814601995-v0-0.jpg"
+    ],
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-10T05:15:55.337Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:10:18.456Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796814594836.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Andong Hahoe Village from Seoul: the KTX-Eum, the bus to the village, and the mask dance schedule",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:09:58.312Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:10:18.435Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "591aa1ac-eed4-4f46-bffd-ce4bcc50ddc0",
+    "text": "Templestay programs are booked on templestay.\n\ncom, run by the Cultural Corps of Korean Buddhism, and each program page sets its own price, schedule and refund rule.\n\nIn Seoul, Jogyesa's foreigner-focused day program meets at 10:00 for a temple tour and lotus lantern making and was listed at 10,000 won in November 2026. How much did this actually cost you on your trip?\n\n🇯🇵 寺泊プログラムは、韓国仏教文化団が運営するtemplestay.comで予約でき、各プログラムのページには、独自の料金、スケジュール、返金規則が記載されています。ソウルでは、曹渓寺の外国人向け日帰りプログラムが午前10時に集合し、寺院見学と蓮華灯づくりを行います。2026年11月時点の料金は10,000ウォンでした。実際、この体験にはいくらかかりましたか？\n\n🇨🇳 寺庙住宿体验项目在 templestay.com 上预订，由韩国佛教文化团运营，每个项目页面都设有自己的价格、日程安排和退款规则。在首尔，曹溪寺面向外国人的日间项目于上午 10 点开始，包括寺庙参观和莲花灯制作，2026 年 11 月的标价为 10,000 韩元。在您的行程中，这项活动实际花费了多少钱？\n\n🇹🇼 寺廟住宿體驗計畫可在 templestay.com 上預訂，由韓國佛教文化團體負責營運，每個計畫頁面都會列出各自的價格、行程和退款規則。在首爾，曹溪寺針對外國人的一日行程於上午 10 點集合，進行寺廟導覽和蓮花燈製作，2026 年 11 月的價格為 1 萬韓元。在您的旅程中，這項活動實際上花費了多少錢？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T01:41:01.561Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:10:42.221Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:10:26.703Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:10:42.201Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "5a2a4d7d-b198-44d1-a62f-589908816984",
+    "text": "Templestay programs are booked on templestay.\n\ncom, run by the Cultural Corps of Korean Buddhism, and each program page sets its own price, schedule and refund rule.\n\nIn Seoul, Jogyesa's foreigner-focused day program meets at 10:00 for a temple tour and lotus lantern making and was listed at 10,000 won in November 2026.\n\nHow much did this actually cost you on your trip?\n\n🇯🇵 テンプルステイプログラムは、韓国仏教文化団が運営するtemplestay.comで予約でき、各プログラムのページには、独自の料金、スケジュール、返金規則が記載されています。ソウルでは、曹渓寺の外国人向け日帰りプログラムが午前10時に集合し、寺院見学と蓮華灯づくりを行います。2026年11月の時点では、料金は10,000ウォンでした。実際、この体験にはいくらかかりましたか？\n\n🇨🇳 寺庙住宿体验项目在 templestay.com 上预订，由韩国佛教文化团运营，每个项目页面都设有自己的价格、日程安排和退款规则。在首尔，曹溪寺面向外国人的日间项目于上午 10 点集合，开展寺庙参观和莲花灯制作活动，2026 年 11 月的标价为 10,000 韩元。在您的行程中，这实际上花费了多少钱？\n\n🇹🇼 寺廟住宿體驗計畫可在 templestay.com 上預訂，由韓國佛教文化團體負責營運，每個計畫頁面都會列出各自的價格、行程和退款規定。在首爾，曹溪寺針對外國人的一日體驗行程於上午 10 點集合，參加者將參觀寺廟並製作蓮花燈。2026 年 11 月的行程價格為 1 萬韓元。在您的旅程中，這項活動實際上花費了多少錢？",
+    "imageUrl": null,
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-10T02:09:30.374Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:10:42.277Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:10:26.703Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:10:42.257Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "f3c6dab4-4398-458b-9346-b2190b5b726d",
+    "text": "Templestay programs are booked on templestay.\n\ncom, run by the Cultural Corps of Korean Buddhism, and each program page sets its own price, schedule and refund rule.\n\nIn Seoul, Jogyesa's foreigner-focused day program meets at 10:00 for a temple tour and lotus lantern making and was listed at 10,000 won in November 2026.\n\nHow much did this actually cost you on your trip?\n\n🇯🇵 寺泊プログラムは、韓国仏教文化団が運営するtemplestay.comで予約でき、各プログラムのページには、独自の料金、スケジュール、返金規則が記載されています。ソウルでは、曹渓寺の外国人向け日帰りプログラムが午前10時に集合し、寺院の見学と蓮華灯づくりを行います。2026年11月の時点では、料金は10,000ウォンでした。実際、この体験にはいくらかかりましたか？\n\n🇨🇳 寺庙住宿体验项目在 templestay.com 上预订，由韩国佛教文化团运营，每个项目页面都设有自己的价格、日程安排和退款规则。在首尔，曹溪寺面向外国人的日间项目于上午 10 点集合，开展寺庙参观和莲花灯制作活动，2026 年 11 月的标价为 10,000 韩元。在您的行程中，这项活动实际花费了多少钱？\n\n🇹🇼 寺廟住宿體驗計畫可在 templestay.com 上預訂，由韓國佛教文化團體負責營運，每個計畫頁面都會列出各自的價格、行程和退款規則。在首爾，曹溪寺針對外國人的一日行程於上午 10 點集合，進行寺廟參觀和蓮花燈製作，2026 年 11 月的報價為 1 萬韓元。在您的旅程中，這項活動實際上花費了多少錢？",
+    "imageUrl": null,
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-10T02:41:25.207Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:10:42.316Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:10:26.703Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:10:42.295Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "3bf3c3f0-6867-441f-8e67-8e05f97adb05",
+    "text": "Templestay programs are booked on templestay.\n\n1. com, run by the Cultural Corps of Korean Buddhism, and each program page sets its own price, schedule and refund rule.\n2. In Seoul, Jogyesa's foreigner-focused day program meets at 10:00 for a temple tour and lotus lantern making and was listed at 10,000 won in November 2026.\n3. Bongeunsa's overnight stay was listed at 120,000 won and opens bookings one month ahead.\n\n🇯🇵 寺泊プログラムは、templestay.\n\n1. comで行われます。このサイトは韓国仏教文化団が運営しており、各プログラムのページには、それぞれの料金、スケジュール、返金規則が記載されています。\n2. ソウルでは、曹渓寺の外国人向け日帰りプログラムが午前10時に集合し、寺院見学と蓮華灯づくりを行います。2026年11月時点の料金は10,000ウォンでした。\n3. 奉恩寺の宿泊は120,000ウォンで、1か月前から予約受付を開始します。\n\n🇨🇳 寺庙住宿体验项目在 templestay.\n\n1. com 上预订，该网站由韩国佛教文化团运营，每个项目页面都设有各自的价格、日程安排和退款规则。\n2. 在首尔，曹溪寺面向外国人的日间体验项目于上午 10 点开始，包括寺庙参观和莲花灯制作，2026 年 11 月的标价为 10,000 韩元。\n3. 奉恩寺的住宿价格为 12 万韩元，提前一个月开放预订。\n\n🇹🇼 寺廟住宿體驗計畫可在 templestay.\n\n1. com 上預訂，該網站由韓國佛教文化團體負責營運，每個行程頁面都會列出各自的價格、時間表和退款規則。\n2. 在首爾，曹溪寺針對外國人的一日體驗行程於上午 10 點集合，進行寺廟參觀和蓮花燈製作，2026 年 11 月的價格為 1 萬韓元。\n3. 奉恩寺的過夜住宿定價為 12 萬韓元，並提前一個月開放預訂。",
+    "imageUrl": null,
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-10T04:38:48.290Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T11:10:42.354Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T11:10:26.703Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T11:10:42.333Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
   }
 ]
