@@ -73119,8 +73119,12 @@
       "threads"
     ],
     "scheduledAt": "2026-12-08T03:22:28.017Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17912733033600913"
+      }
+    },
     "createdAt": "2026-12-07T08:10:52.010Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -73137,7 +73141,8 @@
       "checkedAt": "2026-12-07T08:10:41.709Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-09T15:52:48.805Z"
   },
   {
     "id": "7c29274b-7b5b-4dab-bbdc-7f0872f5ff40",
