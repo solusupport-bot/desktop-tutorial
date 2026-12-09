@@ -75711,5 +75711,94 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-09T21:27:42.518Z",
     "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "e80b7b25-433b-4042-8cd4-1ccc5c17a1b1",
+    "text": "Is a solo traveler turned away at a busy Hongdae lunch line when ordering budae jjigae?\n\nMost Korean BBQs and stews list “2인분부터” – a two‑serving minimum – so single diners are often politely refused.\n\nSeek out ‘honbap’ spots or small stalls; they serve solo portions like a single bibimbap bowl or a solo ramyeon. In rush hour, call ahead or pick a chain that advertises single portions to avoid the wait and the turn‑away. What solo‑dining surprise have you faced in Korea? Open the Land in Korea link in my profile.\n\n🇯🇵 多くの韓国焼肉は2人前が最低なので、一人客は『本飯』や単品提供店を探すといいです。\n\n🇨🇳 大多数韩式烧烤要求至少两份，单人用餐请找本饭或单份店。\n\n🇹🇼 大多數韓式燒烤要求至少兩份，單人用餐請找本飯或單份店。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T23:35:11.396Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T23:26:10.663Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Eating alone in Korea: which restaurants refuse solo diners and where honbap works",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽게 구성돼 있으며 과장된 사실이 없고 여행 정보로 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-09T23:26:06.262Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d0122525-a005-44a4-8a39-0e6428d5f524",
+    "text": "Insadong looks like a tourist strip until you realize it's Seoul's actual center for traditional Korean art, antiques, and hanji (traditional paper) — not a themed recreation.\n\nThe main street bans cars every Sunday, turning it into a full pedestrian zone with street performers and craft stalls.\n\nSsamziegil, a spiral-shaped shopping complex just off the main road, packs small design studios and craft shops into one building worth a dedicated stop.\n\nHow much did this actually cost you on your trip?",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T23:29:19.659Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T23:26:26.771Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Insadong traditional culture street",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T23:26:24.241Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T23:26:26.756Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "bc9bbb4f-8187-4c62-8a76-b7a6dc7595ed",
+    "text": "Driving is a real upgrade for some trips and a liability for others.\n\nJeju, the Gangwon coast, rural temples, and small-town markets are much easier with a car because bus frequencies drop off sharply outside cities.\n\nSeoul is the opposite case: traffic is heavy, street parking is essentially nonexistent, paid lots are expensive, and the subway will beat you door-to-door almost every time. How much did this actually cost you on your trip?\n\n🇯🇵 運転は、ある旅行では大きなメリットとなり、別の旅行ではデメリットとなることがあります。済州島、江原道の海岸、田舎の寺院、そして小さな町の市場は、車で行く方がはるかに便利です。なぜなら、都市部を離れるとバスの本数が急激に減るからです。ソウルはその正反対です。交通渋滞がひどく、路上駐車は事実上不可能で、有料駐車場は高価で、地下鉄ならほぼいつでもドアツードアで移動できます。今回の旅行で実際にいくら費用がかかりましたか？\n\n🇨🇳 对于某些行程来说，自驾游是一种真正的升级，而对于其他行程来说，自驾游则是一种负担。在济州岛、江原道海岸、乡村寺庙和小镇市场，开车出行要方便得多，因为在城市以外，公交车的班次会骤减。首尔的情况则截然相反：交通拥堵，路边停车位几乎不存在，付费停车场价格昂贵，而且地铁几乎每次都能比您更快地将您送到目的地。这次旅行您实际花了多少钱？\n\n🇹🇼 對於某些行程來說，開車是個很好的選擇，但對其他行程來說卻是個負擔。開車前往濟州島、江原道海岸、鄉間寺廟和小鎮市場會方便許多，因為出了市區，公車班次就大幅減少。首爾的情況則恰恰相反：交通擁擠，路邊幾乎沒有停車位，付費停車場價格昂貴，而且幾乎每次搭乘地鐵都能更方便地直達目的地。這趟旅程實際上花費了多少錢？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T23:32:34.792Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T23:26:38.695Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": false,
+      "reason": "첫 줄 규칙 위반: threads: 최근 30일 안에 쓴 첫 줄 재사용",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-09T23:26:33.572Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T23:26:38.680Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
