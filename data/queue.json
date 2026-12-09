@@ -72390,7 +72390,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-07T11:28:10.830Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-07T01:55:17.078Z",
     "approved": true,
@@ -74444,7 +74444,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-09T02:53:18.945Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-08T11:06:48.635Z",
     "approved": true,
@@ -74465,7 +74465,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-08T11:06:46.094Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "fb55d3b4-81ce-495c-a634-2fed2ea2c3f4",
