@@ -138,15 +138,15 @@
     },
     "mastodon_comment": {
       "attempts": [
-        "2026-12-07T22:59:22.377Z"
+        "2026-12-09T21:18:13.955Z"
       ],
       "successes": [
-        "2026-12-07T22:59:22.377Z"
+        "2026-12-09T21:18:13.955Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-07T22:59:22.377Z",
-      "lastSuccessAt": "2026-12-07T22:59:22.377Z"
+      "lastAttemptAt": "2026-12-09T21:18:13.955Z",
+      "lastSuccessAt": "2026-12-09T21:18:13.955Z"
     },
     "threads_reply": {
       "attempts": [
