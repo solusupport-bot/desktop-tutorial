@@ -74834,5 +74834,36 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "3e4d42ad-9b72-488b-82ff-496ff4d8643a",
+    "text": "Seoul's city buses are color-coded and the colors actually mean something: blue buses run long trunk routes across the city, green buses are shorter neighborhood feeders connecting to subway stations, yellow buses circulate within a small downtown area, and red buses are wide-stop express routes out to Gyeonggi suburbs.\n\nRed buses cost noticeably more and sometimes require every passenger to be seated.\n\nOther cities use their own schemes — Busan, Daegu, and Incheon each have separate systems — so don't assume Seoul's colors apply nationwide.\n\nWorth knowing before you land? Reply with what surprised you.\n\n📖 Full guide: https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🎬 Video source: Pixabay\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796788488998-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-10T00:03:10.319Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T03:54:50.961Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2021/01/17/62173-502889074_large.mp4",
+    "videoAttribution": "Pixabay",
+    "topic": "Bus travel inside Korean cities: color codes, tag-off transfers, and why you must flag the bus",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T03:54:36.083Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T03:54:50.941Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
