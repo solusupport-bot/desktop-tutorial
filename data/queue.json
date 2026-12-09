@@ -74508,8 +74508,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-08T22:22:43.697Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "18392958046224533"
+      }
+    },
     "createdAt": "2026-12-08T17:18:14.185Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -74525,7 +74529,8 @@
       "model": "groq",
       "checkedAt": "2026-12-08T17:17:45.641Z",
       "pattern": "D"
-    }
+    },
+    "processedAt": "2026-12-09T01:54:09.157Z"
   },
   {
     "id": "cf91a11a-a439-4ef4-9949-c8c5ce8db4a9",
