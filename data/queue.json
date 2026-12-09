@@ -74795,5 +74795,38 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "615134a5-1580-477a-b0c4-5536591a0773",
+    "text": "Planning to celebrate at the summit of Seoraksan National Park with a bottle of makgeolli? Think again—it's not allowed.\n\nAlcohol is banned inside all Korean national parks, so no drinking on the trail or at the peak.\n\nInstead, locals refuel at the park’s base‑camp restaurants, grabbing pajeon, tofu stew or bibimbap after the hike. Also, check the Korea National Park Service site for seasonal trail closures—spring, autumn fire bans, and winter safety shuts. Agree, or did you find a different rule at another park? Open the Land in Korea link in our profile for more.\n\n🇯🇵 韓国のすべての国立公園ではアルコールが禁止されています。\n\n🇨🇳 韩国所有国家公园禁止饮酒。\n\n🇹🇼 韓國所有國家公園禁止飲酒。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796783429363-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796783429363-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T14:54:20.498Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T02:30:31.258Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1796541405437-09c606b6922b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTh8fHNvdXRoJTIwa29yZWElMjBidWtoYW5zYW4lMjBtb3VudGFpbiUyMGhpa2luZyUyMHNlb3VsJTIwa29yZWF8ZW58MHwwfHx8MTc5Njc4MzM3Nnww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=GvPaqsJ03j4"
+    ],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2020/04/02/34779-403432625_large.mp4",
+    "videoAttribution": null,
+    "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션이 지역 등산 문화와 계절별 트레일 폐쇄 정보를 제공해 주제와 관련성이 있어 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-09T02:29:56.335Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
