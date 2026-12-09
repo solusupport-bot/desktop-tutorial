@@ -75432,5 +75432,95 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-09T11:10:42.333Z",
     "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "90feba1d-1709-489d-b610-414829c6cc5e",
+    "text": "I arrived at Gyeongbokgung on Tuesday and the gates were locked—why is it closed?\n\nGyeongbokgung Palace is closed every Tuesday, the most common first‑timer mistake.\n\nThe royal guard ceremony runs only at set times, so check the schedule before you go. Wear a hanbok for free entry—one of the few genuine discounts in Seoul. What other palace rules surprised you? Open the Land in Korea link in the profile.\n\n🇯🇵 景福宮は毎週火曜日が休館です。\n\n🇨🇳 景福宫每周二闭馆。\n\n🇹🇼 景福宮每週二閉館。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796841407504-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796841407504-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T19:27:37.704Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T18:37:14.037Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gfadad18c460915dd49c9efc09ee537729d09e133a84209c30efca424e98fa63bc1d0c7043e820841a4637f7651f85d5d0ecac382ca092fd334b61a75713293f5_1280.jpg#pixabay=7648749",
+      "https://pixabay.com/get/ga68a2386391aca6c1531dcafbbbf8a913ab40a57f4b6f5b0eebde1e2bebb5dcb55af8a6ea46dcbe51b9791181eecff8b4c61953aba4d7b83f56b0060e6509932_1280.jpg#pixabay=7782837"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gyeongbokgung Palace",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant, natural, factually accurate and provides useful travel tips",
+      "model": "groq",
+      "checkedAt": "2026-12-09T18:36:40.863Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "2ef3ed28-7293-49ed-8db9-96f933fb4eac",
+    "text": "Think you must buy a ticket at N Seoul Tower to see Seoul’s skyline?\n\nThe free plaza at the tower’s base offers the same sweeping view without paying.\n\nA marked trail from Myeongdong climbs to the summit in 30‑40 minutes if you prefer a hike. Avoid the sunset crowd by visiting early afternoon or right after the tower opens. Did you know the view was free? When did you visit? Open the Land in Korea link in my profile for more.\n\n🇯🇵 Nソウルタワーの無料広場から、チケットなしで同じ景色が楽しめます。\n\n🇨🇳 N首尔塔底部免费广场可免费欣赏同样的全景。\n\n🇹🇼 N首爾塔底部免費廣場可免費欣賞同樣的全景。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T21:16:48.928Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T18:39:07.966Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "N Seoul Tower (Namsan)",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽으며 사실도 신뢰할 수 있어 여행 정보로 충분히 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-09T18:38:48.144Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "efe63c52-a236-4e14-91e7-df434fcd9525",
+    "text": "Planning to hit Haeundae Beach and Gamcheon Culture Village back‑to‑back in one morning and wondering if you’ll make it?\n\nYou need ~2.5 h KTX to Busan, then ~40 min subway to Haeundae and another ~30 min to Gamcheon on the opposite side.\n\nBoth spots deserve at least half a day each—Haeundae for beach time, Gamcheon for wandering its steep, colorful alleys. If you wear fancy shoes, you’ll struggle on Gamcheon’s steep stairs—pack comfy sneakers instead. Did you ever try squeezing both into a single day, and how did it go? Check the Land in Korea link in our profile.\n\n🇯🇵 釜山まで約2.5時間のKTX、海雲台へは地下鉄で約40分、甘川はさらに約30分かかります。\n\n🇨🇳 乘坐约2.5小时的KTX到釜山，地铁约40分钟到海云台，再约30分钟到甘川。\n\n🇹🇼 搭乘約2.5小時的KTX到釜山，地鐵約40分鐘到海雲台，再約30分鐘到甘川。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T22:19:22.310Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T18:39:52.552Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 여행에 유용한 정보를 제공합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-09T18:39:38.810Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
