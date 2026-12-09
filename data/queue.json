@@ -74094,7 +74094,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-09T07:53:26.545Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-08T10:56:11.467Z",
     "approved": true,
@@ -74112,7 +74112,8 @@
       "checkedAt": "2026-12-08T10:54:28.408Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "f75ec8df-a547-4d40-aedb-c58b48a1f256",
