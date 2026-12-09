@@ -75159,7 +75159,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-09T19:30:23.785Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-09T11:09:50.309Z",
     "approved": true,
@@ -75179,7 +75179,8 @@
       ],
       "checkedAt": "2026-12-09T11:09:48.680Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "3d3039ed-7908-4a91-8e88-354dbfa7663a",
@@ -75444,7 +75445,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-09T19:27:37.704Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-09T18:37:14.037Z",
     "approved": true,
@@ -75465,7 +75466,8 @@
       "checkedAt": "2026-12-09T18:36:40.863Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "2ef3ed28-7293-49ed-8db9-96f933fb4eac",
