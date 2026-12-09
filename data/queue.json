@@ -72284,7 +72284,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-07T13:24:55.702Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-07T00:52:50.114Z",
     "approved": true,
@@ -72304,7 +72304,8 @@
       "checkedAt": "2026-12-07T00:52:39.958Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "fdb6714a-155f-40eb-8139-13d1d086b6a4",
@@ -72463,7 +72464,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-07T13:37:00.871Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-07T01:56:15.688Z",
     "approved": true,
@@ -74030,7 +74031,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-09T05:28:04.874Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-08T10:56:11.357Z",
     "approved": true,
@@ -74048,7 +74049,8 @@
       "checkedAt": "2026-12-08T10:54:28.408Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "b133c91e-39b4-4f49-920b-364f763505b7",
@@ -74058,7 +74060,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-09T05:54:40.653Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-08T10:56:11.413Z",
     "approved": true,
@@ -74076,7 +74078,8 @@
       "checkedAt": "2026-12-08T10:54:28.408Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "574db19b-b3da-44e3-9cdf-d5125b47d51a",
@@ -74548,7 +74551,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-09T00:00:41.480Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-08T18:54:48.868Z",
     "approved": true,
