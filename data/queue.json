@@ -74412,7 +74412,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-09T02:18:21.784Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-08T11:06:48.590Z",
     "approved": true,
@@ -74433,7 +74433,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-08T11:06:46.094Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "b51a0c09-8e7d-43a3-a211-788a985bf72f",
