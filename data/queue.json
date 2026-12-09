@@ -74769,7 +74769,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-09T21:59:33.789Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-09T01:56:48.836Z",
     "approved": true,
@@ -74787,7 +74787,8 @@
       "checkedAt": "2026-12-09T01:55:44.978Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "7b6ae973-0240-479b-986c-9c7a63d0eff0",
@@ -75506,7 +75507,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-09T22:19:22.310Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-09T18:39:52.552Z",
     "approved": true,
@@ -75524,7 +75525,8 @@
       "checkedAt": "2026-12-09T18:39:38.810Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "0a4e5630-2472-4820-a018-0f5e09eb4638",
@@ -75627,7 +75629,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-09T22:40:39.149Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-09T21:27:06.402Z",
     "approved": true,
