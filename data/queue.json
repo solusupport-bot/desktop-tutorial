@@ -75524,5 +75524,96 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "0a4e5630-2472-4820-a018-0f5e09eb4638",
+    "text": "Trying to join a Secret Garden tour at Changdeokgung and see only a few spots left—what's the booking rule?\n\nBookings open at 10 a.m. KST exactly six days ahead; 50% sold online, the rest on-site that day.\n\nThe garden fee is ₩5,000 for adults (₩2,500 for ages 7-18) on top of the palace entry ₩3,000. Arrive early for the on-site half; the gate caps at 100 people, so missing the 10 a.m. slot means waiting hours. Did you miss the online window before? Check the Land in Korea link in our profile for the full guide.\n\n🇯🇵 予約はKST午前10時、ちょうど6日前から開始です。\n\n🇨🇳 预约在韩国时间上午10点，恰好提前6天开放。\n\n🇹🇼 預約在韓國時間上午10點，恰好提前6天開放。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T20:17:49.521Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T19:56:19.898Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Changdeokgung Secret Garden: how the timed Huwon tickets actually work",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스러우며 사실도 신뢰할 만해 여행 정보로 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-09T19:56:14.788Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c66ff5cc-0b1b-496b-ab48-ff35506a1a2e",
+    "text": "Don't book KTX yet if you're heading to Chuncheon from Seoul—most travelers think it's the fastest.\n\nMugunghwa or ITX‑Saemaeul from Seoul Station reaches Chuncheon in about the same time, and they're far cheaper.\n\nTickets are easy to grab on the Korail website or the Korail Talk app, and seats rarely sell out. Only choose KTX if your destination is on the KTX line; otherwise you waste extra transfer time. Which train did you end up taking for your Seoul day‑trip? Open the Land in Korea link in my profile for more tips! 📷 AI-generated image\n\n🇯🇵 KTXよりムグンファやITX‑サエマウルが同じ所要時間で格安です。\n\n🇨🇳 木槿花或ITX‑Saemaeul列车与KTX同程更便宜。\n\n🇹🇼 木槿花或ITX‑Saemaeul列車與KTX同程更便宜。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796846208715-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796846208715-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T20:44:42.476Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T19:57:03.180Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796846184012.jpg",
+      "https://images.unsplash.com/photo-1752807642399-a0ed21e5d170?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8OXx8c291dGglMjBrb3JlYSUyMGtvcmVhbiUyMGludGVyY2l0eSUyMHRyYWluJTIwaW50ZXJpb3IlMjBzZWF0c3xlbnwwfDB8fHwxNzk2ODQ2MjA1fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=EYWTa_6J03o"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제인 정기열차(무궁화·ITX‑새마을)로 서울‑춘천 당일치기에 대한 내용으로, 문장도 자연스럽고 사실도 크게 문제되지 않아 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T19:56:32.850Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c5ebcf22-9477-4593-8c76-f8869abf1ce8",
+    "text": "Everland and Lotte World both get called 'Korea's Disneyland,' but picking the wrong one for your trip wastes half a day on transit.\n\nEverland, in Yongin outside Seoul, is Korea's largest theme park with a zoo/safari section, and it requires a bus or shuttle ride from central Seoul — budget real travel time, not a quick subway hop.\n\nLotte World, in Jamsil, is directly accessible by subway and combines an indoor park with an outdoor 'Magic Island' section, plus it sits next to Lotte World Tower and its observation deck.\n\nHow much did this actually cost you on your trip?",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T20:17:28.039Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-09T19:57:15.810Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Everland vs. Lotte World theme parks",
+    "qualityGate": {
+      "pass": false,
+      "reason": "추가 검증 호출 실패: Groq와 Cloudflare 둘 다 실패했습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T19:57:13.474Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-09T19:57:15.790Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
