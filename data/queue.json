@@ -75477,7 +75477,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-09T21:16:48.928Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-09T18:39:07.966Z",
     "approved": true,
@@ -75495,7 +75495,8 @@
       "checkedAt": "2026-12-09T18:38:48.144Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "efe63c52-a236-4e14-91e7-df434fcd9525",
@@ -75533,7 +75534,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-09T20:17:49.521Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-09T19:56:19.898Z",
     "approved": true,
@@ -75551,7 +75552,8 @@
       "checkedAt": "2026-12-09T19:56:14.788Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "c66ff5cc-0b1b-496b-ab48-ff35506a1a2e",
@@ -75564,7 +75566,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-09T20:44:42.476Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-09T19:57:03.180Z",
     "approved": true,
@@ -75585,7 +75587,8 @@
       "checkedAt": "2026-12-09T19:56:32.850Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "c5ebcf22-9477-4593-8c76-f8869abf1ce8",
