@@ -74710,5 +74710,89 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c2da8c2e-53a3-45d5-8705-57a93489d6fd",
+    "text": "Is renting a car in Seoul for a day trip to the Gangwon coast a good idea?\n\nUsually not – Seoul traffic, scarce parking and high fees make a car slower than the subway.\n\nInstead, take KTX or a bus to a regional hub like Chuncheon, then rent a car there for a day or two. Remember: outside cities bus runs infrequently, so plan your rental window tightly to avoid extra costs. Have you ever wished you had a car for a Korean countryside adventure? Open the Land in Korea link in my profile for more.\n\n🇯🇵 ソウルでなく、KTXやバスで春川へ行き、そこで車をレンタルすると便利です。\n\n🇨🇳 在首尔不租车，乘KTX或巴士到春川后租车更便利。\n\n🇹🇼 在首爾不租車，搭KTX或巴士到春川後租車更便利。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T21:59:33.789Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T01:56:48.836Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 여행에 유용한 정보가 포함되어 있습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-09T01:55:44.978Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7b6ae973-0240-479b-986c-9c7a63d0eff0",
+    "text": "Waiting in line at Jinhae's Gunhangje festival and worried you'll miss the cherry blossoms?\n\nThe blossoms only stay at their peak for about 7 days, and one rainy night can wipe them out.\n\nWeekday mornings on university campuses like Korea University showcase full blooms with almost no crowd. Avoid weekends; trains and buses sell out early and major roads often close for the festivals. What quiet spot surprised you during bloom season? Open the Land in Korea link in the profile.\n\n🇯🇵 桜の満開は約7日間だけなので、見逃さないでください。\n\n🇨🇳 樱花的盛开期只有大约7天，别错过。\n\n🇹🇼 櫻花的盛開期只有大約7天，別錯過。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T17:30:27.674Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T01:58:33.199Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2021/03/27/69106-529804974_large.mp4",
+    "videoAttribution": null,
+    "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션이 벚꽃 시기와 혼잡 회피 팁을 제공하며 주제와 일치하고, 문장이 자연스럽고 사실에 큰 문제가 없어 유용함",
+      "model": "groq",
+      "checkedAt": "2026-12-09T01:58:14.995Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "2ab20a7b-4765-472b-9072-493e67953e55",
+    "text": "Planning a Monday palace tour in Seoul and thinking it’ll be open?\n\nOnly Gyeongbokgung stays open on Mondays; Changdeokgung, Changgyeonggung, Deoksugung, and Jongmyo all close.\n\nTicket booths stop selling about an hour before gates shut, so grab your tickets early. Always verify each site’s weekly closing day beforehand to avoid a wasted day. Which palace are you most excited to see, and did you know its closing day? Open the Land in Korea link in profile.\n\n🇯🇵 月曜は景福宮だけが開いていて、他の宮殿は閉まります。\n\n🇨🇳 周一只有景福宫开放，其他宫殿全部关闭。\n\n🇹🇼 週一只有景福宮開放，其他宮殿全部關閉。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-09T23:05:26.874Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-09T01:59:33.429Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2020/11/27/57565-484931191_large.mp4",
+    "videoAttribution": null,
+    "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장도 자연스럽고 사실도 적절합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-09T01:59:05.667Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
