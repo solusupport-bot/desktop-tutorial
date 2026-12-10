@@ -76146,7 +76146,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-10T23:53:14.815Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T03:32:31.673Z",
     "approved": true,
@@ -76276,7 +76276,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T23:48:38.559Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T06:55:09.900Z",
     "approved": true,
@@ -76297,7 +76297,8 @@
       "checkedAt": "2026-12-10T06:54:43.279Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "c03df67d-11e0-472e-b8c1-509ec3be2700",
@@ -76824,7 +76825,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T23:11:20.309Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T14:24:40.890Z",
     "approved": true,
@@ -76844,7 +76845,8 @@
       "checkedAt": "2026-12-10T14:24:00.945Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "96a42de7-7198-4f40-a406-4f9e0b8bd6c9",
@@ -76857,7 +76859,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-10T23:44:00.322Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T14:24:40.942Z",
     "approved": true,
@@ -76877,7 +76879,8 @@
       "checkedAt": "2026-12-10T14:24:00.945Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "51a3c31a-e10b-49a2-a3a4-64f1f025bd6d",
@@ -77178,7 +77181,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T23:14:48.810Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T19:57:27.318Z",
     "approved": true,
@@ -77196,7 +77199,8 @@
       "checkedAt": "2026-12-10T19:57:23.190Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "15191432-bbac-4cf1-af72-69545c9cc710",
@@ -77240,7 +77244,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T23:33:19.618Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T21:26:53.773Z",
     "approved": true,
@@ -77258,7 +77262,8 @@
       "checkedAt": "2026-12-10T21:26:49.340Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "64e7b441-4467-4b2d-aeeb-bf4a4e1aa0ec",
@@ -77268,7 +77273,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T23:35:21.625Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T22:56:21.884Z",
     "approved": true,
@@ -77286,7 +77291,8 @@
       "checkedAt": "2026-12-10T22:56:17.729Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "b5cf8d78-ce3d-4dea-a661-913a346a272f",
@@ -77296,7 +77302,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T23:23:33.879Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T22:56:59.631Z",
     "approved": true,
@@ -77313,6 +77319,7 @@
       "model": "groq",
       "checkedAt": "2026-12-10T22:56:56.438Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   }
 ]
