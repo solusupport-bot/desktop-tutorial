@@ -79,7 +79,7 @@ const fetchInstagramInsight = async (mediaId) => {
   const res = await axios.get(`https://graph.instagram.com/v21.0/${mediaId}`, {
     params: { fields: 'like_count,comments_count', access_token: accessToken }, timeout: 15000
   });
-  return { likes: res.data.like_count || 0, replies: res.data.comments_count || 0 };
+  return { likes: res.data.like_count ?? null, replies: res.data.comments_count ?? null };
 };
 
 const FETCHERS = {
@@ -116,8 +116,11 @@ const main = async () => {
       // 자동화 트래픽 조절 규칙: 하루 수백 건을 연달아 두드리지 않게 호출 사이에 간격을 둔다.
       await new Promise((r) => setTimeout(r, 500));
       try {
-        const metrics = await FETCHERS[platform](postId);
-        if (!metrics) { skipped += 1; continue; }
+        // Facebook photo responses may return both the media ID and its feed post ID.
+        // Keep the queue ID as the storage key so existing reports can still find this row.
+        const lookupId = platform === 'facebook' ? result.post_id || postId : postId;
+        const metrics = await FETCHERS[platform](lookupId);
+        if (!metrics || !Object.values(metrics).some((value) => value != null)) { skipped += 1; continue; }
 
         insights[`${platform}:${postId}`] = {
           platform,
