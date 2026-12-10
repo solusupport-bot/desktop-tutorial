@@ -76384,5 +76384,33 @@
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body"
+  },
+  {
+    "id": "3815f35e-b742-490c-94de-71626153339c",
+    "text": "Adult ticket ₩11,000 or Youth ticket ₩8,500—how much will you actually spend to see the winter lights?\nIf you’re planning a night at the Garden of Morning Calm, knowing the exact cost and schedule saves you a scramble.\nThe Osaek Byeolbit Jeongwonjeon runs from Dec 4 2026 to Mar 14 2027, opening daily 10:00‑21:00 and until 23:00 on Saturdays. Adult entry is ₩11,000, youth ₩8,500, children ₩7,500. Catch the Cheongpyeong bus early—its last run leaves before the garden closes, so be inside by the closing time.\nWhich one would you pick?\n#KoreaTravel #VisitKorea #KoreaTrip #GardenOfMorningCalm #LightFestival\n\n📖 Open the Land in Korea link in our profile and search “Garden of Morning Calm light festival: season dates, the Cheongpyeong bus, and why the last bus leaves before closing”.\n\n🎬 Video source: Pixabay\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 大人チケット₩11,000や若者チケット₩8,500—冬のライトアップを見るためにどれだけ費やしますか?\n\n🇨🇳 成人票₩11,000或是青年票₩8,500—你会为看冬季灯光节花费多少?\n\n🇹🇼 成人票11,000元或是青年票8,500元—你會為看冬季燈光節花費多少?",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796900137243-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-10T17:16:45.159Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T10:55:38.972Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2022/12/01/141321-777508167_large.mp4",
+    "videoAttribution": "Pixabay",
+    "topic": "Garden of Morning Calm light festival: season dates, the Cheongpyeong bus, and why the last bus leaves before closing",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하며, 문장이 자연스럽고 구체적인 정보와 유용성을 제공한다",
+      "model": "groq",
+      "checkedAt": "2026-12-10T10:55:27.011Z",
+      "pattern": "E"
+    }
   }
 ]
