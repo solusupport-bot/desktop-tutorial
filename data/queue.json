@@ -76105,8 +76105,13 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T15:39:55.905Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18126327022945482",
+        "linkReplyId": null
+      }
+    },
     "createdAt": "2026-12-10T03:31:34.544Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -76125,7 +76130,8 @@
       "checkedAt": "2026-12-10T03:31:04.311Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-10T17:22:07.130Z"
   },
   {
     "id": "e4a6b1c3-eb3c-40fc-b1ca-02741edd344d",
