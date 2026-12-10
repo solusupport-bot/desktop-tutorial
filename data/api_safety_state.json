@@ -60,44 +60,40 @@
     },
     "bluesky": {
       "attempts": [
-        "2026-12-09T18:24:24.865Z"
+        "2026-12-10T18:25:13.780Z"
       ],
       "successes": [
-        "2026-12-09T18:24:24.865Z"
+        "2026-12-10T18:25:13.780Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-09T18:24:24.865Z",
-      "lastSuccessAt": "2026-12-09T18:24:24.865Z"
+      "lastAttemptAt": "2026-12-10T18:25:13.780Z",
+      "lastSuccessAt": "2026-12-10T18:25:13.780Z"
     },
     "mastodon": {
       "attempts": [
-        "2026-12-09T18:24:28.572Z"
+        "2026-12-10T18:25:21.324Z"
       ],
       "successes": [
-        "2026-12-09T18:24:28.572Z"
+        "2026-12-10T18:25:21.324Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-09T18:24:28.572Z",
-      "lastSuccessAt": "2026-12-09T18:24:28.572Z",
+      "lastAttemptAt": "2026-12-10T18:25:21.324Z",
+      "lastSuccessAt": "2026-12-10T18:25:21.324Z",
       "lastFailureAt": "2026-10-01T09:39:44.332Z"
     },
     "instagram": {
       "attempts": [
-        "2026-12-08T21:54:49.769Z",
-        "2026-12-09T01:54:09.156Z",
-        "2026-12-09T06:53:39.929Z"
+        "2026-12-10T18:25:11.024Z"
       ],
       "successes": [
-        "2026-12-08T21:54:49.769Z",
-        "2026-12-09T01:54:09.156Z",
-        "2026-12-09T06:53:39.929Z"
+        "2026-12-10T18:25:11.024Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-09T06:53:39.929Z",
-      "lastSuccessAt": "2026-12-09T06:53:39.929Z",
+      "lastAttemptAt": "2026-12-10T18:25:11.024Z",
+      "lastSuccessAt": "2026-12-10T18:25:11.024Z",
       "lastFailureAt": "2026-12-04T10:53:35.697Z"
     },
     "bluesky_comment": {
