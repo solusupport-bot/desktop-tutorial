@@ -1,36 +1,6 @@
 {
-  "lastIndex": 26,
+  "lastIndex": 43,
   "history": [
-    {
-      "index": 1,
-      "topic": "Myeongdong shopping district",
-      "at": "2026-12-09T10:55:38.331Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 26,
-      "topic": "Seoul subway details nobody tells you: exit numbers, transfer walks, express trains, and the last train",
-      "at": "2026-12-09T10:56:01.565Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 2,
-      "topic": "Jeju Island",
-      "at": "2026-12-09T10:56:43.972Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 13,
-      "topic": "Mobile payments in Korea: Kakao Pay, Naver Pay, and why Apple Pay doesn’t work",
-      "at": "2026-12-09T10:57:55.827Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 23,
-      "topic": "Jeonju Hanok Village from Seoul: KTX vs express bus, the station-to-village bus, and day trip vs hanok stay",
-      "at": "2026-12-09T10:58:07.416Z",
-      "source": "facebook-fill"
-    },
     {
       "index": 25,
       "topic": "National Museum of Korea: free entry, the galleries to see first, and the Room of Quiet Contemplation",
@@ -1200,6 +1170,36 @@
       "topic": "Gangneung day trip from Seoul: the KTX from Seoul Station, Anmok coffee street, Gyeongpo beach, and Ojukheon",
       "at": "2026-12-10T15:28:13.786Z",
       "source": "facebook-fill"
+    },
+    {
+      "index": 35,
+      "topic": "Where Koreans actually buy everyday stuff: Daiso vs. Olive Young vs. hypermarkets vs. the traditional market",
+      "at": "2026-12-10T17:22:25.319Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 55,
+      "topic": "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
+      "at": "2026-12-10T17:22:56.800Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 57,
+      "topic": "Seongsu-dong and Seoul Forest: which station to use, how pop-up stores work, and the old factory cafes",
+      "at": "2026-12-10T17:23:19.876Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 16,
+      "topic": "Trash and recycling rules for residents",
+      "at": "2026-12-10T17:24:19.699Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 43,
+      "topic": "Korean winter street food: bungeoppang, hotteok, and where the stalls went",
+      "at": "2026-12-10T17:24:45.668Z",
+      "source": "instagram-fill"
     }
   ],
   "recentImageUrls": [
@@ -3574,7 +3574,9 @@
     "https://cdn.pixabay.com/video/2022/12/01/141321-777508167_large.mp4",
     "https://cdn.pixabay.com/video/2022/12/01/141318-777508154_large.mp4",
     "https://cdn.pixabay.com/video/2023/01/17/146874-790222846_large.mp4",
-    "https://cdn.pixabay.com/video/2023/01/13/146420-789177047_large.mp4"
+    "https://cdn.pixabay.com/video/2023/01/13/146420-789177047_large.mp4",
+    "https://cdn.pixabay.com/video/2023/03/22/155653-810706772_large.mp4",
+    "https://cdn.pixabay.com/video/2023/04/03/157251-814315621_large.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -3776,7 +3778,8 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
-    "https://prod-1.storage.jamendo.com/?trackid=2970&format=mp32"
+    "https://prod-1.storage.jamendo.com/?trackid=2970&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32"
   ],
   "topicPhotographers": {
     "Why Google Maps fails in Korea and how the road-name address system actually works": [
