@@ -76412,5 +76412,37 @@
       "checkedAt": "2026-12-10T10:55:27.011Z",
       "pattern": "E"
     }
+  },
+  {
+    "id": "0549ccb6-f269-48e2-81ff-e9e540601f8f",
+    "text": "📖 Full guide in the comments 👇\n\n🎬 Video source: Pixabay\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 コンターに反を去んだ、、バードショナにタイプ、インストスン、バードショナできるに去んだ、、バードショナにタイプ、インストスン、バードショナできるに去んだ\n\n🇨🇳 安了一条请安了、、国家为国上当事为一为常当、、国家为国上当事为一为常当、、国家为国上当事为一为常当\n\n🇹🇼 安了一条请安了、、国家为国上当事为一为常当、、国家为国上当事为一为常当、、国家为国上当事为一为常当",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796905921372-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-11T09:02:36.800Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T12:32:07.275Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796905888421.jpg"
+    ],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2023/01/13/146420-789177047_large.mp4",
+    "videoAttribution": "Pixabay",
+    "topic": "Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용으로, 문장이 자연스럽고 완성돼 있으며 구체적 사실 주장이 의심스럽지 않습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-10T12:31:47.973Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
+    "linkVariant": "comment",
+    "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment"
   }
 ]
