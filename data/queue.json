@@ -76324,5 +76324,33 @@
     "rejectedAt": "2026-12-10T06:56:37.967Z",
     "blogUrl": "https://landinkorea.com/posts/korea-jeonju-hanok-village-from-seoul-ktx-vs-express-bus-the-station-to-village-bus-and-day-trip-vs-hanok-stay.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body"
+  },
+  {
+    "id": "2b947a2b-6442-44ea-9800-fe929d2b3ea9",
+    "text": "Do I have to buy the observation deck ticket at N Seoul Tower to see the best city view?\n\nNo—you can enjoy a great view for free from the N Seoul Tower plaza at the top of Namsan.\n\nThe cable car is optional; a marked trail from Myeongdong takes 30‑40 minutes to the summit. Sunset gets crowded, so visit early afternoon or right after opening for fewer people. What time did you pick to beat the crowds? Open the Land in Korea link in my profile for more tips.\n\n🇯🇵 夕方は混雑するので、開店直後や午後少しの時間に訪れてみてください。\n\n🇨🇳 夕阳时分会比较拥挤，建议去早上或者下午稍早的时间去。\n\n🇹🇼 黃昏時分會比較擠迫，建議去早上或下午稍早的時間去。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T15:48:02.747Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T09:26:43.838Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "N Seoul Tower (Namsan)",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Caption is relevant to N Seoul Tower, reads naturally, presents accurate info, and offers useful travel tips.",
+      "model": "groq",
+      "checkedAt": "2026-12-10T09:26:39.070Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
