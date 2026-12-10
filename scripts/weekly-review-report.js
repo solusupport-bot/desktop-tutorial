@@ -18,52 +18,64 @@ for (const row of Object.values(insights)) metricsByPost[`${row.platform}:${row.
 
 const kstHour = (iso) => (new Date(iso).getUTCHours() + 9) % 24;
 const lines = (text) => String(text || '').split('\n').map((l) => l.trim()).filter(Boolean);
-const sum = (m) => ({
-  views: m.views || 0,
-  likes: m.likes || 0,
-  comments: m.replies || m.comments || 0,
-  shares: (m.reposts || 0) + (m.quotes || 0) + (m.shares || 0)
-});
-
+const count = (value) => typeof value === 'number' && Number.isFinite(value) && value >= 0 ? value : null;
+const totalCounts = (values) => values.length && values.every((v) => count(v) !== null)
+  ? values.reduce((total, v) => total + v, 0) : null;
+const normalize = (platform, m) => {
+  const facebookReactions = m.post_reactions_by_type_total;
+  const likes = count(m.likes) ?? count(facebookReactions) ??
+    (facebookReactions && typeof facebookReactions === 'object' && !Array.isArray(facebookReactions)
+      ? totalCounts(Object.values(facebookReactions)) : null);
+  const comments = count(m.replies) ?? count(m.comments);
+  const shares = count(m.shares) ?? (['bluesky', 'threads'].includes(platform)
+    ? totalCounts([m.reposts, m.quotes]) : count(m.reposts));
+  return { views: count(m.views) ?? count(m.post_video_views), likes, comments, shares,
+    clicks: count(m.post_clicks) };
+};
 const posts = [];
 for (const item of queue) {
-  if (item.status !== 'published' || Date.parse(item.scheduledAt) < since) continue;
+  if (!['published', 'partial'].includes(item.status)) continue;
+  const published = Date.parse(item.processedAt || item.scheduledAt);
+  if (!Number.isFinite(published) || published < since || published > Date.now()) continue;
   for (const [platform, result] of Object.entries(item.results || {})) {
-    const m = metricsByPost[`${platform}:${result?.id}`];
+    if (!result?.id || /^mock_/i.test(String(result.id)) || result.error || result.skipped) continue;
+    const metrics = normalize(platform, metricsByPost[`${platform}:${result.id}`] || {});
     const t = lines(item.text);
     posts.push({
       platform,
       topic: item.topic,
       pattern: item.qualityGate?.pattern || '-',
-      hourKst: kstHour(item.scheduledAt),
-      media: item.videoUrl ? 'video' : (item.imageUrls?.length ? `image x${item.imageUrls.length}` : 'text'),
-      mediaSource: item.sourceVideoUrl && item.videoUrl ? item.sourceVideoUrl : (item.sourceImageUrls || [])[0] || '',
+      hourKst: kstHour(published),
+      media: item.videoUrl ? 'video' : (item.imageUrls?.length ? `image x${item.imageUrls.length}` : item.imageUrl ? 'image' : 'text'),
       firstLine: t[0] || '',
       lastLine: t.filter((l) => !l.startsWith('#') && !/link in bio/i.test(l)).slice(-1)[0] || '',
-      measured: !!(m && Object.keys(m).length),
-      ...sum(m || {}),
-      url: result?.url || ''
+      measured: Object.values(metrics).some((n) => n !== null),
+      ...metrics
     });
   }
 }
 
-const reaction = (p) => p.likes + p.comments + p.shares;
 const measured = posts.filter((p) => p.measured);
-const noReaction = measured.filter((p) => reaction(p) === 0);
-const ranked = [...measured].sort((a, b) => reaction(b) - reaction(a) || b.views - a.views);
-
-const groupBy = (key) => {
-  const g = {};
-  for (const p of measured) {
-    const k = p[key];
-    g[k] ||= { n: 0, views: 0, reactions: 0 };
-    g[k].n += 1; g[k].views += p.views; g[k].reactions += reaction(p);
-  }
-  return Object.entries(g).map(([k, v]) => `| ${k} | ${v.n} | ${(v.views / v.n).toFixed(1)} | ${(v.reactions / v.n).toFixed(2)} |`).join('\n');
+const hasResponse = (p) => [p.likes, p.shares, p.clicks].some((n) => n > 0);
+const quiet = measured.filter((p) => {
+  if (p.platform === 'facebook') return p.likes === 0 && p.clicks === 0;
+  if (p.platform === 'instagram') return p.likes === 0 && p.comments === 0;
+  return ['threads', 'mastodon', 'bluesky'].includes(p.platform)
+    && p.likes === 0 && p.comments === 0 && p.shares === 0;
+});
+const platforms = [...new Set(posts.map((p) => p.platform))].sort();
+const average = (group, key) => {
+  const known = group.map((p) => p[key]).filter((v) => v !== null);
+  return known.length ? `${(known.reduce((a, b) => a + b, 0) / known.length).toFixed(1)} (${known.length})` : '—';
 };
+const groupBy = (key) => [...new Set(posts.map((p) => p[key]))].map((name) => {
+  const group = posts.filter((p) => p[key] === name);
+  return `| ${name} | ${group.length} | ${group.filter((p) => p.measured).length} | ${['views','likes','comments','shares','clicks'].map((field) => average(group, field)).join(' | ')} |`;
+}).join('\n');
 
-const row = (p) => `| ${p.platform} | ${p.pattern} | ${p.hourKst}시 | ${p.media} | ${p.views} | ${p.likes}/${p.comments}/${p.shares} | ${p.firstLine.slice(0, 70).replace(/\|/g, '/')} | ${p.lastLine.slice(0, 60).replace(/\|/g, '/')} |`;
-const head = '| 플랫폼 | 유형 | 시간(KST) | 미디어 | 조회 | 좋아요/댓글/공유 | 첫 줄 | 끝 줄 |\n|---|---|---|---|---|---|---|---|';
+const row = (p) => `| ${p.platform} | ${p.pattern} | ${p.hourKst}시 | ${p.media} | ${['views','likes','comments','shares','clicks'].map((k) => p[k] ?? '—').join(' | ')} | ${p.firstLine.slice(0, 70).replace(/\|/g, '/')} | ${p.lastLine.slice(0, 60).replace(/\|/g, '/')} |`;
+const head = '| 플랫폼 | 유형 | 시간(KST) | 미디어 | 조회 | 좋아요·FB 반응 | 댓글 | 공유 | FB 게시물 클릭 | 첫 줄 | 끝 줄 |\n|---|---|---|---|---|---|---|---|---|---|---|';
+const groupTable = (key, label) => `| ${label} | 발행 | 측정 | 조회 | 좋아요·FB 반응 | 댓글 | 공유 | FB 게시물 클릭 |\n|---|---|---|---|---|---|---|---|\n${groupBy(key)}`;
 
 // 2026-10-17: SNS 반응만 보고 블로그 자체 조회수는 한 번도 실측한 적이 없었다 — GoatCounter
 // 스크립트는 land-in-korea-blog 템플릿에 이미 박혀 있지만(automation/config.json의
@@ -96,36 +108,31 @@ const today = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
 const finish = (blogStatsLine) => {
 const md = `# 주간 성과 리뷰 재료 (${today}, 최근 ${DAYS}일)
 
-발행 ${posts.length}건 · 성과 측정됨 ${measured.length}건 · 반응 0건 ${noReaction.length}건
-(성과가 안 잡힌 플랫폼: ${[...new Set(posts.filter((p) => !p.measured).map((p) => p.platform))].join(', ') || '없음'})
+발행 성공 ${posts.length}건 · 사용 가능한 지표가 있는 글 ${measured.length}건 · 전체 지표 미확인 ${posts.length-measured.length}건
+조회와 반응은 플랫폼이 보고한 값입니다. —는 미확인입니다. 댓글에는 자체 답글이 포함될 수 있습니다. Facebook 게시물 클릭에는 사진 확대 등도 포함될 수 있습니다.
 
 ## 블로그 (SNS와 별도)
 ${blogStatsLine}
 
-## 잘된 글 (벤치마킹 대상)
+## 좋아요·공유·클릭이 관측된 게시물
+플랫폼별로 좋아요·반응이 많은 글부터 최대 5건을 표시합니다. 댓글 수는 순위에서 제외합니다.
 ${head}
-${ranked.slice(0, 5).map(row).join('\n')}
+${platforms.flatMap((platform) => measured.filter((p) => p.platform === platform && hasResponse(p)).sort((a, b) => (b.likes ?? -1) - (a.likes ?? -1) || (b.shares ?? -1) - (a.shares ?? -1) || (b.clicks ?? -1) - (a.clicks ?? -1)).slice(0, 5)).map(row).join('\n')}
 
-## 반응 없는 글
+## 추적하는 상호작용 지표가 모두 0인 글 (${quiet.length}건)
+Facebook은 반응·게시물 클릭, Instagram은 좋아요·댓글, Threads·Bluesky·Mastodon은 좋아요·댓글·공유가 모두 측정된 경우에 집계합니다.
 ${head}
-${noReaction.slice(0, 15).map(row).join('\n')}
+${quiet.slice(0, 15).map(row).join('\n')}
 
-## 요소별 평균 (측정된 글만)
-| 유형 | 글수 | 평균 조회 | 평균 반응 |
-|---|---|---|---|
-${groupBy('pattern')}
+## 요소별 평균
+괄호 안은 해당 지표가 측정된 게시물 수입니다.
+${groupTable('pattern','유형')}
 
-| 게시 시간(KST) | 글수 | 평균 조회 | 평균 반응 |
-|---|---|---|---|
-${groupBy('hourKst')}
+${groupTable('hourKst','게시 시간(KST)')}
 
-| 미디어 | 글수 | 평균 조회 | 평균 반응 |
-|---|---|---|---|
-${groupBy('media')}
+${groupTable('media','미디어')}
 
-| 플랫폼 | 글수 | 평균 조회 | 평균 반응 |
-|---|---|---|---|
-${groupBy('platform')}
+${groupTable('platform','플랫폼')}
 `;
 
 const dir = path.join(__dirname, '..', 'data', 'weekly_reviews');
