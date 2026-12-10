@@ -76243,7 +76243,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T21:45:57.444Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T04:57:53.605Z",
     "approved": true,
@@ -76262,7 +76262,8 @@
       "model": "groq",
       "checkedAt": "2026-12-10T04:57:38.228Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seoul-city-wall-hanyangdoseong-the-six-trail-sections-naksan-at-night-baegak-rules-and-the-free-wall-museum.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-city-wall-hanyangdoseong-the-six-trail-sections-naksan-at-night-baegak-rules-and-the-free-wall-museum.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "b79b8495-c736-48ac-9276-3b2905c3fb41",
@@ -77085,7 +77086,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-10T18:14:26.512Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T17:24:19.601Z",
     "approved": true,
@@ -77112,7 +77113,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T22:15:40.587Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T19:56:19.843Z",
     "approved": true,
@@ -77130,7 +77131,8 @@
       "checkedAt": "2026-12-10T19:56:01.994Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "aa4a70fd-edba-41aa-93b3-ce5c3c919516",
