@@ -77224,5 +77224,33 @@
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment"
+  },
+  {
+    "id": "149166fb-5009-4b14-804e-bdb0d81821ae",
+    "text": "Is the BBQ place in Hongdae going to refuse me because I'm eating alone?\n\nYes—most stews, braises and Korean BBQ list “2인분부터” on the menu, meaning they require at least two servings.\n\nSeek out “honbap” spots: small noodle stalls, solo‑friendly cafes, or places that don’t show a minimum‑portion sign. During peak lunch hours even solo‑friendly spots can turn you away; try early morning or off‑peak times. What’s the most unexpected solo‑dining rule you’ve hit in Korea? Check the link in bio for the full guide.\n\n🇯🇵 香港daeにあるBBQ店は、1人で食事するのを拒否するか？はい、ほとんどの汁物や煮込み料理や韓国BBQのメニューには「2人分から」と書いてあります。少人数の食事を楽しめる「本バップ」という場所を探してみてください。\n\n🇨🇳 韩国BBQ店是否会拒绝我吃饭一个人？是的，大多数汤类、烩类和韩国BBQ菜单上都写着「至少2人份」，所以他们需要至少2份食物。寻找“本碗饭”地点：小面条摊位、适合单独的咖啡店，或者没有显示最低份数标志的地点。\n\n🇹🇼 韓國BBQ店是否會拒絕我吃飯一個人？是的，大多數湯類、烩類和韓國BBQ菜單上都寫著「至少2人份」，所以他們需要至少2份食物。尋找「本碗飯」地點：小麵條攤位、適合單獨的咖啡店，或者沒有顯示最低份數標誌的地點。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T23:33:19.618Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T21:26:53.773Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Eating alone in Korea: which restaurants refuse solo diners and where honbap works",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 유용한 팁을 제공하고 있어 게시가 가능합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-10T21:26:49.340Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
