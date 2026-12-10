@@ -76281,5 +76281,42 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c03df67d-11e0-472e-b8c1-509ec3be2700",
+    "text": "KTX trains from Yongsan reach Jeonju in about 1 hour 40 minutes, with a standard adult seat costing ₩31,600 after the September 2026 fare cut. From Jeonju Station, city buses such as 79, 119, and 999 run to the Jeondong Catholic Church (Hanok Village) stop in about 25 minutes, costing roughly ₩6,000 to ₩7,000. From the express bus terminal, buses 79, 999, and 1994 take about 15 minutes. Did you take the KTX or bus to Jeonju Hanok Village? Save this for your trip! 📚 🚂  📖 Full guide: https://landinkorea.com/posts/korea-jeonju-hanok-village-from-seoul-ktx-vs-express-bus-the-station-to-village-bus-and-day-trip-vs-hanok-stay.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 KTXからヨンサン駅を出発して、約1時間40分で全羅北道の全州市に到着します。標準の成人席の料金は、2026年9月の料金改定後、₩31,600です。全州駅から、市バス79号、119号、999号などが約25分で、全羅北道の全州市の天主教大聖堂（韓屋村）まで運行し、₩6,000から₩7,000程度の料金で乗車できます。高速バス乗り場から、79号、999号、1994号のバスが約15分で運行します。Jeonju Hanok Villageに行った際に、KTXまたはバスで移動しましたか？旅行のために保存してください！ 📚 🚂\n\n🇨🇳 KTX从永登浦车站出发，约1小时40分钟到达全南北道全州市。标准成人票价为 ₩31,600，2026年9月的票价调整后。从全州站出发，市公交车79号、119号、999号等，约25分钟到达全州天主教大教堂（韩屋村），票价约₩6,000至₩7,000。高速公交站出发，79号、999号、1994号公交车，约15分钟到达。去Jeonju Hanok Village时，你是乘KTX还是公交车？旅行时保存！ 📚 🚂\n\n🇹🇼 KTX從永登浦車站出發，約1小時40分鐘到達全南北道全州市。標準成人票價為 ₩31,600，2026年9月的票價調整後。從全州站出發，市公交車79號、119號、999號等，約25分鐘到達全州天主教大教堂（韓屋村），票價約₩6,000至₩7,000。高速公交站出發，79號、999號、1994號公交車，約15分鐘到達。去Jeonju Hanok Village時，你是乘KTX還是公交車？旅行時保存！ 📚 🚂",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796885794627-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-10T22:15:13.178Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-10T06:56:37.990Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796885760076.jpg",
+      "https://images.unsplash.com/photo-1775883378059-e36457f570eb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8Mjd8fHNvdXRoJTIwa29yZWElMjBqZW9uanUlMjBrb3JlYSUyMGd5ZW9uZ2dpamVvbiUyMHNocmluZXxlbnwwfDB8fHwxNzk2ODg1NzY4fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=YoDqFy8fj_M"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Jeonju Hanok Village from Seoul: KTX vs express bus, the station-to-village bus, and day trip vs hanok stay",
+    "qualityGate": {
+      "pass": false,
+      "reason": "원본 자료에 없는 금액: facebook: ₩6,000",
+      "model": "rule",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "checkedAt": "2026-12-10T06:56:07.919Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-10T06:56:37.967Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-jeonju-hanok-village-from-seoul-ktx-vs-express-bus-the-station-to-village-bus-and-day-trip-vs-hanok-stay.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
