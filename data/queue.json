@@ -76352,5 +76352,37 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "abd150ef-fcb5-44f9-9f44-e000e29b9b82",
+    "text": "🌄 Hallasan summit hike requires booking through the Hallasan Trail Reservation System (visithalla.jeju.go.kr). Seongpanak trail is 9.6 km one way, while Gwaneumsa trail is 8.7 km. Full Seongpanak-to-Gwaneumsa traverse takes about 9 hours. Did you book your trail in advance? 📆 Save this for your trip! 📖 Full guide: landinkorea.com\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 🌄 漢拏山（ハンラサン）の山頂へのハイキングには、漢拏山登山路予約システム（visithalla.jeju.go.kr）を通じての予約が必要です。城盤岳コースは片道9.6km、冠岳コースは8.7kmです。城盤岳から冠岳までの全行程を横断するには、約9時間かかります。トレイルを事前に予約しましたか？📆 旅行のためにこれを保存しておきましょう！📖 完全ガイド：landinkorea.com\n\n🇨🇳 🌄 汉拿山峰徒步需要通过汉拿山步道预约系统（visithalla.jeju.go.kr）进行预约。城盘岳路线单程 9.6 公里，观音寺路线单程 8.7 公里。从城盘岳到观音寺的全程徒步大约需要 9 小时。您是否提前预订了步道？📆 为您的旅程收藏此信息！📖 完整指南：landinkorea.com\n\n🇹🇼 🌄 漢拏山峰登頂健行須透過漢拏山步道預約系統 (visithalla.jeju.go.kr) 預約。城判岳步道單程 9.6 公里，觀音寺步道則為 8.7 公里。從城盤岳到觀音寺的完整橫越路線大約需要 9 小時。您有提前預訂步道嗎？📆 為您的旅程收藏此資訊！📖 完整指南：landinkorea.com",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796894910637-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-11T00:40:36.852Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T09:29:21.197Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796894890182.jpg",
+      "https://pixabay.com/get/g3af1db22a6929580d69e6f1582d92fc9551840ef71508ad18ec5b968bf571d517cdf932ed725ab57697585d8b9673153b5001cc2ddd79443742cb89bcf33b126_1280.jpg#pixabay=4810732"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hallasan summit hike: reserving Seongpanak or Gwaneumsa, winter cut-off times, and the trails that need no booking",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용을 다루고 있으며, 문장이 자연스럽고 완성돼 있는 상태이다.",
+      "model": "groq",
+      "checkedAt": "2026-12-10T09:28:15.109Z"
+    },
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
