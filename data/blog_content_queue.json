@@ -2435,7 +2435,17 @@
         "url": "https://www.trvlogue.com/en/jamsil-hangang-park-guide"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "24f20ed91c4a6f314c639a8700640bf62448ae455d1f0961c9f83bba8ca4a75f",
+        "pass": false,
+        "issues": [
+          "Inaccurate fact regarding tent regulations: The post states 'The Korea Tourism Organization says small sunshade tents up to 2 m by 2 m are allowed in 14 designated areas'. In reality, the Seoul Metropolitan Government does not designate a fixed number of 14 specific tent zones for the entire Hangang with these specific dimensions and hours as a static rule. Tent availability is highly variable by park (e.g., Yeouido vs. Jamsil), often seasonal, and subject to capacity limits. Claiming a specific '14 designated areas' count and specific dimensions (2x2m) as a universal KTO-stated rule is likely inaccurate or at least unverifiable/misleading for 2026, which is a hard fail for a travel guide site."
+        ],
+        "at": "2026-12-10T14:25:11.612Z"
+      }
+    ]
   },
   "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect": {
     "title": "Jeju Winter Tangerine Picking - Season, Rules and Varieties",
