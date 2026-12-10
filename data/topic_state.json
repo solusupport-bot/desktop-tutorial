@@ -1,12 +1,6 @@
 {
-  "lastIndex": 4,
+  "lastIndex": 0,
   "history": [
-    {
-      "index": 28,
-      "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
-      "at": "2026-12-09T02:29:22.891Z",
-      "source": "instagram-fill"
-    },
     {
       "index": 38,
       "topic": "Tipping in Korea: why you shouldn't and what to do instead",
@@ -1200,6 +1194,12 @@
       "topic": "T-money transit card",
       "at": "2026-12-10T06:54:04.800Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Gyeongbokgung Palace",
+      "at": "2026-12-10T06:54:15.478Z",
+      "source": "threads-fill"
     }
   ],
   "recentImageUrls": [
@@ -2958,7 +2958,9 @@
     "https://landinkorea.com/sns-media/images/ai-1796878433306.jpg",
     "https://landinkorea.com/sns-media/images/ai-1796878458251.jpg",
     "https://landinkorea.com/sns-media/images/ai-1796878534702.jpg",
-    "https://landinkorea.com/sns-media/images/ai-1796878649983.jpg"
+    "https://landinkorea.com/sns-media/images/ai-1796878649983.jpg",
+    "https://landinkorea.com/sns-media/images/ai-1796885659885.jpg",
+    "https://pixabay.com/get/g3a1447c4a9f41a3b5d22e1f57cfbdbb35d87c86c3b9590f3d33a964c6c271be2b2429362c616d7343ec31527ba5c3a5332839d5a952ba6385c8bb81cbfbad0a0_1280.jpg#pixabay=4966220"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -3734,7 +3736,8 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
-    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32"
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32"
   ],
   "topicPhotographers": {
     "Why Google Maps fails in Korea and how the road-name address system actually works": [

@@ -76247,5 +76247,39 @@
       "checkedAt": "2026-12-10T04:57:38.228Z"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-seoul-city-wall-hanyangdoseong-the-six-trail-sections-naksan-at-night-baegak-rules-and-the-free-wall-museum.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "b79b8495-c736-48ac-9276-3b2905c3fb41",
+    "text": "Korea lets you skip the entrance fee at Gyeongbokgung if you wear a hanbok.\n\nWear a traditional hanbok and you get free admission—no ticket needed.\n\nThe palace also houses the National Folk Museum on the same grounds, worth a quick visit. Remember Gyeongbokgung is closed on Tuesdays; many first‑timers miss this. Did you try the hanbok discount, or have another tip? Open the Land in Korea link in profile for more. 📷 AI-generated image\n\n🇯🇵 韓国は、ハンバクを着ると、慶福宮の入場料を免除できます。ハンバクを着て、チケットは必要ありません。宮殿内には同じ敷地に位置する国民文化博物館もあり、軽く立ち寄る価値があります。ただし、火曜日は休館日なので、初めての方は注意してください。\n\n🇨🇳 韩国如果穿着传统服装（韩服）到庆福宫，入场费用可以免除。穿着传统服装，什么也不用买。宫殿内还有一个同地的民俗博物馆，值得轻轻地过去。注意，火曜日宫殿休馆。\n\n🇹🇼 韓國如果穿著傳統服裝（韓服）到慶福宮，入場費用可以免除。穿著傳統服裝，什麼也不用買。宮殿內還有同地的民俗博物館，值得輕輕地過去。注意，火曜日宮殿休館。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796885696177-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796885696177-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T23:48:38.559Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T06:55:09.900Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796885659885.jpg",
+      "https://pixabay.com/get/g3a1447c4a9f41a3b5d22e1f57cfbdbb35d87c86c3b9590f3d33a964c6c271be2b2429362c616d7343ec31527ba5c3a5332839d5a952ba6385c8bb81cbfbad0a0_1280.jpg#pixabay=4966220"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gyeongbokgung Palace",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련되고 자연스러우며 사실도 정확해 통과",
+      "model": "groq",
+      "checkedAt": "2026-12-10T06:54:43.279Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
