@@ -76400,7 +76400,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-10T17:16:45.159Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T10:55:38.972Z",
     "approved": true,
@@ -76695,7 +76695,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-10T17:00:29.287Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:23:14.748Z",
     "approved": true,
@@ -76728,7 +76728,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-10T17:29:55.724Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:23:14.786Z",
     "approved": true,
