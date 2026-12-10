@@ -76400,8 +76400,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-10T17:16:45.159Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "18082898852414209"
+      }
+    },
     "createdAt": "2026-12-10T10:55:38.972Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -76417,7 +76421,8 @@
       "model": "groq",
       "checkedAt": "2026-12-10T10:55:27.011Z",
       "pattern": "E"
-    }
+    },
+    "processedAt": "2026-12-10T18:25:11.025Z"
   },
   {
     "id": "0549ccb6-f269-48e2-81ff-e9e540601f8f",
@@ -76695,8 +76700,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-10T17:00:29.287Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4dit5xvho2z",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4dit5xvho2z"
+      }
+    },
     "createdAt": "2026-12-10T14:23:14.748Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -76715,7 +76725,8 @@
       "checkedAt": "2026-12-10T14:23:02.154Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-10T18:25:13.780Z"
   },
   {
     "id": "e2e6d8d8-b699-462a-a89b-104c05de9935",
@@ -76728,8 +76739,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-10T17:29:55.724Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117763415581961278",
+        "url": "https://mastodon.social/@landinkorea/117763415581961278"
+      }
+    },
     "createdAt": "2026-12-10T14:23:14.786Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -76748,7 +76764,8 @@
       "checkedAt": "2026-12-10T14:23:02.154Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-10T18:25:21.325Z"
   },
   {
     "id": "34b8f812-04e0-41f7-bf5a-f3c949adea0e",
