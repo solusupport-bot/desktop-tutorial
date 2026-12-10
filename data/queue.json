@@ -77259,5 +77259,60 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "64e7b441-4467-4b2d-aeeb-bf4a4e1aa0ec",
+    "text": "Planning to stroll through Insadong on Sunday and expecting traffic? Think again—cars are actually banned.\n\nEvery Sunday the main street closes to vehicles, becoming a full pedestrian zone with performers and craft stalls.\n\nDon’t miss Ssamziegil, the spiral‑shaped complex just off the road, packed with tiny design studios and unique crafts. If you pop into a traditional tea house, treat it like a sit‑down tea ritual—not a quick coffee break. Did you know about the Sunday car ban? What’s your favorite Insadong hidden gem? More tips in the link in our profile.\n\n🇯🇵 Insadongの日曜日の車の禁止は知っていますか？\n\n🇨🇳 你知道Insadong的周日禁止车辆吗？\n\n🇹🇼 你知道安德松的星期日禁止汽車嗎？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T23:35:21.625Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T22:56:21.884Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Insadong traditional culture street",
+    "qualityGate": {
+      "pass": true,
+      "reason": "인사동의 일요일 차량 금지와 보행자 거리, 전통 차집 등 주제와 일치하며 문장이 자연스럽고 유용한 정보가 포함돼 있습니다",
+      "model": "groq",
+      "checkedAt": "2026-12-10T22:56:17.729Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "b5cf8d78-ce3d-4dea-a661-913a346a272f",
+    "text": "Rent a car in Seoul and end up circling for a spot you can’t find.\n\nSeoul’s street parking is virtually nonexistent and paid lots cost a fortune, so the subway beats you door‑to‑door.\n\nA smart workaround: take KTX or a bus to a regional hub like Busan, then rent a car for a day or two to explore the coast. If you stay in the city, skip the rental desk – they’ll ask for an international driver’s license and a credit card deposit. Did you ever waste time hunting for parking in a Korean city? Open the Land in Korea link in our profile for more.\n\n🇯🇵 KTXまたはバスに乗り、バスアナから車を借りて海岸を散策する方法があります。\n\n🇨🇳 在韩国城市寻找停车位真是浪费时间，为了避免这种情况，考虑乘坐KTX或公交车到一个区域中心，然后再租一辆车去海岸探险。\n\n🇹🇼 在韓國城市找停車位實在浪費時間，為了避免這種情況，考慮乘坐KTX或公交車到一個區域中心，然後再租一輛車去海岸探險。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T23:23:33.879Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T22:56:59.631Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용으로, 자연스럽고 완성된 문장이며, 여행 콘텐츠로서의 유용성이 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-10T22:56:56.438Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
