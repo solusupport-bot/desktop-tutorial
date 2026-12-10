@@ -75902,5 +75902,95 @@
       "checkedAt": "2026-12-10T00:28:52.560Z"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "019dfb51-aa46-43f5-9e13-eba59db71426",
+    "text": "Does the Seoul Sky Fast Pass really skip the line at Lotte World Tower?\n\nYes – the all‑ages Fast Pass costs ₩62,000 and guarantees you skip the line.\n\nThe double‑deck Sky Shuttle lifts you to the 117th floor in about one minute. Buy a late‑afternoon slot to catch the sunset from floors 118‑123. What time did you visit Seoul Sky? Open the Land in Korea link in my profile for more.\n\n🇯🇵 実際に、ソウルスカイファストパスはロッテワールドタワーの待ち時間をスキップすることができますか？ はい – 大人も子供も利用可能なファストパスは ₩62,000 で、待ち時間をスキップできます。\n\n🇨🇳 真的可以通过 Seoul Sky Fast Pass 在 Lotte World Tower 跳过等待的人吗？是的 – 大人和小孩都可以使用的快捷通行卡售价 62,000 韩元，保证可以跳过等待的人。\n\n🇹🇼 真的可以通過 Seoul Sky Fast Pass 在 Lotte World Tower 跳過等待的人嗎？是的 – 大人與小孩都可以使用的快速通行卡售價 62,000 韓元，保證可以跳過等待的人。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T21:16:30.663Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T01:57:43.786Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 티켓 종류와 일몰 시간 정보를 포함하고 문장이 자연스럽게 구성돼 있어 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-10T01:57:40.286Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c5c3a303-7264-48be-8e8e-31d9fe43a1fb",
+    "text": "1/2. Don't assume you can walk the entire Hwaseong Fortress wall in under 2 hours.\n\n1/3. The full wall walk covers 5.7 kilometers with gates, command posts, and watchtowers along the way.\n\n1/4. Plan for at least 3-4 hours to complete the full loop. 1/5. Don't get caught in the rain without an umbrella - it's a long walk. Open the link in my profile to learn more about visiting Hwaseong Fortress. 📷 AI-generated image\n\n🇯🇵 1/2. 2時間以内で全体のHwaseong要塞の壁を歩くのは危険です。\n\n🇨🇳 1/2. 不要以为你可以在2小时内走完全体的华城堡墙。\n\n🇹🇼 1/2. 不要以为你可以在2個小時內走完全體的華城堡牆。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1796867879746-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1796867879746-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T15:40:43.699Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T01:58:01.141Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796867869651.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Suwon Hwaseong Fortress",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이 있으며 문장도 자연스럽고 완성돼 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-10T01:57:57.522Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1dcf3bc9-e748-40a6-ac47-aedb0b1934d5",
+    "text": "Hahoe Village sits in an S-shaped bend of the Nakdonggang River in Andong.\n\nIt is a Pungsan Ryu clan village where tiled yangban houses and thatched commoners' homes still stand side by side and many are still lived in.\n\nUNESCO listed it in 2010 together with Yangdong as the Historic Villages of Korea. How much did this actually cost you on your trip?\n\n🇯🇵 ハーフェ村の実際の旅行費用はどれくらいかかりましたか?\n\n🇨🇳 韩国历史村落的实际旅行费用是多少?\n\n🇹🇼 韓國歷史村落的實際旅行費用是多少?",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-10T06:47:49.936Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-10T01:58:33.330Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Andong Hahoe Village from Seoul: the KTX-Eum, the bus to the village, and the mask dance schedule",
+    "qualityGate": {
+      "pass": false,
+      "reason": "캡션의 내용이 주제와 관련이 없으며, 가격에 대한 내용만 다룬다.",
+      "model": "groq",
+      "checkedAt": "2026-12-10T01:58:29.227Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-10T01:58:33.310Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
