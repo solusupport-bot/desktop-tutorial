@@ -75992,5 +75992,35 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-10T01:58:33.310Z",
     "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7f49db08-30ec-450a-a597-dcd4bd23c7b0",
+    "text": "Seoul's city buses are color-coded: blue for long trunk routes, green for neighborhood feeders, yellow for downtown circulation, and red for wide-stop express routes. Red buses cost more and sometimes require seating. Don't assume Seoul's colors apply nationwide. Did you use the color codes correctly on your last trip to Seoul? 📖 Full guide: https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🎬 Video source: Pixabay\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 서울 시내버스는 색상 코드가 있습니다: 긴 통로 노선은蓝色, 지역 주변 노선은녹색, 중심가 순환 노선은黄色, 넓은 정류장 급행 노선은빨강색입니다. 빨강 버스는 비용이 더 높고, 앉아서 타야하는 경우가 있습니다. 전국에 적용되는 것은 아닙니다. 최근 서울 여행시 색상 코드를 올바르게 사용했나요?\n\n🇨🇳 首尔市区公交车有颜色代码：长途线路蓝色，社区周边线路绿色，市中心循环线黄色，广泛停靠快速线红色。红色公交车费用更高，有时需要坐着。不要假设首尔的颜色适用于全国。您在最近的首尔之旅中使用了颜色代码吗?\n\n🇹🇼 首爾市區公交車有顏色碼：長途線路藍色，社區周邊線路綠色，市中心循環線黃色，廣泛停靠快速線紅色。紅色公交車費用更高，有時需要坐著。不要假設首爾的顏色適用於全國。您在最近的首爾旅遊時使用了顏色碼嗎?",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796867974119-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-10T08:01:38.560Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-10T01:59:37.662Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2022/07/26/125512-733814396_large.mp4",
+    "videoAttribution": "Pixabay",
+    "topic": "Bus travel inside Korean cities: color codes, tag-off transfers, and why you must flag the bus",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션은 주제와 관련이 있고, 문장이 자연스럽고 완성돼 있으며, 여행 콘텐츠로서의 유용성이 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-10T01:59:13.915Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
