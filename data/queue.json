@@ -74827,7 +74827,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-09T23:05:26.874Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-09T01:59:33.429Z",
     "approved": true,
@@ -74845,7 +74845,8 @@
       "checkedAt": "2026-12-09T01:59:05.667Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "615134a5-1580-477a-b0c4-5536591a0773",
@@ -75720,7 +75721,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-09T23:35:11.396Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-09T23:26:10.663Z",
     "approved": true,
@@ -75738,7 +75739,8 @@
       "checkedAt": "2026-12-09T23:26:06.262Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "d0122525-a005-44a4-8a39-0e6428d5f524",
