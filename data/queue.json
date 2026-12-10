@@ -75814,7 +75814,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T18:09:30.393Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T00:27:32.050Z",
     "approved": true,
@@ -75834,7 +75834,8 @@
       "checkedAt": "2026-12-10T00:26:53.014Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "249fbd2a-f78c-41a9-96e1-37fed6f84802",
@@ -75847,7 +75848,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T17:31:56.028Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T00:28:44.150Z",
     "approved": true,
@@ -75867,7 +75868,8 @@
       "model": "groq",
       "checkedAt": "2026-12-10T00:27:49.482Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "ceaf30e0-27c7-469d-9270-6acf8e04157c",
@@ -75943,7 +75945,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T15:40:43.699Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T01:58:01.141Z",
     "approved": true,
@@ -75963,7 +75965,8 @@
       "checkedAt": "2026-12-10T01:57:57.522Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "1dcf3bc9-e748-40a6-ac47-aedb0b1934d5",
@@ -76339,7 +76342,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T15:48:02.747Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T09:26:43.838Z",
     "approved": true,
@@ -76357,7 +76360,8 @@
       "checkedAt": "2026-12-10T09:26:39.070Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "abd150ef-fcb5-44f9-9f44-e000e29b9b82",
@@ -76667,7 +76671,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-10T16:30:07.964Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T14:23:14.703Z",
     "approved": true,
@@ -76687,7 +76691,8 @@
       "checkedAt": "2026-12-10T14:23:02.154Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "f1f84ac6-bccc-49c4-ab40-2c3d636558ec",
@@ -76778,7 +76783,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-10T19:26:54.987Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:23:14.818Z",
     "approved": true,
