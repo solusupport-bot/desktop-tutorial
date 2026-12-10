@@ -12,7 +12,12 @@ const DAYS = Number(process.argv[2]) || 7;
 const queue = require('../data/queue.json');
 const insights = require('../data/collected_insights.json');
 
-const since = Date.now() - DAYS * 24 * 60 * 60 * 1000;
+const DAY_MS = 24 * 60 * 60 * 1000;
+const KST_OFFSET = 9 * 60 * 60 * 1000;
+const endExclusive = Math.floor((Date.now() + KST_OFFSET) / DAY_MS) * DAY_MS - KST_OFFSET;
+const since = endExclusive - DAYS * DAY_MS;
+const kstDate = (time) => new Date(time + KST_OFFSET).toISOString().slice(0, 10);
+const period = `${kstDate(since)} ~ ${kstDate(endExclusive - 1)} (KST)`;
 const metricsByPost = {};
 for (const row of Object.values(insights)) metricsByPost[`${row.platform}:${row.postId}`] = row.metrics || {};
 
@@ -36,7 +41,7 @@ const posts = [];
 for (const item of queue) {
   if (!['published', 'partial'].includes(item.status)) continue;
   const published = Date.parse(item.processedAt || item.scheduledAt);
-  if (!Number.isFinite(published) || published < since || published > Date.now()) continue;
+  if (!Number.isFinite(published) || published < since || published >= endExclusive) continue;
   for (const [platform, result] of Object.entries(item.results || {})) {
     if (!result?.id || /^mock_/i.test(String(result.id)) || result.error || result.skipped) continue;
     const metrics = normalize(platform, metricsByPost[`${platform}:${result.id}`] || {});
@@ -90,23 +95,24 @@ const fetchBlogStats = async () => {
       + `https://${GOATCOUNTER_CODE}.goatcounter.com/settings/api 에서 발급 후 .env에 추가하면 다음 리뷰부터 자동 반영됨.`;
   }
   try {
-    const end = new Date();
-    const start = new Date(end.getTime() - DAYS * 24 * 60 * 60 * 1000);
+    // GoatCounter accepts RFC3339 times. End before the first hour of the new KST day.
+    const start = new Date(since);
+    const end = new Date(endExclusive - 1000);
     const url = `https://${GOATCOUNTER_CODE}.goatcounter.com/api/v0/stats/total`
-      + `?start=${start.toISOString().slice(0, 10)}&end=${end.toISOString().slice(0, 10)}`;
+      + `?start=${start.toISOString()}&end=${end.toISOString()}`;
     const res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
     if (!res.ok) return `⚠️ 블로그 조회수 조회 실패 (HTTP ${res.status}) — 토큰 권한(stats 읽기)을 확인할 것.`;
     const data = await res.json();
-    return `최근 ${DAYS}일 블로그 페이지뷰: ${data.total ?? '?'} (GoatCounter 실측, 봇 제외 ${data.total_unique_utc ?? '?'}명)`;
+    return `GoatCounter 방문 집계(이벤트 포함) ${data.total ?? '미확인'} · 이벤트 방문 집계 ${data.total_events ?? '미확인'}`;
   } catch (err) {
     return `⚠️ 블로그 조회수 조회 중 오류: ${err.message}`;
   }
 };
 
-const today = new Date(Date.now() + 9 * 3600 * 1000).toISOString().slice(0, 10);
+const today = kstDate(endExclusive);
 
 const finish = (blogStatsLine) => {
-const md = `# 주간 성과 리뷰 재료 (${today}, 최근 ${DAYS}일)
+const md = `# 주간 성과 리뷰 재료 (${period}, 완료된 ${DAYS}일)
 
 발행 성공 ${posts.length}건 · 사용 가능한 지표가 있는 글 ${measured.length}건 · 전체 지표 미확인 ${posts.length-measured.length}건
 조회와 반응은 플랫폼이 보고한 값입니다. —는 미확인입니다. 댓글에는 자체 답글이 포함될 수 있습니다. Facebook 게시물 클릭에는 사진 확대 등도 포함될 수 있습니다.
