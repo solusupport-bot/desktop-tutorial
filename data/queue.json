@@ -73841,7 +73841,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-08T10:57:35.033Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "facebook": {
         "error": "Video held before upload: The closing samples consist of static scenic views of a mountain and building reflecting in water, failing to show the promised results of bus transportation or specific light festival details."
@@ -73870,7 +73870,7 @@
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "processedAt": "2026-12-11T10:53:56.924Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "id": "a9fe3350-14ed-47e8-b414-6762cda9537c",
@@ -76552,7 +76552,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T04:45:38.944Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "Video held before upload: The closing samples show blurred, unidentifiable footage that does not demonstrate reaching a destination or a clear result."
@@ -76577,7 +76577,8 @@
       "checkedAt": "2026-12-10T14:22:15.440Z",
       "pattern": "A"
     },
-    "processedAt": "2026-12-11T10:54:00.958Z"
+    "processedAt": "2026-12-11T10:54:00.958Z",
+    "retryCount": 1
   },
   {
     "id": "e47f2314-75b6-4e0d-aa6a-95709d3cb780",
