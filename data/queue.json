@@ -77545,5 +77545,36 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-11T00:28:40.373Z",
     "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d97a5eea-3c8f-46fd-809b-c3c35404252a",
+    "text": "Don’t hop on a Seoul bike by the Han River until you get the right foreigner pass.\nYou’ll waste time and money if you skip the proper pass.\nBuy a dedicated foreigner pass on bikeseoul.com or in the app, select the foreigner option, and pay with an overseas‑issued credit card (one pass per card). A 1‑hour pass is ₩1,000, a 2‑hour pass is ₩2,000; extra time is charged per 5 minutes.\nSave this for your Korea trip.\n#KoreaTravel #Seoul #SeoulBike #HanRiver #TravelKorea\n\n📖 Open the Land in Korea link in our profile and search “Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths”.\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 ハン川のソウル市内自転車に乗る前に、適切な外国人パスを取得しましょう。間違いなく時間とお金を浪費します。専用の外国人パスをbikeseoul.comで購入するか、アプリで外国人オプションを選択し、海外発行のクレジットカードで支払います (1つのカードにつき1つのパス)。1時間パスは1,000ウォン、2時間パスは2,000ウォン、追加時間は5分ごとに料金がかかります。来韓のために保存しておきましょう。 #LandInKorea\n\n🇨🇳 在乘坐汉川的首尔自行车之前，确保您购买了适当的外国人通行证。否则，你会浪费时间和金钱。如果您忽略购买适当的通行证，专门购买外国人通行证在 bikeseoul.com 或在应用程序中选择外国人选项并使用海外发行的信用卡支付 (每张卡限一张通行证)。1 小时通行证为 1,000ウォン，2 小时通行证为 2,000ウォn，超时每 5 分收取费用。为您的韩国之旅保存此信息。 #LandInKorea\n\n🇹🇼 在乘坐漢川的首爾自行車之前，確保您購買了適當的外國人通行證。否則，你會浪費時間和金錢。如果您忽略購買適當的通行證，專門購買外國人通行證在 bikeseoul.com 或在應用程式中選擇外國人選項並使用海外發行的信用卡支付 (每張卡限一張通行證)。1 小時通行證為 1,000ウォn，2 小時通行證為 2,000ウォn，超時每 5 分收取費用。為您的韓國之旅保存此資訊。 #LandInKorea",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796954064393-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-11T03:39:47.813Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-11T01:54:27.204Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796954038535.jpg",
+      "https://pixabay.com/get/gb5c939a983d949bd1c0f1975d4287273332585b65a645ab2c8d831425137ff550259b5f2d4f3ad07ad8a85c1f643c8fa73a737195f398e8956da5e5b0a987678_1280.jpg#pixabay=3844981"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련 있고, 문장이 자연스럽고, 정보가 정확하며 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-11T01:54:07.759Z",
+      "pattern": "A"
+    }
   }
 ]
