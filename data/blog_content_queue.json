@@ -2476,7 +2476,15 @@
         "url": "https://www.trazy.com/experience/detail/tangerine-picking-experience-in-jeju"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "df06c4b6d37e0c163c609704aa44c1ef71b7b2854b3467131a4ffafd98af375a",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-11T06:28:43.892Z"
+      }
+    ]
   },
   "Garden of Morning Calm light festival: season dates, the Cheongpyeong bus, and why the last bus leaves before closing": {
     "title": "Garden of Morning Calm Lights: Dates, Buses and Last Ride",
@@ -2507,7 +2515,15 @@
         "url": "https://thekoreahub.com/garden-of-morning-calm-lighting-festival-from-seoul/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "b383eaafd0b1403843b919635ce15cb1e40e0a4311ab267eee1fd50885b4d0ff",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-11T06:29:17.072Z"
+      }
+    ]
   },
   "Starfield Library at COEX Mall: free entry, which subway exit, and how to pair it with Bongeunsa Temple": {
     "title": "Starfield Library at COEX: Free Entry, Exits and a Half Day",
