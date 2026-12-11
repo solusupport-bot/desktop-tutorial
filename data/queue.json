@@ -77007,8 +77007,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-11T04:20:08.287Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4elx7ltzy2z",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4elx7ltzy2z"
+      }
+    },
     "createdAt": "2026-12-10T14:25:09.539Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -77027,7 +77032,8 @@
       "checkedAt": "2026-12-10T14:25:02.723Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-11T04:53:50.365Z"
   },
   {
     "id": "3261f5df-b63f-4a8c-9867-4d9c53d4ddd5",
@@ -77563,8 +77569,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T03:39:47.813Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "instagram": {
+        "error": "Video held before upload: The samples consist of repetitive, blurry shots of bikes and a bridge at night, failing to show the process of buying a pass or a completed transaction."
+      }
+    },
     "createdAt": "2026-12-11T01:54:27.204Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -77583,7 +77593,8 @@
       "model": "groq",
       "checkedAt": "2026-12-11T01:54:07.759Z",
       "pattern": "A"
-    }
+    },
+    "processedAt": "2026-12-11T04:53:55.587Z"
   },
   {
     "id": "8901dcac-d675-4221-a3aa-c88ddbe4a0cb",
