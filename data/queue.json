@@ -73841,7 +73841,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-08T10:57:35.033Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "facebook": {
         "error": "Video held before upload: The closing samples only show a static scenic view of the garden and a mountain, failing to demonstrate the promised result of travel information or the bus logistics."
@@ -73869,7 +73869,8 @@
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
-    "processedAt": "2026-12-11T07:54:08.213Z"
+    "processedAt": "2026-12-11T07:54:08.213Z",
+    "retryCount": 1
   },
   {
     "id": "a9fe3350-14ed-47e8-b414-6762cda9537c",
@@ -76624,7 +76625,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-11T05:35:43.215Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:22:34.714Z",
     "approved": true,
@@ -77593,7 +77594,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T03:39:47.813Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "Video held before upload: The samples consist of blurry, repetitive scenery that fails to show the specific subject of buying a bike pass or the actual process described."
@@ -77619,7 +77620,7 @@
       "pattern": "A"
     },
     "processedAt": "2026-12-11T07:54:13.629Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "id": "8901dcac-d675-4221-a3aa-c88ddbe4a0cb",
