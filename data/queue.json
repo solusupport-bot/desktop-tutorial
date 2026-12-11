@@ -73841,8 +73841,12 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-08T10:57:35.033Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "facebook": {
+        "error": "Video held before upload: The closing samples only show a static scenic view of the garden and a mountain, failing to demonstrate the promised result of travel information or the bus logistics."
+      }
+    },
     "createdAt": "2026-12-07T16:55:50.641Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -73864,7 +73868,8 @@
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
-    "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment"
+    "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
+    "processedAt": "2026-12-11T07:54:08.213Z"
   },
   {
     "id": "a9fe3350-14ed-47e8-b414-6762cda9537c",
@@ -77091,8 +77096,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-11T06:49:13.683Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835689539025715200",
+        "url": "https://landinkorea.tumblr.com/post/835689539025715200"
+      }
+    },
     "createdAt": "2026-12-10T14:25:09.620Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -77111,7 +77121,8 @@
       "checkedAt": "2026-12-10T14:25:02.723Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-11T07:54:10.145Z"
   },
   {
     "id": "230411e8-efbd-498b-b0a1-33d2f0490ce8",
@@ -77582,10 +77593,10 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T03:39:47.813Z",
-    "status": "claimed",
+    "status": "partial",
     "results": {
       "instagram": {
-        "error": "Video held before upload: The samples consist of static scenic shots of bikes and a bridge, failing to show the progression of buying a pass or the specific act of riding to a destination."
+        "error": "Video held before upload: The samples consist of blurry, repetitive scenery that fails to show the specific subject of buying a bike pass or the actual process described."
       }
     },
     "createdAt": "2026-12-11T01:54:27.204Z",
@@ -77607,7 +77618,7 @@
       "checkedAt": "2026-12-11T01:54:07.759Z",
       "pattern": "A"
     },
-    "processedAt": "2026-12-11T06:24:50.457Z",
+    "processedAt": "2026-12-11T07:54:13.629Z",
     "retryCount": 2
   },
   {
