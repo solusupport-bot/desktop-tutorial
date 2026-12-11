@@ -34,15 +34,17 @@
     },
     "tumblr": {
       "attempts": [
-        "2026-12-10T19:53:43.477Z"
+        "2026-12-10T19:53:43.477Z",
+        "2026-12-11T03:24:27.288Z"
       ],
       "successes": [
-        "2026-12-10T19:53:43.477Z"
+        "2026-12-10T19:53:43.477Z",
+        "2026-12-11T03:24:27.288Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-10T19:53:43.477Z",
-      "lastSuccessAt": "2026-12-10T19:53:43.477Z"
+      "lastAttemptAt": "2026-12-11T03:24:27.288Z",
+      "lastSuccessAt": "2026-12-11T03:24:27.288Z"
     },
     "pinterest": {
       "attempts": [
