@@ -76527,7 +76527,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T08:57:20.926Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "facebook": {
         "error": "Video held before upload: The samples consist of static scenic views of the coastline and Gamcheon Culture Village without any progression or a visible end result."
@@ -76555,7 +76555,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body",
     "processedAt": "2026-12-11T21:24:47.547Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "id": "ca46f4ac-61ac-469c-913b-9195448df720",
@@ -78495,7 +78495,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T21:45:19.138Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-11T15:26:26.500Z",
     "approved": true,
