@@ -76579,7 +76579,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-11T05:04:09.175Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:22:34.678Z",
     "approved": true,
@@ -77046,7 +77046,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-11T04:53:52.410Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:25:09.579Z",
     "approved": true,
@@ -77354,7 +77354,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-11T04:56:21.686Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T00:01:15.971Z",
     "approved": true,
@@ -77374,7 +77374,8 @@
       "checkedAt": "2026-12-11T00:01:00.283Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "f8a36900-aa20-4d97-b9f0-a216dafc6625",
@@ -77569,7 +77570,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T03:39:47.813Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "Video held before upload: The samples consist of repetitive, blurry shots of bikes and a bridge at night, failing to show the process of buying a pass or a completed transaction."
@@ -77594,7 +77595,8 @@
       "checkedAt": "2026-12-11T01:54:07.759Z",
       "pattern": "A"
     },
-    "processedAt": "2026-12-11T04:53:55.587Z"
+    "processedAt": "2026-12-11T04:53:55.587Z",
+    "retryCount": 1
   },
   {
     "id": "8901dcac-d675-4221-a3aa-c88ddbe4a0cb",
