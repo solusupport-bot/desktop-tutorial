@@ -77720,5 +77720,36 @@
       "checkedAt": "2026-12-11T04:57:39.992Z"
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "9e517a43-c779-42b5-b3cd-7ac634096ea0",
+    "text": "1/5\nDid you assume Haeundae Beach and Gamcheon Culture Village are close to each other?\n\nThey're actually on opposite sides of the city, so budget real transit time, not a quick hop.\n\nHaeundae is Busan's most famous beach, backed by a dense strip of hotels and restaurants, busiest in summer. Gamcheon is a hillside neighborhood of colorful houses turned into a walkable open-air art village, with steep stairs throughout. KTX from Seoul to Busan takes around 2.5-3 hours. What's your biggest worry about navigating Busan?\n\n🇯🇵 ハエンドエ海岸とガムチョン文化村は実は市の反対側にあるので、移動に時間を考慮してください。\n\n🇨🇳 你以为海雲台海滩和甘珍文化村是很近的吗？其实它们在城市的对面，需要考虑交通时间。\n\n🇹🇼 你以为海雲台海灘和甘珍文化村是很近的嗎？實際上它們在城市的對面，需要考慮交通時間。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-11T19:22:14.299Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-11T06:27:54.566Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1786365852436-54eacf20f3e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTF8fHNvdXRoJTIwa29yZWElMjBnYW1jaGVvbiUyMGN1bHR1cmUlMjB2aWxsYWdlJTIwYnVzYW4lMjBrb3JlYSUyMGNvbG9yZnVsJTIwaG91c2VzfGVufDB8MHx8fDE3OTY5NzA0NTB8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=mEF4cLkodLE",
+      "https://images.unsplash.com/photo-1762619049851-2664510b2686?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTJ8fHNvdXRoJTIwa29yZWElMjBnYW1jaGVvbiUyMGN1bHR1cmUlMjB2aWxsYWdlJTIwYnVzYW4lMjBrb3JlYSUyMGNvbG9yZnVsJTIwaG91c2VzfGVufDB8MHx8fDE3OTY5NzA0NTB8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=jK4kjArIgIw"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있고, 문장이 자연스럽고 완성돼 있으며, 구체적 사실 주장도 의심스럽지 않다.",
+      "model": "groq",
+      "checkedAt": "2026-12-11T06:27:29.414Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
