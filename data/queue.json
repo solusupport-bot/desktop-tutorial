@@ -76519,7 +76519,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T08:57:20.926Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:22:34.601Z",
     "approved": true,
@@ -76552,7 +76552,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T04:45:38.944Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "Video held before upload: The closing samples are blurry, indistinct shots that fail to visibly confirm reaching either destination or show a completed travel action."
@@ -76578,7 +76578,7 @@
       "pattern": "A"
     },
     "processedAt": "2026-12-11T12:24:47.268Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "id": "e47f2314-75b6-4e0d-aa6a-95709d3cb780",
@@ -77988,7 +77988,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-11T13:44:00.285Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:27:02.291Z",
     "approved": true,
@@ -78010,7 +78010,8 @@
       ],
       "checkedAt": "2026-12-11T06:26:54.621Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "01111441-a6a1-4ccb-b1e1-df2210621a19",
