@@ -77428,5 +77428,36 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d5861649-a4ce-47df-8bd1-4c0180286d08",
+    "text": "Don't get lost in Ikseon-dong's hanok lanes just yet if you don't know which exit to take at Jongno 3-ga Station. The answer will surprise you. Exit 4 or Exit 6 puts you just 2-3 minutes from the first lane, and entry is free because it's a public neighborhood. Save this for your Korea trip!\n\n📖 Open the Land in Korea link in our profile and search “Ikseon-dong hanok alley: Jongno 3-ga exits, cafe hours, and when the lanes empty out”.\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 イクセソン洞の韓屋街を探しているのにおしすすまない！ Jongno 3-ga駅の出口はExit 4またはExit 6で、初めての韓屋街まで2-3分、入場は無料で、無料の公共の地区なので、韓国旅行のために保存しておいてください！\n\n🇨🇳 在 Jongno 3-ga 地铁站出口4或6时，你距离Ikseon-dong韩屋街只有2-3分钟，且入场免费，因为它是公共的地区。记下它以便你的韩国之旅！\n\n🇹🇼 在Jongno 3-ga地鐵站出口4或6時，你距離Ikseon-dong韓屋街只有2-3分鐘，且入場免費，因為它是公共的地區。記下它以便你的韓國之旅！",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1796948733942-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-11T13:33:46.610Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-11T00:25:36.640Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796948711003.jpg",
+      "https://pixabay.com/get/g7584da44e4cd14b9045d4c09ed2255e963db7d166d02caa71186ec4bbed27addcaa25aecd9a0ce6dad712ef6ae91d7f752b2db7511a8de2f7ec08d7de2fb5b9e_1280.jpg#pixabay=3077870"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Ikseon-dong hanok alley: Jongno 3-ga exits, cafe hours, and when the lanes empty out",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이고 문장이 자연스럽고 완성돼 있으며, 가격/시간/운영 여부 등 구체적 사실 주장이 과장되지 않습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-11T00:25:19.322Z",
+      "pattern": "A"
+    }
   }
 ]
