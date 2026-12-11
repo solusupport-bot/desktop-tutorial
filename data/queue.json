@@ -73841,10 +73841,10 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-08T10:57:35.033Z",
-    "status": "claimed",
+    "status": "partial",
     "results": {
       "facebook": {
-        "error": "Video held before upload: The closing samples consist of static scenic views of a mountain and building reflecting in water, failing to show the promised results of bus transportation or specific light festival details."
+        "error": "Video held before upload: The closing samples show static scenic views of the garden and mountains, failing to demonstrate the promised result of travel logistics or light festival specifics."
       }
     },
     "createdAt": "2026-12-07T16:55:50.641Z",
@@ -73869,7 +73869,7 @@
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
-    "processedAt": "2026-12-11T10:53:56.924Z",
+    "processedAt": "2026-12-11T12:24:42.022Z",
     "retryCount": 3
   },
   {
@@ -76552,10 +76552,10 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T04:45:38.944Z",
-    "status": "claimed",
+    "status": "partial",
     "results": {
       "instagram": {
-        "error": "Video held before upload: The closing samples show blurred, unidentifiable footage that does not demonstrate reaching a destination or a clear result."
+        "error": "Video held before upload: The closing samples are blurry, indistinct shots that fail to visibly confirm reaching either destination or show a completed travel action."
       }
     },
     "createdAt": "2026-12-10T14:22:34.644Z",
@@ -76577,7 +76577,7 @@
       "checkedAt": "2026-12-10T14:22:15.440Z",
       "pattern": "A"
     },
-    "processedAt": "2026-12-11T10:54:00.958Z",
+    "processedAt": "2026-12-11T12:24:47.268Z",
     "retryCount": 1
   },
   {
