@@ -78479,5 +78479,35 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "664c2833-f71e-4371-b0c4-17bb001e5f4e",
+    "text": "You're about to use Google Maps in Korea but don't, if you want to avoid getting lost. Google Maps can't give full driving or detailed walking directions here because national law restricts exporting precise mapping data to overseas servers. Locals use Naver Map or Kakao Map instead, both of which have English interfaces and are far more accurate for walking, bus arrivals, and indoor subway exits. Business hours, menus, and 'currently open' info are also much more reliable on the Korean apps, since that's where shops actually register themselves. A practical habit: search a place in Google to learn about it, then copy the Korean name into Naver or Kakao to navigate there. Save this for your Korea trip.\n\n📖 Open the Land in Korea link in our profile and search “Why Google Maps fails in Korea and how the road-name address system actually works”.\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 🚗🗺️ 韓国でGoogle Mapsを使わないでください。国民の安全を守るため、正確な地図データは国外のサーバーにexportされません。地図はNaver MapやKakao Mapを使用しましょう。両方とも英語インターフェースがあり、歩き方、バス到着、駅の出口などが非常に正確です。営業時間、メニュー、現在オープンの情報も、実際に店舗が登録しているKoreanアプリでは信頼できる情報です。便利な習慣: Googleで場所を検索し、Korean名をNaverまたはKakaoにコピーしてナビゲートしましょう。🗺️👍 #LandInKorea\n\n🇨🇳 🚗🗺️ 不要在韩国使用Google Maps。韩国法律限制了将精确地图数据导出到海外服务器。韩国人使用Naver Map或Kakao Map，这两款应用都有英文界面，步行、公交车到达、地铁出口等信息非常准确。商家营业时间、菜单、当前开放信息在韩语应用中更可靠，因为商家自己在这里注册。有用的习惯：在Google中搜索一个地方，了解它，然后将韩语名称复制到Naver或Kakao中导航。 #LandInKorea\n\n🇹🇼 🚗🗺️ 韓國人不用Google Maps，國民安全是重中之重，不能把精確的地圖資料export到國外伺服器。地圖用Naver Map或Kakao Map，兩款都有英文介面，步行、公車到站、地鐵出口等都很準確。商家營業時間、菜單、現在開放的資訊在韓文應用程式中更可靠，因為商家自己在那裡登記。有用的習慣：在Google中搜尋一個地方，了解它，然後將韓文名稱複製到Naver或Kakao中導航。 #LandInKorea",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1797002780388-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-11T21:45:19.138Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-11T15:26:26.500Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1797002753087.jpg",
+      "https://pixabay.com/get/g64c94db00a9964ab6fc8831dfe2a7acf3c5faedc85aaf3e0df1469507000f669528921ee8e286f522771ec67343c29db39ecb45dfa2fc2d7853131dc9ef0fcfa_1280.jpg#pixabay=6918827"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Why Google Maps fails in Korea and how the road-name address system actually works",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션은 주제와 관련이 있고, 문장이 자연스럽고 완성돼 있으며, 유용한 여행 정보를 제공한다.",
+      "model": "groq",
+      "checkedAt": "2026-12-11T15:26:00.402Z"
+    }
   }
 ]
