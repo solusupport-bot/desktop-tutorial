@@ -76899,7 +76899,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-11T00:15:56.879Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T14:24:40.982Z",
     "approved": true,
@@ -76919,7 +76919,8 @@
       "checkedAt": "2026-12-10T14:24:00.945Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "9fc53272-a67c-4abd-b76f-57e9fa8c42fa",
