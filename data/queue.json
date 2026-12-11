@@ -73841,10 +73841,10 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-08T10:57:35.033Z",
-    "status": "claimed",
+    "status": "partial",
     "results": {
       "facebook": {
-        "error": "Video held before upload: The closing samples show static scenic views of the Garden of Morning Calm, failing to demonstrate the promised result of bus travel information or specific ticket details."
+        "error": "Video held before upload: The closing samples consist of static scenic views of a mountain and building reflecting in water, failing to show the promised results of bus transportation or specific light festival details."
       }
     },
     "createdAt": "2026-12-07T16:55:50.641Z",
@@ -73869,7 +73869,7 @@
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
-    "processedAt": "2026-12-11T09:25:34.068Z",
+    "processedAt": "2026-12-11T10:53:56.924Z",
     "retryCount": 2
   },
   {
@@ -76552,8 +76552,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T04:45:38.944Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "instagram": {
+        "error": "Video held before upload: The closing samples show blurred, unidentifiable footage that does not demonstrate reaching a destination or a clear result."
+      }
+    },
     "createdAt": "2026-12-10T14:22:34.644Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -76572,7 +76576,8 @@
       "model": "groq",
       "checkedAt": "2026-12-10T14:22:15.440Z",
       "pattern": "A"
-    }
+    },
+    "processedAt": "2026-12-11T10:54:00.958Z"
   },
   {
     "id": "e47f2314-75b6-4e0d-aa6a-95709d3cb780",
@@ -76665,8 +76670,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-11T07:32:53.769Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835700855426678784",
+        "url": "https://landinkorea.tumblr.com/post/835700855426678784"
+      }
+    },
     "createdAt": "2026-12-10T14:22:34.747Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -76686,7 +76696,8 @@
       "checkedAt": "2026-12-10T14:22:15.440Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-11T10:54:02.251Z"
   },
   {
     "id": "945c7822-a358-4139-9360-dc155188e842",
