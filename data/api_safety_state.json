@@ -58,15 +58,17 @@
     },
     "bluesky": {
       "attempts": [
-        "2026-12-10T18:25:13.780Z"
+        "2026-12-10T18:25:13.780Z",
+        "2026-12-11T04:53:50.365Z"
       ],
       "successes": [
-        "2026-12-10T18:25:13.780Z"
+        "2026-12-10T18:25:13.780Z",
+        "2026-12-11T04:53:50.365Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-10T18:25:13.780Z",
-      "lastSuccessAt": "2026-12-10T18:25:13.780Z"
+      "lastAttemptAt": "2026-12-11T04:53:50.365Z",
+      "lastSuccessAt": "2026-12-11T04:53:50.365Z"
     },
     "mastodon": {
       "attempts": [
