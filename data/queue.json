@@ -76480,7 +76480,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-11T04:33:31.627Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T14:22:34.559Z",
     "approved": true,
@@ -76501,7 +76501,8 @@
       "checkedAt": "2026-12-10T14:22:15.440Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "2a225186-7850-41af-bb71-23617aeeb7c7",
@@ -76972,7 +76973,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-11T03:54:22.608Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-10T14:25:09.495Z",
     "approved": true,
@@ -76992,7 +76993,8 @@
       "checkedAt": "2026-12-10T14:25:02.723Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "573f5fbf-5b50-4534-8482-1ed97af49192",
@@ -77005,7 +77007,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-11T04:20:08.287Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:25:09.539Z",
     "approved": true,
@@ -77561,7 +77563,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T03:39:47.813Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-11T01:54:27.204Z",
     "approved": true,
