@@ -73881,7 +73881,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-08T10:20:28.386Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "facebook": {
         "error": "Video held before upload: The samples consist of blurry, repetitive shots of architecture and flags that do not show the Ikseon-dong alleys, cafe hours, or crowd patterns described."
@@ -73909,7 +73909,7 @@
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body",
     "processedAt": "2026-12-11T17:02:36.214Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "id": "66aafa4f-5fd5-43ce-8524-1fcbed485ef5",
@@ -77507,7 +77507,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T13:33:46.610Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "Video held before upload: The samples show a static view of the Ikseon-dong alleyway without any progression or visible confirmation of the specific station exits or timing information promised."
@@ -77533,7 +77533,7 @@
       "pattern": "A"
     },
     "processedAt": "2026-12-11T17:02:39.389Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "id": "5da19a59-e5a5-4a70-854b-298548c930b4",
