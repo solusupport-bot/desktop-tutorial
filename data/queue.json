@@ -77652,5 +77652,59 @@
       "checkedAt": "2026-12-11T01:56:48.372Z"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "9ebd09ad-f3a6-4f48-8692-591f43c802f2",
+    "text": "1/5 I'm about to hike up Namsan but I've heard the paid observation deck at N Seoul Tower is a must-see. Don't bother with the paid deck at N Seoul Tower if you're already at the top of Namsan - the plaza around the tower already sits at the summit and is free. The cable car up is optional too; a marked hiking trail from Myeongdong reaches the summit in about 30-40 minutes. I've noticed the 'love locks' fence near the base is real and still growing. What's the most scenic time to visit N Seoul Tower for you?\n\n🇯🇵 ナム山への登山の途中ですが、Nソウルタワーに上がってみる予定です。ただし、Nソウルタワーのオブザベーションデッキは必要ないと聞きます。なぜなら、塔の周辺の広場がすでに山頂にあり、無料で見ることができるからです。ケーブルカーも乗る必要はありません。明洞から30-40分ほどで登るマークされた登山道もあります。塔の近くに並ぶ「恋の鍵」は実際に存在し、増え続けています。Nソウルタワーを見にいく最も景色のよい時間は何ですか？\n\n🇨🇳 我将要登上南山，但听说登上南首都塔的支付观景台并不是必须的。如果已经站在南山的顶峰，那么塔周围的广场已经站在了山顶，而且是免费的。缆车也是不必要的，来自明洞的标记了的登山路线可以在30-40分钟内登上山顶。塔附近的“爱的锁链”栏杆是真的，仍在增长中。您认为在首都塔观景台最美丽的时间是哪个？\n\n🇹🇼 我將要登上南山，但聽說登上南首都塔的支付觀景台並不是必要的。如果已經站在南山的頂峰，那麼塔周圍的廣場已經站在了山頂，而且是免費的。纜車也是不必要的，來自明洞的標記了的登山路線可以在30-40分鐘內登上山頂。塔附近的「愛的鎖鏈」欄杆是真的，仍在增加中。您認為在首都塔觀景台最美麗的時間是哪個？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-11T11:59:49.860Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-11T04:56:49.409Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "N Seoul Tower (Namsan)",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용을 다루고 있으며, 자연스럽고 완성된 문장으로 구체적 사실 주장도 의심스럽지 않다.",
+      "model": "groq",
+      "checkedAt": "2026-12-11T04:56:42.447Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "160d335f-e88a-4b12-8dea-5d3fb9c1b776",
+    "text": "The Garden of Morning Calm in Gapyeong runs its winter lighting festival, called Osaek Byeolbit Jeongwonjeon, from December 4, 2026 to March 14, 2027 according to the garden's events page.\n\nDuring the festival it is open 10:00 to 21:00 and until 23:00 on Saturdays, and the garden lists adult admission at 11,000 won, youth at 8,500 won and children at 7,500 won; check whether festival-season prices differ.\n\nDid this trip you up your first time too? Drop a comment.\n\n🇯🇵 _gapyeongのGarden of Morning Calmは12月4日から3月14日までの期間、Osaek Byeolbit Jeongwonjeonと呼ばれる冬季照明祭を開催する。\n\n🇨🇳 Gapyeong的Garden of Morning Calm从12月4日到3月14日举办冬季照明节，名为Osaek Byeolbit Jeongwonjeon。\n\n🇹🇼 Gapyeong的Garden of Morning Calm從12月4日到3月14日舉辦冬季照明節，名為Osaek Byeolbit Jeongwonjeon。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-11T13:37:30.750Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-11T04:57:44.513Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Garden of Morning Calm light festival: season dates, the Cheongpyeong bus, and why the last bus leaves before closing",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련 있는 내용으로, 가격/시간/운영 여부 등 구체적 사실 주장이 과장되지 않으며 여행 콘텐츠로서 유용하다.",
+      "model": "groq",
+      "checkedAt": "2026-12-11T04:57:39.992Z"
+    },
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
