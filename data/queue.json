@@ -73881,7 +73881,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-08T10:20:28.386Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "facebook": {
         "error": "Video held before upload: The samples consist of blurry, repetitive shots of rooftops and flags that do not show the Ikseon-dong alleyway, cafe hours, or crowd patterns described in the topic."
@@ -73908,7 +73908,8 @@
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body",
-    "processedAt": "2026-12-11T15:25:40.624Z"
+    "processedAt": "2026-12-11T15:25:40.624Z",
+    "retryCount": 1
   },
   {
     "id": "66aafa4f-5fd5-43ce-8524-1fcbed485ef5",
@@ -77506,7 +77507,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T13:33:46.610Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "Video held before upload: The samples consist of static or repetitive views of the alley and rooftops without showing the specific navigation result or the 'surprising' answer promised in the caption."
@@ -77531,7 +77532,8 @@
       "checkedAt": "2026-12-11T00:25:19.322Z",
       "pattern": "A"
     },
-    "processedAt": "2026-12-11T15:25:45.899Z"
+    "processedAt": "2026-12-11T15:25:45.899Z",
+    "retryCount": 1
   },
   {
     "id": "5da19a59-e5a5-4a70-854b-298548c930b4",
@@ -78076,7 +78078,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-11T16:14:37.553Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:27:02.388Z",
     "approved": true,
@@ -78098,7 +78100,8 @@
       ],
       "checkedAt": "2026-12-11T06:26:54.621Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "164456ec-bfb6-4e2c-abb9-a7cff6946150",
