@@ -21,6 +21,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          # A delayed trigger must read daily topic history committed by a preceding run.
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-node@v4
         with:
