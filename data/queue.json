@@ -73881,10 +73881,10 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-08T10:20:28.386Z",
-    "status": "claimed",
+    "status": "partial",
     "results": {
       "facebook": {
-        "error": "Video held before upload: The samples consist of blurry, static architectural shots of a roof and a flag, failing to show the Ikseon-dong alley, cafe hours, or the movement of crowds."
+        "error": "Video held before upload: The samples consist of static, blurred, or repetitive shots of rooftops and lanterns that fail to demonstrate a progression toward the Ikseon-dong alleyway or its cafe hours."
       }
     },
     "createdAt": "2026-12-07T18:40:00.225Z",
@@ -73908,7 +73908,7 @@
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body",
-    "processedAt": "2026-12-11T18:24:47.948Z",
+    "processedAt": "2026-12-11T19:54:18.756Z",
     "retryCount": 3
   },
   {
@@ -77507,10 +77507,10 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T13:33:46.610Z",
-    "status": "claimed",
+    "status": "partial",
     "results": {
       "instagram": {
-        "error": "Video held before upload: The samples are identical static shots of a hanok alley and do not demonstrate any progression or the specific outcome of navigating exits."
+        "error": "Video held before upload: The samples consist of static or near-static shots of the alley and rooftops without demonstrating the specific navigation process or the arrival result promised in the caption."
       }
     },
     "createdAt": "2026-12-11T00:25:36.640Z",
@@ -77532,7 +77532,7 @@
       "checkedAt": "2026-12-11T00:25:19.322Z",
       "pattern": "A"
     },
-    "processedAt": "2026-12-11T18:24:51.886Z",
+    "processedAt": "2026-12-11T19:54:23.615Z",
     "retryCount": 3
   },
   {
