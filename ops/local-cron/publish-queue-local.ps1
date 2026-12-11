@@ -11,6 +11,10 @@ $blog = "C:\Users\추성준\OneDrive\문서\GitHub\land-in-korea-blog"
 $logFile = Join-Path $PSScriptRoot "publish-queue-local.log"
 
 function Log($msg) { Add-Content -Path $logFile -Value "$(Get-Date -Format o) $msg" -Encoding utf8 }
+$guardPath = Join-Path $PSScriptRoot 'sync-clean-main.ps1'
+if (-not (Test-Path -LiteralPath $guardPath -PathType Leaf)) { throw "Missing scheduler Git guard: $guardPath" }
+. $guardPath
+if (-not (Get-Command Sync-CleanMain -CommandType Function -ErrorAction SilentlyContinue)) { throw 'Could not load scheduler Git guard' }
 function Run($cmd, $cmdArgs, $cwd) {
     $out = & $cmd @cmdArgs 2>&1 | Out-String
     Add-Content -Path $logFile -Value $out -Encoding utf8
@@ -23,15 +27,7 @@ $mutex = New-Object System.Threading.Mutex($false, "Global\DesktopTutorialQueue"
 if (-not $mutex.WaitOne([TimeSpan]::FromMinutes(20))) { Log "SKIP: 다른 작업이 저장소를 쓰고 있어 건너뜁니다."; exit 0 }
 
 try {
-    Push-Location $blog
-    try {
-        git pull -q --rebase --autostash origin main 2>&1 | Out-Null
-        if ($LASTEXITCODE -ne 0) {
-            $pullExit = $LASTEXITCODE
-            git rebase --abort 2>&1 | Out-Null
-            throw "git pull failed (exit $pullExit) in $blog"
-        }
-    } finally { Pop-Location }
+    Sync-CleanMain $blog 'gitlab.com/land-in-korea/land-in-korea-blog'
 
     $draftsDir = Join-Path $blog "content\drafts"
     $drafts = Get-ChildItem $draftsDir -Filter *.md -ErrorAction SilentlyContinue | Where-Object { $_.Name -ne "README.md" }
@@ -64,6 +60,9 @@ try {
     } finally { Pop-Location }
 
     Log "DONE"
+} catch [OperationCanceledException] {
+    Log "SKIP: protected checkout; $_"
+    exit 0
 } catch {
     Log "FAIL: $_"
     throw
