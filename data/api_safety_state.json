@@ -3,15 +3,17 @@
   "platforms": {
     "facebook": {
       "attempts": [
-        "2026-12-10T09:24:30.210Z"
+        "2026-12-10T09:24:30.210Z",
+        "2026-12-10T23:58:04.352Z"
       ],
       "successes": [
-        "2026-12-10T09:24:30.210Z"
+        "2026-12-10T09:24:30.210Z",
+        "2026-12-10T23:58:04.352Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-10T09:24:30.210Z",
-      "lastSuccessAt": "2026-12-10T09:24:30.210Z"
+      "lastAttemptAt": "2026-12-10T23:58:04.352Z",
+      "lastSuccessAt": "2026-12-10T23:58:04.352Z"
     },
     "threads": {
       "attempts": [
