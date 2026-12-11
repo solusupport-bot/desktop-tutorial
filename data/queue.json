@@ -73841,7 +73841,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-08T10:57:35.033Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-07T16:55:50.641Z",
     "approved": true,
@@ -77091,7 +77091,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-11T06:49:13.683Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:25:09.620Z",
     "approved": true,
@@ -77582,7 +77582,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T03:39:47.813Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "Video held before upload: The samples consist of static scenic shots of bikes and a bridge, failing to show the progression of buying a pass or the specific act of riding to a destination."
@@ -77608,7 +77608,7 @@
       "pattern": "A"
     },
     "processedAt": "2026-12-11T06:24:50.457Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "id": "8901dcac-d675-4221-a3aa-c88ddbe4a0cb",
