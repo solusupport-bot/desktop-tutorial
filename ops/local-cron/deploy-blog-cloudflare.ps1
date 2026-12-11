@@ -20,23 +20,11 @@ function Run($cmd, $cmdArgs, $cwd) {
     Add-Content -Path $logFile -Value $out -Encoding utf8
     if ($LASTEXITCODE -ne 0) { throw "$cmd $cmdArgs failed (exit $LASTEXITCODE) in $cwd`n$out" }
 }
-function PullFirst($repo) {
-    Push-Location $repo
-    try {
-        git pull -q --rebase --autostash origin main 2>&1 | Out-Null
-        if ($LASTEXITCODE -ne 0) {
-            $pullExit = $LASTEXITCODE
-            git rebase --abort 2>&1 | Out-Null
-            throw "git pull failed (exit $pullExit) in $repo — check 'git status' there"
-        }
-    } finally { Pop-Location }
-}
-# 2026-10-02: 예전엔 커밋한 다음에 --autostash로 pull했다 — 그 사이 저장소에 오래
-# 방치된 미커밋 파일(예: media_host.js)이 있으면 autostash가 그걸 주워서 stash pop
-# 충돌을 냈고, 깨진 채 커밋된 파일이 require() 단계에서 터져 발행 체인 전체가
-# 마비됐다. 대시보드의 syncAndCommit과 같은 순서로 바꾼다: 각 저장소를 건드리기
-# 전에 PullFirst로 먼저 당겨두고(호출부 책임), 여기서는 add/commit/push만 한다 —
-# 커밋 뒤에 다시 pull할 필요가 없으므로 autostash도 필요 없다.
+$guardPath = Join-Path $PSScriptRoot 'sync-clean-main.ps1'
+if (-not (Test-Path -LiteralPath $guardPath -PathType Leaf)) { throw "Missing scheduler Git guard: $guardPath" }
+. $guardPath
+if (-not (Get-Command Sync-CleanMain -CommandType Function -ErrorAction SilentlyContinue)) { throw 'Could not load scheduler Git guard' }
+
 function CommitAndPush($repo, $paths, $message) {
     Push-Location $repo
     try {
@@ -64,8 +52,8 @@ if (-not $mutex.WaitOne([TimeSpan]::FromMinutes(20))) { Log "SKIP: run-local.ps1
 try {
     # 0) 수정하기 전에 두 저장소 다 먼저 당겨둔다 — desktop-tutorial은 예전엔 여기서
     # 한 번도 pull 안 하고 바로 커밋+pull+push를 했었다(버그).
-    PullFirst $desktop
-    PullFirst $blog
+    Sync-CleanMain $desktop 'github.com/solusupport-bot/desktop-tutorial'
+    Sync-CleanMain $blog 'gitlab.com/land-in-korea/land-in-korea-blog'
 
     # 1) 검수된 사전 작성 글을 land-in-korea-blog 원격 저장소에 등록
     # 2026-10-24: sync-blog-posts.js는 "진짜 실패"와 "이번엔 발행 가능한 글이 없었음"
@@ -83,7 +71,7 @@ try {
 
     # sync-blog-posts.js는 별도 임시 clone에서 원격 main에 글을 올린다.
     # 시작 시 pull만으로는 방금 올라간 글이 로컬 빌드에 포함되지 않는다.
-    PullFirst $blog
+    Sync-CleanMain $blog 'gitlab.com/land-in-korea/land-in-korea-blog'
 
     # 2026-10-24: 처음엔 "build.py가 homepage.py를 import할 때만" 검사했는데, 이러면
     # build.py가 구버전 discovery_home()으로 되돌아간(import 자체가 없어진) 경우는 전혀
@@ -188,6 +176,7 @@ try {
     # failures still stop immediately, and the existing quality checks stay intact.
     for ($deployAttempt = 1; $deployAttempt -le 3; $deployAttempt++) {
         try {
+            Assert-RemoteMainCurrent $blog
             Log "START: Cloudflare deployment attempt $deployAttempt/3 (wrangler 4.155.0)"
             Run npx.cmd @('--yes', 'wrangler@4.155.0', 'deploy') $site
             break
@@ -201,6 +190,9 @@ try {
     Pop-Location
 
     Log "DONE"
+} catch [OperationCanceledException] {
+    Log "SKIP: protected checkout; $_"
+    exit 0
 } catch {
     Log "FAIL: $_"
     throw
