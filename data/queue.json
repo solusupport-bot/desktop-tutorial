@@ -76519,7 +76519,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T08:57:20.926Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "facebook": {
         "error": "Video held before upload: The samples are static images or identical loops showing Busan scenery with no visible progression or completed travel result."
@@ -76546,7 +76546,8 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body",
-    "processedAt": "2026-12-11T13:54:04.465Z"
+    "processedAt": "2026-12-11T13:54:04.465Z",
+    "retryCount": 1
   },
   {
     "id": "ca46f4ac-61ac-469c-913b-9195448df720",
@@ -76557,7 +76558,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T04:45:38.944Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "Video held before upload: The samples are static images or extremely similar frames showing a split view of the beach and village, failing to demonstrate the travel progression or a specific completed outcome."
@@ -76583,7 +76584,7 @@
       "pattern": "A"
     },
     "processedAt": "2026-12-11T13:54:07.871Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "id": "e47f2314-75b6-4e0d-aa6a-95709d3cb780",
@@ -78029,7 +78030,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-11T14:14:56.591Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:27:02.340Z",
     "approved": true,
@@ -78051,7 +78052,8 @@
       ],
       "checkedAt": "2026-12-11T06:26:54.621Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "cd6efd21-d65b-4c33-85c3-a2e377e7c976",
