@@ -74684,7 +74684,8 @@
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
-    "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment"
+    "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
+    "guideHold": "Awaiting a matching article URL"
   },
   {
     "id": "35151551-0413-4b84-aee5-3f8899a8c757",
@@ -76414,7 +76415,8 @@
       "checkedAt": "2026-12-10T09:28:15.109Z"
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
-    "linkVariant": "body"
+    "linkVariant": "body",
+    "guideHold": "Awaiting a matching article URL"
   },
   {
     "id": "3815f35e-b742-490c-94de-71626153339c",
@@ -76525,7 +76527,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T08:57:20.926Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "facebook": {
         "error": "Video held before upload: The samples consist of static or repetitive shots of the sea and Gamcheon Culture Village without demonstrating a travel process or reaching a specific outcome."
@@ -76553,7 +76555,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
     "linkVariant": "body",
     "processedAt": "2026-12-11T14:55:31.059Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "id": "ca46f4ac-61ac-469c-913b-9195448df720",
@@ -77246,7 +77248,8 @@
       "checkedAt": "2026-12-10T19:56:35.064Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/index.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "guideHold": "Awaiting a matching article URL"
   },
   {
     "id": "7f7b876c-2152-4a65-a5f1-9501ea2cb474",
