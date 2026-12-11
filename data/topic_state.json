@@ -1,24 +1,6 @@
 {
-  "lastIndex": 48,
+  "lastIndex": 26,
   "history": [
-    {
-      "index": 4,
-      "topic": "T-money transit card",
-      "at": "2026-12-09T18:32:44.303Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Gyeongbokgung Palace",
-      "at": "2026-12-09T18:34:32.496Z",
-      "source": "threads-fill"
-    },
-    {
-      "index": 2,
-      "topic": "N Seoul Tower (Namsan)",
-      "at": "2026-12-09T18:37:14.128Z",
-      "source": "threads-fill"
-    },
     {
       "index": 4,
       "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
@@ -1200,6 +1182,24 @@
       "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
       "at": "2026-12-11T00:01:54.387Z",
       "source": "threads-fill"
+    },
+    {
+      "index": 8,
+      "topic": "Hospital vs. clinic vs. pharmacy in Korea: where to actually go when you get sick",
+      "at": "2026-12-11T00:02:23.288Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 24,
+      "topic": "Incheon Chinatown day trip: Line 1 to Incheon Station, jjajangmyeon's birthplace, and Songwol-dong Fairy Tale Village",
+      "at": "2026-12-11T00:02:56.718Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 26,
+      "topic": "Gangneung day trip from Seoul: the KTX from Seoul Station, Anmok coffee street, Gyeongpo beach, and Ojukheon",
+      "at": "2026-12-11T00:03:31.444Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -3011,7 +3011,9 @@
     "https://landinkorea.com/sns-media/images/ai-1796947280079.jpg",
     "https://images.unsplash.com/photo-1742401709446-53625fca69e8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTV8fHNvdXRoJTIwa29yZWElMjBuYXRpb25hbCUyMG11c2V1bSUyMG9mJTIwa29yZWElMjBzZW91bHxlbnwwfDB8fHwxNzk2OTQ3Mjk5fDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=DgEtNnBf9_o",
     "https://pixabay.com/get/g0e57563892c58fd9a6d8ff783184943240d9d4faa090fcab30c29e8b799dfc80b60d922a0b77253fd798aa66559a47c59f29bca910bfbbe181f8a3397b909154_1280.jpg#pixabay=416523",
-    "https://pixabay.com/get/ga36c4145e17dc3c475aea7be7c75f8272ca8f1bcb4ed5a2ddcdde9d1d0d871a8cf26de20a876e4c61d6cc3313cf3252f15e730ab540c5248ecefdc7f8fa752c9_1280.jpg#pixabay=4886586"
+    "https://pixabay.com/get/ga36c4145e17dc3c475aea7be7c75f8272ca8f1bcb4ed5a2ddcdde9d1d0d871a8cf26de20a876e4c61d6cc3313cf3252f15e730ab540c5248ecefdc7f8fa752c9_1280.jpg#pixabay=4886586",
+    "https://landinkorea.com/sns-media/images/ai-1796947346681.jpg",
+    "https://landinkorea.com/sns-media/images/ai-1796947381338.jpg"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
