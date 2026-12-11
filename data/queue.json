@@ -73841,7 +73841,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-08T10:57:35.033Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "facebook": {
         "error": "Video held before upload: The closing samples show static scenic views of the Garden of Morning Calm, failing to demonstrate the promised result of bus travel information or specific ticket details."
@@ -73870,7 +73870,7 @@
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "processedAt": "2026-12-11T09:25:34.068Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "id": "a9fe3350-14ed-47e8-b414-6762cda9537c",
@@ -76552,7 +76552,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T04:45:38.944Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:22:34.644Z",
     "approved": true,
@@ -76665,7 +76665,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-11T07:32:53.769Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T14:22:34.747Z",
     "approved": true,
