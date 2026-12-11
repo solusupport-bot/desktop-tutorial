@@ -76519,8 +76519,12 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T08:57:20.926Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "facebook": {
+        "error": "Video held before upload: The samples are static images or identical loops showing Busan scenery with no visible progression or completed travel result."
+      }
+    },
     "createdAt": "2026-12-10T14:22:34.601Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -76541,7 +76545,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
-    "linkVariant": "body"
+    "linkVariant": "body",
+    "processedAt": "2026-12-11T13:54:04.465Z"
   },
   {
     "id": "ca46f4ac-61ac-469c-913b-9195448df720",
@@ -76552,10 +76557,10 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T04:45:38.944Z",
-    "status": "claimed",
+    "status": "partial",
     "results": {
       "instagram": {
-        "error": "Video held before upload: The closing samples are blurry, indistinct shots that fail to visibly confirm reaching either destination or show a completed travel action."
+        "error": "Video held before upload: The samples are static images or extremely similar frames showing a split view of the beach and village, failing to demonstrate the travel progression or a specific completed outcome."
       }
     },
     "createdAt": "2026-12-10T14:22:34.644Z",
@@ -76577,7 +76582,7 @@
       "checkedAt": "2026-12-10T14:22:15.440Z",
       "pattern": "A"
     },
-    "processedAt": "2026-12-11T12:24:47.268Z",
+    "processedAt": "2026-12-11T13:54:07.871Z",
     "retryCount": 2
   },
   {
