@@ -77459,5 +77459,91 @@
       "checkedAt": "2026-12-11T00:25:19.322Z",
       "pattern": "A"
     }
+  },
+  {
+    "id": "5da19a59-e5a5-4a70-854b-298548c930b4",
+    "text": "Lotte World Tower (롯데월드타워) in Jamsil is Korea's tallest building at 555 m and 123 floors, and it has drawn visitors since its observatory opened in April 2017.\n\nSeoul Sky (서울스카이) fills floors 117 to 123: the Sky Shuttle double-deck elevator reaches the 117th floor in about one minute, and the Sky Deck glass floor is listed by Guinness World Records as the highest glass-floor observatory.\n\nOfficial prices are 33,000 won for adults (13+), 29,000 won for children, and 62,000 won for an all-ages Fast Pass that skips the line. Worth knowing before you land? Reply with what surprised you.\n\n🇯🇵 롯데월드타워の123階のオブザベイターは、2017年4月にオープンして以来、観光客を引き付けました。\n\n🇨🇳 롯데월드타워的123层的观景台自2017年4月开放以来一直吸引游客。\n\n🇹🇼 롯데월德塔的123層的觀景台自2017年4月開放以來一直吸引遊客。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-11T20:40:29.874Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-11T00:27:48.738Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Lotte World Tower Seoul Sky: ticket types, timing the sunset, the glass floor, and Seokchon Lake below",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이 모두 포함되어 있으며 문장이 자연스럽고 완성돼 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-11T00:27:44.850Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "5b0cd52c-d954-43d7-a5f3-1cab421da8fe",
+    "text": "1/5 I'm about to walk the Hwaseong Fortress wall and I'm not sure how long it'll take. The full wall walk covers several kilometers with gates, command posts, and watchtowers along the way. 7 kilometers, to be exact. That's a lot longer than I thought! One practical tip is to bring plenty of water and snacks, especially during the summer months. Don't forget to wear comfortable shoes too. I'm planning to visit on a weekday to avoid the crowds. Did this confuse you too?\n\n🇯🇵 ハーセン城塞の周囲を歩く計画ですが、長さが想像より長い7kmです。\n\n🇨🇳 我要走完华城堡的城墙，但我想它比我想象的长得多，7公里呢。\n\n🇹🇼 我要走完華城堡的城牆，但我想它比我想像的長得多，7公里呢。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-11T10:57:37.558Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-11T00:28:02.739Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Suwon Hwaseong Fortress",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션은 Suwon Hwaseong Fortress 주제와 관련이 있고, 문장이 자연스럽고 유용성이 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-11T00:28:00.199Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "29333e99-f3b6-4f7c-9605-d8bce70af13b",
+    "text": "1. If you're heading to Andong's Hahoe Village from Seoul by KTX-Eum and you're worried about the bus ride to the village, it's 1 hour and 30 minutes long. 2. The bus ride is a good chance to take in the countryside views. 3. Just be aware that the bus schedule can change depending on the season. 4. What's the worst-case scenario if you miss the last bus of the day? 5. Open the link in my profile to plan your trip to Hahoe Village.\n\n🇯🇵 1時間30分かかります。\n\n🇨🇳 1小时30分钟\n\n🇹🇼 1小時30分",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-11T22:43:21.176Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-11T00:28:40.408Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796948887623.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Andong Hahoe Village from Seoul: the KTX-Eum, the bus to the village, and the mask dance schedule",
+    "qualityGate": {
+      "pass": false,
+      "reason": "캡션의 주제와 관련 있는 내용이지만, 다룬 내용이 주제에 속하는지 여부는 확인되지 않음",
+      "model": "groq",
+      "checkedAt": "2026-12-11T00:28:19.273Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-11T00:28:40.373Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
