@@ -77576,5 +77576,62 @@
       "checkedAt": "2026-12-11T01:54:07.759Z",
       "pattern": "A"
     }
+  },
+  {
+    "id": "8901dcac-d675-4221-a3aa-c88ddbe4a0cb",
+    "text": "Do I need a printed reservation to join the Jogyesa day templestay?\n\nJogyesa’s foreigner‑focused day program costs ₩10,000, starts at 10:00, and no paper ticket is required.\n\nBook on templestay.com; each temple sets its own schedule, price and refund rule. Bongeunsa’s overnight stay is ₩120,000 and only refunds fully up to 14 days before, so reserve a month ahead. What would you ask before landing? Open the Land in Korea link in my profile for the full guide.\n\n🇯🇵 入間寺の日間宿泊プログラムは紙のチケット不要、₩10,000で\n\n🇨🇳 入間寺的日间住宿费用为₩10,000\n\n🇹🇼 入間寺的日間住宿費用為₩10,000",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-11T20:49:27.707Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-11T01:56:38.496Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련이 있고, 자연스럽고 완성된 문장이며, 구체적 사실 주장이 의심스럽지 않으며, 여행 콘텐츠로서 유용성이 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-11T01:56:31.748Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "00bc31a8-929f-49ba-9082-0151f89487d2",
+    "text": "1. I'm planning to visit Gyeongbokgung Palace whenever I feel like it, but I've heard that's a bad idea.\n\n2. That's because the changing of the royal guard ceremony runs at set times most visitors miss because they show up whenever. It's at 11:00 AM and 2:00 PM from March to October, and 1:00 PM from November to February.\n\n3. One practical observation I've made is that wearing a hanbok gets you free entry, which is one of the few genuinely useful tourist discounts in the city. 4. The palace closes on Tuesdays, which trips up more first-timers than any other detail. 5. Did this confuse you too? Open the Land in Korea link in the profile to learn more.\n\n🇯🇵 11:00 AMと14:00 PMは3月から10月まで、12:00 PMは11月から2月まで行われます。\n\n🇨🇳 11:00 AM和14:00 PM是3月到10月之间，12:00 PM是11月到2月之间的时间。\n\n🇹🇼 11:00 AM和14:00 PM是3月到10月之間，12:00 PM是11月到2月之間的時間。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-11T19:41:00.487Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-11T01:57:10.654Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1796954202437.jpg",
+      "https://pixabay.com/get/g9f42c2624175d4d9cd3080bca67b5a7d522244b8a4e8f535b38cbc2e7708a1e2d5a5d1f9caa485f7b34e24504ec19a171c90f47d4c60df3db966ce84ac5ac84a_1280.jpg#pixabay=4761557"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gyeongbokgung Palace",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션은 Gyeongbokgung Palace 주제와 관련이 있고, 자연스럽고 완성된 문장으로, 여행 콘텐츠로서 유용성이 있다.",
+      "model": "groq",
+      "checkedAt": "2026-12-11T01:56:48.372Z"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
