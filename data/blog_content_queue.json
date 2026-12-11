@@ -2554,7 +2554,15 @@
         "url": "https://travel.usnews.com/Seoul_South_Korea/Things_To_Do/Starfield_COEX_Mall_66941/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "3abe0e9eac55ba961cde3dece4e8e9da66b9a3fe693b64d7a61793fb88f4c81f",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-11T14:58:00.782Z"
+      }
+    ]
   },
   "Ikseon-dong hanok alley: Jongno 3-ga exits, cafe hours, and when the lanes empty out": {
     "title": "Ikseon-dong Hanok Alley: Subway Exits, Cafes and Best Hours",
@@ -2585,7 +2593,15 @@
         "url": "https://kutseoul.com/en/blog/ikseon-dong-hanok-alley-guide/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "8bd5e78c72a7ea24b9c46b8836b80925affa6945baad8427f1489d9ef3703c73",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-11T14:58:34.861Z"
+      }
+    ]
   },
   "Wearing a hanbok to the royal palaces: which five palaces waive admission, rental time limits, and what to wear underneath": {
     "title": "Hanbok for Free Palace Entry: Which Palaces, Rental Limits",
