@@ -2,6 +2,12 @@ name: Land in Korea channel expansion
 on:
   schedule:
     - cron: '42 23,4,10 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/channel-expansion.js'
+      - 'scripts/channel-expansion.test.js'
+      - '.github/workflows/channel-expansion.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -24,11 +30,13 @@ jobs:
       - name: Save verified guide candidates before sending
         run: bash scripts/ci-commit-push.sh "chore: refresh channel candidates" data/channel_candidates.json
       - name: Verify configured Land in Korea channel and reserve one delivery
+        if: github.event_name == 'schedule'
         env:
           LIK_TELEGRAM_TOKEN: ${{ secrets.LIK_TELEGRAM_TOKEN }}
           LIK_TELEGRAM_CHANNEL: ${{ vars.LIK_TELEGRAM_CHANNEL }}
         run: node scripts/channel-expansion.js reserve
       - name: Acquire exclusive delivery claim
+        if: github.event_name == 'schedule'
         run: |
           if git diff --quiet -- data/telegram_delivery.json; then exit 0; fi
           git config user.name "sns-automation-bot"
