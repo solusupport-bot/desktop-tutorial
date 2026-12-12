@@ -7,7 +7,7 @@ const log = require('../lib/logger');
 const { createBudget } = require('../lib/scheduler/backfill_budget');
 const { loadQueue } = require('../lib/scheduler/queue');
 const { fetchKoreaTravelTopics } = require('../lib/ingestion/korea_travel');
-const { pickNextTopic, loadState, saveState } = require('../lib/scheduler/topic_rotation');
+const { pickNextTopic, loadState, saveState, rankByLeastRecentlyUsed } = require('../lib/scheduler/topic_rotation');
 const { queueOneTopic } = require('../lib/scheduler/queue_topic');
 
 const { TARGETS, inventory, hasGuide, withoutRecentTopics } = require('../lib/scheduler/platform_topic_history');
@@ -17,7 +17,7 @@ const TARGET_PER_DAY = TARGETS['threads'];
 // 2026-11-24: 1→3 (품질게이트 반려 한 번에 그 실행의 스레드 보충이 0건으로 끝났다). 시간 예산(15분)이 상한.
 const MAX_ATTEMPTS = 3;
 
-const todayCount = () => inventory('threads').coverage;
+const canPrepare = () => inventory('threads').nextSlot !== null;
 
 const lastThreadsStatus = () => {
   const queue = loadQueue();
@@ -31,34 +31,39 @@ const main = async () => {
   const { published, waiting, held, coverage: have } = inventory('threads');
   log.ok(`[threads] KST 발행 ID 확인 ${published}, 예약·대기 ${waiting}, 보류 등 ${held}`);
   log.section(`Threads 발행 및 대기 합계 ( ${have}/${TARGET_PER_DAY})`);
-  if (have >= TARGET_PER_DAY) {
-    log.ok('발행 및 대기 수량이 충분합니다 — 건너뜁니다.');
+  if (!canPrepare()) {
+    log.ok('현재 추가 예약 가능한 시간대가 없습니다. 실제 발행과 예약을 따로 집계합니다.');
     return;
   }
 
   const topics = withoutRecentTopics(await fetchKoreaTravelTopics(), 'threads').filter(t => hasGuide(t.source));
   if (!topics.length) return log.warn('Threads: 연결 가능한 새 주제 없음');
+  const attempted = new Set();
   let attempts = 0;
   const budget = createBudget(15);
   let timedOut = false;
-  while (todayCount() < TARGET_PER_DAY && attempts < MAX_ATTEMPTS && !budget.exhausted()) {
+  while (canPrepare() && attempts < MAX_ATTEMPTS && !budget.exhausted()) {
+    const before = loadState().history;
+    const remaining = rankByLeastRecentlyUsed(topics, before)
+      .map(entry => entry.topic).filter(t => !attempted.has(t.source));
+    if (!remaining.length) break;
     attempts += 1;
-    const historyLengthBefore = loadState().history.length;
-    const topicAndSeed = pickNextTopic(topics, 'threads-fill');
+    const topicAndSeed = pickNextTopic(remaining, 'threads-fill');
+    attempted.add(topicAndSeed.topic.source);
     log.ok(`시도 ${attempts}/${MAX_ATTEMPTS}: ${topicAndSeed.topic.source}`);
     try {
       const run = await budget.withinBudget(queueOneTopic(topicAndSeed, [0, 24], ['threads']), topicAndSeed.topic.source);
       if (run.timedOut) {
         // 끝내지 못한 주제는 "쓴 것"으로 남기지 않는다 — 다음 실행에서 다시 후보가 된다.
         const state = loadState();
-        state.history = state.history.slice(0, historyLengthBefore);
+        state.history = before;
         saveState(state);
         timedOut = true;
         break;
       }
     } catch (err) {
       const state = loadState();
-      state.history = state.history.slice(0, historyLengthBefore);
+      state.history = before;
       saveState(state);
       throw err;
     }
@@ -68,12 +73,10 @@ const main = async () => {
     }
   }
 
-  const finalCount = todayCount();
-  if (finalCount >= TARGET_PER_DAY) {
-    log.ok(`Threads 발행 및 대기 수량 확보 (${finalCount}/${TARGET_PER_DAY}, 시도 ${attempts}회).`);
-  } else {
-    log.warn(`이번 후보가 품질게이트로 반려됨 — 현재 ${finalCount}/${TARGET_PER_DAY}, 다음 실행에서 다음 후보를 시도합니다.`);
-  }
+  const after = inventory('threads');
+  log.ok('[threads] KST 발행 ID ' + after.published + '/' + TARGET_PER_DAY +
+    ', 당일 대기 ' + after.waiting + ', 다음날 예약 ' + after.tomorrow + ', 보류 ' + after.held);
+  if (after.coverage < TARGET_PER_DAY) log.warn('[threads] 당일 부족 ' + (TARGET_PER_DAY - after.coverage) + '건');
 };
 
 main().then(() => process.exit(0)).catch((err) => {
