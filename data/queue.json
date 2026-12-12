@@ -79707,5 +79707,33 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-jeju-winter-tangerine-picking-season-dates-how-farms-measure-your-haul-and-which-varieties-to-expect.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "2dd6a6dc-75e2-46d4-b98a-f6a92455a37f",
+    "text": "Do I need a ticket to see the DDP light show at Dongdaemun Design Plaza in winter?\n\nNo—general admission to DDP is free, and the 365 Light shows run every 30 minutes from 18:00‑22:00 at no cost.\n\nTake Exit 1 or 2 at Dongdaemun History & Culture Park Station (Lines 2, 4, 5) for the fastest walk. Remember the free history museum inside DDP is closed on Mondays, so plan your visit accordingly. Which DDP exhibition are you most excited to catch? Open the Land in Korea link in our profile for more details.\n\n🇯🇵 DDPの365ライトショーは無料で、18:00から22:00まで30分間隔で開催される。\n\n🇨🇳 365光展在冬季期间是免费的，18:00至22:00每30分钟一次。\n\n🇹🇼 365光展在冬季期間是免費的，18:00至22:00每30分鐘一次。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-13T08:21:14.856Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-12T22:54:51.103Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제인 DDP 관련 정보(출구, 무료 전시)와 맞으며, 문장이 자연스럽고 사실도 타당해 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-12T22:54:49.408Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
