@@ -79526,8 +79526,15 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T19:22:12.120Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18184068340428013",
+        "linkReplyId": "17945040708389121",
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-seongsu-dong-and-seoul-forest-which-station-to-use-how-pop-up-stores-work-and-the-old-factory-cafes.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-12T15:26:55.177Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -79544,7 +79551,8 @@
       "checkedAt": "2026-12-12T15:26:39.648Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seongsu-dong-and-seoul-forest-which-station-to-use-how-pop-up-stores-work-and-the-old-factory-cafes.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seongsu-dong-and-seoul-forest-which-station-to-use-how-pop-up-stores-work-and-the-old-factory-cafes.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-12T20:21:28.515Z"
   },
   {
     "id": "cab2bdd6-5fde-4536-8328-a6f5a085e75c",
