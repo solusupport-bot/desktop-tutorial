@@ -101,3 +101,30 @@ test('an Instagram homepage fallback stays pending while the next ready guide ca
   assert.equal(ready.status, 'claimed');
   assert.equal(saves, 1);
 });
+
+test('a held Facebook video yields the shared Meta slot to a waiting Threads post, then retries', () => {
+  const base = { approved: true, blogUrl: guide, text: 'Guide', retryCount: 0 };
+  const held = { ...base, status: 'partial', platforms: ['facebook'], scheduledAt: '2025-01-01T01:00:00Z',
+    processedAt: '2025-01-01T03:00:00Z', results: { facebook: { error: 'Video held before upload: static shots' } } };
+  const ready = { ...base, status: 'pending', platforms: ['threads'], scheduledAt: '2025-01-01T02:00:00Z' };
+  const later = { ...ready, scheduledAt: '2025-01-01T04:00:00Z' };
+  const queue = [held, ready, later];
+  const deps = {
+    './queue': { loadQueue: () => queue, saveQueue() {} }, './guide_destination': destination,
+    './api_safety': { loadState: () => ({}), canPublishNow: () => ({ allowed: true, group: 'meta' }) },
+    './paused_platforms': { isPlatformPaused: () => false }
+  };
+  const mod = { exports: {} };
+  const source = fs.readFileSync(path.join(__dirname, '../lib/scheduler/run.js'), 'utf8');
+  vm.runInNewContext(source, { require: name => deps[name] || {}, module: mod, process: { env: {
+    FB_PAGE_ACCESS_TOKEN: 'fixture', FB_PAGE_ID: 'fixture', THREADS_ACCESS_TOKEN: 'fixture', THREADS_USER_ID: 'fixture'
+  } } });
+  assert.equal(mod.exports.claimDuePosts(), true);
+  assert.equal(ready.status, 'claimed');
+  assert.equal(held.status, 'partial');
+  ready.status = 'published';
+  assert.equal(mod.exports.claimDuePosts(), true);
+  assert.equal(held.status, 'claimed');
+  assert.equal(held.retryCount, 1);
+  assert.equal(later.status, 'pending');
+});
