@@ -76461,10 +76461,11 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T09:02:36.800Z",
-    "status": "claimed",
+    "status": "partial",
     "results": {
       "facebook": {
-        "error": "Video held before upload: The samples show various distant figures on a path, but fail to show the process of buying a Ttareungyi pass or a specific promised destination/result in the closing frames."
+        "error": "Video held before upload: The samples show generic cyclists on a path, failing to show the specific Ttareungyi bike system, the pass-buying process, or a definitive destination/result.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1796905921372-instagram.mp4"
       }
     },
     "createdAt": "2026-12-10T12:32:07.275Z",
@@ -76487,7 +76488,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
-    "processedAt": "2026-12-12T03:24:45.225Z",
+    "processedAt": "2026-12-12T07:36:35.804Z",
     "retryCount": 2
   },
   {
@@ -78865,8 +78866,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-12T06:55:43.474Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835779037212409856",
+        "url": "https://landinkorea.tumblr.com/post/835779037212409856"
+      }
+    },
     "createdAt": "2026-12-12T03:25:18.045Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -78885,7 +78891,8 @@
       "checkedAt": "2026-12-12T03:25:12.733Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-12T07:36:42.242Z"
   },
   {
     "id": "9e756e34-0477-4230-87c8-153f75596671",
