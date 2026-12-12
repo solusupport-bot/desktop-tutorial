@@ -76460,7 +76460,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T09:02:36.800Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T12:32:07.275Z",
     "approved": true,
@@ -78495,7 +78495,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T21:45:19.138Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "Video held before upload: The samples consist of static, blurred shots of roads and trees that do not demonstrate the use of maps or the road-name address system, and no promised outcome is visible."
@@ -78519,6 +78519,7 @@
       "model": "groq",
       "checkedAt": "2026-12-11T15:26:00.402Z"
     },
-    "processedAt": "2026-12-11T22:54:01.861Z"
+    "processedAt": "2026-12-11T22:54:01.861Z",
+    "retryCount": 1
   }
 ]
