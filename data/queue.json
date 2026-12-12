@@ -78646,7 +78646,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T15:19:46.598Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-12T00:29:32.329Z",
     "approved": true,
@@ -78666,7 +78666,8 @@
       "checkedAt": "2026-12-12T00:29:28.635Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "d06add2a-7566-4752-b07e-e5f457cb722d",
@@ -79487,7 +79488,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T16:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T14:22:53.929Z",
     "approved": true,
