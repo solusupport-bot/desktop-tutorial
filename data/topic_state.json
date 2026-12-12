@@ -1,5 +1,5 @@
 {
-  "lastIndex": 0,
+  "lastIndex": 12,
   "history": [
     {
       "index": 25,
@@ -834,6 +834,24 @@
       "topic": "Emergency numbers & 24hr pharmacies",
       "at": "2026-12-12T15:27:24.907Z",
       "source": "threads-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Tax refund (Tax Free) shopping",
+      "at": "2026-12-12T15:28:05.653Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 11,
+      "topic": "Jeonju Hanok Village from Seoul: KTX vs express bus, the station-to-village bus, and day trip vs hanok stay",
+      "at": "2026-12-12T15:28:08.410Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 12,
+      "topic": "National Museum of Korea: free entry, the galleries to see first, and the Room of Quiet Contemplation",
+      "at": "2026-12-12T15:28:58.195Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -3336,7 +3354,10 @@
     "https://cdn.pixabay.com/video/2023/04/13/158786-817493423_large.mp4",
     "https://cdn.pixabay.com/video/2022/04/17/114199-700585716_large.mp4",
     "https://cdn.pixabay.com/video/2022/04/17/114198-700585711_large.mp4",
-    "https://cdn.pixabay.com/video/2022/10/08/133987-758543857_large.mp4"
+    "https://cdn.pixabay.com/video/2022/10/08/133987-758543857_large.mp4",
+    "https://cdn.pixabay.com/video/2020/06/13/41918-431406856_large.mp4",
+    "https://cdn.pixabay.com/video/2020/06/13/41914-431406831_large.mp4",
+    "https://cdn.pixabay.com/video/2020/06/13/41925-431406888_large.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -3539,6 +3560,7 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=2970&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
