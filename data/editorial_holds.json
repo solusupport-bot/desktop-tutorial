@@ -1,0 +1,52 @@
+{
+  "updatedAt": "2026-12-12T13:06:28.757Z",
+  "posts": {
+    "3b82194c-0ec3-4a74-ba19-cfcbb8b9f55b": {
+      "reason": "Caption says Gyeongbokgung is closed on Monday, contrary to the linked guide and official Tuesday closure. Reconcile Culture Day details before a new review.",
+      "source": "https://english.visitseoul.net/PalaceArea/Gyeongbokgung/ENP000072"
+    },
+    "b8a7d85a-8a11-4826-9fd4-6382fa3492ec": {
+      "reason": "Caption reverses the night-closure interval into an opening deadline before sunrise. Recheck seasonal trail restrictions and penalties against current park notices before a new review.",
+      "source": "https://landinkorea.com/posts/korea-seoraksan-national-park-from-seoul-the-express-bus-to-sokcho-the-cable-car-ulsanbawi-and-winter-trail-rules"
+    }
+  },
+  "videos": {
+    "https://landinkorea.com/sns-media/videos/1796662547030-instagram.mp4": {
+      "queueIds": [
+        "402f258e-8d0c-4aa3-9108-440058197525"
+      ],
+      "reason": "Existing final video review rejection; do not retry this unchanged cut."
+    },
+    "https://landinkorea.com/sns-media/videos/1796668795853-instagram.mp4": {
+      "queueIds": [
+        "a9fe3350-14ed-47e8-b414-6762cda9537c"
+      ],
+      "reason": "Existing final video review rejection; do not retry this unchanged cut."
+    },
+    "https://landinkorea.com/sns-media/videos/1796912548487-instagram.mp4": {
+      "queueIds": [
+        "2a225186-7850-41af-bb71-23617aeeb7c7",
+        "ca46f4ac-61ac-469c-913b-9195448df720"
+      ],
+      "reason": "Existing final video review rejection; do not retry this unchanged cut."
+    },
+    "https://landinkorea.com/sns-media/videos/1796948733942-instagram.mp4": {
+      "queueIds": [
+        "d5861649-a4ce-47df-8bd1-4c0180286d08"
+      ],
+      "reason": "Existing final video review rejection; do not retry this unchanged cut."
+    },
+    "https://landinkorea.com/sns-media/videos/1796954064393-instagram.mp4": {
+      "queueIds": [
+        "d97a5eea-3c8f-46fd-809b-c3c35404252a"
+      ],
+      "reason": "Existing final video review rejection; do not retry this unchanged cut."
+    },
+    "https://landinkorea.com/sns-media/videos/1797002780388-instagram.mp4": {
+      "queueIds": [
+        "664c2833-f71e-4371-b0c4-17bb001e5f4e"
+      ],
+      "reason": "Existing final video review rejection; do not retry this unchanged cut."
+    }
+  }
+}
