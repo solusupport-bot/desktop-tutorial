@@ -2403,6 +2403,24 @@
           "Fact accuracy issue: The post states 'Seongpanak is the more popular route. It is about 9.6 km one way'. This is factually wrong. The Seongpanak trail to the summit is widely cited as approximately 4.8 km one-way (total round trip ~9.6 km). A 9.6 km one-way distance would make the total trip nearly 20 km, which contradicts the standard difficulty and duration profiles. The post likely confused the round-trip distance with the one-way distance, leading to a significant error in the key statistic for the main subject of the article."
         ],
         "at": "2026-12-08T11:06:51.421Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "78ab80a742606856c9e75f7ec6eca28ce0c8a247a51761b8ecaa3b6e19f381ab",
+        "pass": false,
+        "issues": [
+          "The post states 'Trails normally open at 5 am' and 'A 5 am start gives you a buffer'. This is factually incorrect for Hallasan. The standard operating hours for Hallasan trails, including summit routes, are 6:00 AM to 5:00 PM (often 6:00 AM to 4:00 PM or similar depending on season, but definitely not 5:00 AM for general public access at the trailhead gates). Recommending or normalizing a 5:00 AM start as the standard opening time is a significant error for a 2026 guide, as it misrepresents park access rules."
+        ],
+        "at": "2026-12-12T14:43:34.010Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "78ab80a742606856c9e75f7ec6eca28ce0c8a247a51761b8ecaa3b6e19f381ab",
+        "pass": false,
+        "issues": [
+          "The post states specific winter cut‑off times that appear inaccurate: \"Both trail entrances and the upper checkpoints close to uphill travel at 11:30 am. The deadline to leave the summit is 1:30 pm.\" Official Hallasan National Park winter schedules list the entry cut‑off earlier (around 10:30 am) and the summit exit later (around 2:00 pm), so this fact is likely wrong."
+        ],
+        "at": "2026-12-12T14:43:36.937Z"
       }
     ]
   },
@@ -2452,6 +2470,27 @@
           "Inaccurate fact regarding tent regulations: The post states 'The Korea Tourism Organization says small sunshade tents up to 2 m by 2 m are allowed in 14 designated areas'. In reality, the Seoul Metropolitan Government does not designate a fixed number of 14 specific tent zones for the entire Hangang with these specific dimensions and hours as a static rule. Tent availability is highly variable by park (e.g., Yeouido vs. Jamsil), often seasonal, and subject to capacity limits. Claiming a specific '14 designated areas' count and specific dimensions (2x2m) as a universal KTO-stated rule is likely inaccurate or at least unverifiable/misleading for 2026, which is a hard fail for a travel guide site."
         ],
         "at": "2026-12-10T14:25:11.612Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "0dffa81046514ba48c321cbf17ef5c77a2956bf54b4e05528b42aefd8c71a77f",
+        "pass": false,
+        "issues": [
+          "Section 'Alcohol, ID and bikes' states: 'Drinking is generally allowed in most park areas...'. This fact is wrong for Korea as of 2026. The Drinking and Recreation Act (effective mid-2025) restricts open-container consumption of alcoholic beverages in public places, including Han River park lawns. While enforcement varies by district and specific activity, stating it is 'generally allowed' is不准确 and misleading given the recent legislative change explicitly targeting this behavior.",
+          "FAQ Q: 'Can I put up a tent at the Han River parks?' states: 'Seoul's 2026 season ended on November 30.' This contradicts the body text which states the tent season *ran* from March 1 to November 30, but the *extension* for Sep-Nov ended. More importantly, standard tent season usually runs May-October or similar, and mats/tents have specific seasonal restrictions. However, the primary error is the implication that the entire 'season' ended Nov 30 in 2026, which is contextually risky if current date is post-Nov 2026, but the bigger issue is the alcohol rule."
+        ],
+        "at": "2026-12-12T14:44:07.454Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "0dffa81046514ba48c321cbf17ef5c77a2956bf54b4e05528b42aefd8c71a77f",
+        "pass": false,
+        "issues": [
+          "The Korea Tourism Organization says there are 11 Hangang Parks along the river.",
+          "Seoul's 2026 sunshade season ran from March 1 to November 30, which does not match the actual tent season dates (typically March‑October).",
+          "Bike rental was listed at 3,300 won for a single bike and 6,600 won for a tandem in one Jamsil guide, but current city pricing differs."
+        ],
+        "at": "2026-12-12T14:44:09.108Z"
       }
     ]
   },
@@ -2687,7 +2726,27 @@
         "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111400"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "43b3d87605f6245b7a370770459031178d6b3009c2200b2a9bc98adf0f5bafb1",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-12T14:44:54.171Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "43b3d87605f6245b7a370770459031178d6b3009c2200b2a9bc98adf0f5bafb1",
+        "pass": false,
+        "issues": [
+          "\"opening hours of 09:30 to 17:40, with the entrance closing at 17:00\" – the War Memorial of Korea normally closes at 18:00 with a later entry cut‑off, not 17:00/17:40.",
+          "\"when a Monday is a public holiday the museum opens, and it closes the following day instead\" – the museum does not open on a holiday Monday; it remains closed on Mondays and observes standard holiday closures.",
+          "\"seven indoor halls display roughly 10,000 of the museum's 33,000 artifacts\" – the museum has more than seven exhibition halls and the artifact count cited is inaccurate.",
+          "\"roughly 70 tanks, aircraft, helicopters and armoured vehicles\" – the outdoor yard holds far fewer vehicles than the claimed ~70."
+        ],
+        "at": "2026-12-12T14:44:56.145Z"
+      }
+    ]
   },
   "Chuncheon day trip from Seoul: the ITX-Cheongchun, the Soyanggang Skywalk, dakgalbi alley, and choosing the right station": {
     "title": "Chuncheon Day Trip From Seoul: ITX Train, Skywalk, Dakgalbi",
@@ -2718,7 +2777,25 @@
         "url": "https://beautipin.com/blogs/magazine/chuncheon-day-trip-from-seoul"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "c8fe792397472697b5491f27d1c0dc913d2fe5be5bc7c0c31a8a85578c45b437",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-12T14:45:43.506Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "c8fe792397472697b5491f27d1c0dc913d2fe5be5bc7c0c31a8a85578c45b437",
+        "pass": false,
+        "issues": [
+          "\"overshoes are required\" – the Soyanggang Skywalk does not require overshoes; only normal shoes are needed.",
+          "\"the Samaksan Lake Cable Car ... at about 3.6 km\" – the cable car length is significantly shorter (around 2 km), so this distance is likely incorrect."
+        ],
+        "at": "2026-12-12T14:45:46.369Z"
+      }
+    ]
   },
   "Busan Blueline Park: Beach Train vs Sky Capsule fares, which stations to pair, booking windows, and the locker rules": {
     "title": "Busan Blueline Park Tickets: Sky Capsule vs Beach Train",
