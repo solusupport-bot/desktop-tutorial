@@ -10,24 +10,14 @@ const { fetchKoreaTravelTopics } = require('../lib/ingestion/korea_travel');
 const { pickNextTopic, loadState, saveState } = require('../lib/scheduler/topic_rotation');
 const { queueOneTopic } = require('../lib/scheduler/queue_topic');
 
-const TARGET_PER_DAY = 9;
+const { TARGETS, inventory, hasGuide, withoutRecentTopics } = require('../lib/scheduler/platform_topic_history');
+const TARGET_PER_DAY = TARGETS['threads'];
 // daily-auto-post.js와 같은 이유로 실행당 1건만 — 한 번에 여러 건을 만들면 이미지/영상
 // 검색과 품질 검사가 길어져 다음 예약 실행이 기존 프로세스를 죽인다.
 // 2026-11-24: 1→3 (품질게이트 반려 한 번에 그 실행의 스레드 보충이 0건으로 끝났다). 시간 예산(15분)이 상한.
 const MAX_ATTEMPTS = 3;
 
-const todayCount = () => {
-  const queue = loadQueue();
-  const todayStart = new Date();
-  todayStart.setUTCHours(0, 0, 0, 0);
-  const todayEnd = todayStart.getTime() + 24 * 3600 * 1000;
-  return queue.filter((item) => {
-    if (!(item.platforms || []).includes('threads')) return false;
-    if (item.status === 'rejected') return false;
-    const t = Date.parse(item.scheduledAt);
-    return t >= todayStart.getTime() && t < todayEnd;
-  }).length;
-};
+const todayCount = () => inventory('threads').coverage;
 
 const lastThreadsStatus = () => {
   const queue = loadQueue();
@@ -38,14 +28,16 @@ const lastThreadsStatus = () => {
 };
 
 const main = async () => {
-  const have = todayCount();
-  log.section(`Threads 하루 목표 확인 (오늘 ${have}/${TARGET_PER_DAY})`);
+  const { published, waiting, held, coverage: have } = inventory('threads');
+  log.ok(`[threads] KST 발행 ID 확인 ${published}, 예약·대기 ${waiting}, 보류 등 ${held}`);
+  log.section(`Threads 발행 및 대기 합계 ( ${have}/${TARGET_PER_DAY})`);
   if (have >= TARGET_PER_DAY) {
-    log.ok('오늘 목표를 이미 채웠습니다 — 건너뜁니다.');
+    log.ok('발행 및 대기 수량이 충분합니다 — 건너뜁니다.');
     return;
   }
 
-  const topics = await fetchKoreaTravelTopics();
+  const topics = withoutRecentTopics(await fetchKoreaTravelTopics(), 'threads').filter(t => hasGuide(t.source));
+  if (!topics.length) return log.warn('Threads: 연결 가능한 새 주제 없음');
   let attempts = 0;
   const budget = createBudget(15);
   let timedOut = false;
@@ -78,7 +70,7 @@ const main = async () => {
 
   const finalCount = todayCount();
   if (finalCount >= TARGET_PER_DAY) {
-    log.ok(`Threads 오늘 목표 달성 (${finalCount}/${TARGET_PER_DAY}, 시도 ${attempts}회).`);
+    log.ok(`Threads 발행 및 대기 수량 확보 (${finalCount}/${TARGET_PER_DAY}, 시도 ${attempts}회).`);
   } else {
     log.warn(`이번 후보가 품질게이트로 반려됨 — 현재 ${finalCount}/${TARGET_PER_DAY}, 다음 실행에서 다음 후보를 시도합니다.`);
   }
