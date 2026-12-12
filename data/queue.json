@@ -76460,7 +76460,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T09:02:36.800Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "facebook": {
         "error": "Video held before upload: The closing samples show a person riding a bike on a path, but they fail to show the promised result of a purchased pass or the specific completion of the guide's steps."
@@ -76486,7 +76486,8 @@
     "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
-    "processedAt": "2026-12-12T00:24:59.856Z"
+    "processedAt": "2026-12-12T00:24:59.856Z",
+    "retryCount": 1
   },
   {
     "id": "625bf12d-0567-4f80-bbe6-606c3b93c4ff",
@@ -78189,7 +78190,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-12T02:04:05.850Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:27:32.441Z",
     "approved": true,
@@ -78209,7 +78210,8 @@
       "checkedAt": "2026-12-11T06:27:12.954Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "aa807452-51b1-4d05-a265-e4e5ecde1a3a",
@@ -78419,7 +78421,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-12T02:23:01.466Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T14:57:58.417Z",
     "approved": true,
@@ -78439,7 +78441,8 @@
       "checkedAt": "2026-12-11T14:57:08.725Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "06ee4c58-053d-40a2-a2e4-8b6710c1ba67",
@@ -78449,7 +78452,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-12T02:53:13.526Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T14:57:58.465Z",
     "approved": true,
@@ -78469,7 +78472,8 @@
       "checkedAt": "2026-12-11T14:57:08.725Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "28f19782-b98e-4111-8aed-1909863840ab",
@@ -78510,7 +78514,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T21:45:19.138Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "instagram": {
         "error": "Video held before upload: The samples show only blurry, repetitive shots of a road and trees with no connection to Google Maps, Naver Map, or the road-name address system described."
@@ -78535,7 +78539,7 @@
       "checkedAt": "2026-12-11T15:26:00.402Z"
     },
     "processedAt": "2026-12-12T02:22:33.679Z",
-    "retryCount": 2
+    "retryCount": 3
   },
   {
     "id": "d892f271-2fc7-478b-b3ac-84d5e90098d1",
