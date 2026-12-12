@@ -78379,7 +78379,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-12T07:59:16.828Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:28:42.344Z",
     "approved": true,
@@ -78404,7 +78404,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-11T06:28:34.705Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "5d8a02fa-0823-4ab8-a6dc-4add87937b6d",
@@ -78740,7 +78741,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T12:35:35.684Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T02:28:09.738Z",
     "approved": true,
