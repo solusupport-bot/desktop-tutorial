@@ -20,7 +20,7 @@ const TARGET_PER_DAY = TARGETS['facebook'];
 // 2026-11-28: 사진 없는 주제는 이제 캡션 생성 전에 바로 건너뛰어 시도 비용이 작다 — 스레드와 같은 3회로(15분 예산은 그대로).
 const MAX_ATTEMPTS = 3;
 
-const todayCount = () => inventory('facebook').coverage;
+const canPrepare = () => inventory('facebook').nextSlot !== null;
 
 // 2026-11-29 사용자 결정: 페이스북은 사진이 필수라 실제 장소 주제(경복궁·명동·해운대처럼
 // category가 attraction인 주제)를 먼저 배정한다. placeKeyword는 검색어라 "카카오페이"·"한국 식당 팁"
@@ -52,8 +52,8 @@ const main = async () => {
   const { published, waiting, held, coverage: have } = inventory('facebook');
   log.ok(`[facebook] KST 발행 ID 확인 ${published}, 예약·대기 ${waiting}, 보류 등 ${held}`);
   log.section(`Facebook 발행 및 대기 합계 ( ${have}/${TARGET_PER_DAY})`);
-  if (have >= TARGET_PER_DAY) {
-    log.ok('발행 및 대기 수량이 충분합니다 — 건너뜁니다.');
+  if (!canPrepare()) {
+    log.ok('현재 추가 예약 가능한 시간대가 없습니다. 실제 발행과 예약을 따로 집계합니다.');
     return;
   }
 
@@ -69,7 +69,7 @@ const main = async () => {
   let attempts = 0;
   const budget = createBudget(15);
   let timedOut = false;
-  while (todayCount() < TARGET_PER_DAY && attempts < MAX_ATTEMPTS && !budget.exhausted()) {
+  while (canPrepare() && attempts < MAX_ATTEMPTS && !budget.exhausted()) {
     const before = loadState().history;
     const remaining = rankByLeastRecentlyUsed(topics, before)
       .map(entry => entry.topic).filter(t => !attempted.has(t.source));
@@ -103,12 +103,10 @@ const main = async () => {
     }
   }
 
-  const finalCount = todayCount();
-  if (finalCount >= TARGET_PER_DAY) {
-    log.ok(`Facebook 발행 및 대기 수량 확보 (${finalCount}/${TARGET_PER_DAY}, 시도 ${attempts}회).`);
-  } else {
-    log.warn(`이번 후보가 품질게이트로 반려됨 — 현재 ${finalCount}/${TARGET_PER_DAY}, 다음 실행에서 다음 후보를 시도합니다.`);
-  }
+  const after = inventory('facebook');
+  log.ok('[facebook] KST 발행 ID ' + after.published + '/' + TARGET_PER_DAY +
+    ', 당일 대기 ' + after.waiting + ', 다음날 예약 ' + after.tomorrow + ', 보류 ' + after.held);
+  if (after.coverage < TARGET_PER_DAY) log.warn('[facebook] 당일 부족 ' + (TARGET_PER_DAY - after.coverage) + '건');
 };
 
 if (require.main === module) main().then(() => process.exit(0)).catch((err) => {
