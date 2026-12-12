@@ -24,7 +24,8 @@ const { findPartnerVideo } = require('../lib/ingestion/partner_video');
 // 2026-11-04 사용자 지시 정정: Instagram은 하루 3~5건(목표 4) — daily-auto-post.js의
 // 공유 배치(POSTS_PER_DAY=4)가 그대로 충족하는 경우가 많겠지만, "영상 없으면 반려" 하드룰로
 // 빠지는 날을 위해 이 보충 스크립트는 남겨둔다.
-const TARGET_PER_DAY = 4;
+const { TARGETS, inventory, hasGuide } = require('../lib/scheduler/platform_topic_history');
+const TARGET_PER_DAY = TARGETS['instagram'];
 // MAX_ATTEMPTS=1이던 이유(로컬 Windows 작업 스케줄러에서 다음 예약 실행이 아직
 // 돌고 있던 이전 프로세스를 죽임)는 2026-10-31 GitHub Actions로 완전히 복귀하면서
 // 없어졌다 — Actions는 매 실행이 독립된 VM이라 겹칠 일이 없다. 그런데 이 값은
@@ -34,18 +35,7 @@ const TARGET_PER_DAY = 4;
 // 후보를 여러 개 넘겨볼 수 있게 늘린다.
 const MAX_ATTEMPTS = 5;
 
-const todayCount = () => {
-  const queue = loadQueue();
-  const todayStart = new Date();
-  todayStart.setUTCHours(0, 0, 0, 0);
-  const todayEnd = todayStart.getTime() + 24 * 3600 * 1000;
-  return queue.filter((item) => {
-    if (!(item.platforms || []).includes('instagram')) return false;
-    if (item.status === 'rejected') return false;
-    const t = Date.parse(item.scheduledAt);
-    return t >= todayStart.getTime() && t < todayEnd;
-  }).length;
-};
+const todayCount = () => inventory('instagram').coverage;
 
 const lastInstagramStatus = () => {
   const queue = loadQueue();
@@ -56,16 +46,17 @@ const lastInstagramStatus = () => {
 };
 
 const main = async () => {
-  const have = todayCount();
-  log.section(`Instagram 하루 목표 확인 (오늘 ${have}/${TARGET_PER_DAY})`);
+  const { published, waiting, held, coverage: have } = inventory('instagram');
+  log.ok(`[instagram] KST 발행 ID 확인 ${published}, 예약·대기 ${waiting}, 보류 등 ${held}`);
+  log.section(`Instagram 발행 및 대기 합계 ( ${have}/${TARGET_PER_DAY})`);
   if (have >= TARGET_PER_DAY) {
-    log.ok('오늘 목표를 이미 채웠습니다 — 건너뜁니다.');
+    log.ok('발행 및 대기 수량이 충분합니다 — 건너뜁니다.');
     return;
   }
 
   // 2026-12-06 사용자 지시("중복없이"): 이 플랫폼에 최근 {REPEAT_WINDOW_DAYS}일 안에 올렸거나 올릴 예정인 주제는 뺀다.
   const allTopics = await fetchKoreaTravelTopics();
-  const topics = withoutRecentTopics(allTopics, 'instagram');
+  const topics = withoutRecentTopics(allTopics, 'instagram').filter(t => hasGuide(t.source));
   log.ok(`최근 ${REPEAT_WINDOW_DAYS}일 instagram 주제 제외: 후보 ${topics.length}/${allTopics.length}개`);
   if (!topics.length) {
     log.warn('최근에 안 올린 주제가 없어 이번 실행은 건너뜁니다 — 중복 발행 금지.');
@@ -113,7 +104,7 @@ const main = async () => {
 
   const finalCount = todayCount();
   if (finalCount >= TARGET_PER_DAY) {
-    log.ok(`Instagram 오늘 목표 달성 (${finalCount}/${TARGET_PER_DAY}, 시도 ${attempts}회).`);
+    log.ok(`Instagram 발행 및 대기 수량 확보 (${finalCount}/${TARGET_PER_DAY}, 시도 ${attempts}회).`);
   } else {
     log.warn(`이번 후보가 영상 없음/품질게이트로 반려됨 — 현재 ${finalCount}/${TARGET_PER_DAY}, 다음 실행에서 다음 후보를 시도합니다.`);
   }
