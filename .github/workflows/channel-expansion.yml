@@ -1,0 +1,48 @@
+name: Land in Korea channel expansion
+on:
+  schedule:
+    - cron: '42 23,4,10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: landinkorea-channel-expansion
+  cancel-in-progress: false
+jobs:
+  prepare-and-check:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts
+      - run: node --test scripts/channel-expansion.test.js
+      - run: node scripts/channel-expansion.js prepare
+      - name: Save verified guide candidates before sending
+        run: bash scripts/ci-commit-push.sh "chore: refresh channel candidates" data/channel_candidates.json
+      - name: Verify configured Land in Korea channel and reserve one delivery
+        env:
+          LIK_TELEGRAM_TOKEN: ${{ secrets.LIK_TELEGRAM_TOKEN }}
+          LIK_TELEGRAM_CHANNEL: ${{ vars.LIK_TELEGRAM_CHANNEL }}
+        run: node scripts/channel-expansion.js reserve
+      - name: Acquire exclusive delivery claim
+        run: |
+          if git diff --quiet -- data/telegram_delivery.json; then exit 0; fi
+          git config user.name "sns-automation-bot"
+          git config user.email "actions@github.com"
+          git add data/telegram_delivery.json
+          git commit -m "chore: reserve verified Telegram guide"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "DELIVER=yes" >> "$GITHUB_ENV"
+      - name: Send only the new claim
+        if: env.DELIVER == 'yes'
+        env:
+          LIK_TELEGRAM_TOKEN: ${{ secrets.LIK_TELEGRAM_TOKEN }}
+          LIK_TELEGRAM_CHANNEL: ${{ vars.LIK_TELEGRAM_CHANNEL }}
+        run: node scripts/channel-expansion.js deliver
+      - name: Persist the channel receipt
+        if: always() && env.DELIVER == 'yes'
+        run: bash scripts/ci-commit-push.sh "chore: record Telegram result" data/telegram_delivery.json
