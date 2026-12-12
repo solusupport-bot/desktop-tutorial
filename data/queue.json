@@ -79508,5 +79508,89 @@
       "pattern": "B"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "bdb2dadd-2dd2-45d6-a927-d3b57c61b11c",
+    "text": "Which subway exit gets me to Seoul Forest’s deer enclosure fastest?\n\nUse Exit 4 at Seoul Forest Station (Suin‑Bundang line); it’s a 2‑minute walk to the enclosure.\n\nSeoul Forest is free and open 24 h, but the deer enclosure only welcomes visitors 5:30‑21:30. No deer feed is sold anymore (stopped 2020), so don’t bring money for it. Did you ever miss the deer enclosure because it closed early? Share your story. Open the Land in Korea link in our profile for more tips.\n\n🇯🇵 Exit 4 の Seoul Forest Station から 2 分で到着できる Seoul Forest のシカエリアへ\n\n🇨🇳 请使用 Exit 4 的 Seoul Forest Station，到 Seoul Forest 的鹿舍区只需 2 分鐘的步行路程\n\n🇹🇼 請使用 Exit 4 的 Seoul Forest Station，到 Seoul Forest 的鹿舍區只需 2 分鐘的步行路程",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-12T19:22:12.120Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-12T15:26:55.177Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seongsu-dong and Seoul Forest: which station to use, how pop-up stores work, and the old factory cafes",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Caption focuses on Seoul Forest, matching part of the topic, and is clear, factual, and useful.",
+      "model": "groq",
+      "checkedAt": "2026-12-12T15:26:39.648Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seongsu-dong-and-seoul-forest-which-station-to-use-how-pop-up-stores-work-and-the-old-factory-cafes.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "cab2bdd6-5fde-4536-8328-a6f5a085e75c",
+    "text": "Do I need a K-ETA before landing at Incheon Airport in December 2026?\n\nNo—if your passport is from one of the 67 eligible countries, the K-ETA is waived until 31 December 2026.\n\nCheck your nationality on k-eta.go.kr before you book to confirm eligibility. If you’re not on the list, you’ll still need to pay the ₩10,000 fee and get approval tied to your passport number. Open the Land in Korea link in our profile for full details—did this change your plans?\n\n🇯🇵 K-ETAは、12月2026年以降は要件ありません。67の国籍が対象です。\n\n🇨🇳 如果你是来自67个国家的旅客，到2026年12月31日前，K-ETA是不需要的。\n\n🇹🇼 如果你是来自67個國家的旅客，到2026年12月31日前，K-ETA是不需要的。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-12T21:52:12.120Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-12T15:27:24.845Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "K-ETA and the e-Arrival Card: what to submit before landing, and what the 2026 waiver means for 2027 trips",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 K‑ETA 면제 내용이 포함돼 있어 발행에 적합합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-12T15:27:23.408Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-k-eta-and-the-e-arrival-card-what-to-submit-before-landing-and-what-the-2026-waiver-means-for-2027-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "b3e3f3ed-b4e6-43bc-8245-5953e8cbfcba",
+    "text": "Lost your passport at Incheon Airport and need help right now.\n\nCall 1330 – Korea Travel Hotline, 24/7 multilingual assistance for lost docs, translation, and more.\n\nSeoul’s big hospitals like Severance and Samsung Medical Center have English‑speaking international clinics. Reserve 112 for police and 119 for fire/ambulance; they won’t handle non‑emergency travel issues. Have you ever used the 1330 travel hotline in Korea? Open the Land in Korea link in my profile.\n\n🇯🇵 インチョン空港でパスポートを失ったので、1330 – 韓国旅行ホットラインに電話してください。\n\n🇨🇳 在仁川机场丢失了护照，需要紧急帮助。请拨打1330 – 韩国旅行热线，24小时全语种服务，包括遗失文件、翻译等。\n\n🇹🇼 在仁川機場遺失了護照，需要緊急幫助。請撥打1330 – 韓國旅行熱線，24小時全語種服務，包括遺失文件、翻譯等。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-13T00:22:12.120Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-12T15:28:03.748Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Emergency numbers & 24hr pharmacies",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 긴급 전화 정보를 제공하고 있어 적합합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-12T15:27:57.711Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-emergency-numbers-24hr-pharmacies.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
