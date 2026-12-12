@@ -8,7 +8,7 @@ const log = require('../lib/logger');
 const { createBudget } = require('../lib/scheduler/backfill_budget');
 const { loadQueue } = require('../lib/scheduler/queue');
 const { fetchKoreaTravelTopics } = require('../lib/ingestion/korea_travel');
-const { pickNextTopic, loadState, saveState } = require('../lib/scheduler/topic_rotation');
+const { pickNextTopic, loadState, saveState, rankByLeastRecentlyUsed } = require('../lib/scheduler/topic_rotation');
 const { withoutRecentTopics, REPEAT_WINDOW_DAYS } = require('../lib/scheduler/platform_topic_history');
 const { queueOneTopic } = require('../lib/scheduler/queue_topic');
 
@@ -65,30 +65,35 @@ const main = async () => {
     log.warn('최근에 안 올린 주제가 없어 이번 실행은 건너뜁니다 — 중복 발행 금지.');
     return;
   }
+  const attempted = new Set();
   let attempts = 0;
   const budget = createBudget(15);
   let timedOut = false;
   while (todayCount() < TARGET_PER_DAY && attempts < MAX_ATTEMPTS && !budget.exhausted()) {
+    const before = loadState().history;
+    const remaining = rankByLeastRecentlyUsed(topics, before)
+      .map(entry => entry.topic).filter(t => !attempted.has(t.source));
+    if (!remaining.length) break;
     attempts += 1;
-    const historyLengthBefore = loadState().history.length;
     // 생활 정보 주제는 직전 페이스북 글이 장소 주제였고 이번 실행의 첫 시도일 때만 허용한다
     // (그 시도가 사진 없음으로 떨어지면 나머지 시도는 장소 주제로).
     const allowLifeTopic = attempts === 1 && lastFacebookTopicWasPlace(allTopics);
-    const topicAndSeed = pickNextTopic(topics, 'facebook-fill', allowLifeTopic ? {} : { prefer: isPlaceTopic });
+    const topicAndSeed = pickNextTopic(remaining, 'facebook-fill', allowLifeTopic ? {} : { prefer: isPlaceTopic });
+    attempted.add(topicAndSeed.topic.source);
     log.ok(`시도 ${attempts}/${MAX_ATTEMPTS}${isPlaceTopic(topicAndSeed.topic) ? ' [장소]' : ' [생활 정보]'}: ${topicAndSeed.topic.source}`);
     try {
       const run = await budget.withinBudget(queueOneTopic(topicAndSeed, [0, 24], ['facebook']), topicAndSeed.topic.source);
       if (run.timedOut) {
         // 끝내지 못한 주제는 "쓴 것"으로 남기지 않는다 — 다음 실행에서 다시 후보가 된다.
         const state = loadState();
-        state.history = state.history.slice(0, historyLengthBefore);
+        state.history = before;
         saveState(state);
         timedOut = true;
         break;
       }
     } catch (err) {
       const state = loadState();
-      state.history = state.history.slice(0, historyLengthBefore);
+      state.history = before;
       saveState(state);
       throw err;
     }
