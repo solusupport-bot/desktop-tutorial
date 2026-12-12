@@ -35,7 +35,7 @@ const TARGET_PER_DAY = TARGETS['instagram'];
 // 후보를 여러 개 넘겨볼 수 있게 늘린다.
 const MAX_ATTEMPTS = 5;
 
-const todayCount = () => inventory('instagram').coverage;
+const canPrepare = () => inventory('instagram').nextSlot !== null;
 
 const lastInstagramStatus = () => {
   const queue = loadQueue();
@@ -49,8 +49,8 @@ const main = async () => {
   const { published, waiting, held, coverage: have } = inventory('instagram');
   log.ok(`[instagram] KST 발행 ID 확인 ${published}, 예약·대기 ${waiting}, 보류 등 ${held}`);
   log.section(`Instagram 발행 및 대기 합계 ( ${have}/${TARGET_PER_DAY})`);
-  if (have >= TARGET_PER_DAY) {
-    log.ok('발행 및 대기 수량이 충분합니다 — 건너뜁니다.');
+  if (!canPrepare()) {
+    log.ok('현재 추가 예약 가능한 시간대가 없습니다. 실제 발행과 예약을 따로 집계합니다.');
     return;
   }
 
@@ -66,7 +66,7 @@ const main = async () => {
   let attempts = 0;
   const budget = createBudget(20);
   let timedOut = false;
-  while (todayCount() < TARGET_PER_DAY && attempts < MAX_ATTEMPTS && !budget.exhausted()) {
+  while (canPrepare() && attempts < MAX_ATTEMPTS && !budget.exhausted()) {
     const before = loadState().history;
     const remaining = rankByLeastRecentlyUsed(topics, before)
       .map(entry => entry.topic).filter(t => !attempted.has(t.source));
@@ -108,12 +108,10 @@ const main = async () => {
     }
   }
 
-  const finalCount = todayCount();
-  if (finalCount >= TARGET_PER_DAY) {
-    log.ok(`Instagram 발행 및 대기 수량 확보 (${finalCount}/${TARGET_PER_DAY}, 시도 ${attempts}회).`);
-  } else {
-    log.warn(`이번 후보가 영상 없음/품질게이트로 반려됨 — 현재 ${finalCount}/${TARGET_PER_DAY}, 다음 실행에서 다음 후보를 시도합니다.`);
-  }
+  const after = inventory('instagram');
+  log.ok('[instagram] KST 발행 ID ' + after.published + '/' + TARGET_PER_DAY +
+    ', 당일 대기 ' + after.waiting + ', 다음날 예약 ' + after.tomorrow + ', 보류 ' + after.held);
+  if (after.coverage < TARGET_PER_DAY) log.warn('[instagram] 당일 부족 ' + (TARGET_PER_DAY - after.coverage) + '건');
 };
 
 main().then(() => process.exit(0)).catch((err) => {
