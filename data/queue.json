@@ -76461,7 +76461,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T09:02:36.800Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "facebook": {
         "error": "Video held before upload: The samples show various distant figures on a path, but fail to show the process of buying a Ttareungyi pass or a specific promised destination/result in the closing frames."
@@ -76488,7 +76488,7 @@
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "processedAt": "2026-12-12T03:24:45.225Z",
-    "retryCount": 1
+    "retryCount": 2
   },
   {
     "id": "625bf12d-0567-4f80-bbe6-606c3b93c4ff",
@@ -78865,7 +78865,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-12T06:55:43.474Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T03:25:18.045Z",
     "approved": true,
