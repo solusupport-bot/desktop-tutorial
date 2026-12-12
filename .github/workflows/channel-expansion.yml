@@ -28,7 +28,7 @@ jobs:
       - run: node --test scripts/channel-expansion.test.js
       - run: node scripts/channel-expansion.js prepare
       - name: Save verified guide candidates before sending
-        run: bash scripts/ci-commit-push.sh "chore: refresh channel candidates" data/channel_candidates.json
+        run: 'bash scripts/ci-commit-push.sh "chore: refresh channel candidates" data/channel_candidates.json'
       - name: Verify configured Land in Korea channel and reserve one delivery
         if: github.event_name == 'schedule'
         env:
@@ -53,4 +53,4 @@ jobs:
         run: node scripts/channel-expansion.js deliver
       - name: Persist the channel receipt
         if: always() && env.DELIVER == 'yes'
-        run: bash scripts/ci-commit-push.sh "chore: record Telegram result" data/telegram_delivery.json
+        run: 'bash scripts/ci-commit-push.sh "chore: record Telegram result" data/telegram_delivery.json'
