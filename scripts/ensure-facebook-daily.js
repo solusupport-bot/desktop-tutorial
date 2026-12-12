@@ -13,24 +13,14 @@ const { withoutRecentTopics, REPEAT_WINDOW_DAYS } = require('../lib/scheduler/pl
 const { queueOneTopic } = require('../lib/scheduler/queue_topic');
 
 // api_safety.js의 facebook dailyMax(12)보다 낮게 둬서 그 안전장치가 먼저 걸리지 않게 한다.
-const TARGET_PER_DAY = 7;
+const { TARGETS, inventory, hasGuide } = require('../lib/scheduler/platform_topic_history');
+const TARGET_PER_DAY = TARGETS['facebook'];
 // daily-auto-post.js와 같은 이유로 실행당 1건만 — 한 번에 여러 건을 만들면 이미지/영상
 // 검색과 품질 검사가 길어져 다음 예약 실행이 기존 프로세스를 죽인다.
 // 2026-11-28: 사진 없는 주제는 이제 캡션 생성 전에 바로 건너뛰어 시도 비용이 작다 — 스레드와 같은 3회로(15분 예산은 그대로).
 const MAX_ATTEMPTS = 3;
 
-const todayCount = () => {
-  const queue = loadQueue();
-  const todayStart = new Date();
-  todayStart.setUTCHours(0, 0, 0, 0);
-  const todayEnd = todayStart.getTime() + 24 * 3600 * 1000;
-  return queue.filter((item) => {
-    if (!(item.platforms || []).includes('facebook')) return false;
-    if (item.status === 'rejected') return false;
-    const t = Date.parse(item.scheduledAt);
-    return t >= todayStart.getTime() && t < todayEnd;
-  }).length;
-};
+const todayCount = () => inventory('facebook').coverage;
 
 // 2026-11-29 사용자 결정: 페이스북은 사진이 필수라 실제 장소 주제(경복궁·명동·해운대처럼
 // category가 attraction인 주제)를 먼저 배정한다. placeKeyword는 검색어라 "카카오페이"·"한국 식당 팁"
@@ -59,16 +49,17 @@ const lastFacebookStatus = () => {
 };
 
 const main = async () => {
-  const have = todayCount();
-  log.section(`Facebook 하루 목표 확인 (오늘 ${have}/${TARGET_PER_DAY})`);
+  const { published, waiting, held, coverage: have } = inventory('facebook');
+  log.ok(`[facebook] KST 발행 ID 확인 ${published}, 예약·대기 ${waiting}, 보류 등 ${held}`);
+  log.section(`Facebook 발행 및 대기 합계 ( ${have}/${TARGET_PER_DAY})`);
   if (have >= TARGET_PER_DAY) {
-    log.ok('오늘 목표를 이미 채웠습니다 — 건너뜁니다.');
+    log.ok('발행 및 대기 수량이 충분합니다 — 건너뜁니다.');
     return;
   }
 
   // 2026-12-06 사용자 지시("중복없이"): 이 플랫폼에 최근 {REPEAT_WINDOW_DAYS}일 안에 올렸거나 올릴 예정인 주제는 뺀다.
   const allTopics = await fetchKoreaTravelTopics();
-  const topics = withoutRecentTopics(allTopics, 'facebook');
+  const topics = withoutRecentTopics(allTopics, 'facebook').filter(t => hasGuide(t.source));
   log.ok(`최근 ${REPEAT_WINDOW_DAYS}일 facebook 주제 제외: 후보 ${topics.length}/${allTopics.length}개`);
   if (!topics.length) {
     log.warn('최근에 안 올린 주제가 없어 이번 실행은 건너뜁니다 — 중복 발행 금지.');
@@ -109,7 +100,7 @@ const main = async () => {
 
   const finalCount = todayCount();
   if (finalCount >= TARGET_PER_DAY) {
-    log.ok(`Facebook 오늘 목표 달성 (${finalCount}/${TARGET_PER_DAY}, 시도 ${attempts}회).`);
+    log.ok(`Facebook 발행 및 대기 수량 확보 (${finalCount}/${TARGET_PER_DAY}, 시도 ${attempts}회).`);
   } else {
     log.warn(`이번 후보가 품질게이트로 반려됨 — 현재 ${finalCount}/${TARGET_PER_DAY}, 다음 실행에서 다음 후보를 시도합니다.`);
   }
