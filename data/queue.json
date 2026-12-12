@@ -78701,7 +78701,8 @@
       "model": "groq",
       "checkedAt": "2026-12-12T02:26:15.173Z"
     },
-    "blogUrl": "https://landinkorea.com/index.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "guideHold": "Awaiting a matching article URL"
   },
   {
     "id": "879deb86-eb6d-4e62-b427-621f0b256336",
@@ -79562,7 +79563,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
