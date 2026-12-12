@@ -76460,8 +76460,12 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T09:02:36.800Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "facebook": {
+        "error": "Video held before upload: The closing samples show a person riding a bike on a path, but they fail to show the promised result of a purchased pass or the specific completion of the guide's steps."
+      }
+    },
     "createdAt": "2026-12-10T12:32:07.275Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -76481,7 +76485,8 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
-    "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment"
+    "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
+    "processedAt": "2026-12-12T00:24:59.856Z"
   },
   {
     "id": "625bf12d-0567-4f80-bbe6-606c3b93c4ff",
@@ -78495,10 +78500,10 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-11T21:45:19.138Z",
-    "status": "claimed",
+    "status": "partial",
     "results": {
       "instagram": {
-        "error": "Video held before upload: The samples consist of static, blurred shots of roads and trees that do not demonstrate the use of maps or the road-name address system, and no promised outcome is visible."
+        "error": "Video held before upload: The samples consist of blurry, repetitive shots of a road and trees that do not demonstrate the functionality of Google Maps versus Korean maps or the road-name address system."
       }
     },
     "createdAt": "2026-12-11T15:26:26.500Z",
@@ -78519,7 +78524,7 @@
       "model": "groq",
       "checkedAt": "2026-12-11T15:26:00.402Z"
     },
-    "processedAt": "2026-12-11T22:54:01.861Z",
+    "processedAt": "2026-12-12T00:25:03.892Z",
     "retryCount": 1
   }
 ]
