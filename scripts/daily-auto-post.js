@@ -20,6 +20,8 @@ const { queueOneTopic, PLATFORMS } = require('../lib/scheduler/queue_topic');
 // Threads는 8~10건. 이 공유 배치는 모든 플랫폼에 동시 큐잉되므로 가장 낮은 목표(3~5)의
 // 중간값에 맞추고, Threads는 scripts/ensure-threads-daily.js가 이 위에 모자란 만큼 더 채운다.
 const POSTS_PER_DAY = 4;
+const { needsPost, hasGuide, TARGETS, recentTopicsFor } = require('../lib/scheduler/platform_topic_history');
+const { loadQueue } = require('../lib/scheduler/queue');
 
 // 콘텐츠가 영어라 미국과 아시아 두 독자층을 다 노리도록 시간대를 섞습니다:
 // - 아시아 낮 시간(한국/싱가포르/필리핀 등 UTC+8~+9 오전~정오): UTC 01:00-05:00
@@ -79,7 +81,12 @@ const main = async () => {
     const historyLengthBefore = loadState().history.length;
     const topicAndSeed = pickNextTopic(topics, 'daily', { prefer: (t) => !failed.has(t.source) });
     try {
-      await queueOneTopic(topicAndSeed, DAY_WINDOWS_HOURS[windowIndex]);
+      const queue = loadQueue();
+      const topic = topicAndSeed.topic.source;
+      const channels = PLATFORMS.filter(p => !Object.hasOwn(TARGETS, p) ||
+        (needsPost(p, queue) && hasGuide(topic) && !recentTopicsFor(p, {queue}).has(topic)));
+      if (!channels.length) throw new Error('No eligible channels');
+      await queueOneTopic(topicAndSeed, DAY_WINDOWS_HOURS[windowIndex], channels);
       done += 1;
     } catch (err) {
       lastErr = err;
@@ -92,7 +99,7 @@ const main = async () => {
   }
   if (done === 0 && lastErr) throw lastErr;
 
-  log.ok(`오늘 ${remaining}개 주제를 ${PLATFORMS.join(', ')} 채널에 하루 안에서 랜덤 시각으로 예약했습니다.`);
+  log.ok(`오늘 주제 처리 ${done}/${remaining}건. 실제 채널별 발행은 큐에서 확인하세요.`);
 };
 
 main().catch((err) => {
