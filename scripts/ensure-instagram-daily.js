@@ -14,7 +14,7 @@ const log = require('../lib/logger');
 const { createBudget } = require('../lib/scheduler/backfill_budget');
 const { loadQueue } = require('../lib/scheduler/queue');
 const { fetchKoreaTravelTopics } = require('../lib/ingestion/korea_travel');
-const { pickNextTopic, loadState, saveState } = require('../lib/scheduler/topic_rotation');
+const { pickNextTopic, loadState, saveState, rankByLeastRecentlyUsed } = require('../lib/scheduler/topic_rotation');
 const { withoutRecentTopics, REPEAT_WINDOW_DAYS } = require('../lib/scheduler/platform_topic_history');
 const { queueOneTopic } = require('../lib/scheduler/queue_topic');
 const { findCuratedVideo } = require('../lib/ingestion/curated_video');
@@ -62,24 +62,34 @@ const main = async () => {
     log.warn('최근에 안 올린 주제가 없어 이번 실행은 건너뜁니다 — 중복 발행 금지.');
     return;
   }
+  const attempted = new Set();
   let attempts = 0;
   const budget = createBudget(20);
   let timedOut = false;
   while (todayCount() < TARGET_PER_DAY && attempts < MAX_ATTEMPTS && !budget.exhausted()) {
+    const before = loadState().history;
+    const remaining = rankByLeastRecentlyUsed(topics, before)
+      .map(entry => entry.topic).filter(t => !attempted.has(t.source));
+    if (!remaining.length) break;
     attempts += 1;
-    const historyLengthBefore = loadState().history.length;
     const usedVideos = getRecentVideoUrls();
-    const partnerVideoTopics = topics.filter((t) => findPartnerVideo(t.source, usedVideos));
-    const curatedTopics = topics.filter(t => findCuratedVideo(t.source, usedVideos));
-    const pool = partnerVideoTopics.length ? partnerVideoTopics : curatedTopics.length ? curatedTopics : topics;
+    // Do not let one unavailable curated clip dominate successive runs.
+    const recent = new Set(before.filter(h => h.source === 'instagram-fill' &&
+      Date.now() - Date.parse(h.at) < 6 * 3600000).map(h => h.topic));
+    const fresh = remaining.filter(t => !recent.has(t.source));
+    const candidates = fresh.length ? fresh : remaining;
+    const partnerVideoTopics = candidates.filter((t) => findPartnerVideo(t.source, usedVideos));
+    const curatedTopics = candidates.filter(t => findCuratedVideo(t.source, usedVideos));
+    const pool = partnerVideoTopics.length ? partnerVideoTopics : curatedTopics.length ? curatedTopics : candidates;
     const topicAndSeed = pickNextTopic(pool, 'instagram-fill');
+    attempted.add(topicAndSeed.topic.source);
     log.ok(`시도 ${attempts}/${MAX_ATTEMPTS}: ${topicAndSeed.topic.source}`);
     try {
       const run = await budget.withinBudget(queueOneTopic(topicAndSeed, [0, 24], ['instagram']), topicAndSeed.topic.source);
       if (run.timedOut) {
         // 끝내지 못한 주제는 "쓴 것"으로 남기지 않는다 — 다음 실행에서 다시 후보가 된다.
         const state = loadState();
-        state.history = state.history.slice(0, historyLengthBefore);
+        state.history = before;
         saveState(state);
         timedOut = true;
         break;
@@ -88,7 +98,7 @@ const main = async () => {
       // 큐잉 자체가 실패하면(반려가 아니라 예외) 이 주제를 "쓴 것"으로 기록하지 않는다 —
       // 그래야 로테이션에서 공연히 건너뛰지 않고 다음 실행에서 같은 후보를 다시 시도한다.
       const state = loadState();
-      state.history = state.history.slice(0, historyLengthBefore);
+      state.history = before;
       saveState(state);
       throw err;
     }
