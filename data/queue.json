@@ -77463,7 +77463,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-11T14:04:59.495Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T00:01:54.303Z",
     "approved": true,
@@ -77483,7 +77483,8 @@
       "model": "groq",
       "checkedAt": "2026-12-11T00:01:37.999Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "3799aee2-7d49-4879-b7fd-f1acdc31dba8",
@@ -77496,7 +77497,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-11T17:35:35.901Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T00:02:21.335Z",
     "approved": true,
@@ -77517,7 +77518,8 @@
       "checkedAt": "2026-12-11T00:02:04.576Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "d5861649-a4ce-47df-8bd1-4c0180286d08",
@@ -77564,7 +77566,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-11T20:40:29.874Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T00:27:48.738Z",
     "approved": true,
@@ -77581,7 +77583,8 @@
       "model": "groq",
       "checkedAt": "2026-12-11T00:27:44.850Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "5b0cd52c-d954-43d7-a5f3-1cab421da8fe",
@@ -77688,7 +77691,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-11T20:49:27.707Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T01:56:38.496Z",
     "approved": true,
@@ -77705,7 +77708,8 @@
       "model": "groq",
       "checkedAt": "2026-12-11T01:56:31.748Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "00bc31a8-929f-49ba-9082-0151f89487d2",
@@ -77715,7 +77719,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-11T19:41:00.487Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T01:57:10.654Z",
     "approved": true,
@@ -77735,7 +77739,8 @@
       "model": "groq",
       "checkedAt": "2026-12-11T01:56:48.372Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "9ebd09ad-f3a6-4f48-8692-591f43c802f2",
@@ -77806,7 +77811,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-11T19:22:14.299Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:27:54.566Z",
     "approved": true,
@@ -77827,7 +77832,8 @@
       "checkedAt": "2026-12-11T06:27:29.414Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "697c6ccc-2edc-4f7c-b364-9080e2980c95",
@@ -78140,7 +78146,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T01:01:35.731Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:27:32.338Z",
     "approved": true,
@@ -78160,7 +78166,8 @@
       "checkedAt": "2026-12-11T06:27:12.954Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "5a27719c-dfdf-4516-a53c-f8e800711049",
@@ -78298,7 +78305,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-12T05:27:21.940Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:28:42.246Z",
     "approved": true,
@@ -78323,7 +78330,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-11T06:28:34.705Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "15ccaee6-0980-41f9-8f8a-9bd30fbe4897",
@@ -78333,7 +78341,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-12T05:54:43.758Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:28:42.296Z",
     "approved": true,
@@ -78358,7 +78366,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-11T06:28:34.705Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "e0dca3a1-315e-45e8-b39d-29658e43d0ac",
@@ -78403,7 +78412,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T01:52:52.940Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T14:57:58.357Z",
     "approved": true,
@@ -78423,7 +78432,8 @@
       "checkedAt": "2026-12-11T14:57:08.725Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "1ad754ad-2885-40b1-9c2e-2e9fcf05ee75",
@@ -78759,7 +78769,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T03:52:20.877Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T03:25:17.912Z",
     "approved": true,
