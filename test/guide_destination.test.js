@@ -170,3 +170,29 @@ test('replace old queued CTA once and keep it before translations',()=>{
  assert.equal(format('facebook',body,topic),body);
  assert.doesNotMatch(format('threads','Check the trail.',topic),/📖/);
 });
+
+test('editorial holds skip only identified posts and rejected cuts without consuming the next channel slot', async () => {
+  const base = { status:'pending', approved:true, platforms:['threads'], blogUrl:guide,
+    scheduledAt:'2025-01-01T01:00:00Z', text:'Guide', results:{} };
+  const blocked={...base,id:'blocked'};
+  const cut={...base,id:'cut',videoUrl:'https://landinkorea.com/rejected.mp4'};
+  const ready={...base,id:'ready'};
+  let calls=0;
+  const deps={
+    '../../data/editorial_holds.json':{posts:{blocked:{reason:'Needs review'}},videos:{[cut.videoUrl]:{reason:'Rejected'}}},
+    './queue':{loadQueue:()=>[blocked,cut,ready],saveQueue(){}},
+    './guide_destination':destination,
+    './api_safety':{loadState:()=>({}),canPublishNow:()=>({allowed:true,group:'meta'})},
+    './paused_platforms':{isPlatformPaused:()=>false},
+    '../publishing':{PLATFORMS:{threads:{publish:async()=>{calls++;return {id:'should-not-send'};}}}}
+  };
+  const mod={exports:{}};
+  vm.runInNewContext(fs.readFileSync(path.join(__dirname,'../lib/scheduler/run.js'),'utf8'),{
+    require:n=>deps[n]||{},module:mod,process:{env:{THREADS_ACCESS_TOKEN:'fixture',THREADS_USER_ID:'fixture'}}
+  });
+  assert.equal(mod.exports.claimDuePosts(),true);
+  assert.equal(blocked.status,'pending');assert.equal(cut.status,'pending');assert.equal(ready.status,'claimed');
+  ready.status='published';blocked.status='claimed';cut.status='claimed';
+  await mod.exports.publishClaimedPosts();
+  assert.equal(calls,0);assert.equal(ready.status,'published');
+});
