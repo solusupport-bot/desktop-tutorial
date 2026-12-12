@@ -1,5 +1,5 @@
 {
-  "lastIndex": 5,
+  "lastIndex": 20,
   "history": [
     {
       "index": 25,
@@ -617,6 +617,24 @@
       "index": 5,
       "topic": "Namdaemun Market",
       "at": "2026-12-12T07:54:06.793Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 16,
+      "topic": "Korean winter street food: bungeoppang, hotteok, and where the stalls went",
+      "at": "2026-12-12T09:50:02.929Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 32,
+      "topic": "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
+      "at": "2026-12-12T09:50:05.504Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 20,
+      "topic": "Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying",
+      "at": "2026-12-12T09:50:07.334Z",
       "source": "facebook-fill"
     }
   ],
