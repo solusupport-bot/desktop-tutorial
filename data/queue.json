@@ -74661,7 +74661,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-09T10:33:08.786Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-08T22:56:29.800Z",
     "approved": true,
@@ -78221,7 +78221,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-12T04:01:06.376Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:27:32.496Z",
     "approved": true,
@@ -78241,7 +78241,8 @@
       "checkedAt": "2026-12-11T06:27:12.954Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "c8304e52-c0bf-49a7-9a4f-bf6c17b3911a",
@@ -78483,7 +78484,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-12T04:50:20.288Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T14:57:58.514Z",
     "approved": true,
@@ -78503,7 +78504,8 @@
       "checkedAt": "2026-12-11T14:57:08.725Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "664c2833-f71e-4371-b0c4-17bb001e5f4e",
@@ -78779,7 +78781,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-12T04:24:43.123Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T03:25:17.962Z",
     "approved": true,
@@ -78812,7 +78814,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-12T04:51:28.581Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T03:25:18.005Z",
     "approved": true,
