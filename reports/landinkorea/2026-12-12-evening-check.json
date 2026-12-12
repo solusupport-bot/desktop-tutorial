@@ -1,0 +1,150 @@
+{
+  "dateKST": "2026-12-12",
+  "checkedAt": "2026-12-12T13:12:19.863Z",
+  "type": "evening_reconciliation",
+  "commentsPosted": 0,
+  "newSocialBatchesStarted": 0,
+  "batchReruns": 0,
+  "github": {
+    "dailyTopic": {
+      "id": 48924866893,
+      "result": "success",
+      "blogStep": "success",
+      "url": "https://github.com/solusupport-bot/desktop-tutorial/actions/runs/48924866893"
+    },
+    "scheduler": {
+      "id": 48973817932,
+      "result": "success",
+      "startedUTC": "2026-12-12T12:23:53Z",
+      "url": "https://github.com/solusupport-bot/desktop-tutorial/actions/runs/48973817932",
+      "newHoldCodeExecution": "not_yet_verified"
+    },
+    "channelExpansion": {
+      "id": 48947692423,
+      "result": "success",
+      "candidateGuides": 5,
+      "sendSteps": "skipped",
+      "telegramLedgerEntries": 0,
+      "url": "https://github.com/solusupport-bot/desktop-tutorial/actions/runs/48947692423"
+    },
+    "queueSHA": "f591bc6911ab243a3f344c61103b048945803ebe",
+    "dayReceipts": {
+      "facebook:held_error": 4,
+      "threads:id_recorded": 3,
+      "instagram:held_error": 3,
+      "bluesky:id_recorded": 2,
+      "mastodon:id_recorded": 2,
+      "tumblr:id_recorded": 2
+    },
+    "receiptsNote": "Counts are platform result IDs/errors recorded on the actual processed KST day, not proof that every public URL was opened."
+  },
+  "publicVerification": {
+    "threads": [
+      {
+        "url": "https://www.threads.com/@landinkorea/post/Dg1-b_epYtT",
+        "topic": "Andong Hahoe",
+        "linkUTM": "utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+        "photoConcern": "Platform alt description mentions Gyeongbokgung/temple; exact subject not visually resolved, do not count image relevance as verified."
+      },
+      {
+        "url": "https://www.threads.com/@landinkorea/post/Dg1p2Q5lqdl",
+        "topic": "Hanbok palace entry",
+        "linkedGuide": "https://landinkorea.com/posts/korea-wearing-a-hanbok-to-the-royal-palaces-which-five-palaces-waive-admission-rental-time-limits-and-what-to-wear-underneath",
+        "linkUTM": "utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+      }
+    ],
+    "bluesky": [
+      {
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4h4fv546327",
+        "verifiedBy": "public getPosts API; correct account and content"
+      },
+      {
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4hcsquoev2m",
+        "verifiedBy": "public getPosts API; correct account and content"
+      }
+    ],
+    "mastodon": [
+      {
+        "url": "https://mastodon.social/@landinkorea/117771549031952269",
+        "verifiedBy": "public status API; correct account and content"
+      },
+      {
+        "url": "https://mastodon.social/@landinkorea/117771999417507429",
+        "verifiedBy": "public status API; correct account and content"
+      }
+    ],
+    "tumblr": "2 IDs and URLs recorded in queue; public body not independently opened in this run",
+    "blog": {
+      "libraryGuides": 107,
+      "datesShownToday": [
+        "Hanbok for Free Palace Entry",
+        "Jeju Winter Tangerine Picking",
+        "Ikseon-dong Hanok Alley"
+      ],
+      "note": "Public date labels confirmed, actual GitLab deployment times unverified."
+    },
+    "findGuide": {
+      "hanbok": "3 results including target",
+      "Andong": "1 result including target"
+    },
+    "images": {
+      "scope": "all 107 guide listing cards",
+      "imagesIncludingLogo": 108,
+      "loadedWithPositiveNaturalWidth": 108,
+      "broken": 0,
+      "pending": 0,
+      "originalArticleImages": "Full article-by-article audit not completed; browser helper became unavailable",
+      "mobileCrop": "not verified"
+    }
+  },
+  "changes": {
+    "manifest": "data/editorial_holds.json",
+    "manifestCommit": "88b0fc96511fdd3a79b38f4b28531cffa1e3d733",
+    "heldQueueIds": [
+      "3b82194c-0ec3-4a74-ba19-cfcbb8b9f55b",
+      "b8a7d85a-8a11-4826-9fd4-6382fa3492ec"
+    ],
+    "captionReasons": [
+      "Gyeongbokgung Monday closure contradicts official Tuesday closure; Culture Day wording also needs correction/review.",
+      "Seoraksan caption reverses night closure into an opening deadline before sunrise; current restrictions and penalty need review."
+    ],
+    "rejectedVideoURLs": 6,
+    "rejectedQueueRows": 7,
+    "productionGuardCommit": "04d65155546a84e39047212e9d4f7a4c30190e7f",
+    "inventoryGuardCommit": "8aa7b6d4fb15eeb390237be84d90d1dac013f99a",
+    "effect": "Deny-only checks before claim and send; held items excluded from ready stock. Historical queue receipts, captions and AI reviews preserved. No permissions expanded.",
+    "tests": {
+      "passed": 18,
+      "failed": 0,
+      "files": [
+        "test/guide_destination.test.js",
+        "test/editorial_inventory.test.js",
+        "scripts/kst-delivery.test.js"
+      ]
+    },
+    "verification": "Manifest and both production guards freshly read back from main. Next scheduled execution of these changes remains to be checked."
+  },
+  "draftInventory": {
+    "hallasan": "Body hash changed since recorded failing review; new matching review absent",
+    "hanRiverPicnic": "Body hash changed since recorded failing review; new matching review absent",
+    "reviewsDeletedOrFabricated": 0,
+    "newDraftsAdded": 0,
+    "reason": "GitLab private drafts inaccessible for required duplication reconciliation; the two existing unlinked travel drafts remain review-blocked. No direct duplicate publication attempted."
+  },
+  "unverified": {
+    "gitlab": "Pipeline, pending drafts, !3 deployment date require logged-in access; browser showed sign-in and public project API returned 404.",
+    "pinterest": "Account session absent. User-reserved Dec 13 noon Insadong and 18:00 airport pins left unchanged; verify after their due times.",
+    "searchConsole": "Connected property is sc-domain:pickloot.com, not Land in Korea. No data read or change on unrelated property. Insadong/airport/Seoul-day-route indexing changes unverified.",
+    "adsense": "Approval and ads.txt unverified; no reapplication.",
+    "affiliate": "Current landing-page provider destination/aid and conversions unverified; prior 15/0 clicks and 0 bookings not reused as fresh totals.",
+    "newChannels": "No new channel connected or trial-published in this evening recovery run.",
+    "mediaReplacement": "No licensed replacement for rejected video cuts selected/verified in this run; original rejected cuts held."
+  },
+  "nextChecks": [
+    "Confirm the next scheduler used hold guards and unaffected channels proceed.",
+    "Reconcile corrected Hallasan/Han River drafts with GitLab and obtain actual model reviews without deleting past reviews.",
+    "Check the two Dec 13 Pinterest reservations only after their due times; do not duplicate.",
+    "Finish original-article image loads, photo relevance and mobile crop checks when browser access recovers."
+  ],
+  "continuation": "Partial operations remain accessible; recurring checks retained. No advertisement spend, account change, comment posting or local cron started."
+}
