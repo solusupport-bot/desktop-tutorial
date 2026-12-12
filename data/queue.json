@@ -78741,8 +78741,14 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T12:35:35.684Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18111290486459452",
+        "linkReplyId": null,
+        "openingVariant": "question_v1"
+      }
+    },
     "createdAt": "2026-12-12T02:28:09.738Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -78760,7 +78766,8 @@
       "model": "groq",
       "checkedAt": "2026-12-12T02:27:49.684Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-12T14:22:12.120Z"
   },
   {
     "id": "3bbfa359-87d7-4d1e-8dd2-ea888f830697",
