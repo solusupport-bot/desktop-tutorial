@@ -128,3 +128,45 @@ test('a held Facebook video yields the shared Meta slot to a waiting Threads pos
   assert.equal(held.retryCount, 1);
   assert.equal(later.status, 'pending');
 });
+
+test('a failed article check yields the shared Meta slot to a waiting Threads post, then retries', () => {
+  const base = { approved: true, blogUrl: guide, text: 'Guide', retryCount: 0 };
+  const held = { ...base, status: 'pending', platforms: ['facebook'], scheduledAt: '2025-01-01T01:00:00Z',
+    guideRetryAfter: '2025-01-01T03:00:00Z' };
+  const ready = { ...base, status: 'pending', platforms: ['threads'], scheduledAt: '2025-01-01T02:00:00Z' };
+  const later = { ...ready, scheduledAt: '2025-01-01T04:00:00Z' };
+  const queue = [held, ready, later];
+  const deps = {
+    './queue': { loadQueue: () => queue, saveQueue() {} }, './guide_destination': destination,
+    './api_safety': { loadState: () => ({}), canPublishNow: () => ({ allowed: true, group: 'meta' }) },
+    './paused_platforms': { isPlatformPaused: () => false }
+  };
+  const mod = { exports: {} };
+  const source = fs.readFileSync(path.join(__dirname, '../lib/scheduler/run.js'), 'utf8');
+  vm.runInNewContext(source, { require: name => deps[name] || {}, module: mod, process: { env: {
+    FB_PAGE_ACCESS_TOKEN: 'fixture', FB_PAGE_ID: 'fixture', THREADS_ACCESS_TOKEN: 'fixture', THREADS_USER_ID: 'fixture'
+  } } });
+  assert.equal(mod.exports.claimDuePosts(), true);
+  assert.equal(ready.status, 'claimed');
+  assert.equal(held.status, 'pending');
+  ready.status = 'published';
+  assert.equal(mod.exports.claimDuePosts(), true);
+  assert.equal(held.status, 'claimed');
+  assert.equal(held.retryCount, 0);
+  assert.equal(later.status, 'pending');
+});
+
+const {applyPlatformLinkRule: format,fitCaptionLength: fit}=require('../lib/scheduler/content_rules');
+test('replace old queued CTA once and keep it before translations',()=>{
+ const topic='Seoraksan National Park from Seoul: winter rules';
+ const body='Check the trail.\n#Seoraksan\n\n📖 Open the Land in Korea link in our profile and search “'+topic+'”.\n\n🇯🇵 '+ '山'.repeat(2201);
+ const once = format('instagram',body,topic);
+ assert.equal(format('instagram',once,topic),once);
+ const out=fit('instagram',once);
+ assert.match(out,/search “Seoraksan”/);
+ assert.equal(out.match(/📖/gu).length,1);
+ assert.ok(out.indexOf('📖')<out.indexOf('#'));
+ assert.doesNotMatch(out,/winter rules/);
+ assert.equal(format('facebook',body,topic),body);
+ assert.doesNotMatch(format('threads','Check the trail.',topic),/📖/);
+});
