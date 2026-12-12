@@ -78769,8 +78769,13 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T03:52:20.877Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18077570108507910",
+        "linkReplyId": "17951775042072399"
+      }
+    },
     "createdAt": "2026-12-12T03:25:17.912Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -78789,7 +78794,8 @@
       "checkedAt": "2026-12-12T03:25:12.733Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-12T09:49:59.562Z"
   },
   {
     "id": "34ab9cc1-d63c-4359-b206-4719d6d82eb4",
