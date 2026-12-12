@@ -2636,6 +2636,14 @@
         "url": "https://www.seoultourism.org/ikseon-dong-guide/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "70a36f0f304e5fce62dc848453588aca90c32604ccfb8adf8f41c2506324b5cf",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-12T03:27:25.592Z"
+      }
+    ]
   }
 }
