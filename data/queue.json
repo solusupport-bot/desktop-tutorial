@@ -77843,7 +77843,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T04:37:08.311Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:25:58.714Z",
     "approved": true,
@@ -77871,7 +77871,8 @@
       "pattern": "A",
       "checkedAt": "2026-12-11T06:25:30.196Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "8aff9832-a2ee-4f6b-9a70-4b27ceb23f1b",
@@ -78270,7 +78271,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T04:57:03.237Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-11T06:28:42.198Z",
     "approved": true,
@@ -78295,7 +78296,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-11T06:28:34.705Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "5aa20b1f-7566-43f5-8764-2c57165318c0",
@@ -78575,7 +78577,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T08:41:53.201Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-12T00:28:32.514Z",
     "approved": true,
@@ -78595,7 +78597,8 @@
       "checkedAt": "2026-12-12T00:27:54.745Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "3b82194c-0ec3-4a74-ba19-cfcbb8b9f55b",
@@ -79278,7 +79281,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T04:21:16.078Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-12T03:27:23.896Z",
     "approved": true,
@@ -79295,7 +79298,8 @@
       "model": "groq",
       "checkedAt": "2026-12-12T03:27:19.159Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "5f9848a1-60ec-4fc2-8b22-a3d465e33184",
