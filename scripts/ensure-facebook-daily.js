@@ -70,6 +70,7 @@ const main = async () => {
   const budget = createBudget(15);
   let timedOut = false;
   while (canPrepare() && attempts < MAX_ATTEMPTS && !budget.exhausted()) {
+    const previousId = lastFacebookStatus()?.id;
     const before = loadState().history;
     const remaining = rankByLeastRecentlyUsed(topics, before)
       .map(entry => entry.topic).filter(t => !attempted.has(t.source));
@@ -98,7 +99,9 @@ const main = async () => {
       throw err;
     }
     const latest = lastFacebookStatus();
-    if (latest && latest.status === 'rejected') {
+    if (!latest || latest.id === previousId) {
+      log.warn('[facebook] 이번 후보는 큐에 추가되지 않았습니다. 위의 미디어·검수 기록을 확인하세요.');
+    } else if (latest.status === 'rejected') {
       log.warn(`반려(${latest.rejectedBy || latest.rejectReason || '사유 미상'}) — 다음 후보로 넘어갑니다.`);
     }
   }
