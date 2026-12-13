@@ -79593,8 +79593,14 @@
       "threads"
     ],
     "scheduledAt": "2026-12-13T00:22:12.120Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18105989081453362",
+        "linkReplyId": null,
+        "openingVariant": "situation_v1"
+      }
+    },
     "createdAt": "2026-12-12T15:28:03.748Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -79611,7 +79617,8 @@
       "checkedAt": "2026-12-12T15:27:57.711Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-emergency-numbers-24hr-pharmacies.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-emergency-numbers-24hr-pharmacies.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-13T00:51:29.269Z"
   },
   {
     "id": "e307242d-a4b7-4618-b8f9-7fcafc34b66b",
