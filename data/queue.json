@@ -79673,8 +79673,15 @@
       "threads"
     ],
     "scheduledAt": "2026-12-13T03:21:14.856Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18085561682393313",
+        "linkReplyId": "18656352685009505",
+        "openingVariant": "situation_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-ikseon-dong-hanok-alley-jongno-3-ga-exits-cafe-hours-and-when-the-lanes-empty-out.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=situation_v1"
+      }
+    },
     "createdAt": "2026-12-12T17:22:59.105Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -79691,7 +79698,8 @@
       "checkedAt": "2026-12-12T17:22:44.607Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-ikseon-dong-hanok-alley-jongno-3-ga-exits-cafe-hours-and-when-the-lanes-empty-out.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-ikseon-dong-hanok-alley-jongno-3-ga-exits-cafe-hours-and-when-the-lanes-empty-out.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-13T08:20:32.882Z"
   },
   {
     "id": "7fc04cc0-324c-47be-84c7-9bd828fcfb7b",
@@ -79834,8 +79842,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-13T07:50:31.539Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835872393372319744",
+        "url": "https://landinkorea.tumblr.com/post/835872393372319744"
+      }
+    },
     "createdAt": "2026-12-13T03:25:20.342Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -79854,7 +79867,8 @@
       "checkedAt": "2026-12-13T03:25:00.021Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-13T08:20:33.637Z"
   },
   {
     "id": "b2377620-77fa-4444-a5fd-05d18e8eb1d6",
