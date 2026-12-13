@@ -80162,8 +80162,15 @@
       "threads"
     ],
     "scheduledAt": "2026-12-13T16:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18117958076238384",
+        "linkReplyId": "18098067260700948",
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-korean-drinking-etiquette-soju-pouring-rules-pojangmacha-tents-and-year-end-hoesik-nights.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-13T09:25:22.764Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -80180,7 +80187,8 @@
       "checkedAt": "2026-12-13T09:25:20.037Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-korean-drinking-etiquette-soju-pouring-rules-pojangmacha-tents-and-year-end-hoesik-nights.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-drinking-etiquette-soju-pouring-rules-pojangmacha-tents-and-year-end-hoesik-nights.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-13T23:22:33.516Z"
   },
   {
     "id": "41e8119f-0189-4dd5-976f-61ab0bf107c7",
