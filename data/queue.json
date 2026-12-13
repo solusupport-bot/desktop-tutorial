@@ -79195,7 +79195,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-13T01:18:24.269Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-12T03:26:48.064Z",
     "approved": true,
@@ -79215,7 +79215,8 @@
       "checkedAt": "2026-12-12T03:26:42.903Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "70b6b575-edd3-4abc-b289-00545b6c9ea1",
@@ -79228,7 +79229,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-13T01:48:36.725Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-12T03:26:48.104Z",
     "approved": true,
@@ -79248,7 +79249,8 @@
       "checkedAt": "2026-12-12T03:26:42.903Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "20c30fe5-954e-420a-86ed-4d53e845357f",
