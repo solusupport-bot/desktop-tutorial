@@ -79712,8 +79712,14 @@
       "threads"
     ],
     "scheduledAt": "2026-12-13T05:51:14.856Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17949806307380495",
+        "linkReplyId": null,
+        "openingVariant": "situation_v1"
+      }
+    },
     "createdAt": "2026-12-12T17:23:32.520Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -79732,7 +79738,8 @@
       "checkedAt": "2026-12-12T17:23:25.816Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-jeju-winter-tangerine-picking-season-dates-how-farms-measure-your-haul-and-which-varieties-to-expect.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-jeju-winter-tangerine-picking-season-dates-how-farms-measure-your-haul-and-which-varieties-to-expect.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-13T12:54:48.729Z"
   },
   {
     "id": "2dd6a6dc-75e2-46d4-b98a-f6a92455a37f",
