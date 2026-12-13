@@ -79749,8 +79749,14 @@
       "threads"
     ],
     "scheduledAt": "2026-12-13T08:21:14.856Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18122422679007071",
+        "linkReplyId": null,
+        "openingVariant": "question_v1"
+      }
+    },
     "createdAt": "2026-12-12T22:54:51.103Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -79767,7 +79773,8 @@
       "checkedAt": "2026-12-12T22:54:49.408Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-13T18:52:18.960Z"
   },
   {
     "id": "3d20785f-0ae2-41bc-9e42-37e0fa6aee19",
