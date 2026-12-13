@@ -80136,5 +80136,33 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
     "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
+  },
+  {
+    "id": "145296bd-91ad-4572-90dd-706ae01ed445",
+    "text": "Should I pour my own soju at a pojangmacha tent?\n\nAt a pojangmacha, you never fill your own glass—others top you off.\n\nWhen serving seniors, use both hands and tilt your head slightly as you drink. Wait for the group toast, “geonbae”, before taking the first sip. What Korean drinking rule caught you off guard? Open the Land in Korea link in my profile for more.\n\n🇯🇵 ポジャンマチャでソジュを自分で注ぐのはどう？\n\n🇨🇳 我应该在泡脚棚里自行倒酒吗？\n\n🇹🇼 我應該在泡脚攤子裡自行倒酒嗎？",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-13T16:00:00.000Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-13T09:25:22.764Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean drinking etiquette: soju pouring rules, pojangmacha tents, and year-end hoesik nights",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant to the Korean drinking etiquette topic, text is natural, factual and provides useful tips",
+      "model": "groq",
+      "checkedAt": "2026-12-13T09:25:20.037Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-drinking-etiquette-soju-pouring-rules-pojangmacha-tents-and-year-end-hoesik-nights.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
