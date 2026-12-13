@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "reviews": [
+    {
+      "channel": "flipboard",
+      "reviewedAtKST": "2026-12-13T09:15:00+09:00",
+      "previousDailyCandidate": "telegram",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Publisher-owned RSS feeds can power magazines; current guideline requires original work, bylines and verifiable owner/contact.",
+      "travelAudience": "Interest-based discovery is supported; actual Land in Korea audience size is unverified.",
+      "cost": "Official Help Center states Flipboard is free; paid advertising is separate and not authorized.",
+      "account": "No verified dedicated Land in Korea publisher account or posting permission available in this run.",
+      "sourceFeed": "Not yet verified; preserve ownership and source article URLs, media enclosures, dated entries and authors.",
+      "tracking": {
+        "proposedUtmSource": "flipboard",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://about.flipboard.com/rss-guidelines/",
+        "https://about.flipboard.com/forpublishers/",
+        "https://flipboard.helpshift.com/hc/en/1-flipboard/faq/638-what-is-flipboard/"
+      ],
+      "blockers": [
+        "Dedicated account and publisher-feed access unverified",
+        "Actual free RSS account eligibility and feed validation pending",
+        "No attributable analytics connection"
+      ],
+      "nextAction": "Verify an existing dedicated account, owned RSS and media/UTM destination before first test. Do not create accounts or new persistent permissions automatically."
+    }
+  ]
+}
