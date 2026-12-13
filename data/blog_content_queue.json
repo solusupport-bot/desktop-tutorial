@@ -2421,6 +2421,25 @@
           "The post states specific winter cut‑off times that appear inaccurate: \"Both trail entrances and the upper checkpoints close to uphill travel at 11:30 am. The deadline to leave the summit is 1:30 pm.\" Official Hallasan National Park winter schedules list the entry cut‑off earlier (around 10:30 am) and the summit exit later (around 2:00 pm), so this fact is likely wrong."
         ],
         "at": "2026-12-12T14:43:36.937Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "de0cddf4b15c13893705bb647718e46a04c0ae6a263005d8824148202092b9e2",
+        "pass": false,
+        "issues": [
+          "The post states that the Seongpanak uphill cut-off is 11:30 at the entrance, which is factually incorrect for the winter season (Oct–Mar). The standard 11:30 deadline applies to the Jindallaebat checkpoint (or similar upper points), not the lower trailhead entrance. The lower entrance has a much earlier deadline (typically around 07:00 or 08:00) to ensure hikers can reach the upper cutoff before the summit closing time. Following this advice (entering at 11 am) would result in the hiker being refused at the trailhead, making the specific factual claim wrong and dangerous.",
+          "The post claims the Gwaneumsa route has an 'uphill cut-off is 11:30 ... at both the entrance and Jindallaebat checkpoint' (implied by the checklist: 'Check the winter entry cut-offs (11:30 am for Seongpanak and Gwaneumsa)'). This is inaccurate. While the upper checkpoints on both routes generally close at 11:30 in winter, the lower entrance cutoff times differ and are significantly earlier than 11:30. Stating that the *entry* cutoff is 11:30 for both is a specific factual error regarding park rules."
+        ],
+        "at": "2026-12-13T03:28:33.349Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "de0cddf4b15c13893705bb647718e46a04c0ae6a263005d8824148202092b9e2",
+        "pass": false,
+        "issues": [
+          "The post states specific winter cut‑off times that are likely incorrect: \"Check the winter entry cut‑offs (11:30 am for Seongpanak and Gwaneumsa)\" and \"its latest summit departure is 13:30\". Official Hallasan National Park schedules for winter entry and departure are earlier (generally around 10:00 am entry and earlier summit departure), so these figures appear wrong."
+        ],
+        "at": "2026-12-13T03:29:04.630Z"
       }
     ]
   },
@@ -2491,6 +2510,20 @@
           "Bike rental was listed at 3,300 won for a single bike and 6,600 won for a tandem in one Jamsil guide, but current city pricing differs."
         ],
         "at": "2026-12-12T14:44:09.108Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "efd100e93d54322aa6761be55f88a841f46098383a4ee8e9a07a4adeaaad165e",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-13T03:29:09.511Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "efd100e93d54322aa6761be55f88a841f46098383a4ee8e9a07a4adeaaad165e",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-13T03:29:36.902Z"
       }
     ]
   },
@@ -2826,7 +2859,26 @@
         "url": "https://www.bluelinepark.com/eng/booking.do"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "e24d24a9d23bd074d7756a4a828477686066d7f29ec95aba0110c2bb215c16ad",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-13T03:29:59.356Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "e24d24a9d23bd074d7756a4a828477686066d7f29ec95aba0110c2bb215c16ad",
+        "pass": false,
+        "issues": [
+          "Lockers accept only 1,000 won bills, which are not returned once inserted – this detail is implausible and likely inaccurate for Korean park lockers.",
+          "Lockers have no power between midnight and 6:00 AM so you cannot retrieve belongings then – Korean locker systems do not operate this way and the claim is probably wrong.",
+          "A group of five can ride together at the four‑person fare if it includes one child aged seven or younger (born in 2020 or later) plus an infant under 36 months who rides free – this specific rule is not documented and is likely incorrect."
+        ],
+        "at": "2026-12-13T03:30:31.620Z"
+      }
+    ]
   },
   "Taebaeksan Snow Festival 2027: free entry, January 31 to February 8 dates, the bus from Dong Seoul, and what to wear": {
     "title": "Taebaeksan Snow Festival 2027: Dates, Free Entry, How to Go",
