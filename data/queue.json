@@ -77306,7 +77306,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T10:58:57.830Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-10T19:58:31.690Z",
     "approved": true,
@@ -77330,7 +77330,8 @@
     "blogUrl": "https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/index.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
-    "guideHold": "Awaiting a matching article URL"
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-13T05:24:13.487Z"
   },
   {
     "id": "149166fb-5009-4b14-804e-bdb0d81821ae",
@@ -79263,8 +79264,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-13T03:51:36.104Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835859413958017025",
+        "url": "https://landinkorea.tumblr.com/post/835859413958017025"
+      }
+    },
     "createdAt": "2026-12-12T03:26:48.144Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -79283,7 +79289,8 @@
       "checkedAt": "2026-12-12T03:26:42.903Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-13T04:54:15.511Z"
   },
   {
     "id": "b6391726-ad1b-4c94-bf78-fccd9bb8c642",
