@@ -78681,7 +78681,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T20:56:39.753Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T02:26:38.109Z",
     "approved": true,
@@ -79885,7 +79885,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-13T16:18:09.648Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-13T03:26:54.702Z",
     "approved": true,
@@ -79905,7 +79905,8 @@
       "checkedAt": "2026-12-13T03:26:27.147Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "6f37e50c-9b67-49f7-9597-5c58fb69dd79",
@@ -79915,7 +79916,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-13T16:48:02.538Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-13T03:26:54.756Z",
     "approved": true,
@@ -79935,7 +79936,8 @@
       "checkedAt": "2026-12-13T03:26:27.147Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "a0aca80d-3727-46ad-a89a-2e3410e68ddc",
