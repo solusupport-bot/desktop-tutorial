@@ -77306,7 +77306,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T10:58:57.830Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T19:58:31.690Z",
     "approved": true,
@@ -79263,7 +79263,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-13T03:51:36.104Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T03:26:48.144Z",
     "approved": true,
@@ -80017,7 +80017,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-13T04:16:04.481Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-13T03:28:30.808Z",
     "approved": true,
@@ -80037,7 +80037,8 @@
       "checkedAt": "2026-12-13T03:28:11.634Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "ef67330f-7c3f-4adb-81a1-56be1c2440aa",
@@ -80047,7 +80048,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-13T04:43:32.857Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-13T03:28:30.854Z",
     "approved": true,
@@ -80067,7 +80068,8 @@
       "checkedAt": "2026-12-13T03:28:11.634Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "aa9cc1cf-c5b2-4fa8-8930-5f8b8b7bfadc",
