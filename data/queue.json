@@ -79164,7 +79164,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-13T00:50:10.862Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-12T03:26:48.024Z",
     "approved": true,
@@ -79184,7 +79184,8 @@
       "checkedAt": "2026-12-12T03:26:42.903Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "8e7d7347-3f60-4133-99c1-5008683bfe26",
@@ -79672,7 +79673,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-13T03:21:14.856Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T17:22:59.105Z",
     "approved": true,
@@ -79833,7 +79834,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-13T07:50:31.539Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-13T03:25:20.342Z",
     "approved": true,
@@ -80099,7 +80100,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-13T06:43:09.877Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-13T03:28:30.901Z",
     "approved": true,
@@ -80119,6 +80120,7 @@
       "checkedAt": "2026-12-13T03:28:11.634Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   }
 ]
