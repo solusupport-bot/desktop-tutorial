@@ -2440,6 +2440,15 @@
           "The post states specific winter cut‑off times that are likely incorrect: \"Check the winter entry cut‑offs (11:30 am for Seongpanak and Gwaneumsa)\" and \"its latest summit departure is 13:30\". Official Hallasan National Park schedules for winter entry and departure are earlier (generally around 10:00 am entry and earlier summit departure), so these figures appear wrong."
         ],
         "at": "2026-12-13T03:29:04.630Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "9c55222bf3e499c9cbc38a8169ee24bd9c3b14d200163ea4b7e14f1a38f27282",
+        "pass": false,
+        "issues": [
+          "\"Its published entry time is 05:00, its uphill cut‑off is 11:30 at both the entrance and Jindallaebat checkpoint, and its latest summit departure is 13:30.\" – these specific winter timetable figures do not match the official Hallasan National Park schedule for 2026 and are likely incorrect."
+        ],
+        "at": "2026-12-13T13:16:09.372Z"
       }
     ]
   },
@@ -2913,7 +2922,22 @@
         "url": "https://discoveringkorea.com/taebaeksan-snow-festival-korea/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "0f125e004cd4330bde683b09d8d0dfb2b44793b1ae8a7680c9bd5c5f4ee72cb3",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-13T13:16:46.297Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "0f125e004cd4330bde683b09d8d0dfb2b44793b1ae8a7680c9bd5c5f4ee72cb3",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-13T13:16:48.181Z"
+      }
+    ]
   },
   "Jongmyo Shrine in Seoul: timed English tours, the 1,000 won ticket, self-guided days, and the Tuesday closure": {
     "title": "Jongmyo Shrine Seoul English Tour Times and Ticket Rules",
@@ -2948,7 +2972,26 @@
         "url": "https://www.jongno.go.kr/English.do?menuId=6018&menuNo=6018"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "68e55c8dfea48c2a23927112241988e111486c95574ebfd2b1c0fa8dec8dd348",
+        "pass": false,
+        "issues": [
+          "The post cites a specific external source 'SeoulScope's 2026 guide' for the tour times. 'SeoulScope' is not a recognized major travel authority for Korea (unlike the official Royal Palaces and Tombs Center or major guides like Lonely Planet), and citing an unnamed, likely fabricated or minor third-party source as the primary factual anchor for specific times is a risk for inaccuracy. More critically, the post states factual claims (English tours at 10:00, 12:00, 14:00, 16:00) without verifying if these are still accurate for 2026, and the specific attribution to a non-official source named 'SeoulScope' appears to be a hallucination or error, as this is not a standard source for Jongmyo operations. Even if the times are correct, attributing them to a potentially non-existent or irrelevant source is a factual/reliability issue."
+        ],
+        "at": "2026-12-13T13:17:40.172Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "68e55c8dfea48c2a23927112241988e111486c95574ebfd2b1c0fa8dec8dd348",
+        "pass": false,
+        "issues": [
+          "\"Integrated Palace Ticket at 6,000 won covers Gyeongbokgung, Changdeokgung, Changgyeonggung, Deoksugung and Jongmyo\" – the price and coverage of the integrated palace pass are incorrect; the official combined ticket costs more (around 10,000 won) and does not traditionally include Jongmyo Shrine."
+        ],
+        "at": "2026-12-13T13:17:42.930Z"
+      }
+    ]
   },
   "Pyeongchang Trout Festival 2027: January 1 to 31 dates, tent fishing, bare-hand catching, and getting to Jinbu": {
     "title": "Pyeongchang Trout Festival 2027 Dates, Tents and How to Go",
@@ -2983,7 +3026,22 @@
         "url": "https://www.reddit.com/r/koreatravel/comments/1hco7fi/trout_festival_tours_in_pyeongchang/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "adbac76ee7de05e23a2602b529b995ccb2f0626b581cc50b3ca38d80dfe51a51",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-13T13:18:30.874Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "adbac76ee7de05e23a2602b529b995ccb2f0626b581cc50b3ca38d80dfe51a51",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-13T13:18:32.654Z"
+      }
+    ]
   },
   "Daegu day trip from Seoul: the KTX, Seomun Market night stalls, Cheongna Hill, and Dongseong-ro": {
     "title": "Daegu Day Trip From Seoul With Seomun Market and the KTX",
