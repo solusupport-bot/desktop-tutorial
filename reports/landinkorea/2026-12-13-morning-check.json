@@ -1,0 +1,1097 @@
+{
+  "checkedAtKST": "2026-12-13T09:16:00+09:00",
+  "mode": "morning_publishing_recovery_audit",
+  "comments": "not_started_or_resumed",
+  "schedulesChanged": false,
+  "localCronStarted": false,
+  "wholeBatchRerun": false,
+  "aggregation": {
+    "timezone": "Asia/Seoul",
+    "basis": "processedAt KST + distinct actual per-channel result.id; exclude errors, skipped, simulations and reservations",
+    "queueSha": "c3739482030e1a98e280e5030f9cf77848e60597",
+    "counts": {
+      "2026-12-12": {
+        "threads": {
+          "count": 4,
+          "ids": [
+            "18027987821937890",
+            "18115467713220265",
+            "18111290486459452",
+            "18077570108507910"
+          ]
+        },
+        "instagram": {
+          "count": 0,
+          "ids": []
+        },
+        "facebook": {
+          "count": 0,
+          "ids": []
+        },
+        "bluesky": {
+          "count": 2,
+          "ids": [
+            "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4h4fv546327",
+            "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4hcsquoev2m"
+          ]
+        },
+        "mastodon": {
+          "count": 2,
+          "ids": [
+            "117771549031952269",
+            "117771999417507429"
+          ]
+        },
+        "tumblr": {
+          "count": 2,
+          "ids": [
+            "835779037212409856",
+            "835791437064028160"
+          ]
+        }
+      },
+      "2026-12-13": {
+        "threads": {
+          "count": 2,
+          "ids": [
+            "18104364926434357",
+            "18184068340428013"
+          ]
+        },
+        "instagram": {
+          "count": 0,
+          "ids": []
+        },
+        "facebook": {
+          "count": 0,
+          "ids": []
+        },
+        "bluesky": {
+          "count": 0,
+          "ids": []
+        },
+        "mastodon": {
+          "count": 0,
+          "ids": []
+        },
+        "tumblr": {
+          "count": 0,
+          "ids": []
+        }
+      }
+    },
+    "yesterdayDeficits": {
+      "instagram": 2,
+      "facebook": 2,
+      "threadsMinimum": 0
+    },
+    "todayProvisional": true,
+    "publicPermalinks": "Stored IDs are confirmed pipeline results. Current Threads URLs/content could not be independently reconciled with account/API; do not mark their actual outbound links as verified."
+  },
+  "workflowEvidence": {
+    "scheduler": {
+      "runId": 49042986644,
+      "state": "success",
+      "head": "e589fefe423b21102ce46eec227d8f3588a534f5",
+      "startedAtKST": "2026-12-13T08:57:38+09:00",
+      "jobId": 150853590614,
+      "actualNewPublications": 0,
+      "warning": "A successful job includes skipped candidates and does not imply publication."
+    },
+    "dailyTopic": {
+      "latestObservedRun": 48986984352,
+      "createdAtKST": "2026-12-12T23:42:34+09:00",
+      "state": "success",
+      "todayScheduleKST": "09:07",
+      "todayRun": "not yet observed as of this check; early scheduler delay, not declared a whole-morning miss; no manual batch dispatch"
+    },
+    "githubPages": {
+      "runId": 49044427903,
+      "state": "success",
+      "head": "e947161db95d453861e593e52ea0430d6087fa98",
+      "scope": "GitHub Pages deployment only; not GitLab blog build or proof of production scheduler execution"
+    },
+    "channelExpansion": {
+      "latestObservedRun": 48947692423,
+      "candidateDate": "2026-12-12",
+      "preparedGuides": 5,
+      "sendingSteps": "skipped",
+      "actualNewChannelPublications": 0,
+      "telegramLedgerEntries": 0,
+      "telegramManualSend": false
+    }
+  },
+  "backlog": {
+    "overdueCounts": {
+      "pinterest": 44,
+      "instagram": 8,
+      "threads": 5,
+      "bluesky": 3,
+      "mastodon": 3,
+      "reddit": 10,
+      "facebook": 7
+    },
+    "rows": {
+      "pinterest": [
+        {
+          "queueId": "7aa8f267-6cf4-450b-8d60-07b524255e6e",
+          "scheduledAt": "2026-09-05T04:27:48.174Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "804ad7cc-1454-4574-b0f8-37590b62ce1e",
+          "scheduledAt": "2026-09-05T13:32:24.921Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "2f0b3d17-4ea5-4622-9e55-f7cc666bad3e",
+          "scheduledAt": "2026-09-06T00:08:27.859Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "6d4f8e4a-b225-4a40-880b-ce21e77119fa",
+          "scheduledAt": "2026-09-06T03:00:10.129Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "3da012e2-f8c3-41ef-b08e-76e93e4cf6b5",
+          "scheduledAt": "2026-09-06T14:07:02.151Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "6ba1ef95-c2e7-496a-bc4f-257368e47bb6",
+          "scheduledAt": "2026-09-06T23:33:17.819Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "98792b3d-d5b8-434e-8147-8b6fd07a67c0",
+          "scheduledAt": "2026-09-07T03:05:14.659Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "5ce4b993-2a81-4d0f-92d7-5c9fc9515f92",
+          "scheduledAt": "2026-09-09T02:28:48.063Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "0c5d28cb-224f-43a3-b8d4-1e36316ff8ab",
+          "scheduledAt": "2026-09-09T07:26:57.465Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "b6cc60db-313c-4779-880f-181d06c1c51e",
+          "scheduledAt": "2026-09-09T17:13:40.821Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "d41c53cc-4470-4c3f-8522-cefcbae25270",
+          "scheduledAt": "2026-09-10T03:55:17.513Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "1ed22058-3bf4-477f-a660-81465ffd9f74",
+          "scheduledAt": "2026-09-10T05:34:56.528Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "88a59d8d-8df3-43b1-8aa7-262ff7456e15",
+          "scheduledAt": "2026-09-10T18:26:29.171Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "f0065e87-ef65-43f6-8100-b1dc108ab809",
+          "scheduledAt": "2026-09-11T05:14:16.550Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "bf036caf-c8fa-4237-a92b-8a813fd1414e",
+          "scheduledAt": "2026-09-11T06:28:26.706Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "a6097987-926d-4dcf-b720-342a26181104",
+          "scheduledAt": "2026-09-11T18:30:53.443Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "f88ba1a1-84ac-4b46-882b-fb6658070041",
+          "scheduledAt": "2026-09-12T03:27:18.708Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "5f09a691-6002-40fb-af97-d58258491453",
+          "scheduledAt": "2026-09-12T07:35:52.923Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "8e0ecb92-947c-4e50-9b57-061bbfd25a03",
+          "scheduledAt": "2026-09-12T16:50:22.137Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "b3066f92-c92a-4eed-8828-6d51d1908568",
+          "scheduledAt": "2026-09-13T04:24:56.008Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "29350ea5-e017-48e8-a0dd-39e66a6dec38",
+          "scheduledAt": "2026-09-13T06:46:01.579Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "f828ced3-f17a-460c-9445-33c7a4598ef2",
+          "scheduledAt": "2026-09-13T19:37:39.220Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "cb1b8eef-0ae6-4a91-a127-693247ca965f",
+          "scheduledAt": "2026-09-14T05:38:43.133Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "cf2aa77a-56fd-4c92-a77b-c0e0da143247",
+          "scheduledAt": "2026-09-14T07:35:43.378Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "7cc3a2c4-544a-44c8-9473-4e90b31176c7",
+          "scheduledAt": "2026-09-14T19:44:57.943Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "a33d3b0c-bb5e-4ac9-aaee-24b7cd070f5b",
+          "scheduledAt": "2026-09-15T04:28:30.824Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "f84cfd11-adca-4a1e-b9be-c6c2fe20e951",
+          "scheduledAt": "2026-09-15T06:41:00.488Z",
+          "status": "partial",
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "0dd25f8b-829d-423c-a114-a96659af4caf",
+          "scheduledAt": "2026-09-15T18:55:21.666Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "b744eb3f-4be3-4600-95d4-0a0e34d76979",
+          "scheduledAt": "2026-09-16T04:00:34.038Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "ce8f2e7c-d76a-4542-a3e8-eaf9a58fd74d",
+          "scheduledAt": "2026-09-17T07:38:33.227Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "6badff75-0b2e-47b2-9814-84b9a9a4e212",
+          "scheduledAt": "2026-09-17T07:45:10.234Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "550a5a79-4ce5-4de3-8b1c-563dccc383bb",
+          "scheduledAt": "2026-09-18T06:17:44.473Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "323a729b-3350-4766-a852-4d24451d34f7",
+          "scheduledAt": "2026-09-18T16:59:46.556Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "9a8b4672-50cf-499f-b072-0ec9bd2fcf73",
+          "scheduledAt": "2026-09-19T03:14:10.412Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "1ca130a2-4338-463e-b2cd-928c2a58132d",
+          "scheduledAt": "2026-09-19T07:33:31.034Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "cf3c4ea5-f0a8-46e1-b4d4-5139f5702d3f",
+          "scheduledAt": "2026-09-19T17:58:08.960Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "ddc3aa90-a511-4824-a4cf-353fb21812f0",
+          "scheduledAt": "2026-09-22T06:12:45.852Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "37b9f945-8ca3-43ea-b171-f2cc4106b79a",
+          "scheduledAt": "2026-09-24T17:19:54.688Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "b14acc30-0867-467c-a102-390e05b405a9",
+          "scheduledAt": "2026-09-25T02:27:24.267Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "0e4593b2-0b93-40c8-89b1-371c38b31e29",
+          "scheduledAt": "2026-09-26T05:59:02.099Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "watermarked media unavailable",
+          "videoUrl": null
+        },
+        {
+          "queueId": "8f5020ce-0728-4689-af21-00ca1ebdb2af",
+          "scheduledAt": "2026-09-26T04:36:04.637Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "watermarked media unavailable",
+          "videoUrl": null
+        },
+        {
+          "queueId": "99f61745-a257-4647-8010-e7254a86c639",
+          "scheduledAt": "2026-10-02T06:55:10.370Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "25663c3e-c851-4fde-8a6b-f7ab7d1340c6",
+          "scheduledAt": "2026-10-04T05:36:21.283Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "545e9d81-5a08-4828-94ff-5a563725f6bc",
+          "scheduledAt": "2026-10-05T05:05:18.733Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        }
+      ],
+      "instagram": [
+        {
+          "queueId": "6264998f-09f1-4c1d-9108-1ff84100198c",
+          "scheduledAt": "2026-09-20T01:07:57.265Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": "https://videos.pexels.com/video-files/29896995/12833967_2160_3840_60fps.mp4"
+        },
+        {
+          "queueId": "3baf909a-59c5-431c-ad85-dc99a611dcba",
+          "scheduledAt": "2026-12-03T16:12:27.900Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796262872150-instagram.mp4"
+        },
+        {
+          "queueId": "ca46f4ac-61ac-469c-913b-9195448df720",
+          "scheduledAt": "2026-12-11T04:45:38.944Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "Video held before upload: The closing samples show static, blurry shots of the landscape that fail to demonstrate a completed travel transition or a specific promised result.",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796912548487-instagram.mp4"
+        },
+        {
+          "queueId": "d5861649-a4ce-47df-8bd1-4c0180286d08",
+          "scheduledAt": "2026-12-11T13:33:46.610Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "Video held before upload: The samples consist of static or near-static shots of the alley and rooftops without demonstrating the specific navigation process or the arrival result promised in the caption.",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796948733942-instagram.mp4"
+        },
+        {
+          "queueId": "d97a5eea-3c8f-46fd-809b-c3c35404252a",
+          "scheduledAt": "2026-12-11T03:39:47.813Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "Video held before upload: The samples are identical static shots of a bike station and a night bridge, failing to show the progression of buying a pass or the actual act of riding to a destination.",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796954064393-instagram.mp4"
+        },
+        {
+          "queueId": "664c2833-f71e-4371-b0c4-17bb001e5f4e",
+          "scheduledAt": "2026-12-11T21:45:19.138Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "Video held before upload: The samples consist of static shots of roads and street signs without any progression toward a result or visible information regarding the mapping topic.",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1797002780388-instagram.mp4"
+        },
+        {
+          "queueId": "5e7edf53-cea8-4a05-a31b-27bc41a8af30",
+          "scheduledAt": "2026-12-12T10:17:36.955Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "Video held before upload: The samples consist of static or repetitive shots of buildings and urban landscapes that do not demonstrate a progression or show a completed housing transaction/result.",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1797051254601-instagram.mp4"
+        },
+        {
+          "queueId": "b8a7d85a-8a11-4826-9fd4-6382fa3492ec",
+          "scheduledAt": "2026-12-12T19:36:11.856Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1797051295673-instagram.mp4"
+        }
+      ],
+      "threads": [
+        {
+          "queueId": "1031e05f-45a5-44c2-95ba-46aee000cdaf",
+          "scheduledAt": "2026-09-24T07:52:20.174Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "109f9a9d-a0b4-47dc-ba3f-6418da8ef786",
+          "scheduledAt": "2026-11-20T09:45:17.659Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "publish failed",
+          "videoUrl": null
+        },
+        {
+          "queueId": "3b82194c-0ec3-4a74-ba19-cfcbb8b9f55b",
+          "scheduledAt": "2026-12-12T21:46:54.434Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        },
+        {
+          "queueId": "d06add2a-7566-4752-b07e-e5f457cb722d",
+          "scheduledAt": "2026-12-12T20:56:39.753Z",
+          "status": "pending",
+          "approved": true,
+          "reason": "Awaiting a matching article URL",
+          "videoUrl": null
+        },
+        {
+          "queueId": "cab2bdd6-5fde-4536-8328-a6f5a085e75c",
+          "scheduledAt": "2026-12-12T21:52:12.120Z",
+          "status": "pending",
+          "approved": true,
+          "reason": "The linked article could not be verified on the public site",
+          "videoUrl": null
+        }
+      ],
+      "bluesky": [
+        {
+          "queueId": "6a0f1d4d-9da4-4984-ac4d-16c9e8c8ad46",
+          "scheduledAt": "2026-09-26T03:31:06.688Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "watermarked media unavailable",
+          "videoUrl": null
+        },
+        {
+          "queueId": "14697e3e-e367-45c3-92ee-ef34b828b534",
+          "scheduledAt": "2026-09-25T13:56:09.121Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "watermarked media unavailable",
+          "videoUrl": null
+        },
+        {
+          "queueId": "5f07e101-f6be-421d-89a3-9fdf83f67d40",
+          "scheduledAt": "2026-09-26T02:06:24.366Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "watermarked media unavailable",
+          "videoUrl": null
+        }
+      ],
+      "mastodon": [
+        {
+          "queueId": "e165a754-675c-46fb-80ca-26f208afda8b",
+          "scheduledAt": "2026-09-26T03:59:24.045Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "watermarked media unavailable",
+          "videoUrl": null
+        },
+        {
+          "queueId": "85283e1a-3b84-4163-aeb6-d134bfdf413c",
+          "scheduledAt": "2026-09-25T14:20:49.936Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "watermarked media unavailable",
+          "videoUrl": null
+        },
+        {
+          "queueId": "ed50da5b-6300-4ac5-b3b6-1af485f70300",
+          "scheduledAt": "2026-09-26T02:31:39.471Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "watermarked media unavailable",
+          "videoUrl": null
+        }
+      ],
+      "reddit": [
+        {
+          "queueId": "bc25d733-aae2-4e7f-9b5f-1f0b9f069549",
+          "scheduledAt": "2026-10-16T17:30:00.000Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        },
+        {
+          "queueId": "baf35848-ed4b-43a8-bfca-d8691ed952de",
+          "scheduledAt": "2026-10-16T14:00:00.000Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        },
+        {
+          "queueId": "3ba651dd-bf57-4cdc-800a-6e36f0e0a44d",
+          "scheduledAt": "2026-10-17T08:36:25.516Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        },
+        {
+          "queueId": "89071bb8-f17a-4533-b6dd-5ee0c8343c22",
+          "scheduledAt": "2026-10-17T17:13:51.658Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        },
+        {
+          "queueId": "8241533f-9473-48ba-989c-a182e77db1de",
+          "scheduledAt": "2026-10-18T11:23:43.761Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        },
+        {
+          "queueId": "a5f6a69a-eb16-4f8b-a474-bb352d8f415d",
+          "scheduledAt": "2026-10-22T05:02:11.630Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        },
+        {
+          "queueId": "71e25617-303a-41c2-bb9e-6dc028f39a77",
+          "scheduledAt": "2026-10-23T02:03:02.304Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        },
+        {
+          "queueId": "16924762-3f0f-4a02-8285-909db1cfc8fd",
+          "scheduledAt": "2026-10-31T06:26:46.075Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        },
+        {
+          "queueId": "825d2eb6-2272-4de0-a68a-2c8c596b12e5",
+          "scheduledAt": "2026-11-03T05:13:31.366Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        },
+        {
+          "queueId": "9ba0c3ed-64bb-422f-b151-c6534ac1a44c",
+          "scheduledAt": "2026-11-03T17:03:06.761Z",
+          "status": "pending",
+          "approved": true,
+          "reason": null,
+          "videoUrl": null
+        }
+      ],
+      "facebook": [
+        {
+          "queueId": "402f258e-8d0c-4aa3-9108-440058197525",
+          "scheduledAt": "2026-12-08T10:57:35.033Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "Video held before upload: The closing samples show static scenic views of the garden and mountains, failing to demonstrate the promised result of travel logistics or light festival specifics.",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796662547030-instagram.mp4"
+        },
+        {
+          "queueId": "a9fe3350-14ed-47e8-b414-6762cda9537c",
+          "scheduledAt": "2026-12-08T10:20:28.386Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "Video held before upload: The samples consist of static, blurred, or repetitive shots of rooftops and lanterns that fail to demonstrate a progression toward the Ikseon-dong alleyway or its cafe hours.",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796668795853-instagram.mp4"
+        },
+        {
+          "queueId": "6c394b55-7f83-419d-a91d-dac112f94cf6",
+          "scheduledAt": "2026-12-09T10:33:08.786Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "Video held before upload: The samples show static shots of children in hanbok and a distant figure in a palace courtyard, failing to demonstrate the specific travel steps or the promised outcome of free palace admission.",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796770587203-instagram.mp4"
+        },
+        {
+          "queueId": "abd150ef-fcb5-44f9-9f44-e000e29b9b82",
+          "scheduledAt": "2026-12-11T00:40:36.852Z",
+          "status": "pending",
+          "approved": true,
+          "reason": "Awaiting a matching article URL",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796894910637-instagram.mp4"
+        },
+        {
+          "queueId": "0549ccb6-f269-48e2-81ff-e9e540601f8f",
+          "scheduledAt": "2026-12-11T09:02:36.800Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "Video held before upload: The samples show generic cyclists on a path, failing to show the specific Ttareungyi bike system, the pass-buying process, or a definitive destination/result.",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796905921372-instagram.mp4"
+        },
+        {
+          "queueId": "2a225186-7850-41af-bb71-23617aeeb7c7",
+          "scheduledAt": "2026-12-11T08:57:20.926Z",
+          "status": "partial",
+          "approved": true,
+          "reason": "Video held before upload: The samples show static views of Haeundae Beach and Gamcheon Culture Village without any progression or a visible conclusion to a travel action.",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796912548487-instagram.mp4"
+        },
+        {
+          "queueId": "15191432-bbac-4cf1-af72-69545c9cc710",
+          "scheduledAt": "2026-12-11T10:58:57.830Z",
+          "status": "pending",
+          "approved": true,
+          "reason": "Awaiting a matching article URL",
+          "videoUrl": "https://landinkorea.com/sns-media/videos/1796932708612-instagram.mp4"
+        }
+      ]
+    },
+    "classification": {
+      "threads": "2 historical publish failures + Monday caption editorial hold + Han River guide hold + K-ETA link hold",
+      "instagram": "2 historical publish failures + 5 video gate rejections + Seoraksan caption editorial hold",
+      "facebook": "5 video gate rejections + Hallasan and Han River guide holds",
+      "reddit": "intentionally paused; retain pending rows without sending",
+      "pinterest": "historical queue errors are separate from today's two manually scheduled pins"
+    },
+    "futureThreads": [
+      {
+        "queueId": "fa6d05e5-9c2b-44f1-b9a3-2af8f1b8842d",
+        "scheduledAt": "2026-12-13T00:50:10.862Z"
+      },
+      {
+        "queueId": "b3e3f3ed-b4e6-43bc-8245-5953e8cbfcba",
+        "scheduledAt": "2026-12-13T00:22:12.120Z"
+      },
+      {
+        "queueId": "a959303d-7c84-4406-b302-fed898daa2ec",
+        "scheduledAt": "2026-12-13T03:21:14.856Z"
+      },
+      {
+        "queueId": "7fc04cc0-324c-47be-84c7-9bd828fcfb7b",
+        "scheduledAt": "2026-12-13T05:51:14.856Z"
+      },
+      {
+        "queueId": "2dd6a6dc-75e2-46d4-b98a-f6a92455a37f",
+        "scheduledAt": "2026-12-13T08:21:14.856Z"
+      }
+    ],
+    "unresolvedResultsResent": false
+  },
+  "video": {
+    "previousEightRuns": "2026-12-12 20:49 KST onward; matched workflow interval to topic_state history. Each run IG5/5 distinct, FB3/3 distinct; no within-run repeats. Across-run repeat topics remain possible.",
+    "ninthRun": {
+      "id": 49042986644,
+      "instagramCandidates": 5,
+      "instagramDistinct": 5,
+      "facebookCandidates": 3,
+      "facebookDistinct": 3,
+      "queueAdditions": 0,
+      "stages": [
+        "Most candidates had no usable source",
+        "Jeonju video metadata and a preview passed verification",
+        "Montage concat failed due to differing sample aspect ratios before final video review and queue registration",
+        "No platform ID resulted"
+      ]
+    },
+    "quota": {
+      "pexels": "Provider 429 block remains until 2026-12-15T12:24:24Z; unchanged",
+      "otherStoredBlocks": "Groq/Unsplash/Cloudflare stored deadlines inspected were expired; not treated as current active quota exhaustion"
+    },
+    "wrongLocationFix": {
+      "evidence": "Earlier job selected Florida Korean War memorial metadata as a Korea candidate; no completed publication observed",
+      "commit": "4fbf183cebda88095a3427986e1bf05317853af8",
+      "testCommit": "37fcb64a5d8390f972dc9b12ab17a98d6ead8fcd"
+    },
+    "montageFix": {
+      "cause": "concat input SAR 0:1 versus 32768:30717 at identical 1080x1920 dimensions",
+      "change": "Normalize SAR to 1 after scale/crop, retaining existing media review and final-frame gates",
+      "commit": "7034b9d8696a05cf9fdb06000b7363e3eed3ff48",
+      "testCommit": "e947161db95d453861e593e52ea0430d6087fa98",
+      "validation": "Real FFmpeg mixed-SAR regression produces 1080x1920, SAR1:1 and all10 frames; targeted backfill/KST/metadata/montage suite16/16 passed",
+      "productionStatus": "Await next regular scheduler with fixed head; no forced resend"
+    },
+    "baselineTestLimit": "video_query.test.js has 3 reproduced baseline failures even with original source: old query expectations and a Pexels quota-dependent mock. These local test failures are distinct from actual cloud failures; not silently waived as production success."
+  },
+  "blog": {
+    "publicAudit": {
+      "articles": 107,
+      "articleHttp200": 107,
+      "cardAndCoverUniqueImages": 99,
+      "imageHttp200or206AndMagicSignature": 99,
+      "failures": [],
+      "visualSubjectsAndLicenses": "Network/load audit only; not a complete 107-article visual, license or mobile-crop inspection",
+      "currentGuideCount": 107
+    },
+    "yesterday": {
+      "publicDateLabel": "2026-12-12",
+      "publicArticles": [
+        "https://landinkorea.com/posts/korea-wearing-a-hanbok-to-the-royal-palaces-which-five-palaces-waive-admission-rental-time-limits-and-what-to-wear-underneath",
+        "https://landinkorea.com/posts/korea-jeju-winter-tangerine-picking-season-dates-how-farms-measure-your-haul-and-which-varieties-to-expect",
+        "https://landinkorea.com/posts/korea-ikseon-dong-hanok-alley-jongno-3-ga-exits-cafe-hours-and-when-the-lanes-empty-out"
+      ],
+      "publicDateLabelCount": 3,
+      "gitlabKstPublishProvenance": "unverified; cannot equate article date label to actual deployed timestamp"
+    },
+    "today": {
+      "publicNewCountVerified": 0,
+      "warning": "No current GitLab publication verification available; 0 here means no verified new URLs in the public listing, not a claim that every private job created nothing."
+    },
+    "revisions": {
+      "hallasanAndHanRiverCommit": "3bf22d8a3d4acd2707d0b954221ec7df8cccd1a7",
+      "warMemorialAndChuncheonCommit": "6778dc03fef033d3127d36e24d18ecd248ea862a",
+      "reviewsPreserved": true,
+      "fabricatedReviews": 0,
+      "newReviewsOfChangedHashes": "not yet observed",
+      "publicRevisionsVerified": 0,
+      "detail": "Hallasan official table confirms winter05:00 entry/11:30 entry closure/13:30 summit departure and9.6km one way. Han River notice explicitly describes2026 tent season. Dated source links and conditional wording added. War Memorial and Chuncheon remove unsupported route/fare claims and distinguish changing schedules.",
+      "gitlabDraftCaveat": "War Memorial and Chuncheon were already saved to GitLab content/drafts in run48986984352; their mapped .html URLs currently404. Queue revisions do not by themselves update those existing GitLab draft files. Do not duplicate or directly publish them."
+    },
+    "inventory": [
+      {
+        "topic": "Hallasan summit hike: reserving Seongpanak or Gwaneumsa, winter cut-off times, and the trails that need no booking",
+        "title": "Hallasan Summit Hike - Reservations, Winter Cut-offs, Routes",
+        "reviewsPreserved": 3,
+        "topicMapExists": false,
+        "status": "awaiting_current_hash_review"
+      },
+      {
+        "topic": "Han River picnics in Seoul: ramyeon machines, delivery zones, tent hours, and where the trash goes",
+        "title": "Han River Picnic in Seoul - Ramyeon, Delivery and Tent Rules",
+        "reviewsPreserved": 3,
+        "topicMapExists": false,
+        "status": "awaiting_current_hash_review"
+      },
+      {
+        "topic": "War Memorial of Korea: free entry, Monday closure, the Korean War Room, and the outdoor tank yard near Samgakji",
+        "title": "War Memorial of Korea: Free Galleries and Visit Planning",
+        "reviewsPreserved": 2,
+        "topicMapExists": true,
+        "status": "gitlab_draft_pending_publication_and_revision_sync"
+      },
+      {
+        "topic": "Chuncheon day trip from Seoul: the ITX-Cheongchun, the Soyanggang Skywalk, dakgalbi alley, and choosing the right station",
+        "title": "Chuncheon Day Trip: Train Stops, Skywalk and Dakgalbi",
+        "reviewsPreserved": 2,
+        "topicMapExists": true,
+        "status": "gitlab_draft_pending_publication_and_revision_sync"
+      },
+      {
+        "topic": "Busan Blueline Park: Beach Train vs Sky Capsule fares, which stations to pair, booking windows, and the locker rules",
+        "title": "Busan Blueline Park Tickets: Sky Capsule vs Beach Train",
+        "reviewsPreserved": 0,
+        "topicMapExists": false,
+        "status": "awaiting_current_hash_review"
+      },
+      {
+        "topic": "Taebaeksan Snow Festival 2027: free entry, January 31 to February 8 dates, the bus from Dong Seoul, and what to wear",
+        "title": "Taebaeksan Snow Festival 2027: Dates, Free Entry, How to Go",
+        "reviewsPreserved": 0,
+        "topicMapExists": false,
+        "status": "held_official_dates_conflict"
+      }
+    ],
+    "potentialReviewablePendingInventory": 5,
+    "newDraftsAdded": 0,
+    "reason": "3 unmapped viable drafts plus2 already delivered but unpublished drafts; do not count mapped draft URLs as public and do not duplicate them. Taebaeksan is excluded due conflicting official dates.",
+    "blueline": "Official fare page reconfirmed; no reviews or public result yet",
+    "taebaeksan": "KTO Jan31–Feb8 conflicts with procurement plan Jan30–Feb9. Do not publish fixed2027 dates until resolved.",
+    "duplicateGuard": "First-timer mistakes part2 is already public despite missing topic map; do not republish.",
+    "gitlab": "Private pipelines, publish verification, held draft state and MR!3 actual deployment date unverified. Browser policy prevented page access; no circumvention.",
+    "existingPublishedArticleImprovements": "3-public-article improvement target not completed; queued corrections are not counted as public edits"
+  },
+  "linksAndRevenue": {
+    "guideSearch": "Live UI returned exact Seongsu and Ttareungyi guide for short search terms; hanbok returned3 guides",
+    "homepageUrlInQueue": "Not accepted as proof of actual sent link",
+    "affiliateDestinations": {
+      "checked": 3,
+      "productTypes": [
+        "eSIM",
+        "Gangnam hotels",
+        "DMZ"
+      ],
+      "status": "All3 actual href destinations returnedHTTP200 with aid132967 retained after redirects",
+      "productAvailabilityAndMobileCheckout": "not verified",
+      "legacyProblem": "DMZ article also contains a separate older Klook163734 link without aid; remains unresolved in GitLab source",
+      "performance": "Audit requests are link checks, not attributed marketing visits"
+    },
+    "adsTxt": {
+      "http": 200,
+      "publisher": "pub-2512232793515624",
+      "approval": "unverified; no reapplication"
+    },
+    "searchConsole": "Only unrelated pickloot.com connection available; Land in Korea indexing/impression changes unavailable. Do not query unrelated account or submit index requests.",
+    "revenue": {
+      "travelpayouts": {
+        "clicks": null,
+        "pendingBookings": null,
+        "cancelledBookings": null,
+        "confirmedBookings": null,
+        "confirmedCommission": null,
+        "actualPaid": null
+      },
+      "klook": {
+        "clicks": null,
+        "pendingBookings": null,
+        "cancelledBookings": null,
+        "confirmedBookings": null,
+        "confirmedCommission": null,
+        "actualPaid": null
+      },
+      "reason": "No authenticated Land in Korea affiliate dashboards available",
+      "preservedBaseline": {
+        "period": "2026-12-05/2026-12-11 KST",
+        "travelpayoutsClicks": 15,
+        "klookClicks": 0,
+        "bothBookings": 0,
+        "confirmedCommission": null,
+        "actualPaid": null
+      },
+      "currency": "unverified",
+      "aggregationLag": "unverified",
+      "newValuesAreNotZeros": true
+    }
+  },
+  "experiment": {
+    "posts": [
+      {
+        "id": "18111290486459452",
+        "linkReplyId": null,
+        "openingVariant": "question_v1",
+        "queueId": "422b3510-741b-462e-92e3-4bd3e9e9e855",
+        "processedAt": "2026-12-12T14:22:12.120Z",
+        "insight": {
+          "platform": "threads",
+          "postId": "18111290486459452",
+          "topic": "Suwon Hwaseong Fortress",
+          "pattern": null,
+          "publishedAt": "2026-12-12T14:22:12.120Z",
+          "metrics": {
+            "views": 17,
+            "likes": 0,
+            "replies": 1,
+            "reposts": 0,
+            "quotes": 0
+          },
+          "collectedAt": "2026-12-12T14:50:46.047Z"
+        },
+        "publicPermalinkVerified": false,
+        "attributableVisitors": null
+      },
+      {
+        "id": "18104364926434357",
+        "linkReplyId": "18118982006121410",
+        "openingVariant": "situation_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=situation_v1",
+        "queueId": "87df2333-4618-4961-89c9-22de24724ccc",
+        "processedAt": "2026-12-12T17:21:14.856Z",
+        "insight": null,
+        "publicPermalinkVerified": false,
+        "attributableVisitors": null
+      },
+      {
+        "id": "18184068340428013",
+        "linkReplyId": "17945040708389121",
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-seongsu-dong-and-seoul-forest-which-station-to-use-how-pop-up-stores-work-and-the-old-factory-cafes.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1",
+        "queueId": "bdb2dadd-2dd2-45d6-a927-d3b57c61b11c",
+        "processedAt": "2026-12-12T20:21:28.515Z",
+        "insight": null,
+        "publicPermalinkVerified": false,
+        "attributableVisitors": null
+      }
+    ],
+    "measurementGap": "Land in Korea GA4/utm_content visits unavailable; two latest post insights absent. Do not substitute clicks for visits or compare unaligned exposure windows.",
+    "winner": null
+  },
+  "pinterest": {
+    "reserved": [
+      {
+        "topic": "Insadong",
+        "atKST": "2026-12-13T12:00:00+09:00"
+      },
+      {
+        "topic": "Airport",
+        "atKST": "2026-12-13T18:00:00+09:00"
+      }
+    ],
+    "basis": "Prior reservation record; current signed-out Pinterest page cannot reconfirm reservation list",
+    "notYetDue": true,
+    "duplicateReservationsCreated": 0,
+    "nextChecks": [
+      "14:00 KST: noon pin public URL and UTM",
+      "20:00 KST:18:00 pin public URL and UTM"
+    ]
+  },
+  "channelExpansionReview": {
+    "schemaVersion": 1,
+    "reviews": [
+      {
+        "channel": "flipboard",
+        "reviewedAtKST": "2026-12-13T09:15:00+09:00",
+        "previousDailyCandidate": "telegram",
+        "status": "prepared_not_connected",
+        "officialAutomation": "Publisher-owned RSS feeds can power magazines; current guideline requires original work, bylines and verifiable owner/contact.",
+        "travelAudience": "Interest-based discovery is supported; actual Land in Korea audience size is unverified.",
+        "cost": "Official Help Center states Flipboard is free; paid advertising is separate and not authorized.",
+        "account": "No verified dedicated Land in Korea publisher account or posting permission available in this run.",
+        "sourceFeed": "Not yet verified; preserve ownership and source article URLs, media enclosures, dated entries and authors.",
+        "tracking": {
+          "proposedUtmSource": "flipboard",
+          "proposedUtmMedium": "social",
+          "proposedUtmCampaign": "guide_discovery",
+          "visits": null,
+          "productClicks": null
+        },
+        "firstPublication": {
+          "id": null,
+          "publicUrl": null,
+          "status": "not_attempted"
+        },
+        "sources": [
+          "https://about.flipboard.com/rss-guidelines/",
+          "https://about.flipboard.com/forpublishers/",
+          "https://flipboard.helpshift.com/hc/en/1-flipboard/faq/638-what-is-flipboard/"
+        ],
+        "blockers": [
+          "Dedicated account and publisher-feed access unverified",
+          "Actual free RSS account eligibility and feed validation pending",
+          "No attributable analytics connection"
+        ],
+        "nextAction": "Verify an existing dedicated account, owned RSS and media/UTM destination before first test. Do not create accounts or new persistent permissions automatically."
+      }
+    ]
+  },
+  "access": {
+    "github": "available",
+    "pages": "available",
+    "publicBlogHttp": "available",
+    "connectedLocalBrowser": "originating context unavailable",
+    "cloudBrowser": "Live guide search available; Pinterest signed out; GitLab page policy denied",
+    "landInKoreaAnalytics": "not connected",
+    "affiliateDashboards": "not authenticated",
+    "completeTaskDisabled": false
+  },
+  "nextChecks": [
+    "Observe next regular SNS Scheduler fixed-head run: media source rights, opening/final frames, montage output, final approval, queue and actual platform ID separately.",
+    "09:07 Daily Topic normal trigger and current-hash Hallasan/Han River/Blueline review; if whole morning truly missed, recover only unprocessed stages later, never whole partial batch.",
+    "Authenticated GitLab draft revision synchronization, publish_queue/build/deploy verification and MR!3 actual deployment date; current mapped draft404 URLs must not be reposted.",
+    "Verify overdue guide links and preserved editorial holds before resuming existing queue.",
+    "At14:00 verify noon Pinterest public pin; at20:00 verify evening pin and report failures/shortfalls without launching a new batch.",
+    "Land in Korea Travelpayouts/Klook actual commission/payout and GA4utm_content visit access; preserve prior baseline.",
+    "Confirm DMZ legacy product URL aid and update authenticated source; no duplicate direct publishing."
+  ]
+}
