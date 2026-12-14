@@ -34,6 +34,37 @@
         "No attributable analytics connection"
       ],
       "nextAction": "Verify an existing dedicated account, owned RSS and media/UTM destination before first test. Do not create accounts or new persistent permissions automatically."
+    },
+    {
+      "channel": "linkedin",
+      "reviewedAtKST": "2026-12-14T09:10:00+09:00",
+      "previousDailyCandidate": "flipboard",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official Organic Posts documentation supports organization posts via w_organization_social, restricted to authorized page roles. API product access and supported version must be checked before use.",
+      "travelAudience": "Potential business-travel/planning audience; actual Land in Korea readers unverified.",
+      "cost": "No spend authorized. Free operation and app eligibility not confirmed for this account.",
+      "account": "Existing dedicated Land in Korea company page, organization URN, admin rights and approved API connection unverified; no personal account used.",
+      "tracking": {
+        "proposedUtmSource": "linkedin",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://learn.microsoft.com/en-us/linkedin/marketing/usecases/page-management/organic-posts-usecase?view=li-lms-2026-05"
+      ],
+      "blockers": [
+        "Dedicated organization page and permissions unverified",
+        "Free app eligibility and current API version unverified",
+        "No Land in Korea visitor attribution"
+      ],
+      "nextAction": "Verify existing dedicated organization and approved connection before any test; do not create accounts, new permissions or paid services."
     }
   ]
 }
