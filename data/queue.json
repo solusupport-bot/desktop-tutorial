@@ -80328,7 +80328,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-14T05:24:23.598Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-13T16:54:24.711Z",
     "approved": true,
@@ -80348,7 +80348,9 @@
       "checkedAt": "2026-12-13T16:54:21.997Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-war-memorial-of-korea-free-entry-monday-closure-the-korean-war-room-and-the-outdoor-tank-yard-near-samgakji.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-war-memorial-of-korea-free-entry-monday-closure-the-korean-war-room-and-the-outdoor-tank-yard-near-samgakji.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-14T17:23:49.629Z"
   },
   {
     "id": "6ad852af-93a6-45f9-9abd-0098a35350f6",
