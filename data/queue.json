@@ -80764,7 +80764,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-14T16:00:00.000Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-14T09:25:03.879Z",
     "approved": true,
@@ -80784,7 +80784,9 @@
       "checkedAt": "2026-12-14T09:25:01.422Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-daegu-day-trip-from-seoul-the-ktx-seomun-market-night-stalls-cheongna-hill-and-dongseong-ro.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-daegu-day-trip-from-seoul-the-ktx-seomun-market-night-stalls-cheongna-hill-and-dongseong-ro.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-14T23:23:51.148Z"
   },
   {
     "id": "543183e3-2545-46b9-a962-7b7a5998e8a8",
