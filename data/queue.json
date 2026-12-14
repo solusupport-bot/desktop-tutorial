@@ -80741,5 +80741,38 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "fe9b03ef-bb1b-4df6-a944-21aca48be0ee",
+    "text": "Can I take the KTX from Seoul to Daegu and still enjoy Seomun Market’s night stalls in a single day?\n\n≈2 hours on the KTX gets you to Daegu, and the market’s stalls stay open well into the night.\n\nBuy a round‑trip KTX ticket ahead of time to guarantee seats and skip the rush. Plan to catch the last Daegu‑Seoul KTX around 9 pm, so you have enough time for the market before heading back. Which market snack are you most excited to taste? Open the Land in Korea link in our profile for full details.\n\n🇯🇵 KTXから大邱へ、そして夜の市場へ。\n\n🇨🇳 从大邱坐KTX回首尔，能否在一天内游览大邱市场？\n\n🇹🇼 從大邱坐KTX回首爾，能否在一天內遊覽大邱市場？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797240302392-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797240302392-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-14T16:00:00.000Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-14T09:25:03.879Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1651558461943-64efafb8c786?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8NXx8c291dGglMjBrb3JlYSUyMERhZWd1JTIwU2VvbXVuJTIwTWFya2V0JTIwS29yZWElMjB0cmFkaXRpb25hbCUyMG1hcmtldCUyMGZvb2R8ZW58MHwwfHx8MTc5NzI0MDI5NHww&ixlib=rb-4.1.0&q=80&w=1080#unsplash=pyzqLgL_Fd8"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Daegu day trip from Seoul: the KTX, Seomun Market night stalls, Cheongna Hill, and Dongseong-ro",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제에 맞는 KTX와 서문시장 야시장을 다루며 자연스럽고 사실에 크게 어긋나지 않아 여행 정보로 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-14T09:25:01.422Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-daegu-day-trip-from-seoul-the-ktx-seomun-market-night-stalls-cheongna-hill-and-dongseong-ro.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
