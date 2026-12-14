@@ -62,4 +62,23 @@ if token:
     result["latestJobReasons"]=safe_reasons(text_get("/jobs/18931028592/trace"))
     result["mr3Pipelines"]=read_list("/pipelines?per_page=5&sha=f284440476d755b2774fb825242b2a23bc158dbb",["id","status","created_at","updated_at","web_url","sha"])
 
+
+# Inspect only file paths, publishing commands, and cover metadata.
+if token:
+    import base64
+    for directory in ["scripts","lib"]:
+        result["tree:"+directory]=read_list("/repository/tree?path="+directory+"&recursive=true&per_page=100",["path","type"])
+    ci=get("/repository/files/.gitlab-ci.yml?ref=main")
+    if ci["ok"]:
+        txt=base64.b64decode(ci["data"]["content"]).decode()
+        result["publishingCommands"]=[x.strip() for x in txt.splitlines() if any(v in x for v in ["python","node ","npm ","wrangler","script:"]) and not re.search(r"token|secret|password|export|CLOUDFLARE_",x,re.I)]
+    result["draftCovers"]=[]
+    for p in result["content/drafts"]["paths"]:
+        if "/_pending_review/" in p or p.endswith("README.md"):continue
+        obj=get("/repository/files/"+urllib.parse.quote(p,safe="")+"?ref=main")
+        if not obj["ok"]:continue
+        txt=base64.b64decode(obj["data"]["content"]).decode()
+        front=txt.split("---",2)[1] if txt.startswith("---") else ""
+        result["draftCovers"].append({"path":p,"fields":[x for x in front.splitlines() if re.match(r"^(title|date|image|cover|status|review|publish)",x)],"last_commit_id":obj["data"]["last_commit_id"]})
+
 print(json.dumps(result,ensure_ascii=False))
