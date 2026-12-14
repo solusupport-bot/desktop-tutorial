@@ -1,0 +1,17 @@
+name: Land in Korea read-only blog audit
+on:
+  push:
+    paths:
+      - scripts/audit-blog-remote.py
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read existing blog connection without publishing
+        env:
+          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
+        run: python3 scripts/audit-blog-remote.py
