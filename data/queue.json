@@ -80019,8 +80019,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-14T02:17:12.296Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117782524541806610",
+        "url": "https://mastodon.social/@landinkorea/117782524541806610"
+      }
+    },
     "createdAt": "2026-12-13T03:27:42.850Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -80037,7 +80042,8 @@
       "checkedAt": "2026-12-13T03:27:40.168Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-14T03:25:00.492Z"
   },
   {
     "id": "03a03f18-1d62-45f9-ad41-5fdedfb47a00",
@@ -80204,8 +80210,14 @@
       "threads"
     ],
     "scheduledAt": "2026-12-13T20:25:35.771Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18082765952437371",
+        "linkReplyId": null,
+        "openingVariant": "situation_v1"
+      }
+    },
     "createdAt": "2026-12-13T15:25:37.362Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -80224,7 +80236,8 @@
       "checkedAt": "2026-12-13T15:25:18.878Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-incheon-chinatown-day-trip-line-1-to-incheon-station-jjajangmyeon-s-birthplace-and-songwol-dong-fairy-tale-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-incheon-chinatown-day-trip-line-1-to-incheon-station-jjajangmyeon-s-birthplace-and-songwol-dong-fairy-tale-village.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-14T03:52:08.739Z"
   },
   {
     "id": "cdb6ff2d-8ef0-4c0b-83df-3298caeaadf2",
