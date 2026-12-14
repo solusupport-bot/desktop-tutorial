@@ -77306,7 +77306,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T10:58:57.830Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T19:58:31.690Z",
     "approved": true,
@@ -80053,7 +80053,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-14T04:14:22.721Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-13T03:27:42.895Z",
     "approved": true,
@@ -80339,7 +80339,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-14T04:52:34.014Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-14T03:25:54.272Z",
     "approved": true,
@@ -80359,7 +80359,8 @@
       "checkedAt": "2026-12-14T03:25:43.283Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "ab8ca5c7-d080-43f0-8677-d5d7ba825915",
