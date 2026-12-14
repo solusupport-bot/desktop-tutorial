@@ -2449,6 +2449,13 @@
           "\"Its published entry time is 05:00, its uphill cut‑off is 11:30 at both the entrance and Jindallaebat checkpoint, and its latest summit departure is 13:30.\" – these specific winter timetable figures do not match the official Hallasan National Park schedule for 2026 and are likely incorrect."
         ],
         "at": "2026-12-13T13:16:09.372Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "9c55222bf3e499c9cbc38a8169ee24bd9c3b14d200163ea4b7e14f1a38f27282",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-14T13:55:40.678Z"
       }
     ]
   },
@@ -3124,6 +3131,13 @@
           "The post states a specific fact (name/description) that is inaccurate: It identifies 'Dancheon Sikdang' as a restaurant near the ferry. Dancheon Sikdang is a famous restaurant located in the Gangnam district of Seoul (specifically near Seocho or Gangnam), not in Abai Village, Sokcho. This is a significant geographical error for a location-based guide."
         ],
         "at": "2026-12-14T03:31:07.504Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "a9129abb78f808966f36cc094a6eb49a0d8935945d6b66b1e84a796032db5007",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-14T13:55:44.416Z"
       }
     ]
   },
