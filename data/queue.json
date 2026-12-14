@@ -80289,7 +80289,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-14T01:26:58.504Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-13T15:27:00.303Z",
     "approved": true,
@@ -80720,7 +80720,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-14T07:33:32.684Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-14T03:29:28.824Z",
     "approved": true,
@@ -80740,7 +80740,8 @@
       "checkedAt": "2026-12-14T03:29:10.485Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "fe9b03ef-bb1b-4df6-a944-21aca48be0ee",
