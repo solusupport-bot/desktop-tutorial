@@ -1,36 +1,6 @@
 {
-  "lastIndex": 4,
+  "lastIndex": 0,
   "history": [
-    {
-      "index": 5,
-      "topic": "Namdaemun Market",
-      "at": "2026-12-13T00:52:22.667Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Airport transfer options",
-      "at": "2026-12-12T18:25:31.323Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "First-timer etiquette & common mistakes",
-      "at": "2026-12-12T20:21:30.232Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Bukchon Hanok Village",
-      "at": "2026-12-12T20:21:32.826Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Currency & card payments",
-      "at": "2026-12-12T20:22:28.102Z",
-      "source": "instagram-fill"
-    },
     {
       "index": 0,
       "topic": "Useful travel apps",
@@ -1200,6 +1170,36 @@
       "topic": "Gyeongju from Seoul: the KTX, the bus to Bulguksa, and which tombs to see first",
       "at": "2026-12-14T04:59:16.179Z",
       "source": "facebook-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Where Koreans actually buy everyday stuff: Daiso vs. Olive Young vs. hypermarkets vs. the traditional market",
+      "at": "2026-12-14T06:24:41.396Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
+      "at": "2026-12-14T06:24:49.075Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Shipping souvenirs home from a Korean post office: EMS, small packets, and sea mail",
+      "at": "2026-12-14T06:24:51.503Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Hongdae nightlife and youth culture district",
+      "at": "2026-12-14T06:24:54.094Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Nami Island and Petite France day trip",
+      "at": "2026-12-14T06:24:57.031Z",
+      "source": "instagram-fill"
     }
   ],
   "recentImageUrls": [
@@ -3730,7 +3730,9 @@
     "https://cdn.pixabay.com/video/2020/06/13/41916-431406848_large.mp4",
     "https://cdn.pixabay.com/video/2022/12/16/143182-781991212_large.mp4",
     "https://cdn.pixabay.com/video/2024/01/21/197598-905005827_large.mp4",
-    "https://cdn.pixabay.com/video/2024/02/23/201606-916080315_large.mp4"
+    "https://cdn.pixabay.com/video/2024/02/23/201606-916080315_large.mp4",
+    "https://cdn.pixabay.com/video/2026/10/23/384755_large.mp4",
+    "https://cdn.pixabay.com/video/2026/10/27/385476_large.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -3953,7 +3955,8 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32",
-    "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32"
+    "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=283542&format=mp32"
   ],
   "topicPhotographers": {
     "Why Google Maps fails in Korea and how the road-name address system actually works": [
