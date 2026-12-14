@@ -80253,8 +80253,15 @@
       "threads"
     ],
     "scheduledAt": "2026-12-13T22:56:09.134Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18087844484383450",
+        "linkReplyId": "18124829308996570",
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-gangneung-day-trip-from-seoul-the-ktx-from-seoul-station-anmok-coffee-street-gyeongpo-beach-and-ojukheon.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-13T15:26:09.698Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -80271,7 +80278,8 @@
       "checkedAt": "2026-12-13T15:26:07.957Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gangneung-day-trip-from-seoul-the-ktx-from-seoul-station-anmok-coffee-street-gyeongpo-beach-and-ojukheon.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gangneung-day-trip-from-seoul-the-ktx-from-seoul-station-anmok-coffee-street-gyeongpo-beach-and-ojukheon.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-14T08:22:12.197Z"
   },
   {
     "id": "814256bc-65c8-4dee-8a28-fb80770664ea",
@@ -80413,8 +80421,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-14T07:26:17.647Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "835963095503536128",
+        "url": "https://landinkorea.tumblr.com/post/835963095503536128"
+      }
+    },
     "createdAt": "2026-12-14T03:25:54.385Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -80433,7 +80446,8 @@
       "checkedAt": "2026-12-14T03:25:43.283Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-14T08:22:13.868Z"
   },
   {
     "id": "39316304-52eb-41da-8a2b-02ad83de0a3b",
