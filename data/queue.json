@@ -80879,5 +80879,71 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-starfield-library-at-coex-mall-free-entry-which-subway-exit-and-how-to-pair-it-with-bongeunsa-temple.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "5b25400f-acdd-4604-83a9-2fe50a9854b0",
+    "text": "Should I take the ITX-Cheongchun from Yongsan or the cheaper Gyeongchun Line from Cheongnyangni to Chuncheon?\n\nITX-Cheongchun costs ₩9,800 from Yongsan (about 1h15) or ₩8,600 from Cheongnyangni; Gyeongchun Line is ₩3,000 but 90+ min.\n\nAll ITX seats are reserved, so buy your ticket early at a kiosk or via the app. If you miss the ITX, the slower line runs all day but expect standing room. Which option fits your schedule? Open the Land in Korea link in our profile for details.\n\n🇯🇵 ITX-Cheongchunからヨンサンか、経営中線から清涼院に行くか？\n\n🇨🇳 ITX-Cheongchun从龙山还是从清凉院出发？\n\n🇹🇼 ITX-Cheongchun從龍山或清涼院出發？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797267256888-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797267256888-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-15T03:57:32.600Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-14T16:54:18.589Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g456c9b98fb3316723fe44e416d2ca89ce74fdecd4cc7eb86d2bf85d691f31ccbf537a027a04e4103db733285f5960f41c65e37c596f115b68cbcf59af1373ac7_1280.jpg#pixabay=778289"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Chuncheon day trip from Seoul: the ITX-Cheongchun, the Soyanggang Skywalk, dakgalbi alley, and choosing the right station",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 교통 선택과 역 선택 내용이 포함돼 있어 기준을 충족합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-14T16:54:15.756Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-chuncheon-day-trip-from-seoul-the-itx-cheongchun-the-soyanggang-skywalk-dakgalbi-alley-and-choosing-the-right-station.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "b92dc68f-1a2b-4c91-9582-c7ccba9ab873",
+    "text": "Arriving at Jongno 3‑ga after midnight and wondering if the subway will still run.\n\nSeoul keeps subway and bus service running past midnight on New Year’s Eve, but Jonggak Station skips stops for safety.\n\nRoads around Bosingak are closed from 6 pm to 7 am, so walk in from Jongno 3‑ga or Gwanghwamun. Avoid crowded plazas after 12 am; the city restricts access to prevent crushes. Did you ever get stuck on New Year’s Eve? Open the Land in Korea link in my profile for more tips.\n\n🇯🇵 深夜の鐘楼に到着し、路面電車の運行が続くか心配する。\n\n🇨🇳 深夜钟楼到达，担心地铁会继续运营。\n\n🇹🇼 深夜鐘樓到達，擔心地鐵會繼續運營。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797267279795-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797267279795-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-15T06:27:32.600Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-14T16:54:41.026Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1570607220150-cee2fa9f2828?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8M3x8c291dGglMjBrb3JlYSUyMGJvc2luZ2FrJTIwYmVsbCUyMHBhdmlsaW9uJTIwam9uZ25vJTIwc2VvdWwlMjBuaWdodHxlbnwwfDB8fHwxNzk3MjY3MjYwfDA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=wJS_oOCHuRU"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "New Year's Eve in Korea: the Bosingak bell, late subways, and first-sunrise spots",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 Bosingak 주변 교통·지하철 정보가 자연스럽게 전달되어 여행자에게 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-14T16:54:25.502Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-new-year-s-eve-in-korea-the-bosingak-bell-late-subways-and-first-sunrise-spots.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
