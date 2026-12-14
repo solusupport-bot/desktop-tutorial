@@ -41,4 +41,25 @@ if token:
             if meta["ok"]:hits.append({"path":path,**select(meta["data"],["last_commit_id","content_sha256","size"])})
             elif meta.get("httpStatus")!=404:hits.append({"path":path,"readError":meta})
         result["knownDrafts"].append({"slug":slug,"locations":hits})
+
+# Read selected diagnostics only; never output credentials or full private source files.
+if token:
+    def text_get(suffix):
+        try:
+            req=urllib.request.Request(BASE+suffix,headers={"PRIVATE-TOKEN":token})
+            with urllib.request.urlopen(req,timeout=15) as response:return response.read().decode("utf-8",errors="replace")
+        except Exception:return None
+    import re
+    def safe_reasons(trace):
+        if trace is None:return None
+        rows=[]
+        for line in trace.splitlines():
+            line=re.sub(r"\\x1b\\[[0-9;]*m","",line)
+            if re.search(r"token|password|secret|authorization|PRIVATE-TOKEN|export |curl |CLOUDFLARE_|access.key",line,re.I):continue
+            if re.search(r"skip|publish|draft|held|hold|quality|quota|limit|error|exception|validation|검수|발행|보류|검증",line,re.I):
+                rows.append(line[:400])
+        return rows[-60:]
+    result["latestJobReasons"]=safe_reasons(text_get("/jobs/18931028592/trace"))
+    result["mr3Pipelines"]=read_list("/pipelines?per_page=5&sha=f284440476d755b2774fb825242b2a23bc158dbb",["id","status","created_at","updated_at","web_url","sha"])
+
 print(json.dumps(result,ensure_ascii=False))
