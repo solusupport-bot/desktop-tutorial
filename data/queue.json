@@ -78681,7 +78681,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T20:56:39.753Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T02:26:38.109Z",
     "approved": true,
@@ -79985,7 +79985,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-14T01:43:46.062Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-13T03:27:42.794Z",
     "approved": true,
