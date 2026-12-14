@@ -79574,7 +79574,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
@@ -80379,7 +80379,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-14T05:23:44.393Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-14T03:25:54.335Z",
     "approved": true,
@@ -80399,7 +80399,8 @@
       "checkedAt": "2026-12-14T03:25:43.283Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "2f67c76c-e204-40a6-944b-34ec3e95b112",
@@ -80637,7 +80638,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-14T05:08:03.884Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-14T03:29:28.711Z",
     "approved": true,
@@ -80657,7 +80658,8 @@
       "checkedAt": "2026-12-14T03:29:10.485Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "8783120a-1611-4d5d-bba4-253391b9c43b",
@@ -80670,7 +80672,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-14T05:34:05.982Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-14T03:29:28.776Z",
     "approved": true,
@@ -80690,7 +80692,8 @@
       "checkedAt": "2026-12-14T03:29:10.485Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "813ad192-5634-42ed-91be-85a380f77c10",
