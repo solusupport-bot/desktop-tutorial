@@ -3072,7 +3072,15 @@
         "url": "https://www.tripadvisor.com/Attraction_Review-g297886-d2099339-Reviews-Seomun_Market-Daegu.html"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "afa434b9953790dae5706e0b97e3227585e2df7c64ce9a4c7c49523755113b26",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-14T03:30:15.734Z"
+      }
+    ]
   },
   "Sokcho Abai Village: the hand-pulled gaetbae ferry, ojingeo sundae, and the Jungang fish market walk": {
     "title": "Sokcho Abai Village Gaetbae Ferry, Sundae and Fish Market",
@@ -3107,6 +3115,16 @@
         "url": "https://www.tripadvisor.com/Attraction_Review-g317129-d10376344-Reviews-Abai_Village_Gaetbae_Boat-Sokcho_Gangwon_do.html"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "a9129abb78f808966f36cc094a6eb49a0d8935945d6b66b1e84a796032db5007",
+        "pass": false,
+        "issues": [
+          "The post states a specific fact (name/description) that is inaccurate: It identifies 'Dancheon Sikdang' as a restaurant near the ferry. Dancheon Sikdang is a famous restaurant located in the Gangnam district of Seoul (specifically near Seocho or Gangnam), not in Abai Village, Sokcho. This is a significant geographical error for a location-based guide."
+        ],
+        "at": "2026-12-14T03:31:07.504Z"
+      }
+    ]
   }
 }
