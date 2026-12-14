@@ -1,24 +1,6 @@
 {
-  "lastIndex": 0,
+  "lastIndex": 6,
   "history": [
-    {
-      "index": 0,
-      "topic": "Useful travel apps",
-      "at": "2026-12-12T20:22:30.621Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 2,
-      "topic": "N Seoul Tower (Namsan)",
-      "at": "2026-12-11T04:56:14.072Z",
-      "source": "threads-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seoul subway details nobody tells you: exit numbers, transfer walks, express trains, and the last train",
-      "at": "2026-12-12T18:25:35.677Z",
-      "source": "facebook-fill"
-    },
     {
       "index": 4,
       "topic": "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
@@ -1200,6 +1182,24 @@
       "topic": "Nami Island and Petite France day trip",
       "at": "2026-12-14T06:24:57.031Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+      "at": "2026-12-14T06:27:01.544Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 6,
+      "topic": "Seoul Winter Festival 2026: Cheonggyecheon lanterns, the Gwanghwamun market, and the Seoul Plaza ice rink",
+      "at": "2026-12-14T06:28:56.154Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 6,
+      "topic": "Starfield Library at COEX Mall: free entry, which subway exit, and how to pair it with Bongeunsa Temple",
+      "at": "2026-12-14T06:28:59.053Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -3732,7 +3732,10 @@
     "https://cdn.pixabay.com/video/2024/01/21/197598-905005827_large.mp4",
     "https://cdn.pixabay.com/video/2024/02/23/201606-916080315_large.mp4",
     "https://cdn.pixabay.com/video/2026/10/23/384755_large.mp4",
-    "https://cdn.pixabay.com/video/2026/10/27/385476_large.mp4"
+    "https://cdn.pixabay.com/video/2026/10/27/385476_large.mp4",
+    "https://cdn.pixabay.com/video/2026/10/29/385821_large.mp4",
+    "https://cdn.pixabay.com/video/2023/05/15/163125-827112910_large.mp4",
+    "https://cdn.pixabay.com/video/2026/08/23/372178_large.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -3956,7 +3959,8 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32",
-    "https://prod-1.storage.jamendo.com/?trackid=283542&format=mp32"
+    "https://prod-1.storage.jamendo.com/?trackid=283542&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32"
   ],
   "topicPhotographers": {
     "Why Google Maps fails in Korea and how the road-name address system actually works": [
