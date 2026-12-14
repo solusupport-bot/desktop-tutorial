@@ -80289,8 +80289,14 @@
       "threads"
     ],
     "scheduledAt": "2026-12-14T01:26:58.504Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17906549955454087",
+        "linkReplyId": null,
+        "openingVariant": "situation_v1"
+      }
+    },
     "createdAt": "2026-12-13T15:27:00.303Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -80307,7 +80313,8 @@
       "checkedAt": "2026-12-13T15:26:44.998Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-jagalchi-fish-market-and-gukje-market-in-busan-ordering-raw-fish-upstairs-biff-square-snacks-and-the-nampo-dong-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-jagalchi-fish-market-and-gukje-market-in-busan-ordering-raw-fish-upstairs-biff-square-snacks-and-the-nampo-dong-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-14T11:19:41.230Z"
   },
   {
     "id": "a2c294c5-066c-4988-9102-bfe1c1ca4bd3",
