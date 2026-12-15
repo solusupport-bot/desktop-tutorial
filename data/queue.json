@@ -80908,7 +80908,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T03:57:32.600Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-14T16:54:18.589Z",
     "approved": true,
@@ -80928,7 +80928,9 @@
       "checkedAt": "2026-12-14T16:54:15.756Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-chuncheon-day-trip-from-seoul-the-itx-cheongchun-the-soyanggang-skywalk-dakgalbi-alley-and-choosing-the-right-station.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-chuncheon-day-trip-from-seoul-the-itx-cheongchun-the-soyanggang-skywalk-dakgalbi-alley-and-choosing-the-right-station.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-15T17:23:53.646Z"
   },
   {
     "id": "b92dc68f-1a2b-4c91-9582-c7ccba9ab873",
