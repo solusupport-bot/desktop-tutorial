@@ -64,27 +64,31 @@
     },
     "bluesky": {
       "attempts": [
-        "2026-12-15T04:53:38.829Z"
+        "2026-12-15T04:53:38.829Z",
+        "2026-12-15T06:24:46.250Z"
       ],
       "successes": [
-        "2026-12-15T04:53:38.829Z"
+        "2026-12-15T04:53:38.829Z",
+        "2026-12-15T06:24:46.250Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-15T04:53:38.829Z",
-      "lastSuccessAt": "2026-12-15T04:53:38.829Z"
+      "lastAttemptAt": "2026-12-15T06:24:46.250Z",
+      "lastSuccessAt": "2026-12-15T06:24:46.250Z"
     },
     "mastodon": {
       "attempts": [
-        "2026-12-15T04:53:45.134Z"
+        "2026-12-15T04:53:45.134Z",
+        "2026-12-15T06:24:51.272Z"
       ],
       "successes": [
-        "2026-12-15T04:53:45.134Z"
+        "2026-12-15T04:53:45.134Z",
+        "2026-12-15T06:24:51.272Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-15T04:53:45.134Z",
-      "lastSuccessAt": "2026-12-15T04:53:45.134Z",
+      "lastAttemptAt": "2026-12-15T06:24:51.272Z",
+      "lastSuccessAt": "2026-12-15T06:24:51.272Z",
       "lastFailureAt": "2026-10-01T09:39:44.332Z"
     },
     "instagram": {
