@@ -80328,7 +80328,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-14T05:24:23.598Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-13T16:54:24.711Z",
     "approved": true,
@@ -80569,7 +80569,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-14T23:48:58.224Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-14T03:28:57.016Z",
     "approved": true,
@@ -80589,7 +80589,8 @@
       "checkedAt": "2026-12-14T03:28:14.035Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "f5553988-dad5-4e75-8df3-d1a74726e5a4",
@@ -80599,7 +80600,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-15T00:16:40.035Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-14T03:28:57.074Z",
     "approved": true,
@@ -80619,7 +80620,8 @@
       "checkedAt": "2026-12-14T03:28:14.035Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "73453fe9-5862-4faf-becf-44cd7725de59",
