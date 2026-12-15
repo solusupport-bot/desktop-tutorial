@@ -80875,7 +80875,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T01:27:32.600Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-14T15:27:33.899Z",
     "approved": true,
@@ -80893,7 +80893,9 @@
       "checkedAt": "2026-12-14T15:27:31.296Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-starfield-library-at-coex-mall-free-entry-which-subway-exit-and-how-to-pair-it-with-bongeunsa-temple.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-starfield-library-at-coex-mall-free-entry-which-subway-exit-and-how-to-pair-it-with-bongeunsa-temple.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-15T15:54:43.076Z"
   },
   {
     "id": "5b25400f-acdd-4604-83a9-2fe50a9854b0",
@@ -81119,8 +81121,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-15T14:53:00.567Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4pr322bm42k",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4pr322bm42k"
+      }
+    },
     "createdAt": "2026-12-15T03:27:28.058Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81137,7 +81144,8 @@
       "checkedAt": "2026-12-15T03:27:18.111Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-15T15:24:44.320Z"
   },
   {
     "id": "bb3c2c9f-ecd7-403f-b0e6-665588255128",
@@ -81147,8 +81155,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-15T15:23:32.520Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117791017229462410",
+        "url": "https://mastodon.social/@landinkorea/117791017229462410"
+      }
+    },
     "createdAt": "2026-12-15T03:27:28.121Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81165,7 +81178,8 @@
       "checkedAt": "2026-12-15T03:27:18.111Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-15T15:24:50.438Z"
   },
   {
     "id": "242c7832-12f5-4aca-814a-3817de750e67",
