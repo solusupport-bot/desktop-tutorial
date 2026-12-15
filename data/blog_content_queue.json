@@ -3181,6 +3181,18 @@
         "pass": false,
         "issues": [],
         "at": "2026-12-15T03:30:46.179Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "a8778931df8bf097b18465ee4e59778b32ff640749f648ad451b6302f759d614",
+        "pass": false,
+        "issues": [
+          "The post states: \"Korean Air's page describes it as a free tour for passengers connecting in 4 to 24 hours.\" – The Incheon transit tour is a joint airport program (not Korean Air‑specific) and typically requires a layover of at least 5 hours, not 4.",
+          "The eligibility claim: \"You can join if you are from a visa‑free country, if you hold a visa or permanent residency from the United States (including Guam and Saipan), Canada, Australia, New Zealand or one of 32 European countries…\" is inaccurate; the official criteria list a much shorter set of eligible visas and do not reference a specific count of 32 European countries.",
+          "The article says: \"The airport also states that the Ministry of Justice does not allow two entries into Korea during a single visit, so you cannot leave and re‑enter for a second outing.\" – This is false; multiple entries are permitted under Korean immigration rules.",
+          "Desk location details such as \"Terminal 1 the first‑floor desk is after immigration near Gates 1 and 2, desk numbers 19 and 20\" and \"Terminal 2 … desk numbers 5 and 6\" are outdated or incorrect according to the latest Incheon Airport guide (2026), which lists different desk numbers and locations."
+        ],
+        "at": "2026-12-15T19:28:59.023Z"
       }
     ]
   },
@@ -3224,6 +3236,17 @@
           "Substantial Duplication of Angle: The existing post 'Jagalchi and Gukje Market in Busan, Raw Fish and BIFF Snacks' explicitly covers the 'buy downstairs, eat upstairs' system. While Noryangjin is a different location, the core 'how it works' angle is extremely similar. However, since they are different cities, this is often allowed IF the Seoul post has unique Seoul-specific logistics. The post attempts this with subway exits. But the 'Buying Process' section is generic to any such market. The decisive failure is likely the bus route inaccuracy."
         ],
         "at": "2026-12-15T03:31:31.831Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "547746cc224d566c658b0d070b7a36a85a57aa3e17c884912a9b39f8121613c1",
+        "pass": false,
+        "issues": [
+          "Hours vary by section. According to The Seoul Guide, the live and premium seafood section is open 24 hours, general seafood runs 1:30 AM to 10:00 PM, shellfish 1:00 AM to 10:00 PM and frozen seafood 3:30 AM to 10:00 PM. – These specific operating hours are inaccurate for Noryangjin Fish Market as of 2026; the market’s public areas do not run a 24‑hour live‑seafood section and the listed times do not match current official schedules.",
+          "Auctions start between midnight and 3:00 AM depending on the seafood category, close on Sundays, January 1 and the Seollal and Chuseok holidays – The claim that auctions are closed on Sundays is incorrect; Noryangjin’s wholesale auctions run daily (including Sundays) except on major national holidays, so this fact is likely wrong.",
+          "Ask the restaurant about table-setting and cooking charges before you buy, because the seafood price does not cover the whole meal. … the restaurants are on the second or fifth floor. – Noryangjin’s upstairs eateries are located on the 2nd floor only; there is no fifth‑floor restaurant area, making this statement factually inaccurate."
+        ],
+        "at": "2026-12-15T19:29:35.718Z"
       }
     ]
   },
