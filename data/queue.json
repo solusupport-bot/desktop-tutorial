@@ -80802,7 +80802,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-14T20:25:50.293Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-14T15:25:51.403Z",
     "approved": true,
@@ -80822,7 +80822,9 @@
       "checkedAt": "2026-12-14T15:25:43.011Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-15T05:23:37.937Z"
   },
   {
     "id": "64562fc0-c249-4263-86a8-b236f857b01c",
@@ -81265,8 +81267,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-15T04:10:57.203Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4onskuigk2h",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4onskuigk2h"
+      }
+    },
     "createdAt": "2026-12-15T03:30:44.182Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81283,7 +81290,8 @@
       "checkedAt": "2026-12-15T03:30:40.313Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-15T04:53:38.829Z"
   },
   {
     "id": "990553e1-526b-4b66-b073-7556e300784e",
@@ -81293,8 +81301,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-15T04:39:13.436Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117788535705255119",
+        "url": "https://mastodon.social/@landinkorea/117788535705255119"
+      }
+    },
     "createdAt": "2026-12-15T03:30:44.229Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81311,7 +81324,8 @@
       "checkedAt": "2026-12-15T03:30:40.313Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-15T04:53:45.134Z"
   },
   {
     "id": "17a55abc-172d-40fc-91d1-2958c87572c6",
