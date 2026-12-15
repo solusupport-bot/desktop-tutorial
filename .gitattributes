@@ -9,3 +9,5 @@ data/blog_content_queue.json merge=jsonmerge
 # 2026-11-29: 미디어 판정 기억·AI 한도 상태도 여러 실행이 동시에 쓴다(첫날 바로 충돌로 인스타 보충 커밋 실패).
 data/media_verdicts.json merge=jsonmerge
 data/ai_quota_state.json merge=jsonmerge
+# 2026-12-15: Pexels 검색 캐시도 scheduler·daily-topic이 함께 쓴다(키별 객체라 자동 병합 가능).
+data/pexels_search_cache.json merge=jsonmerge
