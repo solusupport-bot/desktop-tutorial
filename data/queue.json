@@ -80837,8 +80837,15 @@
       "threads"
     ],
     "scheduledAt": "2026-12-14T22:56:28.034Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18092711993291912",
+        "linkReplyId": "18118886972175621",
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-seoul-winter-festival-2026-cheonggyecheon-lanterns-the-gwanghwamun-market-and-the-seoul-plaza-ice-rink.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-14T15:26:29.385Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -80857,7 +80864,8 @@
       "checkedAt": "2026-12-14T15:26:25.583Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seoul-winter-festival-2026-cheonggyecheon-lanterns-the-gwanghwamun-market-and-the-seoul-plaza-ice-rink.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-winter-festival-2026-cheonggyecheon-lanterns-the-gwanghwamun-market-and-the-seoul-plaza-ice-rink.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-15T09:54:18.928Z"
   },
   {
     "id": "1bbc9d85-ef4c-4075-b2c1-d7434e52b347",
