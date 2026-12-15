@@ -81433,5 +81433,103 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-hallasan-summit-hike-reserving-seongpanak-or-gwaneumsa-winter-cut-off-times-and-the-trails-that-need-no-booking.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "68fef1c1-e051-4329-ac3f-9fdaac43eed8",
+    "text": "Should I buy an evening ticket at Suncheonman National Garden after 5 pm?\n\nAdult tickets cost ₩10,000, but after 17:00 they drop to ₩5,000.\n\nThe garden is open 09:00‑20:00 Oct‑Jun and 09:00‑21:00 Jul‑Sep, last entry at 19:00. Even with the evening rate, you must enter before 19:00 or you’ll be turned away. Will you plan your visit around the evening discount? Open the Land in Korea link in the profile.\n\n🇯🇵 Suncheonman国立庭園の夜間チケットを購入するか迷っています。10:00以降は₩10,000から₩5,000に値下げされます。\n\n🇨🇳 你打算在Suncheonman国家园林购买傍晚门票吗？门票价格从₩10,000降至₩5,000。\n\n🇹🇼 你打算在Suncheonman國家園林購買傍晚門票嗎？門票價格從₩10,000降至₩5,000。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797348385067-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797348385067-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-16T01:26:25.847Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-15T15:26:26.765Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/6913922/pexels-photo-6913922.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 사실도 신뢰할 수 있어 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-15T15:26:24.010Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-suncheon-bay-wetland-and-national-garden-from-seoul-opening-hours-the-10-000-won-tickets-and-the-evening-discount.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "ee11494d-9a11-44fd-926f-7e461f8c5bb6",
+    "text": "Went to a university hospital in Seoul for a sore throat and waited hours.\n\nThe faster, cheaper fix is the '의원' clinic on the second floor of a nearby building.\n\nLook for signs ending in 의원 and a specialty tag like 내과 (internal medicine) or 이비인후과 (ENT). Skip large university hospitals for colds or minor rashes—they need referrals and charge more. What was your first Korean clinic experience? Open the Land in Korea link in the profile.\n\n🇯🇵 近くのビル2階の「의원」クリニックで、喉の痛みは早く安く受診できます。\n\n🇨🇳 在附近楼层的‘의원’诊所，喉咙痛可快速且低价就诊。\n\n🇹🇼 在附近樓層的‘의원’診所，喉嚨痛可快速且低價就診。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-16T03:58:03.987Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-15T15:28:06.787Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1797348401941.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hospital vs. clinic vs. pharmacy in Korea: where to actually go when you get sick",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: threads: hook does not make a specific promise or name a specific confusion/mistake; first line is a statement rather than a hook.",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "model": "groq",
+      "pattern": "A",
+      "checkedAt": "2026-12-15T15:27:47.847Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-15T15:28:06.761Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-hospital-vs-clinic-vs-pharmacy-in-korea-where-to-actually-go-when-you-get-sick.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "f91f9d25-2588-4c23-a1b5-38b8b298b239",
+    "text": "Is the hand‑pulled gaetbae ferry at Sokcho’s Abai Village still running in winter?\n\nIt runs year‑round, but winter sea winds are strong, so guides recommend visiting May‑Oct for mild weather.\n\nThe nearby Jungang Fishery Market is busiest in the afternoon, when fresh squid and Abai sundae stalls are fully stocked. Bring a windproof jacket if you travel in winter; the coastal breezes can be biting even on sunny days. What’s the first Korean market dish you’d line up for? Open the Land in Korea link in our bio for more.\n\n🇯🇵 ソッチョのアバイ村にある手回し漁船が冬でも運航しているか？冬季は海風が強く、ガイドは5月から10月までの穏やかな季節に訪れることを推奨する。近隣の中央水産物市場は午後が最も賑わっており、最新鮮なイカやアバイサンデーのスタンドが充実している。冬季旅行の際は、風止めジャケットを忘れずに持っていくことをお勧めする。\n\n🇨🇳 索支的阿拜村的拉船渡轮在冬季是否还在运营？冬季海风强烈，导游建议5月到10月的温和季节来访。附近的中长水产市场下午最为繁华，最新鲜的墨鱼和阿拜沙拉的摊位都充满了。\n\n🇹🇼 索支的阿拜村拉船渡輪在冬季是否仍在營運？冬季海風強烈，導遊建議5月至10月的溫和季節前往。附近的中長水產市場下午最為繁華，最新鮮的墨魚和阿拜沙拉的攤位都充滿了。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-16T03:58:50.658Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-15T15:28:52.063Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/36713756/pexels-photo-36713756.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Sokcho Abai Village: the hand-pulled gaetbae ferry, ojingeo sundae, and the Jungang fish market walk",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 내용이 일치하고 문장이 자연스럽게 구성돼 있어 여행 정보로 충분히 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-15T15:28:33.887Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-sokcho-abai-village-the-hand-pulled-gaetbae-ferry-ojingeo-sundae-and-the-jungang-fish-market-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
