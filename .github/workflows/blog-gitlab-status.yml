@@ -1,0 +1,38 @@
+name: Blog GitLab status (read-only)
+# 2026-12-15: landinkorea.com stopped updating after 12/12 while drafts kept arriving on GitLab.
+# Read-only: prints pipelines, schedules, latest job trace, drafts and recent commits. Changes nothing.
+on:
+  push:
+    branches: [gitlab-status-check-20261215]
+  workflow_dispatch:
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    env:
+      TOKEN: ${{ secrets.BLOG_REPO_PAT }}
+      API: https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog
+    steps:
+      - name: Pipelines and schedules
+        run: |
+          echo "== schedules =="
+          curl -s -H "PRIVATE-TOKEN: $TOKEN" "$API/pipeline_schedules" | jq -r '.[]? | "\(.id) active=\(.active) cron=\(.cron) tz=\(.cron_timezone) next=\(.next_run_at) ref=\(.ref) \(.description)"'
+          echo "== pipelines =="
+          curl -s -H "PRIVATE-TOKEN: $TOKEN" "$API/pipelines?per_page=25" | jq -r '.[]? | "\(.created_at) \(.source) \(.status) \(.id) \(.ref)"'
+      - name: Latest failed/finished job traces
+        run: |
+          for pid in $(curl -s -H "PRIVATE-TOKEN: $TOKEN" "$API/pipelines?per_page=3" | jq -r '.[].id'); do
+            echo "######## pipeline $pid"
+            curl -s -H "PRIVATE-TOKEN: $TOKEN" "$API/pipelines/$pid/jobs" | jq -r '.[] | "\(.id) \(.name) \(.status) \(.failure_reason // "")"'
+            for jid in $(curl -s -H "PRIVATE-TOKEN: $TOKEN" "$API/pipelines/$pid/jobs" | jq -r '.[].id'); do
+              echo "---- job $jid trace (tail)"
+              curl -s -H "PRIVATE-TOKEN: $TOKEN" "$API/jobs/$jid/trace" | sed -E 's/\x1b\[[0-9;]*[A-Za-z]//g' | grep -v -E "section_|^\s*$" | tail -45
+            done
+          done
+      - name: Drafts, posts count, commits, CI config
+        run: |
+          echo "== drafts =="
+          curl -s -H "PRIVATE-TOKEN: $TOKEN" "$API/repository/tree?path=content/drafts&per_page=100" | jq -r '.[]?.name'
+          echo "== commits on main =="
+          curl -s -H "PRIVATE-TOKEN: $TOKEN" "$API/repository/commits?ref_name=main&per_page=20" | jq -r '.[]? | "\(.created_at) \(.title)"'
+          echo "== .gitlab-ci.yml =="
+          curl -s -H "PRIVATE-TOKEN: $TOKEN" "$API/repository/files/.gitlab-ci.yml/raw?ref=main" | head -120
