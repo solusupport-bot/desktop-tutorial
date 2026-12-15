@@ -77307,7 +77307,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-11T10:58:57.830Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-10T19:58:31.690Z",
     "approved": true,
@@ -80631,7 +80631,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-15T02:17:20.614Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-14T03:28:57.122Z",
     "approved": true,
@@ -80651,7 +80651,8 @@
       "checkedAt": "2026-12-14T03:28:14.035Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "656e89c1-7027-4f6a-aa8f-3b6e5ec72f53",
