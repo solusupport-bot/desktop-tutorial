@@ -117,31 +117,7 @@ const main = async () => {
   if (after.coverage < TARGET_PER_DAY) log.warn('[instagram] 당일 부족 ' + (TARGET_PER_DAY - after.coverage) + '건');
 };
 
-async function recutFacebook() {
- const {loadQueue,saveQueue}=require('../lib/scheduler/queue')
- const queue=loadQueue()
- const post=queue.find(x=>x.id==='f074fee4-e3e3-4715-8219-ff18df547024')
- if(!post||post.status!=='partial'||post.results.facebook?.id||post.results.facebook?.rejectedCut!==post.videoUrl||!post.qualityGate?.pass)return
- const source=post.sourceVideoUrl
- const music={url:'https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32'}
- const fs=require('fs'), dir=fs.mkdtempSync(require('os').tmpdir()+'/blueline-')
- for(const [name,url] of [['clip',source],['audio',music.url]]) fs.writeFileSync(dir+'/'+name,(await require('axios').get(url,{responseType:'arraybuffer',timeout:50000})).data)
- require('child_process').execFileSync('ffmpeg',['-v','error','-filter_complex_threads','1','-i',dir+'/clip','-i',dir+'/audio','-i','assets/logo-mark.png','-filter_complex','[0:v]trim=duration=4.15,split=2[clean][win];[win]crop=1340:500:min(2500\\,2540-470*t-35*t*t):632,gblur=sigma=38[blur];[clean][blur]overlay=x=min(2500\\,2540-470*t-35*t*t):y=632,split=2[start][detail];[start]trim=duration=3.15,setpts=1.52*PTS,fps=30,split=2[back][scene];[back]scale=360:640:force_original_aspect_ratio=increase,crop=360:640,gblur=sigma=29,eq=brightness=-0.15,scale=1080:1920,setsar=1[b];[scene]crop=2376:2160:162:0,scale=1080:982,setsar=1[sharp];[b][sharp]overlay=0:469[wide];[detail]trim=start=3.15:end=4.12,setpts=1.95*(PTS-STARTPTS),fps=30,crop=900:1600:max(0\\,470-350*t):430,scale=1080:1920,setsar=1[close];[wide][close]concat=n=2:v=1:a=0[v];[2:v]scale=160:-1[mark];[v][mark]overlay=55:215[out]','-map','[out]','-map','1:a:0','-t','6.56','-af','afade=t=in:d=0.25,afade=t=out:st=5.7:d=0.94','-c:a','aac','-b:a','160k','-c:v','libx264','-threads','3','-crf','17','-pix_fmt','yuv420p','-movflags','+faststart',dir+'/cut.mp4'])
- const url=await require('../lib/publishing/media_host').uploadMediaFile(fs.readFileSync(dir+'/cut.mp4'),'videos/'+Date.now()+'-facebook.mp4')
-
- console.log('remake cut',url)
- const review=await require('../lib/media/video_storyboard').reviewTravelVideo(url,post.topic,post.text)
- if(!review.pass) throw Error(review.reason)
- console.log('remake review',review.evidence)
- post.priorCutReviews=[...(post.priorCutReviews||[]),post.results.facebook]
- post.videoUrl=url
- post.results={}
- post.status='pending'
- post.scheduledAt=new Date().toISOString()
- saveQueue(queue)
- console.log('remake queued',post.id)
-}
-(process.env.GITHUB_EVENT_NAME==='workflow_dispatch'?recutFacebook():main()).then(() => process.exit(0)).catch((err) => {
+main().then(() => process.exit(0)).catch((err) => {
   log.err(`Instagram 하루 목표 보충 실패: ${err.message}`);
   process.exit(1);
 });
