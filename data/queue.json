@@ -81794,7 +81794,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T18:25:16.451Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-16T03:30:21.251Z",
     "approved": true,
@@ -81812,7 +81812,8 @@
       "checkedAt": "2026-12-16T03:30:07.219Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "a955daf2-d1e8-48e6-9b0e-6da45af64f7d",
@@ -82060,7 +82061,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-16T14:44:55.960Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T14:44:55.960Z",
     "approved": true,
@@ -82078,7 +82079,8 @@
       "checkedAt": "2026-12-16T14:44:53.174Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "49889896462/1"
   },
   {
     "id": "05b2590a-4156-4c10-b79f-6824cd15b6d5",
@@ -82475,7 +82477,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T18:41:27.824Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:42:51.108Z",
     "approved": true,
@@ -82494,7 +82496,8 @@
       "checkedAt": "2026-12-16T16:41:32.215Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "49889896462/1"
   },
   {
     "id": "2b89809d-06b9-4e50-9f27-40ddd269a8db",
