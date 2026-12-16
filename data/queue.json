@@ -82280,7 +82280,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-16T16:41:27.707Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:41:27.740Z",
     "approved": true,
@@ -82299,7 +82299,8 @@
       "checkedAt": "2026-12-16T16:41:25.556Z",
       "pattern": "B"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "49852122424/1"
   },
   {
     "id": "86ada9d9-38d4-44ea-a761-d33ee029d224",
@@ -82312,7 +82313,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-16T16:41:27.766Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:41:27.798Z",
     "approved": true,
@@ -82331,7 +82332,8 @@
       "checkedAt": "2026-12-16T16:41:25.556Z",
       "pattern": "B"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "49852122424/1"
   },
   {
     "id": "1b24e0bc-45af-46fd-bb05-9ae58fb44c86",
@@ -82344,7 +82346,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T16:41:27.824Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:41:27.855Z",
     "approved": true,
@@ -82363,7 +82365,8 @@
       "checkedAt": "2026-12-16T16:41:25.556Z",
       "pattern": "B"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "49852122424/1"
   },
   {
     "id": "d9b03970-67f7-4e31-a2ef-eaf9f3f227a1",
