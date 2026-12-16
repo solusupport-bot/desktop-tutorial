@@ -79583,7 +79583,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
@@ -81728,7 +81728,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-16T15:52:30.151Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-16T03:30:21.105Z",
     "approved": true,
@@ -81746,7 +81746,8 @@
       "checkedAt": "2026-12-16T03:30:07.219Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "afa4467b-1939-4c6e-85ac-20b430b47458",
@@ -81756,7 +81757,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-16T16:24:57.658Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-16T03:30:21.175Z",
     "approved": true,
@@ -81774,7 +81775,8 @@
       "checkedAt": "2026-12-16T03:30:07.219Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-everland-vs-lotte-world-theme-parks.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "b2025ab8-33db-414b-8f31-64aca5793596",
