@@ -82567,7 +82567,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-16T19:41:27.707Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:42:55.726Z",
     "approved": true,
@@ -82586,7 +82586,8 @@
       "checkedAt": "2026-12-16T16:42:52.781Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "49908392933/1"
   },
   {
     "id": "1b00a386-d509-4582-879e-cd2cd55b48a8",
@@ -82599,7 +82600,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-16T19:41:27.766Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:42:55.802Z",
     "approved": true,
@@ -82618,7 +82619,8 @@
       "checkedAt": "2026-12-16T16:42:52.781Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "49908392933/1"
   },
   {
     "id": "8b9bd800-ccd2-42cd-854f-4ef3e59ba531",
