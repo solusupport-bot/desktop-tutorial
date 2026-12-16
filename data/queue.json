@@ -80328,7 +80328,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-14T05:24:23.598Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-13T16:54:24.711Z",
     "approved": true,
@@ -81620,7 +81620,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-16T04:51:14.329Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-16T03:28:41.569Z",
     "approved": true,
@@ -81638,7 +81638,8 @@
       "checkedAt": "2026-12-16T03:28:31.088Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "ca457303-5096-46f5-bf92-275a3fda7884",
@@ -81648,7 +81649,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-16T05:23:56.035Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-16T03:28:41.649Z",
     "approved": true,
@@ -81666,7 +81667,8 @@
       "checkedAt": "2026-12-16T03:28:31.088Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "a51384e1-8a3f-4147-9212-763653194a50",
@@ -81940,7 +81942,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T06:38:07.687Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T03:32:23.724Z",
     "approved": true,
