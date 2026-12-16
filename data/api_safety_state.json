@@ -145,16 +145,18 @@
     "mastodon_comment": {
       "attempts": [
         "2026-12-16T01:22:05.970Z",
-        "2026-12-16T12:34:38.756Z"
+        "2026-12-16T12:34:38.756Z",
+        "2026-12-16T21:49:09.278Z"
       ],
       "successes": [
         "2026-12-16T01:22:05.970Z",
-        "2026-12-16T12:34:38.756Z"
+        "2026-12-16T12:34:38.756Z",
+        "2026-12-16T21:49:09.278Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-16T12:34:38.756Z",
-      "lastSuccessAt": "2026-12-16T12:34:38.756Z"
+      "lastAttemptAt": "2026-12-16T21:49:09.278Z",
+      "lastSuccessAt": "2026-12-16T21:49:09.278Z"
     },
     "threads_reply": {
       "attempts": [
