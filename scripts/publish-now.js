@@ -21,7 +21,11 @@ const main = async () => {
     process.exit(1);
   }
 
-  const platforms = (opts.platforms || 'facebook,threads,instagram').split(',');
+  const platforms = (opts.platforms || 'facebook,threads,instagram').split(',').map(p => p.trim());
+  if (platforms.some(p => p === 'instagram' || p === 'facebook')) {
+    log.err('Instagram and Facebook require a reviewed video. Use SNS Scheduler instead of photo or text dispatch.');
+    process.exit(1);
+  }
 
   for (const platform of platforms) {
     const entry = PLATFORMS[platform];
