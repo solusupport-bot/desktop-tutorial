@@ -1,5 +1,5 @@
 {
-  "lastIndex": 11,
+  "lastIndex": 14,
   "history": [
     {
       "index": 5,
@@ -1025,6 +1025,24 @@
       "index": 11,
       "topic": "Namdaemun Market",
       "at": "2026-12-16T14:58:00.895Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Skiing near Seoul without a car: Konjiam, Elysian Gangchon, and shuttle buses",
+      "at": "2026-12-16T14:59:26.049Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 10,
+      "topic": "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
+      "at": "2026-12-16T14:59:28.278Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 14,
+      "topic": "Hwacheon Sancheoneo Ice Festival: ice fishing for trout, dates, and getting there from Seoul",
+      "at": "2026-12-16T14:59:30.067Z",
       "source": "facebook-fill"
     }
   ],
