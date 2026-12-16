@@ -82224,8 +82224,14 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-16T15:13:15.118Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "1186552263851296",
+        "coverApplied": true,
+        "firstCommentId": "1186552263851296_1482536564058015"
+      }
+    },
     "createdAt": "2026-12-16T15:08:48.787Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82245,7 +82251,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
-    "processedAt": "2026-12-16T15:10:50.420Z",
+    "processedAt": "2026-12-16T15:18:24.358Z",
     "priorCutReviews": [
       {
         "error": "Video held before upload: peopleNecessary: The video progresses from a wide shot of the Sky Capsule approaching to a clear close-up of the red vehicle where the number '03' is legible in both closing samples.",
