@@ -60,6 +60,94 @@ async function guide(topic){
 }
 const photos=[
  [
+  "Useful travel apps",
+  "https://images.pexels.com/photos/36678403/pexels-photo-36678403.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "Jaythen Bag-ayan",
+  "Two Seoul cafés share a name. How do you save the right one?",
+  "In Naver Map, check the branch name and street number before saving the pin. Have you ever met friends at the other branch?",
+  "同名のカフェは支店名と番地を確認。",
+  "同名咖啡馆先核对分店名和门牌号。",
+  "同名咖啡店先核對分店名與門牌號碼。",
+  "Seoul"
+ ],
+ [
+  "Seasonal packing & weather tips",
+  "https://images.pexels.com/photos/31499296/pexels-photo-31499296.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "Pexels User",
+  "Packing for a snowy walk in Seoul and a heated subway ride?",
+  "A zip-up middle layer is easier to shed on the train than a thick pullover. Which layer earned its place in your bag?",
+  "雪の日は電車で脱ぎやすい前開きの中間着が便利。",
+  "雪天坐地铁，拉链中层方便穿脱。",
+  "雪天搭地鐵，拉鍊中層方便穿脫。",
+  "SeoulWinter"
+ ],
+ [
+  "Learning to read Hangul in a weekend — and why romanized signs still confuse you",
+  "https://images.pexels.com/photos/18184663/pexels-photo-18184663.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "Muneeb Babar",
+  "Can you tell a Korean restaurant from a pharmacy before you reach the door?",
+  "Look for 식당 (restaurant) or 약국 (pharmacy) at the end of the sign. Which Korean word did you learn from a sign first?",
+  "食堂は식당、薬局は약국。看板の最後に注目。",
+  "看招牌末尾，식당是餐馆，약국是药店。",
+  "看招牌末尾，식당是餐館，약국是藥局。",
+  "Hangul"
+ ],
+ [
+  "Hailing a taxi in Korea: Kakao T vs. street taxis vs. airport 'deluxe' cabs",
+  "https://images.pexels.com/photos/20444758/pexels-photo-20444758.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "studio sol",
+  "Taxi pin inside a narrow Korean alley?",
+  "Walk to a safe pickup point on a wider road and move the pin to your side of the street. What landmark helped your driver find you?",
+  "狭い路地では広い道の安全な乗り場にピンを移動。",
+  "小巷叫车，先到大路安全上车点再定位。",
+  "小巷叫車，先到大路安全上車點再定位。",
+  "KoreaTaxi"
+ ],
+ [
+  "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+  "https://images.pexels.com/photos/40949224/pexels-photo-40949224.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "Ivan B",
+  "How do you photograph autumn colour in Seoul without waiting for a famous photo spot?",
+  "Try a tree-lined street near your hotel before the morning rush. Which street would you return to in autumn?",
+  "紅葉は朝の混雑前に宿の近くの並木道でも。",
+  "避开早高峰，在酒店附近的林荫道拍秋色。",
+  "避開早尖峰，在飯店附近的林蔭道拍秋色。",
+  "SeoulAutumn"
+ ],
+ [
+  "Bukchon Hanok Village",
+  "https://images.pexels.com/photos/36178451/pexels-photo-36178451.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "wal_ 172619",
+  "How can you tell a Bukchon home from a public hanok?",
+  "An open gate isn’t an invitation. Look for visitor signs and stay on the public lane if unsure. Which hanok did you actually get to visit?",
+  "北村では門が開いていても入らず、公開案内を確認。",
+  "北村大门敞开不代表可参观，先看开放标志。",
+  "北村大門敞開不代表可參觀，先看開放標示。",
+  "Bukchon"
+ ],
+ [
+  "Bus travel inside Korean cities: color codes, tag-off transfers, and why you must flag the bus",
+  "https://images.pexels.com/photos/37785249/pexels-photo-37785249.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "CK Seng",
+  "Same bus number on both sides of a Korean street. Which stop is yours?",
+  "Match the next stop on the sign to the next stop in your route app. When did you last catch a bus going the wrong way?",
+  "バスの方向は次の停留所名をアプリと照合。",
+  "用站牌和地图上的下一站核对方向。",
+  "比對站牌和地圖的下一站，確認方向。",
+  "KoreaBus"
+ ],
+ [
+  "Han River picnics in Seoul: ramyeon machines, delivery zones, tent hours, and where the trash goes",
+  "https://images.pexels.com/photos/13956829/pexels-photo-13956829.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "대정 김",
+  "Why can two friends at the Han River still be miles apart?",
+  "Send a pin for the exact entrance and name the riverbank before leaving. Which bridge do you use as a meeting landmark?",
+  "漢江での待ち合わせは岸と入口のピンを共有。",
+  "汉江见面先说哪一岸，再发入口定位。",
+  "漢江見面先說哪一岸，再傳入口定位。",
+  "HanRiver"
+ ],
+ [
   "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
   "https://images.pexels.com/photos/31788516/pexels-photo-31788516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
   "Little forest 작은 숲",
@@ -591,6 +679,11 @@ async function recover(){
   return true
  }
  if(!state.trackFix2){state.cursor=0;state.trackFix2=true;for(const [k,v] of Object.entries(state.attempts))if(k.startsWith('video ')&&v.reason==='Request failed with status code 404')v.at=0}
+ if(!state.reviewRevision3){
+   state.reviewRevision3=true
+   state.cursor=0
+   for(const [k,v] of Object.entries(state.attempts))if(k.startsWith('video ')&&/hook failed|reaction failed|후킹/.test(v.reason))v.at=0
+ }
  let tried=0
  for(let i=0;i<videoCandidates.length&&tried<5&&Date.now()<until;i++){
   const entry=videoCandidates[state.cursor++%videoCandidates.length]
