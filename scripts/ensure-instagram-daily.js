@@ -127,12 +127,12 @@ async function recoverBatch(video) {
  const {nextFacebookLinkVariant,FB_LINK_CAMPAIGN,FB_COMMENT_CTA}=require('../lib/scheduler/queue_topic')
  const drafts=video?{
  instagram:"Which Busan ticket gets you the little red cabin above the sea? 🚡\n\nWatch the rail under the cabin. That raised track belongs to the Sky Capsule. Choose Mipo (미포) or Cheongsapo (청사포) as your starting point when you book. The Beach Train runs down below.\n\nSave the two station names. Search “Blueline Park” via the link in our bio for booking tips.",
- facebook:"Booking Busan’s Beach Train for a ride in this little cabin?\n\nLook under the red cabin as it passes. The elevated rail is the giveaway. For that view, book the Sky Capsule between Mipo (미포) and Cheongsapo (청사포). The Beach Train uses the lower track and continues to Songjeong."
+ facebook:"Booking Busan’s Beach Train for a ride in this little cabin?\n\nLook under the red cabin as it passes. The elevated rail is the giveaway. For that view, book the Sky Capsule between Mipo (미포) and Cheongsapo (청사포). The Beach Train uses the lower track and continues to Songjeong. Send this to whoever is booking your Busan tickets so you both pick the same ride."
  }:{
  threads:"In Gyeongju, can you walk straight from the KTX platform to the royal tombs?\n\nThe station is outside the historic center. Take a city bus into town and start at Daereungwon (대릉원). From the grassy mounds, walk to Cheomseongdae (첨성대), the stone observatory in the photo. Save both Korean names for your map.",
- bluesky:"Gyeongju by KTX? Bus into town, then walk from the tombs to the stone observatory.\n대릉원 → 첨성대",
- mastodon:"Where does the walk to Gyeongju’s stone observatory start?\n\nTake a bus from the KTX station into town. Explore the royal tombs at Daereungwon, then walk to Cheomseongdae. Map pins: 대릉원 → 첨성대.",
- tumblr:"Why is there a stone tower beside Gyeongju’s grassy tombs?\n\nIt’s Cheomseongdae, an observatory from the Silla period. To see both on foot, take a bus from the KTX station into town. Start among the royal burial mounds of Daereungwon and walk over to the tower. Save 대릉원 and 첨성대 in your map app."
+ bluesky:"Walk from Gyeongju KTX to the tombs? Take a bus into town first. Save this walk: 대릉원 → 첨성대",
+ mastodon:"Where does the walk to Gyeongju’s stone observatory start?\n\nTake a bus from the KTX station into town. Explore the royal tombs at Daereungwon, then walk to Cheomseongdae. Save these map pins for the walk: 대릉원 → 첨성대.",
+ tumblr:"What’s the stone tower near Gyeongju’s royal tombs?\n\nIt’s Cheomseongdae, an observatory from the Silla period. To see both on foot, take a bus from the KTX station into town. Start among the royal burial mounds of Daereungwon and walk over to the tower. Save 대릉원 and 첨성대 in your map app."
  }
  const q=loadQueue()
  if(isUsed(video?r.getRecentVideoUrls():r.getRecentImageUrls(),source)||q.some(x=>x.sourceVideoUrl===source||x.sourceImageUrls?.includes(source))) throw Error('already used')
