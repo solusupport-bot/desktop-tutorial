@@ -324,9 +324,34 @@
       "at": 1797447147607,
       "count": 1,
       "reason": "cut rejected"
+    },
+    "video Seasonal packing & weather tips https://videos.pexels.com/video-files/40575605/17337194_1920_1080_24fps.mp4": {
+      "at": 1797451081907,
+      "count": 1,
+      "reason": "unsuitable scene or incomplete languages"
+    },
+    "video Learning to read Hangul in a weekend — and why romanized signs still confuse you https://videos.pexels.com/video-files/29233121/12616330_3840_2160_24fps.mp4": {
+      "at": 1797451084328,
+      "count": 1,
+      "reason": "source check failed"
+    },
+    "video Hailing a taxi in Korea: Kakao T vs. street taxis vs. airport 'deluxe' cabs https://videos.pexels.com/video-files/31727227/13518324_1920_1080_30fps.mp4": {
+      "at": 1797451111738,
+      "count": 1,
+      "reason": "source check failed"
+    },
+    "video Tax refund (Tax Free) shopping https://videos.pexels.com/video-files/37600923/15937600_1920_1080_60fps.mp4": {
+      "at": 1797451121842,
+      "count": 1,
+      "reason": "source check failed"
+    },
+    "video Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish https://videos.pexels.com/video-files/39044463/16614575_3840_2160_25fps.mp4": {
+      "at": 1797451173665,
+      "count": 1,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: instagram: payoff failed because the rest does not elaborate on the two‑portion minimum rule promised in the hook (\"Avoid the disappointment of being turned away by ordering only one serving since mo"
     }
   },
-  "cursor": 34,
+  "cursor": 39,
   "unfilled": {
     "threads": 3,
     "bluesky": 3,
@@ -335,22 +360,22 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-16T18:52:27.701Z",
+  "updatedAt": "2026-12-16T19:59:33.725Z",
   "channels": {
     "threads": {
       "goal": 10,
       "confirmed": [
-        "18094057577312211"
+        "18094057577312211",
+        "18105193982559135"
       ],
       "waiting": [
-        "36acbe9d-a889-44a1-9a60-fb5a93048688",
         "2b89809d-06b9-4e50-9f27-40ddd269a8db",
         "635ee4ef-58fa-41aa-b26f-56a23b0a5c5c",
         "2ba1cfc4-8cb0-43f3-af05-d953a0d1d71e",
         "ab1224cd-1f8e-492e-9e64-08ff6d55194a",
         "dca291ed-44f5-46e5-b182-fcd813aacd02"
       ],
-      "remaining": 9,
+      "remaining": 8,
       "unfilled": 3
     },
     "bluesky": {
@@ -388,17 +413,17 @@
     "tumblr": {
       "goal": 8,
       "confirmed": [
-        "836176879391326208"
+        "836176879391326208",
+        "836187803135131648"
       ],
       "waiting": [
-        "3d91aaab-521e-4a94-b14d-ed35f4d0785f",
         "8b9bd800-ccd2-42cd-854f-4ef3e59ba531",
         "9a401fb6-7e62-4ded-87ec-94df0a6a2363",
         "c7d2b65d-da1c-4068-9b9a-78bac8043299",
         "299b7e8f-71ef-403f-8d69-3106d039662d",
         "690c5dbe-ba0e-4a67-a8d4-214d375ba1f8"
       ],
-      "remaining": 7,
+      "remaining": 6,
       "unfilled": 1
     },
     "instagram": {
