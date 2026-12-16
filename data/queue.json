@@ -82535,7 +82535,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-16T16:42:55.612Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:42:55.645Z",
     "approved": true,
@@ -82554,7 +82554,8 @@
       "checkedAt": "2026-12-16T16:42:52.781Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "49925548059/1"
   },
   {
     "id": "dc4e89e8-48b8-4514-939a-76ac19a12acc",
@@ -82645,7 +82646,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T20:41:27.824Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:42:55.875Z",
     "approved": true,
@@ -82664,7 +82665,8 @@
       "checkedAt": "2026-12-16T16:42:52.781Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "49925548059/1"
   },
   {
     "id": "635ee4ef-58fa-41aa-b26f-56a23b0a5c5c",
