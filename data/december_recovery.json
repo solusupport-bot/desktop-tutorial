@@ -374,9 +374,14 @@
       "at": 1797456362582,
       "count": 1,
       "reason": "source check failed"
+    },
+    "video Bukchon Hanok Village https://videos.pexels.com/video-files/34267134/14518858_3840_2160_60fps.mp4": {
+      "at": 1797463046896,
+      "count": 1,
+      "reason": "source check failed"
     }
   },
-  "cursor": 44,
+  "cursor": 89,
   "unfilled": {
     "threads": 3,
     "bluesky": 3,
@@ -385,22 +390,22 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-16T21:26:02.635Z",
+  "updatedAt": "2026-12-16T23:17:26.964Z",
   "channels": {
     "threads": {
       "goal": 10,
       "confirmed": [
         "18094057577312211",
-        "18105193982559135"
+        "18105193982559135",
+        "18125751416288335"
       ],
       "waiting": [
-        "2b89809d-06b9-4e50-9f27-40ddd269a8db",
         "635ee4ef-58fa-41aa-b26f-56a23b0a5c5c",
         "2ba1cfc4-8cb0-43f3-af05-d953a0d1d71e",
         "ab1224cd-1f8e-492e-9e64-08ff6d55194a",
         "dca291ed-44f5-46e5-b182-fcd813aacd02"
       ],
-      "remaining": 8,
+      "remaining": 7,
       "unfilled": 3
     },
     "bluesky": {
@@ -439,16 +444,16 @@
       "goal": 8,
       "confirmed": [
         "836176879391326208",
-        "836187803135131648"
+        "836187803135131648",
+        "836199126964355072"
       ],
       "waiting": [
-        "8b9bd800-ccd2-42cd-854f-4ef3e59ba531",
         "9a401fb6-7e62-4ded-87ec-94df0a6a2363",
         "c7d2b65d-da1c-4068-9b9a-78bac8043299",
         "299b7e8f-71ef-403f-8d69-3106d039662d",
         "690c5dbe-ba0e-4a67-a8d4-214d375ba1f8"
       ],
-      "remaining": 6,
+      "remaining": 5,
       "unfilled": 1
     },
     "instagram": {
