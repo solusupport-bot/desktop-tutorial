@@ -82002,11 +82002,17 @@
     "videoUrl": "https://landinkorea.com/sns-media/videos/1796867974119-instagram.mp4",
     "sourceVideoUrl": "https://cdn.pixabay.com/video/2022/07/26/125512-733814396_large.mp4",
     "videoAttribution": "Pixabay",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "instagram": {
+        "error": "Video held before upload: The samples show a static street scene with passing cars and no visible bus, color codes, or boarding actions, failing to demonstrate any part of the topic.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1796867974119-instagram.mp4"
+      }
+    },
     "approved": true,
     "createdAt": "2026-12-16T14:28:28.677Z",
-    "scheduledAt": "2026-12-16T14:28:28.677Z"
+    "scheduledAt": "2026-12-16T14:28:28.677Z",
+    "processedAt": "2026-12-16T14:28:40.732Z"
   },
   {
     "id": "51c3f836-dd6b-44ed-aea7-f1e974447a53",
@@ -82021,10 +82027,16 @@
     "videoUrl": "https://landinkorea.com/sns-media/videos/1795068445713-instagram.mp4",
     "sourceVideoUrl": "https://cdn.pixabay.com/video/2023/11/03/187690-881035356_large.mp4",
     "videoAttribution": "Pixabay",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "facebook": {
+        "error": "Video held before upload: The footage shows an alleyway that does not resemble the traditional culture street of Insadong, and the closing samples show people walking in a generic alley rather than reaching a specific destination or gallery.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1795068445713-instagram.mp4"
+      }
+    },
     "approved": true,
     "createdAt": "2026-12-16T14:28:28.680Z",
-    "scheduledAt": "2026-12-16T14:28:28.680Z"
+    "scheduledAt": "2026-12-16T14:28:28.680Z",
+    "processedAt": "2026-12-16T14:28:46.814Z"
   }
 ]
