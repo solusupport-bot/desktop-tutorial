@@ -126,8 +126,8 @@ async function recoverBatch(video) {
  const {withUtm,getBlogLinkForTopic}=require('../lib/ingestion/topic_blog_links')
  const {nextFacebookLinkVariant,FB_LINK_CAMPAIGN,FB_COMMENT_CTA}=require('../lib/scheduler/queue_topic')
  const drafts=video?{
- instagram:"Which Busan ride comes into view on this elevated rail?\n\nWatch the rail under the cabin. The red cabin you see at the end is the Sky Capsule. Choose Mipo (미포) or Cheongsapo (청사포) as your starting point when you book. The Beach Train runs down below.\n\nSave the two station names. Search “Blueline Park” via the link in our bio for booking tips.",
- facebook:"Is that the Beach Train coming into view over the water in Busan?\n\nLook under the red cabin as it passes. The elevated rail is the giveaway. The red cabin is the Sky Capsule, which runs between Mipo (미포) and Cheongsapo (청사포). The Beach Train uses the lower track and continues to Songjeong. Send this to whoever is booking your Busan tickets so you both pick the same ride."
+ instagram:"Is that the Beach Train rolling into view in Busan?\n\nLook at the little red cabin as it comes in from the right. See the white circle with 03 on the front? You’re looking at a Sky Capsule on the raised rail above the sea.\n\nSave this clip as a visual reference for your Busan trip. Blueline Park guide via the link in our bio.",
+ facebook:"Can you tell which Busan ride this is before the red cabin comes fully into view?\n\nIt’s the Sky Capsule. Watch the front of the cabin slide past the skyline. The white circle on the red panel reads 03, and the whole cabin rides above the waterline on an elevated track.\n\nSend this clip to your travel partner and see who spots the number first."
  }:{
  threads:"In Gyeongju, can you walk straight from the KTX platform to the royal tombs?\n\nThe station is outside the historic center. Take a city bus into town and start at Daereungwon (대릉원). From the grassy mounds, walk to Cheomseongdae (첨성대), the stone observatory in the photo. Save both Korean names for your map.",
  bluesky:"Walk from Gyeongju KTX to the tombs? Take a bus into town first. Save this walk: 대릉원 → 첨성대",
@@ -165,7 +165,7 @@ async function recoverBatch(video) {
  for(const [p,en] of Object.entries(drafts)){
  const fb=p==='facebook',v=fb?nextFacebookLinkVariant():null
  const blogUrl=withUtm(base,p,fb?FB_LINK_CAMPAIGN[v]:undefined)
- const more=video?'🇯🇵 釜山で赤い小さな車両に乗るなら、高架を走るスカイカプセルを予約。尾浦と青沙浦を結びます。海辺列車は下の線路を走ります。\n\n🇨🇳 想坐画面里的红色小车？选釜山尾浦和青沙浦之间的天空胶囊列车。海岸列车走下方的轨道。\n\n🇹🇼 想搭畫面中的紅色小車？請預訂釜山尾浦與青沙浦之間的天空膠囊列車。海岸列車走下方的軌道。':p==='bluesky'?'🇯🇵 市内へバスで。大陵苑から瞻星台へ歩く。\n🇨🇳 乘巴士进城，从大陵苑步行至瞻星台。\n🇹🇼 搭公車進城，從大陵苑步行到瞻星臺。':'🇯🇵 慶州駅から市内へはバスで。大陵苑の古墳を見てから、写真の石造りの天文台「瞻星台」まで歩けます。\n\n🇨🇳 从庆州站乘公交车进城，逛完大陵苑的古墓群，再步行到照片里的石砌天文台瞻星台。\n\n🇹🇼 從慶州站搭公車進市區，逛完大陵苑的古墓群，再步行到照片裡的石造天文臺瞻星臺。'
+ const more=video?'🇯🇵 釜山の海を背景に右から現れる赤い車両はスカイカプセル。正面の白い丸に「03」と書かれています。\n\n🇨🇳 釜山海边，从右侧驶来的红色小车是天空胶囊列车。车头白色圆圈里写着“03”。\n\n🇹🇼 釜山海邊，從右側駛來的紅色小車是天空膠囊列車。車頭白色圓圈裡寫著「03」。':p==='bluesky'?'🇯🇵 市内へバスで。大陵苑から瞻星台へ歩く。\n🇨🇳 乘巴士进城，从大陵苑步行至瞻星台。\n🇹🇼 搭公車進城，從大陵苑步行到瞻星臺。':'🇯🇵 慶州駅から市内へはバスで。大陵苑の古墳を見てから、写真の石造りの天文台「瞻星台」まで歩けます。\n\n🇨🇳 从庆州站乘公交车进城，逛完大陵苑的古墓群，再步行到照片里的石砌天文台瞻星台。\n\n🇹🇼 從慶州站搭公車進市區，逛完大陵苑的古墓群，再步行到照片裡的石造天文臺瞻星臺。'
  const text=[en,fb?(v==='comment'?FB_COMMENT_CTA:'📖 Full guide: '+blogUrl):'',more,credit,video?'#Busan #SkyCapsule #Haeundae #KoreaTravel':p==='bluesky'?'#Gyeongju':'#Gyeongju #Cheomseongdae #KoreaTravel'].filter(Boolean).join('\n\n')
  const post=addPost({...media,topic,platforms:[p],qualityGate:gate,text,blogUrl,...(fb?{linkVariant:v,...(v==='comment'?{firstComment:'📖 Full guide: '+blogUrl}:{})}:{})})
  console.log('remake queued',p,post.id)
