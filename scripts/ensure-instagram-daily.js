@@ -117,7 +117,16 @@ const main = async () => {
   if (after.coverage < TARGET_PER_DAY) log.warn('[instagram] 당일 부족 ' + (TARGET_PER_DAY - after.coverage) + '건');
 };
 
-main().then(() => process.exit(0)).catch((err) => {
+async function runBackfill() {
+  try {
+    await require('./recover-december').recover()
+  } catch(err) {
+    log.warn('December recovery interrupted: ' + err.message)
+  }
+  await main()
+}
+
+runBackfill().then(() => process.exit(0)).catch((err) => {
   log.err(`Instagram 하루 목표 보충 실패: ${err.message}`);
   process.exit(1);
 });
