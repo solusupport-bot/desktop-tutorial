@@ -82260,5 +82260,453 @@
         "rejectedCut": "https://landinkorea.com/sns-media/videos/1797433496113-instagram.mp4"
       }
     ]
+  },
+  {
+    "id": "aeebf8ea-26b4-440c-bb06-97fd88cfd6aa",
+    "text": "Does a Jeju tangerine picking ticket cover the whole bag?\nNot always. Some farms charge extra by weight. Save this question for the farm gate: 몇 킬로까지 포함돼요? (How many kilos are included?)\n\n🇯🇵 済州のみかん狩りは持ち帰れる重さを先に確認。\n\n🇨🇳 济州摘橘子，先问能带走多少斤，超量是否另收费。\n\n🇹🇼 濟州採橘子，先問可帶走幾公斤、超重如何計費。\n📷 Little forest 작은 숲 / Pexels\n#Jeju",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439286672-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439286672-v0-0.jpg"
+    ],
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-16T16:41:27.707Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:41:27.740Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
+    "blogUrl": "https://landinkorea.com/posts/korea-jeju-winter-tangerine-picking-season-dates-how-farms-measure-your-haul-and-which-varieties-to-expect.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/31788516/pexels-photo-31788516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제의 '수확 측정 방법'과 직접 관련된 내용이며 문장도 자연스럽고 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:41:25.556Z",
+      "pattern": "B"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "86ada9d9-38d4-44ea-a761-d33ee029d224",
+    "text": "Does a Jeju tangerine picking ticket cover the whole bag?\n\nNot always. Some farms charge extra by weight. Save this question for the farm gate: 몇 킬로까지 포함돼요? (How many kilos are included?)\n\n🇯🇵 済州のみかん狩りは持ち帰れる重さを先に確認。\n\n🇨🇳 济州摘橘子，先问能带走多少斤，超量是否另收费。\n\n🇹🇼 濟州採橘子，先問可帶走幾公斤、超重如何計費。\n📷 Little forest 작은 숲 / Pexels\n#Jeju #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439286672-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439286672-v0-0.jpg"
+    ],
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-16T16:41:27.766Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:41:27.798Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
+    "blogUrl": "https://landinkorea.com/posts/korea-jeju-winter-tangerine-picking-season-dates-how-farms-measure-your-haul-and-which-varieties-to-expect.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/31788516/pexels-photo-31788516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제의 '수확 측정 방법'과 직접 관련된 내용이며 문장도 자연스럽고 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:41:25.556Z",
+      "pattern": "B"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "1b24e0bc-45af-46fd-bb05-9ae58fb44c86",
+    "text": "Does a Jeju tangerine picking ticket cover the whole bag?\n\nNot always. Some farms charge extra by weight. Save this question for the farm gate: 몇 킬로까지 포함돼요? (How many kilos are included?)\n\n🇯🇵 済州のみかん狩りは持ち帰れる重さを先に確認。\n\n🇨🇳 济州摘橘子，先问能带走多少斤，超量是否另收费。\n\n🇹🇼 濟州採橘子，先問可帶走幾公斤、超重如何計費。\n📷 Little forest 작은 숲 / Pexels\n#Jeju #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439286672-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439286672-v0-0.jpg"
+    ],
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-16T16:41:27.824Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:41:27.855Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
+    "blogUrl": "https://landinkorea.com/posts/korea-jeju-winter-tangerine-picking-season-dates-how-farms-measure-your-haul-and-which-varieties-to-expect.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/31788516/pexels-photo-31788516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제의 '수확 측정 방법'과 직접 관련된 내용이며 문장도 자연스럽고 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:41:25.556Z",
+      "pattern": "B"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "d9b03970-67f7-4e31-a2ef-eaf9f3f227a1",
+    "text": "Does arriving at Dongdaemun at night guarantee the shop is open?\nDDP exhibitions and fashion malls keep separate hours. Save the building name and check its retail hours before riding over.\n\n🇯🇵 東大門の展示と服飾ビルは営業時間が別です。小売の時間を確認。\n\n🇨🇳 东大门展览和商场营业时间不同，先查零售时段。\n\n🇹🇼 東大門展覽和商場營業時間不同，先查零售時段。\n📷 Kiki Firmansyah / Pexels\n#Dongdaemun",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439294172-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439294172-v0-0.jpg"
+    ],
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-16T18:11:27.707Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:42:50.931Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
+    "blogUrl": "https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/41544041/pexels-photo-41544041.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 유용하다",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:41:32.215Z",
+      "pattern": "O"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "e321af20-3292-485f-9930-5527de1738d7",
+    "text": "Does arriving at Dongdaemun at night guarantee the shop is open?\n\nDDP exhibitions and fashion malls keep separate hours. Save the building name and check its retail hours before riding over.\n\n🇯🇵 東大門の展示と服飾ビルは営業時間が別です。小売の時間を確認。\n\n🇨🇳 东大门展览和商场营业时间不同，先查零售时段。\n\n🇹🇼 東大門展覽和商場營業時間不同，先查零售時段。\n📷 Kiki Firmansyah / Pexels\n#Dongdaemun #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439294172-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439294172-v0-0.jpg"
+    ],
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-16T18:11:27.766Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:42:51.035Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
+    "blogUrl": "https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/41544041/pexels-photo-41544041.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 유용하다",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:41:32.215Z",
+      "pattern": "O"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "3d91aaab-521e-4a94-b14d-ed35f4d0785f",
+    "text": "Does arriving at Dongdaemun at night guarantee the shop is open?\n\nDDP exhibitions and fashion malls keep separate hours. Save the building name and check its retail hours before riding over.\n\n🇯🇵 東大門の展示と服飾ビルは営業時間が別です。小売の時間を確認。\n\n🇨🇳 东大门展览和商场营业时间不同，先查零售时段。\n\n🇹🇼 東大門展覽和商場營業時間不同，先查零售時段。\n📷 Kiki Firmansyah / Pexels\n#Dongdaemun #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439294172-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439294172-v0-0.jpg"
+    ],
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-16T18:41:27.824Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:42:51.108Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
+    "blogUrl": "https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/41544041/pexels-photo-41544041.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 유용하다",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:41:32.215Z",
+      "pattern": "O"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "2b89809d-06b9-4e50-9f27-40ddd269a8db",
+    "text": "Which sailing should you check first for a Jeju day trip to Udo?\n\nCheck the last return sailing at the pier before boarding. Wind can change the timetable. Save a photo of the return board.\n\n🇯🇵 済州から牛島へ渡る前に帰りの最終便を確認。風で変更も。\n\n🇨🇳 济州去牛岛前拍下返程时刻表，大风可能影响船班。\n\n🇹🇼 濟州去牛島前拍下回程時刻表，強風可能影響船班。\n📷 nana liu / Pexels\n#JejuIsland #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439374728-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439374728-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-16T16:42:55.612Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:42:55.645Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Jeju Island",
+    "blogUrl": "https://landinkorea.com/posts/korea-jeju-island.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/34359550/pexels-photo-34359550.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "제주도와 우도 여행에 관련된 실용적인 안내이며 문장은 자연스럽고 사실에 과장 없음",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:42:52.781Z",
+      "pattern": "O"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "dc4e89e8-48b8-4514-939a-76ac19a12acc",
+    "text": "Which sailing should you check first for a Jeju day trip to Udo?\nCheck the last return sailing at the pier before boarding. Wind can change the timetable. Save a photo of the return board.\n\n🇯🇵 済州から牛島へ渡る前に帰りの最終便を確認。風で変更も。\n\n🇨🇳 济州去牛岛前拍下返程时刻表，大风可能影响船班。\n\n🇹🇼 濟州去牛島前拍下回程時刻表，強風可能影響船班。\n📷 nana liu / Pexels\n#JejuIsland",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439374728-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439374728-v0-0.jpg"
+    ],
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-16T19:41:27.707Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:42:55.726Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Jeju Island",
+    "blogUrl": "https://landinkorea.com/posts/korea-jeju-island.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/34359550/pexels-photo-34359550.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "제주도와 우도 여행에 관련된 실용적인 안내이며 문장은 자연스럽고 사실에 과장 없음",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:42:52.781Z",
+      "pattern": "O"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "1b00a386-d509-4582-879e-cd2cd55b48a8",
+    "text": "Which sailing should you check first for a Jeju day trip to Udo?\n\nCheck the last return sailing at the pier before boarding. Wind can change the timetable. Save a photo of the return board.\n\n🇯🇵 済州から牛島へ渡る前に帰りの最終便を確認。風で変更も。\n\n🇨🇳 济州去牛岛前拍下返程时刻表，大风可能影响船班。\n\n🇹🇼 濟州去牛島前拍下回程時刻表，強風可能影響船班。\n📷 nana liu / Pexels\n#JejuIsland #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439374728-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439374728-v0-0.jpg"
+    ],
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-16T19:41:27.766Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:42:55.802Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Jeju Island",
+    "blogUrl": "https://landinkorea.com/posts/korea-jeju-island.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/34359550/pexels-photo-34359550.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "제주도와 우도 여행에 관련된 실용적인 안내이며 문장은 자연스럽고 사실에 과장 없음",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:42:52.781Z",
+      "pattern": "O"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "8b9bd800-ccd2-42cd-854f-4ef3e59ba531",
+    "text": "Which sailing should you check first for a Jeju day trip to Udo?\n\nCheck the last return sailing at the pier before boarding. Wind can change the timetable. Save a photo of the return board.\n\n🇯🇵 済州から牛島へ渡る前に帰りの最終便を確認。風で変更も。\n\n🇨🇳 济州去牛岛前拍下返程时刻表，大风可能影响船班。\n\n🇹🇼 濟州去牛島前拍下回程時刻表，強風可能影響船班。\n📷 nana liu / Pexels\n#JejuIsland #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439374728-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439374728-v0-0.jpg"
+    ],
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-16T20:41:27.824Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:42:55.875Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Jeju Island",
+    "blogUrl": "https://landinkorea.com/posts/korea-jeju-island.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/34359550/pexels-photo-34359550.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "제주도와 우도 여행에 관련된 실용적인 안내이며 문장은 자연스럽고 사실에 과장 없음",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:42:52.781Z",
+      "pattern": "O"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "635ee4ef-58fa-41aa-b26f-56a23b0a5c5c",
+    "text": "Why does a Korean food delivery app stop at phone verification?\n\nSome apps require a verified Korean phone number. A data-only eSIM cannot receive that text. Save this fallback: ask your hotel if it can help place an order.\n\n🇯🇵 データ専用eSIMでは認証SMSを受け取れません。ホテルで注文の相談を。\n\n🇨🇳 纯流量卡无法收验证短信，可问酒店能否帮忙点餐。\n\n🇹🇼 純上網卡收不到驗證簡訊，可問飯店能否協助訂餐。\n📷 cityintake / Pexels\n#KoreaTravel #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439378760-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439378760-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-16T19:12:55.612Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:44:15.522Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
+    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/13679460/pexels-photo-13679460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant to the topic, well‑formed, and offers a useful travel tip about phone verification on Korean food‑delivery apps.",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:42:57.116Z",
+      "pattern": "D"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "4d6428cd-6e8d-407a-b2e2-a72182237246",
+    "text": "Why does a Korean food delivery app stop at phone verification?\nSome apps require a verified Korean phone number. A data-only eSIM cannot receive that text. Save this fallback: ask your hotel if it can help place an order.\n\n🇯🇵 データ専用eSIMでは認証SMSを受け取れません。ホテルで注文の相談を。\n\n🇨🇳 纯流量卡无法收验证短信，可问酒店能否帮忙点餐。\n\n🇹🇼 純上網卡收不到驗證簡訊，可問飯店能否協助訂餐。\n📷 cityintake / Pexels\n#KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439378760-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439378760-v0-0.jpg"
+    ],
+    "platforms": [
+      "bluesky"
+    ],
+    "scheduledAt": "2026-12-16T21:11:27.707Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:44:15.605Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
+    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/13679460/pexels-photo-13679460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant to the topic, well‑formed, and offers a useful travel tip about phone verification on Korean food‑delivery apps.",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:42:57.116Z",
+      "pattern": "D"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "1716fb00-f8b1-4d9c-9bf2-179f5aadb319",
+    "text": "Why does a Korean food delivery app stop at phone verification?\n\nSome apps require a verified Korean phone number. A data-only eSIM cannot receive that text. Save this fallback: ask your hotel if it can help place an order.\n\n🇯🇵 データ専用eSIMでは認証SMSを受け取れません。ホテルで注文の相談を。\n\n🇨🇳 纯流量卡无法收验证短信，可问酒店能否帮忙点餐。\n\n🇹🇼 純上網卡收不到驗證簡訊，可問飯店能否協助訂餐。\n📷 cityintake / Pexels\n#KoreaTravel #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439378760-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439378760-v0-0.jpg"
+    ],
+    "platforms": [
+      "mastodon"
+    ],
+    "scheduledAt": "2026-12-16T21:11:27.766Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:44:15.677Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
+    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/13679460/pexels-photo-13679460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant to the topic, well‑formed, and offers a useful travel tip about phone verification on Korean food‑delivery apps.",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:42:57.116Z",
+      "pattern": "D"
+    },
+    "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "9a401fb6-7e62-4ded-87ec-94df0a6a2363",
+    "text": "Why does a Korean food delivery app stop at phone verification?\n\nSome apps require a verified Korean phone number. A data-only eSIM cannot receive that text. Save this fallback: ask your hotel if it can help place an order.\n\n🇯🇵 データ専用eSIMでは認証SMSを受け取れません。ホテルで注文の相談を。\n\n🇨🇳 纯流量卡无法收验证短信，可问酒店能否帮忙点餐。\n\n🇹🇼 純上網卡收不到驗證簡訊，可問飯店能否協助訂餐。\n📷 cityintake / Pexels\n#KoreaTravel #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797439378760-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797439378760-v0-0.jpg"
+    ],
+    "platforms": [
+      "tumblr"
+    ],
+    "scheduledAt": "2026-12-16T22:41:27.824Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-16T16:44:15.749Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
+    "blogUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/13679460/pexels-photo-13679460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant to the topic, well‑formed, and offers a useful travel tip about phone verification on Korean food‑delivery apps.",
+      "model": "groq",
+      "checkedAt": "2026-12-16T16:42:57.116Z",
+      "pattern": "D"
+    },
+    "recoveryBatch": "2026-12-12..16"
   }
 ]
