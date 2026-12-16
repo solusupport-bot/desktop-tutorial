@@ -126,8 +126,8 @@ async function recoverBatch(video) {
  const {withUtm,getBlogLinkForTopic}=require('../lib/ingestion/topic_blog_links')
  const {nextFacebookLinkVariant,FB_LINK_CAMPAIGN,FB_COMMENT_CTA}=require('../lib/scheduler/queue_topic')
  const drafts=video?{
- instagram:"What number is on the red Sky Capsule in Busan?\n\nLook just below the front window. The close-up reveals 03 inside a white circle. Save this clip so you can compare the number on your own Sky Capsule at Blueline Park.",
- facebook:"Can you read the number on Busan’s red Sky Capsule before the close-up?\n\nThe close-up gives it away. Look for the white circle below the front window. It reads 03. What number did you ride in at Blueline Park?"
+ instagram:"What number is on the red Sky Capsule in Busan?\n\nLook just below the front window. The close-up reveals 03 inside a white circle. At Blueline Park, this is the Sky Capsule that runs between Mipo (미포) and Cheongsapo (청사포). Save those two station names for your map.",
+ facebook:"Can you read the number on Busan’s red Sky Capsule before the close-up?\n\nThe close-up gives it away. Look for the white circle below the front window. It reads 03. This is the Sky Capsule on the Mipo–Cheongsapo route at Blueline Park. What number was on yours?"
  }:{
  threads:"In Gyeongju, can you walk straight from the KTX platform to the royal tombs?\n\nThe station is outside the historic center. Take a city bus into town and start at Daereungwon (대릉원). From the grassy mounds, walk to Cheomseongdae (첨성대), the stone observatory in the photo. Save both Korean names for your map.",
  bluesky:"Walk from Gyeongju KTX to the tombs? Take a bus into town first. Save this walk: 대릉원 → 첨성대",
@@ -168,7 +168,7 @@ async function recoverBatch(video) {
  for(const [p,en] of Object.entries(drafts)){
  const fb=p==='facebook',v=fb?nextFacebookLinkVariant():null
  const blogUrl=withUtm(base,p,fb?FB_LINK_CAMPAIGN[v]:undefined)
- const more=video?'🇯🇵 釜山の海を背景に右から現れる赤い車両はスカイカプセル。正面の白い丸に「03」と書かれています。\n\n🇨🇳 釜山海边，从右侧驶来的红色小车是天空胶囊列车。车头白色圆圈里写着“03”。\n\n🇹🇼 釜山海邊，從右側駛來的紅色小車是天空膠囊列車。車頭白色圓圈裡寫著「03」。':p==='bluesky'?'🇯🇵 市内へバスで。大陵苑から瞻星台へ歩く。\n🇨🇳 乘巴士进城，从大陵苑步行至瞻星台。\n🇹🇼 搭公車進城，從大陵苑步行到瞻星臺。':'🇯🇵 慶州駅から市内へはバスで。大陵苑の古墳を見てから、写真の石造りの天文台「瞻星台」まで歩けます。\n\n🇨🇳 从庆州站乘公交车进城，逛完大陵苑的古墓群，再步行到照片里的石砌天文台瞻星台。\n\n🇹🇼 從慶州站搭公車進市區，逛完大陵苑的古墓群，再步行到照片裡的石造天文臺瞻星臺。'
+ const more=video?'🇯🇵 釜山の海を背景に右から現れる赤い車両はスカイカプセル。正面の白い丸に「03」と書かれています。尾浦と青沙浦を結ぶ路線です。\n\n🇨🇳 釜山海边，从右侧驶来的红色小车是天空胶囊列车。车头白色圆圈里写着“03”。这条线连接尾浦和青沙浦。\n\n🇹🇼 釜山海邊，從右側駛來的紅色小車是天空膠囊列車。車頭白色圓圈裡寫著「03」。這條路線連接尾浦與青沙浦。':p==='bluesky'?'🇯🇵 市内へバスで。大陵苑から瞻星台へ歩く。\n🇨🇳 乘巴士进城，从大陵苑步行至瞻星台。\n🇹🇼 搭公車進城，從大陵苑步行到瞻星臺。':'🇯🇵 慶州駅から市内へはバスで。大陵苑の古墳を見てから、写真の石造りの天文台「瞻星台」まで歩けます。\n\n🇨🇳 从庆州站乘公交车进城，逛完大陵苑的古墓群，再步行到照片里的石砌天文台瞻星台。\n\n🇹🇼 從慶州站搭公車進市區，逛完大陵苑的古墓群，再步行到照片裡的石造天文臺瞻星臺。'
  const text=[en,fb?(v==='comment'?FB_COMMENT_CTA:'📖 Full guide: '+blogUrl):'',more,credit,video?'#Busan #SkyCapsule #Haeundae #KoreaTravel':p==='bluesky'?'#Gyeongju':'#Gyeongju #Cheomseongdae #KoreaTravel'].filter(Boolean).join('\n\n')
  const post=addPost({...media,topic,platforms:[p],qualityGate:gate,text,blogUrl,...(fb?{linkVariant:v,...(v==='comment'?{firstComment:'📖 Full guide: '+blogUrl}:{})}:{})})
  console.log('remake queued',p,post.id)
