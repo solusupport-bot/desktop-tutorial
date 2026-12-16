@@ -80891,7 +80891,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T01:27:32.600Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-14T15:27:33.899Z",
     "approved": true,
@@ -81683,7 +81683,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T07:21:46.749Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-16T03:28:41.716Z",
     "approved": true,
@@ -81701,7 +81701,8 @@
       "checkedAt": "2026-12-16T03:28:31.088Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "967f4f63-bce9-4382-a1dd-f3062ada7f67",
