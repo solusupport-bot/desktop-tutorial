@@ -81464,8 +81464,15 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T16:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18107514224036118",
+        "linkReplyId": "18107635418659796",
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-hallasan-summit-hike-reserving-seongpanak-or-gwaneumsa-winter-cut-off-times-and-the-trails-that-need-no-booking.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-15T09:54:56.221Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81484,7 +81491,8 @@
       "checkedAt": "2026-12-15T09:54:51.801Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hallasan-summit-hike-reserving-seongpanak-or-gwaneumsa-winter-cut-off-times-and-the-trails-that-need-no-booking.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hallasan-summit-hike-reserving-seongpanak-or-gwaneumsa-winter-cut-off-times-and-the-trails-that-need-no-booking.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T12:54:30.030Z"
   },
   {
     "id": "68fef1c1-e051-4329-ac3f-9fdaac43eed8",
