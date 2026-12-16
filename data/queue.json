@@ -82081,8 +82081,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-16T14:44:56.005Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4s7nq2kvk2x",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4s7nq2kvk2x"
+      }
+    },
     "createdAt": "2026-12-16T14:44:56.005Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82099,7 +82104,8 @@
       "checkedAt": "2026-12-16T14:44:53.174Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T14:51:03.884Z"
   },
   {
     "id": "3e2a90f0-cb74-471a-abfc-1410c303e37c",
@@ -82112,8 +82118,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-16T14:44:56.044Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117796547307925258",
+        "url": "https://mastodon.social/@landinkorea/117796547307925258"
+      }
+    },
     "createdAt": "2026-12-16T14:44:56.044Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82130,7 +82141,8 @@
       "checkedAt": "2026-12-16T14:44:53.174Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T14:51:12.263Z"
   },
   {
     "id": "1ffe11d8-593f-4f4c-97b5-5ea3747c8f16",
@@ -82143,8 +82155,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T14:44:56.083Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836168763202240512",
+        "url": "https://landinkorea.tumblr.com/post/836168763202240512"
+      }
+    },
     "createdAt": "2026-12-16T14:44:56.083Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82161,6 +82178,7 @@
       "checkedAt": "2026-12-16T14:44:53.174Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T14:51:13.897Z"
   }
 ]
