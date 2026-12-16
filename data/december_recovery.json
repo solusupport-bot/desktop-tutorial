@@ -274,9 +274,34 @@
       "at": 1797440478853,
       "count": 1,
       "reason": "source check failed"
+    },
+    "video Korean winter street food: bungeoppang, hotteok, and where the stalls went https://videos.pexels.com/video-files/40352939/17241136_3840_2160_24fps.mp4": {
+      "at": 1797445483762,
+      "count": 1,
+      "reason": "unavailable guide"
+    },
+    "video War Memorial of Korea: free entry, Monday closure, the Korean War Room, and the outdoor tank yard near Samgakji https://videos.pexels.com/video-files/13301938/13301938-hd_1920_1080_30fps.mp4": {
+      "at": 1797445487823,
+      "count": 1,
+      "reason": "source check failed"
+    },
+    "video Airport transfer options https://videos.pexels.com/video-files/37723628/15998741_1920_1080_30fps.mp4": {
+      "at": 1797445509553,
+      "count": 1,
+      "reason": "unsuitable scene or incomplete languages"
+    },
+    "video Unmanned kiosk ordering in Korea: why humans are disappearing from the counter https://videos.pexels.com/video-files/41143102/17620181_1920_1080_30fps.mp4": {
+      "at": 1797445513076,
+      "count": 1,
+      "reason": "source check failed"
+    },
+    "video Seoul subway details nobody tells you: exit numbers, transfer walks, express trains, and the last train https://videos.pexels.com/video-files/41577293/17829420_2160_3840_60fps.mp4": {
+      "at": 1797445539739,
+      "count": 1,
+      "reason": "unsuitable scene or incomplete languages"
     }
   },
-  "cursor": 24,
+  "cursor": 29,
   "unfilled": {
     "threads": 3,
     "bluesky": 3,
@@ -285,7 +310,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-16T17:01:18.906Z",
+  "updatedAt": "2026-12-16T18:25:39.828Z",
   "channels": {
     "threads": {
       "goal": 10,
