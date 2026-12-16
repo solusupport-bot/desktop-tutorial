@@ -80328,8 +80328,14 @@
       "threads"
     ],
     "scheduledAt": "2026-12-14T05:24:23.598Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17919818916475248",
+        "linkReplyId": null,
+        "openingVariant": "question_v1"
+      }
+    },
     "createdAt": "2026-12-13T16:54:24.711Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -80349,8 +80355,7 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-war-memorial-of-korea-free-entry-monday-closure-the-korean-war-room-and-the-outdoor-tank-yard-near-samgakji.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-15T14:23:45.266Z"
+    "processedAt": "2026-12-16T08:21:16.315Z"
   },
   {
     "id": "6ad852af-93a6-45f9-9abd-0098a35350f6",
@@ -81942,8 +81947,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T06:38:07.687Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836144229664358400",
+        "url": "https://landinkorea.tumblr.com/post/836144229664358400"
+      }
+    },
     "createdAt": "2026-12-16T03:32:23.724Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81960,6 +81970,7 @@
       "checkedAt": "2026-12-16T03:32:05.131Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T08:21:16.868Z"
   }
 ]
