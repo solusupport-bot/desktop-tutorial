@@ -80767,8 +80767,14 @@
       "threads"
     ],
     "scheduledAt": "2026-12-14T16:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18132471406852253",
+        "linkReplyId": null,
+        "openingVariant": "question_v1"
+      }
+    },
     "createdAt": "2026-12-14T09:25:03.879Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -80788,8 +80794,7 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-daegu-day-trip-from-seoul-the-ktx-seomun-market-night-stalls-cheongna-hill-and-dongseong-ro.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-15T12:55:02.815Z"
+    "processedAt": "2026-12-16T05:22:16.629Z"
   },
   {
     "id": "543183e3-2545-46b9-a962-7b7a5998e8a8",
@@ -81867,8 +81872,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-16T04:10:12.581Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4r7up7c6b2t",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4r7up7c6b2t"
+      }
+    },
     "createdAt": "2026-12-16T03:32:23.585Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81885,7 +81895,8 @@
       "checkedAt": "2026-12-16T03:32:05.131Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T05:22:17.369Z"
   },
   {
     "id": "33ae7669-e130-4245-8800-985c884284e3",
@@ -81895,8 +81906,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-16T04:39:26.171Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117794310568039384",
+        "url": "https://mastodon.social/@landinkorea/117794310568039384"
+      }
+    },
     "createdAt": "2026-12-16T03:32:23.658Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81913,7 +81929,8 @@
       "checkedAt": "2026-12-16T03:32:05.131Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T05:22:20.745Z"
   },
   {
     "id": "8380fb84-3341-44f2-9450-89c9fe8c55af",
