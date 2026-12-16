@@ -299,9 +299,34 @@
       "at": 1797445539739,
       "count": 1,
       "reason": "unsuitable scene or incomplete languages"
+    },
+    "video Namdaemun Market https://videos.pexels.com/video-files/29078508/12566609_1920_1080_30fps.mp4": {
+      "at": 1797447086148,
+      "count": 1,
+      "reason": "source check failed"
+    },
+    "video Timing cherry blossoms and fall foliage in Korea without hitting peak crowds https://videos.pexels.com/video-files/40484976/17300483_1920_1080_30fps.mp4": {
+      "at": 1797447088525,
+      "count": 1,
+      "reason": "source check failed"
+    },
+    "video Domestic flights vs. KTX for Jeju and long-distance trips https://videos.pexels.com/video-files/37723664/15998739_1920_1080_30fps.mp4": {
+      "at": 1797447106785,
+      "count": 1,
+      "reason": "unsuitable scene or incomplete languages"
+    },
+    "video Seoul Winter Festival 2026: Cheonggyecheon lanterns, the Gwanghwamun market, and the Seoul Plaza ice rink https://videos.pexels.com/video-files/38462442/16333385_1920_1080_60fps.mp4": {
+      "at": 1797447110803,
+      "count": 1,
+      "reason": "source check failed"
+    },
+    "video Korean public holidays that disrupt travel plans https://videos.pexels.com/video-files/12263824/12263824-hd_1280_720_30fps.mp4": {
+      "at": 1797447147607,
+      "count": 1,
+      "reason": "cut rejected"
     }
   },
-  "cursor": 29,
+  "cursor": 34,
   "unfilled": {
     "threads": 3,
     "bluesky": 3,
@@ -310,7 +335,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-16T18:25:39.828Z",
+  "updatedAt": "2026-12-16T18:52:27.701Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -331,33 +356,33 @@
     "bluesky": {
       "goal": 10,
       "confirmed": [
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sgudsthi2z"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sgudsthi2z",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sn34lopv2t"
       ],
       "waiting": [
-        "d9b03970-67f7-4e31-a2ef-eaf9f3f227a1",
         "dc4e89e8-48b8-4514-939a-76ac19a12acc",
         "4d6428cd-6e8d-407a-b2e2-a72182237246",
         "46b904c0-2cc8-49ba-a106-3dfe761090cf",
         "ee55be19-ae82-4cd1-a573-44a3357c0be2",
         "735a3abf-4501-402a-8b36-00efff3cb3ca"
       ],
-      "remaining": 9,
+      "remaining": 8,
       "unfilled": 3
     },
     "mastodon": {
       "goal": 10,
       "confirmed": [
-        "117797054562145749"
+        "117797054562145749",
+        "117797491464453231"
       ],
       "waiting": [
-        "e321af20-3292-485f-9930-5527de1738d7",
         "1b00a386-d509-4582-879e-cd2cd55b48a8",
         "1716fb00-f8b1-4d9c-9bf2-179f5aadb319",
         "b6072409-5b78-4e41-a00f-ac2934ad8147",
         "f55fb77a-7a64-481f-bda4-66d503624c83",
         "4dfe9368-0291-4cd6-83cc-cc1e60927fdb"
       ],
-      "remaining": 9,
+      "remaining": 8,
       "unfilled": 3
     },
     "tumblr": {
