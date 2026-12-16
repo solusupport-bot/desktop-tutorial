@@ -82190,8 +82190,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-16T15:08:48.725Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "18006068739040794"
+      }
+    },
     "createdAt": "2026-12-16T15:08:48.725Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82208,7 +82212,8 @@
       "checkedAt": "2026-12-16T15:08:40.765Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=instagram&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=instagram&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T15:10:45.715Z"
   },
   {
     "id": "f074fee4-e3e3-4715-8219-ff18df547024",
@@ -82219,8 +82224,13 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-16T15:08:48.787Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "facebook": {
+        "error": "Video held before upload: peopleNecessary: The video progresses from a wide shot of the Sky Capsule approaching to a clear close-up of the red vehicle where the number '03' is legible in both closing samples.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1797433496113-instagram.mp4"
+      }
+    },
     "createdAt": "2026-12-16T15:08:48.787Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82239,6 +82249,7 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
-    "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment"
+    "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
+    "processedAt": "2026-12-16T15:10:50.420Z"
   }
 ]
