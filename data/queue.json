@@ -80984,8 +80984,15 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T11:24:35.403Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18119560078849081",
+        "linkReplyId": "18114221417525722",
+        "openingVariant": "situation_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-hwacheon-sancheoneo-ice-festival-ice-fishing-for-trout-dates-and-getting-there-from-seoul.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=situation_v1"
+      }
+    },
     "createdAt": "2026-12-14T22:54:36.061Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81004,7 +81011,8 @@
       "checkedAt": "2026-12-14T22:54:33.098Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hwacheon-sancheoneo-ice-festival-ice-fishing-for-trout-dates-and-getting-there-from-seoul.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hwacheon-sancheoneo-ice-festival-ice-fishing-for-trout-dates-and-getting-there-from-seoul.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T02:20:37.125Z"
   },
   {
     "id": "670b2768-6940-42bd-b437-b6d3076a0fc8",
@@ -81233,8 +81241,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-16T00:44:28.955Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4qvpuu7x42d",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4qvpuu7x42d"
+      }
+    },
     "createdAt": "2026-12-15T03:30:08.852Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81253,7 +81266,8 @@
       "checkedAt": "2026-12-15T03:29:00.595Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T02:20:38.167Z"
   },
   {
     "id": "06f4752d-bd87-4500-9bc7-45d1a4d78fd8",
@@ -81263,8 +81277,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-16T01:15:38.044Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117793596296910581",
+        "url": "https://mastodon.social/@landinkorea/117793596296910581"
+      }
+    },
     "createdAt": "2026-12-15T03:30:08.908Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81283,7 +81302,8 @@
       "checkedAt": "2026-12-15T03:29:00.595Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "processedAt": "2026-12-16T02:20:42.133Z"
   },
   {
     "id": "3dbfebe0-4ef4-41ff-a1a6-4859f3ae7f38",
