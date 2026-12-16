@@ -82061,8 +82061,26 @@
       "threads"
     ],
     "scheduledAt": "2026-12-16T14:44:55.960Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18105193982559135",
+        "linkReplyId": "18095672045501188",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "17946642408399754"
+          },
+          {
+            "part": 3,
+            "id": "18084775535729865"
+          }
+        ],
+        "expectedReplies": 2,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-16T14:44:55.960Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82080,7 +82098,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "49889896462/1"
+    "claimRun": "49889896462/1",
+    "processedAt": "2026-12-16T19:57:46.573Z"
   },
   {
     "id": "05b2590a-4156-4c10-b79f-6824cd15b6d5",
@@ -82477,8 +82496,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T18:41:27.824Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836187803135131648",
+        "url": "https://landinkorea.tumblr.com/post/836187803135131648"
+      }
+    },
     "createdAt": "2026-12-16T16:42:51.108Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82497,7 +82521,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "49889896462/1"
+    "claimRun": "49889896462/1",
+    "processedAt": "2026-12-16T19:53:51.821Z"
   },
   {
     "id": "2b89809d-06b9-4e50-9f27-40ddd269a8db",
