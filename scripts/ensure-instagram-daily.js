@@ -126,8 +126,8 @@ async function recoverBatch(video) {
  const {withUtm,getBlogLinkForTopic}=require('../lib/ingestion/topic_blog_links')
  const {nextFacebookLinkVariant,FB_LINK_CAMPAIGN,FB_COMMENT_CTA}=require('../lib/scheduler/queue_topic')
  const drafts=video?{
- instagram:"Is that the Beach Train rolling into view in Busan?\n\nLook at the little red cabin as it comes in from the right. See the white circle with 03 on the front? You’re looking at a Sky Capsule on the raised rail above the sea.\n\nSave this clip as a visual reference for your Busan trip. Blueline Park guide via the link in our bio.",
- facebook:"Can you tell which Busan ride this is before the red cabin comes fully into view?\n\nIt’s the Sky Capsule. Watch the front of the cabin slide past the skyline. The white circle on the red panel reads 03, and the whole cabin rides above the waterline on an elevated track.\n\nSend this clip to your travel partner and see who spots the number first."
+ instagram:"What number is on the red Sky Capsule in Busan?\n\nLook just below the front window. The close-up reveals 03 inside a white circle. Save this clip so you can compare the number on your own Sky Capsule at Blueline Park.",
+ facebook:"Can you read the number on Busan’s red Sky Capsule before the close-up?\n\nThe close-up gives it away. Look for the white circle below the front window. It reads 03. What number did you ride in at Blueline Park?"
  }:{
  threads:"In Gyeongju, can you walk straight from the KTX platform to the royal tombs?\n\nThe station is outside the historic center. Take a city bus into town and start at Daereungwon (대릉원). From the grassy mounds, walk to Cheomseongdae (첨성대), the stone observatory in the photo. Save both Korean names for your map.",
  bluesky:"Walk from Gyeongju KTX to the tombs? Take a bus into town first. Save this walk: 대릉원 → 첨성대",
@@ -146,7 +146,10 @@ async function recoverBatch(video) {
  let media,credit
  if(video){
  const music={url:'https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32',attribution:'Anima Pop - Save Me by Vienna In Love · Jamendo 665882 via Openverse · CC BY-SA · excerpt with fades'}
- const url='https://landinkorea.com/sns-media/videos/1797432695114-instagram.mp4'
+ const fs=require('fs'), dir=fs.mkdtempSync(require('os').tmpdir()+'/blueline-')
+ for(const [name,url] of [['clip',source],['audio',music.url]]) fs.writeFileSync(dir+'/'+name,(await require('axios').get(url,{responseType:'arraybuffer',timeout:50000})).data)
+ require('child_process').execFileSync('ffmpeg',['-v','error','-filter_complex_threads','1','-i',dir+'/clip','-i',dir+'/audio','-i','assets/logo-mark.png','-filter_complex','[0:v]split=2[start][detail];[start]trim=duration=3.15,setpts=1.52*PTS,fps=30,split=2[back][scene];[back]scale=360:640:force_original_aspect_ratio=increase,crop=360:640,gblur=sigma=29,eq=brightness=-0.15,scale=1080:1920,setsar=1[b];[scene]crop=2376:2160:162:0,scale=1080:982,setsar=1[sharp];[b][sharp]overlay=0:469[wide];[detail]trim=start=3.15:end=4.12,setpts=1.95*(PTS-STARTPTS),fps=30,crop=900:1600:max(0\\,470-350*t):430,scale=1080:1920,setsar=1[close];[wide][close]concat=n=2:v=1:a=0[v];[2:v]scale=160:-1[mark];[v][mark]overlay=55:215[out]','-map','[out]','-map','1:a:0','-t','6.56','-af','afade=t=in:d=0.25,afade=t=out:st=5.7:d=0.94','-c:a','aac','-b:a','160k','-c:v','libx264','-threads','3','-crf','17','-pix_fmt','yuv420p','-movflags','+faststart',dir+'/cut.mp4'])
+ const url=await require('../lib/publishing/media_host').uploadMediaFile(fs.readFileSync(dir+'/cut.mp4'),'videos/'+Date.now()+'-instagram.mp4')
  console.log('remake cut',url)
  const review=await require('../lib/media/video_storyboard').reviewTravelVideo(url,topic,drafts.instagram)
  if(!review.pass)throw Error(review.reason)
