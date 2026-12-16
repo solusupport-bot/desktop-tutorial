@@ -117,7 +117,71 @@ const main = async () => {
   if (after.coverage < TARGET_PER_DAY) log.warn('[instagram] 당일 부족 ' + (TARGET_PER_DAY - after.coverage) + '건');
 };
 
-main().then(() => process.exit(0)).catch((err) => {
+async function recoverBatch(video) {
+ const topic=["Gyeongju from Seoul: the KTX, the bus to Bulguksa, and which tombs to see first","Busan Blueline Park: Beach Train vs Sky Capsule fares, which stations to pair, booking windows, and the locker rules"][Number(video)]
+ const source=video?'https://videos.pexels.com/video-files/35003236/14829087_3840_2160_30fps.mp4':'https://images.pexels.com/photos/36285558/pexels-photo-36285558.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940'
+ const {loadQueue,addPost}=require('../lib/scheduler/queue')
+ const r=require('../lib/scheduler/topic_rotation')
+ const {verifyMedia,isUsed}=require('../lib/ingestion/media_guard')
+ const {withUtm,getBlogLinkForTopic}=require('../lib/ingestion/topic_blog_links')
+ const {nextFacebookLinkVariant,FB_LINK_CAMPAIGN,FB_COMMENT_CTA}=require('../lib/scheduler/queue_topic')
+ const drafts=video?{
+ instagram:"Which Busan ticket gets you the little red cabin above the sea? 🚡\n\nWatch the rail under the cabin. That raised track belongs to the Sky Capsule. Choose Mipo (미포) or Cheongsapo (청사포) as your starting point when you book. The Beach Train runs down below.\n\nSave the two station names. Search “Blueline Park” via the link in our bio for booking tips.",
+ facebook:"Booking Busan’s Beach Train for a ride in this little cabin?\n\nLook under the red cabin as it passes. The elevated rail is the giveaway. For that view, book the Sky Capsule between Mipo (미포) and Cheongsapo (청사포). The Beach Train uses the lower track and continues to Songjeong."
+ }:{
+ threads:"In Gyeongju, can you walk straight from the KTX platform to the royal tombs?\n\nThe station is outside the historic center. Take a city bus into town and start at Daereungwon (대릉원). From the grassy mounds, walk to Cheomseongdae (첨성대), the stone observatory in the photo. Save both Korean names for your map.",
+ bluesky:"Gyeongju by KTX? Bus into town, then walk from the tombs to the stone observatory.\n대릉원 → 첨성대",
+ mastodon:"Where does the walk to Gyeongju’s stone observatory start?\n\nTake a bus from the KTX station into town. Explore the royal tombs at Daereungwon, then walk to Cheomseongdae. Map pins: 대릉원 → 첨성대.",
+ tumblr:"Why is there a stone tower beside Gyeongju’s grassy tombs?\n\nIt’s Cheomseongdae, an observatory from the Silla period. To see both on foot, take a bus from the KTX station into town. Start among the royal burial mounds of Daereungwon and walk over to the tower. Save 대릉원 and 첨성대 in your map app."
+ }
+ const q=loadQueue()
+ if(isUsed(video?r.getRecentVideoUrls():r.getRecentImageUrls(),source)||q.some(x=>x.sourceVideoUrl===source||x.sourceImageUrls?.includes(source))) throw Error('already used')
+ for(const p of Object.keys(drafts)) if(q.some(x=>x.topic===topic&&x.platforms.includes(p)&&(['pending','publishing'].includes(x.status)||x.status==='published'&&Date.parse(x.processedAt||x.scheduledAt)>Date.now()-(video?30:7)*86400000))) throw Error('recent '+p)
+ const base=getBlogLinkForTopic(topic)
+ if(!base?.includes('/posts/')) throw Error('missing guide')
+ if(!await verifyMedia(source,topic,{isVideo:video})) throw Error('media rejected')
+ const gate=await require('../lib/scheduler/quality_gate').runPublishGates(topic,drafts,Object.values(drafts).join('\n'))
+ console.log('remake gate',video,JSON.stringify(gate))
+ if(!gate?.pass) throw Error('copy review unavailable or rejected')
+ let media,credit
+ if(video){
+ const item={source:topic,category:'attraction'}
+ const {findMusicForTopic}=require('../lib/media/topic_music')
+ const recent=r.getRecentMusicUrls()
+ const music=await findMusicForTopic(require('../lib/ingestion/jamendo_music').findMusic,item,recent)||await findMusicForTopic(require('../lib/ingestion/openverse_music').findMusic,item,recent)||await require('../lib/ingestion/instagram_sound_library').findMusic(null,recent)
+ if(!music?.url) throw Error('no track')
+ const fs=require('fs'), dir=fs.mkdtempSync(require('os').tmpdir()+'/blueline-')
+ for(const [name,url] of [['clip',source],['audio',music.url]]) fs.writeFileSync(dir+'/'+name,(await require('axios').get(url,{responseType:'arraybuffer',timeout:50000})).data)
+ require('child_process').execFileSync('ffmpeg',['-v','error','-filter_complex_threads','1','-i',dir+'/clip','-i',dir+'/audio','-i','assets/logo-mark.png','-filter_complex','[0:v]trim=duration=4.45,crop=1216:2160:2450-536*t:0,scale=1080:1920,setsar=1,setpts=1.8*PTS,fps=30[v];[2:v]scale=160:-1[mark];[v][mark]overlay=55:215[out]','-map','[out]','-map','1:a:0','-t','7.95','-af','afade=t=in:d=0.25,afade=t=out:st=7:d=0.94','-c:a','aac','-b:a','160k','-c:v','libx264','-threads','3','-crf','17','-pix_fmt','yuv420p','-movflags','+faststart',dir+'/cut.mp4'])
+ const url=await require('../lib/publishing/media_host').uploadMediaFile(fs.readFileSync(dir+'/cut.mp4'),'videos/'+Date.now()+'-instagram.mp4')
+ console.log('remake cut',url)
+ const review=await require('../lib/media/video_storyboard').reviewTravelVideo(url,topic,drafts.instagram)
+ if(!review.pass)throw Error(review.reason)
+ console.log('remake review',review.evidence)
+ media={videoUrl:url,sourceVideoUrl:source,videoAttribution:'Pexels',sourceImageUrls:[]}
+ credit='🎥 Pexels'+(music.attribution?'\n🎵 '+music.attribution:'')
+ r.recordVideoUrl(source)
+ r.recordMusicUrl(music.url)
+ }else{
+ const images=(await require('../lib/media/watermark_images').watermarkAndHostImageVariants([source],process.env.GITHUB_REPOSITORY,process.env.GITHUB_TOKEN,[{}]))[0]
+ if(!images?.[0]||images[0]===source)throw Error('watermark unavailable')
+ media={imageUrls:images,sourceImageUrls:[source]}
+ credit='📷 Jueon Kim / Pexels'
+ r.recordImageUrl(source)
+ }
+ for(const [p,en] of Object.entries(drafts)){
+ const fb=p==='facebook',v=fb?nextFacebookLinkVariant():null
+ const blogUrl=withUtm(base,p,fb?FB_LINK_CAMPAIGN[v]:undefined)
+ const more=video?'🇯🇵 釜山で赤い小さな車両に乗るなら、高架を走るスカイカプセルを予約。尾浦と青沙浦を結びます。海辺列車は下の線路を走ります。\n\n🇨🇳 想坐画面里的红色小车？选釜山尾浦和青沙浦之间的天空胶囊列车。海岸列车走下方的轨道。\n\n🇹🇼 想搭畫面中的紅色小車？請預訂釜山尾浦與青沙浦之間的天空膠囊列車。海岸列車走下方的軌道。':p==='bluesky'?'🇯🇵 市内へバスで。大陵苑から瞻星台へ歩く。\n🇨🇳 乘巴士进城，从大陵苑步行至瞻星台。\n🇹🇼 搭公車進城，從大陵苑步行到瞻星臺。':'🇯🇵 慶州駅から市内へはバスで。大陵苑の古墳を見てから、写真の石造りの天文台「瞻星台」まで歩けます。\n\n🇨🇳 从庆州站乘公交车进城，逛完大陵苑的古墓群，再步行到照片里的石砌天文台瞻星台。\n\n🇹🇼 從慶州站搭公車進市區，逛完大陵苑的古墓群，再步行到照片裡的石造天文臺瞻星臺。'
+ const text=[en,fb?(v==='comment'?FB_COMMENT_CTA:'📖 Full guide: '+blogUrl):'',more,credit,video?'#Busan #SkyCapsule #Haeundae #KoreaTravel':p==='bluesky'?'#Gyeongju':'#Gyeongju #Cheomseongdae #KoreaTravel'].filter(Boolean).join('\n\n')
+ const post=addPost({...media,topic,platforms:[p],qualityGate:gate,text,blogUrl,...(fb?{linkVariant:v,...(v==='comment'?{firstComment:'📖 Full guide: '+blogUrl}:{})}:{})})
+ console.log('remake queued',p,post.id)
+ }
+}
+async function remake(){
+ for(const video of [true,false])try{await recoverBatch(video)}catch(e){console.error('remake stopped',video,e.message.slice(0,400))}
+}
+(process.env.GITHUB_EVENT_NAME==='workflow_dispatch'?remake():main()).then(() => process.exit(0)).catch((err) => {
   log.err(`Instagram 하루 목표 보충 실패: ${err.message}`);
   process.exit(1);
 });
