@@ -82280,8 +82280,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-16T16:41:27.707Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sgudsthi2z",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4sgudsthi2z"
+      }
+    },
     "createdAt": "2026-12-16T16:41:27.740Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82300,7 +82305,8 @@
       "pattern": "B"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "49852122424/1"
+    "claimRun": "49852122424/1",
+    "processedAt": "2026-12-16T17:00:02.022Z"
   },
   {
     "id": "86ada9d9-38d4-44ea-a761-d33ee029d224",
@@ -82313,8 +82319,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-16T16:41:27.766Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117797054562145749",
+        "url": "https://mastodon.social/@landinkorea/117797054562145749"
+      }
+    },
     "createdAt": "2026-12-16T16:41:27.798Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82333,7 +82344,8 @@
       "pattern": "B"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "49852122424/1"
+    "claimRun": "49852122424/1",
+    "processedAt": "2026-12-16T17:00:11.946Z"
   },
   {
     "id": "1b24e0bc-45af-46fd-bb05-9ae58fb44c86",
@@ -82346,8 +82358,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T16:41:27.824Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836176879391326208",
+        "url": "https://landinkorea.tumblr.com/post/836176879391326208"
+      }
+    },
     "createdAt": "2026-12-16T16:41:27.855Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82366,7 +82383,8 @@
       "pattern": "B"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "49852122424/1"
+    "claimRun": "49852122424/1",
+    "processedAt": "2026-12-16T17:00:14.291Z"
   },
   {
     "id": "d9b03970-67f7-4e31-a2ef-eaf9f3f227a1",
