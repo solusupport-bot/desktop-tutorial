@@ -82397,8 +82397,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-16T18:11:27.707Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sn34lopv2t",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4sn34lopv2t"
+      }
+    },
     "createdAt": "2026-12-16T16:42:50.931Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82417,7 +82422,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "49876743486/1"
+    "claimRun": "49876743486/1",
+    "processedAt": "2026-12-16T18:51:11.725Z"
   },
   {
     "id": "e321af20-3292-485f-9930-5527de1738d7",
@@ -82430,8 +82436,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-16T18:11:27.766Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117797491464453231",
+        "url": "https://mastodon.social/@landinkorea/117797491464453231"
+      }
+    },
     "createdAt": "2026-12-16T16:42:51.035Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82450,7 +82461,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "49876743486/1"
+    "claimRun": "49876743486/1",
+    "processedAt": "2026-12-16T18:51:19.154Z"
   },
   {
     "id": "3d91aaab-521e-4a94-b14d-ed35f4d0785f",
