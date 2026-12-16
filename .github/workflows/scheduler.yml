@@ -1,9 +1,6 @@
 name: SNS Scheduler
 
 on:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/scheduler.yml']
   schedule:
     # 2026-10-31: 계정 Actions 정지 해제 확인, 로컬 PC 작업 스케줄러는 끄고 Actions로 복귀.
     # 정각/15분 정각은 전 세계 크론이 몰려 지연/스킵되기 쉬워(GitHub 공식 문서 경고) 07분
