@@ -82535,8 +82535,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-16T16:42:55.612Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18125751416288335",
+        "linkReplyId": "18135910894705381",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18120044084272572"
+          },
+          {
+            "part": 3,
+            "id": "18005900175010830"
+          },
+          {
+            "part": 4,
+            "id": "17891011065625879"
+          },
+          {
+            "part": 5,
+            "id": "17918723076280178"
+          },
+          {
+            "part": 6,
+            "id": "17923685427533823"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-jeju-island.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-16T16:42:55.645Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82555,7 +82585,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "49925548059/1"
+    "claimRun": "49925548059/1",
+    "processedAt": "2026-12-16T23:17:24.593Z"
   },
   {
     "id": "dc4e89e8-48b8-4514-939a-76ac19a12acc",
@@ -82646,8 +82677,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T20:41:27.824Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836199126964355072",
+        "url": "https://landinkorea.tumblr.com/post/836199126964355072"
+      }
+    },
     "createdAt": "2026-12-16T16:42:55.875Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82666,7 +82702,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "49925548059/1"
+    "claimRun": "49925548059/1",
+    "processedAt": "2026-12-16T22:53:51.120Z"
   },
   {
     "id": "635ee4ef-58fa-41aa-b26f-56a23b0a5c5c",
