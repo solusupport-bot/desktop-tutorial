@@ -7,7 +7,7 @@ concurrency: december-media-preparation
 jobs:
   stage:
     runs-on: ubuntu-latest
-    timeout-minutes: 19
+    timeout-minutes: 18
     permissions:
       contents: write
     steps:
@@ -21,7 +21,7 @@ jobs:
       - run: command -v ffmpeg || (sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 update -qq && sudo apt-get install -y -qq ffmpeg)
         timeout-minutes: 3
         continue-on-error: true
-      - name: Prepare media only, never publish
+      - name: Resume previously checked sources and new cuts
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
