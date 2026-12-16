@@ -82081,7 +82081,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-16T14:44:56.005Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T14:44:56.005Z",
     "approved": true,
@@ -82112,7 +82112,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-16T14:44:56.044Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T14:44:56.044Z",
     "approved": true,
@@ -82143,7 +82143,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T14:44:56.083Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T14:44:56.083Z",
     "approved": true,
