@@ -82219,18 +82219,13 @@
     "id": "f074fee4-e3e3-4715-8219-ff18df547024",
     "text": "Can you read the number on Busan’s red Sky Capsule before the close-up?\n\nThe close-up gives it away. Look for the white circle below the front window. It reads 03. This is the Sky Capsule on the Mipo–Cheongsapo route at Blueline Park. What number was on yours?\n\n📖 Full guide in the comments 👇\n\n🇯🇵 釜山の海を背景に右から現れる赤い車両はスカイカプセル。正面の白い丸に「03」と書かれています。尾浦と青沙浦を結ぶ路線です。\n\n🇨🇳 釜山海边，从右侧驶来的红色小车是天空胶囊列车。车头白色圆圈里写着“03”。这条线连接尾浦和青沙浦。\n\n🇹🇼 釜山海邊，從右側駛來的紅色小車是天空膠囊列車。車頭白色圓圈裡寫著「03」。這條路線連接尾浦與青沙浦。\n\n🎥 Pexels\n🎵 Anima Pop - Save Me by Vienna In Love · Jamendo 665882 via Openverse · CC BY-SA · excerpt with fades\n\n#Busan #SkyCapsule #Haeundae #KoreaTravel",
     "imageUrl": null,
-    "videoUrl": "https://landinkorea.com/sns-media/videos/1797433496113-instagram.mp4",
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1797433988502-facebook.mp4",
     "platforms": [
       "facebook"
     ],
-    "scheduledAt": "2026-12-16T15:08:48.787Z",
-    "status": "partial",
-    "results": {
-      "facebook": {
-        "error": "Video held before upload: peopleNecessary: The video progresses from a wide shot of the Sky Capsule approaching to a clear close-up of the red vehicle where the number '03' is legible in both closing samples.",
-        "rejectedCut": "https://landinkorea.com/sns-media/videos/1797433496113-instagram.mp4"
-      }
-    },
+    "scheduledAt": "2026-12-16T15:13:15.118Z",
+    "status": "pending",
+    "results": {},
     "createdAt": "2026-12-16T15:08:48.787Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82250,6 +82245,12 @@
     "blogUrl": "https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
-    "processedAt": "2026-12-16T15:10:50.420Z"
+    "processedAt": "2026-12-16T15:10:50.420Z",
+    "priorCutReviews": [
+      {
+        "error": "Video held before upload: peopleNecessary: The video progresses from a wide shot of the Sky Capsule approaching to a clear close-up of the red vehicle where the number '03' is legible in both closing samples.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1797433496113-instagram.mp4"
+      }
+    ]
   }
 ]
