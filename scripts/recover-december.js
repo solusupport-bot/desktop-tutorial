@@ -1,0 +1,211 @@
+'use strict'
+const {loadQueue, addPost}=require('../lib/scheduler/queue')
+const {recentTopicsFor}=require('../lib/scheduler/platform_topic_history')
+const {isPlatformPaused}=require('../lib/scheduler/paused_platforms')
+const {getBlogLinkForTopic,withUtm}=require('../lib/ingestion/topic_blog_links')
+const {checkLiveGuide}=require('../lib/scheduler/guide_destination')
+const {runPublishGates}=require('../lib/scheduler/quality_gate')
+const {verifyMedia,isUsed}=require('../lib/ingestion/media_guard')
+const r=require('../lib/scheduler/topic_rotation')
+const {POLICY}=require('../lib/scheduler/api_safety')
+const axios=require('axios')
+const batch='2026-12-12..16'
+const reserved=["68fef1c1-e051-4329-ac3f-9fdaac43eed8","f91f9d25-2588-4c23-a1b5-38b8b298b239","55086d5b-12bb-4b07-a044-6ee412f1cce2","36acbe9d-a889-44a1-9a60-fb5a93048688"]
+const goals={threads:10,bluesky:10,mastodon:10,tumblr:8,instagram:9,facebook:9}
+const open=x=>['pending','claimed'].includes(x.status)&&x.approved&&!x.guideHold
+function left(q,p){
+ const ids=new Set()
+ for(const x of q){
+  if(!x.platforms.includes(p)||!(x.recoveryBatch===batch||reserved.includes(x.id)))continue
+  const res=x.results?.[p]
+  if(res?.id&&!res.error&&!res.skipped)ids.add(String(res.id))
+  else if(open(x)) ids.add(x.id)
+ }
+ return goals[p]-ids.size
+}
+function eligible(q,p,topic){
+ return !isPlatformPaused(p)&&left(q,p)>0&&!recentTopicsFor(p,{queue:q,days:['instagram','facebook'].includes(p)?30:7}).has(topic)
+}
+function slot(q,p){
+ const gap=POLICY[p].minIntervalMs
+ let next=Date.now()
+ for(const x of q.filter(x=>x.platforms.includes(p)&&x.recoveryBatch===batch&&(open(x)||x.results?.[p]?.id)))
+  next=Math.max(next,Date.parse(x.processedAt||x.scheduledAt)+gap)
+ if(p==='facebook'){
+  const day=86400000,h=3600000,start=Math.floor((next+9*h)/day)*day-9*h
+  if(next<start+7*h)next=start+7*h
+  else if(next>=start+10*h&&next<start+17*h)next=start+17*h
+  else if(next>=start+20*h)next=start+day+7*h
+ }
+ return new Date(next).toISOString()
+}
+async function guide(topic){
+ const url=getBlogLinkForTopic(topic)
+ if(!url?.includes('/posts/')||!(await checkLiveGuide(url,(u,o)=>axios.get(u,o)))) throw Error('unavailable guide')
+ return url
+}
+const photos=[
+ [
+  "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
+  "https://images.pexels.com/photos/31788516/pexels-photo-31788516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "Little forest 작은 숲",
+  "Does a Jeju tangerine picking ticket cover the whole bag?",
+  "Ask how much fruit you can take home before you start. Some farms weigh the extra fruit separately. Save this question: 몇 킬로까지 포함돼요?",
+  "済州のみかん狩りは持ち帰れる重さを先に確認。",
+  "济州摘橘子，先问能带走多少斤，超量是否另收费。",
+  "濟州採橘子，先問可帶走幾公斤、超重如何計費。",
+  "Jeju"
+ ],
+ [
+  "Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount",
+  "https://images.pexels.com/photos/10984371/pexels-photo-10984371.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "정규송 Nui MALAMA",
+  "Going to Suncheon for the winding waterway?",
+  "Pin 순천만습지 for the wetland. 순천만국가정원 takes you to the garden. Save both names so you can choose the right entrance.",
+  "順天湾の水路を見るなら湿地へ。国家庭園とは入口が別です。",
+  "看顺天湾水道请定位湿地，国家庭园另有入口。",
+  "看順天灣水道請定位濕地，國家庭園另有入口。",
+  "Suncheon"
+ ],
+ [
+  "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+  "https://images.pexels.com/photos/11019494/pexels-photo-11019494.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "정규송 Nui MALAMA",
+  "Booking a Seoul trip from a blossom photo taken in Suncheon?",
+  "The south can bloom earlier. Check the forecast for your own city and keep a second date free. Save this reminder before booking trains.",
+  "韓国南部とソウルでは桜の時期が違います。街ごとに開花予想を確認。",
+  "韩国南部和首尔花期不同，按城市查樱花预报。",
+  "韓國南部和首爾花期不同，按城市查櫻花預報。",
+  "KoreaSpring"
+ ],
+ [
+  "Sokcho Abai Village: the hand-pulled gaetbae ferry, ojingeo sundae, and the Jungang fish market walk",
+  "https://images.pexels.com/photos/11200852/pexels-photo-11200852.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "정규송 Nui MALAMA",
+  "Where do you start the short ferry crossing to Sokcho’s Abai Village?",
+  "Search 갯배선착장 for the ferry landing. The village pin alone can send you around by road. Save the pier name for the waterfront walk.",
+  "束草のアバイ村へ渡し船で行くなら「갯배선착장」で検索。",
+  "坐渡船去束草阿爸村，搜码头名「갯배선착장」。",
+  "搭渡船去束草阿爸村，搜尋碼頭名「갯배선착장」。",
+  "Sokcho"
+ ],
+ [
+  "Han River picnics in Seoul: ramyeon machines, delivery zones, tent hours, and where the trash goes",
+  "https://images.pexels.com/photos/13956829/pexels-photo-13956829.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "대정 김",
+  "Meeting friends for a picnic by Seoul’s Han River?",
+  "A river pin can leave you on opposite banks. Share the park entrance and nearest subway exit before anyone sets off.",
+  "漢江で会うなら公園の入口と最寄りの駅の出口を共有しましょう。",
+  "汉江野餐，先分享公园入口和最近的地铁出口。",
+  "漢江野餐，先分享公園入口和最近的地鐵出口。",
+  "HanRiver"
+ ],
+ [
+  "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
+  "https://images.pexels.com/photos/41544041/pexels-photo-41544041.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "Kiki Firmansyah",
+  "Does arriving at Dongdaemun at night guarantee the shop is open?",
+  "DDP exhibitions and fashion malls keep separate hours. Save the building name and check its retail hours before riding over.",
+  "東大門の展示と服飾ビルは営業時間が別です。小売の時間を確認。",
+  "东大门展览和商场营业时间不同，先查零售时段。",
+  "東大門展覽和商場營業時間不同，先查零售時段。",
+  "Dongdaemun"
+ ],
+ [
+  "Jagalchi Fish Market and Gukje Market in Busan: ordering raw fish upstairs, BIFF Square snacks, and the Nampo-dong walk",
+  "https://images.pexels.com/photos/16718732/pexels-photo-16718732.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "YunGuk Jo",
+  "Which Busan market should you pin for a seafood lunch?",
+  "Choose 자갈치시장 for seafood and 국제시장 for the shopping lanes. Save both pins for a walk through Nampo-dong.",
+  "釜山で魚介ならチャガルチ市場、買い物なら国際市場へ。",
+  "釜山吃海鲜去札嘎其市场，购物去国际市场。",
+  "釜山吃海鮮去札嘎其市場，購物去國際市場。",
+  "Busan"
+ ],
+ [
+  "Jeju Island",
+  "https://images.pexels.com/photos/34359550/pexels-photo-34359550.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "nana liu",
+  "Planning to ride a ferry from Jeju to Udo and back in one day?",
+  "Check the last return sailing at the pier before boarding. Wind can change the timetable. Save a photo of the return board.",
+  "済州から牛島へ渡る前に帰りの最終便を確認。風で変更も。",
+  "济州去牛岛前拍下返程时刻表，大风可能影响船班。",
+  "濟州去牛島前拍下回程時刻表，強風可能影響船班。",
+  "JejuIsland"
+ ],
+ [
+  "Korean winter street food: bungeoppang, hotteok, and where the stalls went",
+  "https://images.pexels.com/photos/29861964/pexels-photo-29861964.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "thuan Nguyen",
+  "Can you tell hotteok from bungeoppang on a Korean winter snack menu?",
+  "호떡 is a round pancake. 붕어빵 is shaped like a fish. Save both names to point at the stall.",
+  "ホットクは丸く、プンオパンは魚の形。屋台で名前を見比べて。",
+  "糖饼是圆的，鲫鱼饼是鱼形的，点餐时看韩文。",
+  "糖餅是圓的，鯽魚餅是魚形的，點餐時看韓文。",
+  "KoreanFood"
+ ],
+ [
+  "Food delivery apps in Korea: why signing up is harder than ordering",
+  "https://images.pexels.com/photos/13679460/pexels-photo-13679460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "cityintake",
+  "Ordering food to a hotel in Korea?",
+  "Check whether riders can come upstairs. If they stop at reception, send the hotel name and meet in the lobby. Save 로비 for your message.",
+  "韓国のホテルで出前を頼む前に受け取り場所を確認。ロビーは「로비」。",
+  "在韩国酒店点外卖先确认取餐地点，大堂叫「로비」。",
+  "在韓國飯店叫外送先確認取餐地點，大廳叫「로비」。",
+  "KoreaTravel"
+ ],
+ [
+  "Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths",
+  "https://images.pexels.com/photos/36995356/pexels-photo-36995356.png?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "정규송 Nui MALAMA",
+  "Where does a Seoul bike rental actually end?",
+  "Return your Ttareungyi to a designated station and check the return message before walking away. Save 따릉이 for your map.",
+  "ソウルの公共自転車は指定の場所に返し、返却通知を確認。",
+  "首尔公共自行车要在指定站点归还，记得查还车通知。",
+  "首爾公共自行車要在指定站點歸還，記得查還車通知。",
+  "Seoul"
+ ],
+ [
+  "Korean public holidays that disrupt travel plans",
+  "https://images.pexels.com/photos/37264064/pexels-photo-37264064.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+  "haoyu Zhao",
+  "Taking a train across Korea over a long holiday weekend?",
+  "Check the return seats before paying for the outbound trip. Save both dates in your calendar for the ticket release.",
+  "韓国の連休に列車で移動するなら、行きと帰りの空席を一緒に確認。",
+  "韩国长假坐火车，先查好往返余票。",
+  "韓國連假搭火車，先查好來回餘票。",
+  "KoreaTravel"
+ ]
+]
+async function photo([topic,url,author,hook,tip,jp,cn,tw,tag]){
+ const q=loadQueue()
+ const platforms=['threads','bluesky','mastodon','tumblr'].filter(p=>eligible(q,p,topic))
+ if(!platforms.length||isUsed(r.getRecentImageUrls(),url)||r.getTopicPhotographers(topic).includes(author))return
+ if(q.some(x=>isUsed(x.sourceImageUrls||[],url)))return
+ const link=await guide(topic)
+ if(!await verifyMedia(url,topic))throw Error('photo mismatch')
+ const drafts=Object.fromEntries(platforms.map(p=>[p,hook+(p==='bluesky'?'\n':'\n\n')+tip]))
+ const gate=await runPublishGates(topic,drafts)
+ if(!gate?.pass)throw Error(gate?.reason||'no copy review')
+ const images=(await require('../lib/media/watermark_images').watermarkAndHostImageVariants([url],process.env.GITHUB_REPOSITORY,process.env.GITHUB_TOKEN,[{}]))[0]
+ if(!images?.[0]||images[0]===url)throw Error('no watermark')
+ for(const p of platforms){
+  const text=[drafts[p],'🇯🇵 '+jp,'🇨🇳 '+cn,'🇹🇼 '+tw,'📷 '+author+' / Pexels','#'+tag+(p==='bluesky'?'':' #KoreaTravel')].join('\n\n')
+  const x=addPost({topic,platforms:[p],text,scheduledAt:slot(q,p),blogUrl:withUtm(link,p),imageUrls:images,sourceImageUrls:[url],qualityGate:gate,recoveryBatch:batch})
+  console.log('Catchup queued',p,x.id)
+ }
+ r.recordImageUrl(url)
+ r.recordTopicPhotographer(topic,author)
+}
+async function recover(){
+ if(!process.env.GITHUB_ACTIONS||Date.now()>=Date.parse('2027-01-01T00:00:00+09:00'))return
+ const until=Date.now()+8*60000
+ for(const entry of photos){
+  if(Date.now()>until)break
+  try{await photo(entry)}catch(e){console.warn('Catchup hold',entry[0].slice(0,25),e.message.slice(0,200))}
+ }
+ const q=loadQueue()
+ console.log('Catchup unfilled',Object.keys(goals).map(p=>p+' '+left(q,p)).join(', '))
+}
+module.exports={recover,left,slot,eligible}
