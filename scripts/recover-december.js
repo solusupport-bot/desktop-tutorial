@@ -27,17 +27,31 @@ function eligible(q,p,topic){
  return !isPlatformPaused(p)&&left(q,p)>0&&!recentTopicsFor(p,{queue:q,days:['instagram','facebook'].includes(p)?30:7}).has(topic)
 }
 function slot(q,p){
+ const hour=3600000,day=24*hour,dayOf=ms=>Math.floor((ms+9*hour)/day)*day-9*hour
+ const max={instagram:2,facebook:2,threads:6,bluesky:4,mastodon:4,tumblr:4}[p]
+ const times=[]
+ for(const row of q){
+  if(!row.platforms.includes(p))continue
+  const receipt=row.results?.[p]
+  if(receipt?.id&&!receipt.error&&!receipt.skipped&&!/^mock/.test(String(receipt.id)))times.push(Date.parse(row.processedAt))
+  else if(open(row)&&!require('../data/editorial_holds.json').posts?.[row.id])times.push(Math.max(Date.now(),Date.parse(row.scheduledAt)))
+ }
  const gap=POLICY[p].minIntervalMs
  let next=Date.now()
- for(const x of q.filter(x=>x.platforms.includes(p)&&x.recoveryBatch===batch&&(open(x)||x.results?.[p]?.id)))
-  next=Math.max(next,Date.parse(x.processedAt||x.scheduledAt)+gap)
- if(p==='facebook'){
-  const day=86400000,h=3600000,start=Math.floor((next+9*h)/day)*day-9*h
-  if(next<start+7*h)next=start+7*h
-  else if(next>=start+10*h&&next<start+17*h)next=start+17*h
-  else if(next>=start+20*h)next=start+day+7*h
+ for(let i=0;i<80;i++){
+  const start=dayOf(next)
+  if(times.filter(t=>dayOf(t)===start).length>=max){next=start+day;continue}
+  if(p==='facebook'){
+   if(next<start+7*hour)next=start+7*hour
+   if(next<start+10*hour&&times.some(t=>t>=start+7*hour&&t<start+10*hour))next=start+17*hour
+   else if(next>=start+10*hour&&next<start+17*hour)next=start+17*hour
+   if(next>=start+20*hour||(next>=start+17*hour&&times.some(t=>t>=start+17*hour&&t<start+20*hour))){next=start+day;continue}
+  }
+  const clash=times.find(t=>Math.abs(next-t)<gap)
+  if(clash===undefined)return new Date(next).toISOString()
+  next=clash+gap
  }
- return new Date(next).toISOString()
+ throw Error('no free interval')
 }
 async function guide(topic){
  const url=getBlogLinkForTopic(topic)
@@ -206,7 +220,7 @@ const {verifyImageDetailed}=require('../lib/ingestion/media_guard')
 const {reviewTravelVideo}=require('../lib/media/video_storyboard')
 const {applyPlatformLinkRule}=require('../lib/scheduler/content_rules')
 const {FB_COMMENT_CTA,nextFacebookLinkVariant,FB_LINK_CAMPAIGN}=require('../lib/scheduler/queue_topic')
-const {findMusicForTopic}=require('../lib/media/topic_music')
+
 const videoCandidates=[
  [
   "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
@@ -464,20 +478,42 @@ async function scriptFor(topic,label,jpeg,facts){
  if(d?.valid!==true||!['instagram','facebook','ja','zh','tw'].every(k=>typeof d[k]==='string'&&d[k].length>=10&&!/https?:|www\.|[<>]|\[LINK\]/i.test(d[k]))||!/[ぁ-ヿ]/.test(d.ja)||![d.zh,d.tw].every(x=>/[一-鿿]/.test(x)))throw Error('unsuitable scene or incomplete languages')
  return d
 }
+async function downloadTrack(topic,target){
+ const recent=r.getRecentMusicUrls()
+ const item={source:topic,category:/travel|airport|subway|food|BBQ|market|taxi/i.test(topic)?'tip':'attraction'}
+ const {moodsForTopic}=require('../lib/media/topic_music')
+ const {findMusic}=require('../lib/ingestion/openverse_music')
+ const seen=new Set(recent)
+ const moods=[...new Set([...moodsForTopic(item).slice(0,2),...(/BBQ|market|street/i.test(topic)?['funk','groove']:['acoustic','chill']),'piano','instrumental'])]
+ const candidates=[]
+ const take=async track=>{
+  try{
+   await download(track.url,target)
+   const seconds=Number(execFileSync('ffprobe',['-v','error','-show_entries','format=duration','-of','csv=p=0',target],{timeout:9000}))
+   if(seconds>=14)return track
+  }catch(e){console.log('Catchup audio unavailable',e.response?.status||'decode')}
+  return null
+ }
+ for(const mood of moods.slice(0,5)){
+  const track=await findMusic(mood,[...seen])
+  if(!track?.url||!/^https:\/\//.test(track.url))continue
+  if(seen.has(track.url)){candidates.push(track);continue}
+  seen.add(track.url)
+  if(await take(track))return track
+ }
+ // Rotate an older licensed song only if a different track was used most recently.
+ for(const old of candidates)if(old.url!==recent.at(-1)&&await take(old))return old
+ throw Error('no fresh accessible track')
+}
 async function prepareVideo([topic,url,label],facts){
  const q=loadQueue(), platforms=['instagram','facebook'].filter(p=>eligible(q,p,topic))
  if(!platforms.length||isUsed(r.getRecentVideoUrls(),url)||q.some(x=>x.sourceVideoUrl&&isUsed([x.sourceVideoUrl],url)))return
  const link=await guide(topic)
  if(!await verifyMedia(url,topic,{isVideo:true}))throw Error('source check failed')
- const item={source:topic,category:'attraction'}
- const recent=r.getRecentMusicUrls()
- let music=await findMusicForTopic(require('../lib/ingestion/jamendo_music').findMusic,item,recent)||await findMusicForTopic(require('../lib/ingestion/openverse_music').findMusic,item,recent)||await require('../lib/ingestion/instagram_sound_library').findMusic(null,recent)
- if(!music?.url||recent.includes(music.url)) music=await require('../lib/ingestion/instagram_sound_library').findMusic(null,recent)
- if(!music?.url||music.url===recent.at(-1))throw Error('no fresh track')
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'lik-recovery-'))
  try{
-  await download(url,path.join(dir,'clip'))
-  await download(music.url,path.join(dir,'music'))
+  try {await download(url,path.join(dir,'clip'))} catch(e){throw Error('clip download: '+e.message)}
+  const music=await downloadTrack(topic,path.join(dir,'music'))
   const {jpeg,buffer}=render(dir)
   const d=await scriptFor(topic,label,jpeg,facts)
   const drafts=Object.fromEntries(platforms.map(p=>[p,d[p]]))
@@ -527,7 +563,7 @@ async function recover(){
  if(state.channels&&Object.values(state.channels).length===6&&Object.values(state.channels).every(x=>x.remaining===0))return
  snapshot()
  if(!Object.values(state.unfilled).some(Boolean))return
- const until=Date.now()+9*60000
+ const until=Date.now()+7*60000
  const items=await require('../lib/ingestion/korea_travel').fetchKoreaTravelTopics()
  const notes=new Map(items.map(x=>[x.source,x.content]))
  async function attempt(row,kind){
@@ -550,7 +586,7 @@ async function recover(){
   snapshot()
   return true
  }
- if(!state.trackFix){state.cursor=0;state.trackFix=true}
+ if(!state.trackFix2){state.cursor=0;state.trackFix2=true;for(const [k,v] of Object.entries(state.attempts))if(k.startsWith('video ')&&v.reason==='Request failed with status code 404')v.at=0}
  let tried=0
  for(let i=0;i<videoCandidates.length&&tried<5&&Date.now()<until;i++){
   const entry=videoCandidates[state.cursor++%videoCandidates.length]
