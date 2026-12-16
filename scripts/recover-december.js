@@ -18,7 +18,7 @@ function left(q,p){
  for(const x of q){
   if(!x.platforms.includes(p)||!(x.recoveryBatch===batch||reserved.includes(x.id)))continue
   const res=x.results?.[p]
-  if(res?.id&&!res.error&&!res.skipped)ids.add(String(res.id))
+  if(res?.id&&!res.error&&!res.skipped&&!/^mock/i.test(String(res.id)))ids.add(String(res.id))
   else if(open(x)) ids.add(x.id)
  }
  return goals[p]-ids.size
@@ -50,7 +50,7 @@ const photos=[
   "https://images.pexels.com/photos/31788516/pexels-photo-31788516.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
   "Little forest 작은 숲",
   "Does a Jeju tangerine picking ticket cover the whole bag?",
-  "Ask how much fruit you can take home before you start. Some farms weigh the extra fruit separately. Save this question: 몇 킬로까지 포함돼요?",
+  "Not always. Some farms charge extra by weight. Save this question for the farm gate: 몇 킬로까지 포함돼요? (How many kilos are included?)",
   "済州のみかん狩りは持ち帰れる重さを先に確認。",
   "济州摘橘子，先问能带走多少斤，超量是否另收费。",
   "濟州採橘子，先問可帶走幾公斤、超重如何計費。",
@@ -93,11 +93,11 @@ const photos=[
   "Han River picnics in Seoul: ramyeon machines, delivery zones, tent hours, and where the trash goes",
   "https://images.pexels.com/photos/13956829/pexels-photo-13956829.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
   "대정 김",
-  "Meeting friends for a picnic by Seoul’s Han River?",
-  "A river pin can leave you on opposite banks. Share the park entrance and nearest subway exit before anyone sets off.",
-  "漢江で会うなら公園の入口と最寄りの駅の出口を共有しましょう。",
-  "汉江野餐，先分享公园入口和最近的地铁出口。",
-  "漢江野餐，先分享公園入口和最近的地鐵出口。",
+  "Why can’t a delivery rider find your picnic blanket on Seoul’s Han River?",
+  "Some parks have numbered delivery zones. Meet at the zone rather than sending a riverside pin. Save 배달존 to find the sign.",
+  "漢江公園の配達指定場所は「배달존」。番号を確認して受け取りましょう。",
+  "汉江部分公园设有外卖取餐区，认准「배달존」和编号。",
+  "漢江部分公園設有外送取餐區，認明「배달존」與編號。",
   "HanRiver"
  ],
  [
@@ -126,7 +126,7 @@ const photos=[
   "Jeju Island",
   "https://images.pexels.com/photos/34359550/pexels-photo-34359550.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
   "nana liu",
-  "Planning to ride a ferry from Jeju to Udo and back in one day?",
+  "Which sailing should you check first for a Jeju day trip to Udo?",
   "Check the last return sailing at the pier before boarding. Wind can change the timetable. Save a photo of the return board.",
   "済州から牛島へ渡る前に帰りの最終便を確認。風で変更も。",
   "济州去牛岛前拍下返程时刻表，大风可能影响船班。",
@@ -148,11 +148,11 @@ const photos=[
   "Food delivery apps in Korea: why signing up is harder than ordering",
   "https://images.pexels.com/photos/13679460/pexels-photo-13679460.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
   "cityintake",
-  "Ordering food to a hotel in Korea?",
-  "Check whether riders can come upstairs. If they stop at reception, send the hotel name and meet in the lobby. Save 로비 for your message.",
-  "韓国のホテルで出前を頼む前に受け取り場所を確認。ロビーは「로비」。",
-  "在韩国酒店点外卖先确认取餐地点，大堂叫「로비」。",
-  "在韓國飯店叫外送先確認取餐地點，大廳叫「로비」。",
+  "Why does a Korean food delivery app stop at phone verification?",
+  "Some apps require a verified Korean phone number. A data-only eSIM cannot receive that text. Save this fallback: ask your hotel if it can help place an order.",
+  "データ専用eSIMでは認証SMSを受け取れません。ホテルで注文の相談を。",
+  "纯流量卡无法收验证短信，可问酒店能否帮忙点餐。",
+  "純上網卡收不到驗證簡訊，可問飯店能否協助訂餐。",
   "KoreaTravel"
  ],
  [
@@ -191,7 +191,8 @@ async function photo([topic,url,author,hook,tip,jp,cn,tw,tag]){
  const images=(await require('../lib/media/watermark_images').watermarkAndHostImageVariants([url],process.env.GITHUB_REPOSITORY,process.env.GITHUB_TOKEN,[{}]))[0]
  if(!images?.[0]||images[0]===url)throw Error('no watermark')
  for(const p of platforms){
-  const text=[drafts[p],'🇯🇵 '+jp,'🇨🇳 '+cn,'🇹🇼 '+tw,'📷 '+author+' / Pexels','#'+tag+(p==='bluesky'?'':' #KoreaTravel')].join('\n\n')
+  const credit='📷 '+author+' / Pexels\n#'+tag+(p==='bluesky'?'':' #KoreaTravel')
+  const text=[drafts[p],'🇯🇵 '+jp,'🇨🇳 '+cn,'🇹🇼 '+tw+'\n'+credit].join('\n\n')
   const x=addPost({topic,platforms:[p],text,scheduledAt:slot(q,p),blogUrl:withUtm(link,p),imageUrls:images,sourceImageUrls:[url],qualityGate:gate,recoveryBatch:batch})
   console.log('Catchup queued',p,x.id)
  }
@@ -470,8 +471,9 @@ async function prepareVideo([topic,url,label],facts){
  if(!await verifyMedia(url,topic,{isVideo:true}))throw Error('source check failed')
  const item={source:topic,category:'attraction'}
  const recent=r.getRecentMusicUrls()
- const music=await findMusicForTopic(require('../lib/ingestion/jamendo_music').findMusic,item,recent)||await findMusicForTopic(require('../lib/ingestion/openverse_music').findMusic,item,recent)||await require('../lib/ingestion/instagram_sound_library').findMusic(null,recent)
- if(!music?.url||recent.includes(music.url))throw Error('no fresh track')
+ let music=await findMusicForTopic(require('../lib/ingestion/jamendo_music').findMusic,item,recent)||await findMusicForTopic(require('../lib/ingestion/openverse_music').findMusic,item,recent)||await require('../lib/ingestion/instagram_sound_library').findMusic(null,recent)
+ if(!music?.url||recent.includes(music.url)) music=await require('../lib/ingestion/instagram_sound_library').findMusic(null,recent)
+ if(!music?.url||music.url===recent.at(-1))throw Error('no fresh track')
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'lik-recovery-'))
  try{
   await download(url,path.join(dir,'clip'))
@@ -506,18 +508,32 @@ async function prepareVideo([topic,url,label],facts){
 
 const statePath=path.join(__dirname,'..','data','december_recovery.json')
 async function recover(){
- if(!process.env.GITHUB_ACTIONS||Date.now()>=Date.parse('2027-01-01T00:00:00+09:00'))return
+ if(!process.env.GITHUB_ACTIONS)return
  const state=fs.existsSync(statePath)?JSON.parse(fs.readFileSync(statePath,'utf8')):{attempts:{},cursor:0}
  const save=()=>fs.writeFileSync(statePath,JSON.stringify(state,null,2)+'\n')
- const q0=loadQueue()
- if(!Object.keys(goals).some(p=>left(q0,p)>0))return
- const until=Date.now()+14*60000
+ function snapshot(){
+  const q=loadQueue()
+  state.channels={}
+  for(const p of Object.keys(goals)){
+   const rows=q.filter(x=>x.platforms.includes(p)&&(x.recoveryBatch===batch||reserved.includes(x.id)))
+   const confirmed=[...new Set(rows.map(x=>x.results?.[p]).filter(v=>v?.id&&!v.error&&!v.skipped&&!/^mock/i.test(String(v.id))).map(v=>String(v.id)))]
+   const waiting=rows.filter(x=>open(x)&&!x.results?.[p]?.id).map(x=>x.id)
+   state.channels[p]={goal:goals[p],confirmed,waiting,remaining:Math.max(0,goals[p]-confirmed.length),unfilled:Math.max(0,left(q,p))}
+  }
+  state.unfilled=Object.fromEntries(Object.entries(state.channels).map(([p,v])=>[p,v.unfilled]))
+  state.updatedAt=new Date().toISOString()
+  save()
+ }
+ if(state.channels&&Object.values(state.channels).length===6&&Object.values(state.channels).every(x=>x.remaining===0))return
+ snapshot()
+ if(!Object.values(state.unfilled).some(Boolean))return
+ const until=Date.now()+9*60000
  const items=await require('../lib/ingestion/korea_travel').fetchKoreaTravelTopics()
  const notes=new Map(items.map(x=>[x.source,x.content]))
  async function attempt(row,kind){
-  const key=kind+' '+row[0]+' '+row[1].split('?')[0]
+  const key=(kind==='photo'?'edition2 ':'')+kind+' '+row[0]+' '+row[1].split('?')[0]
   const prev=state.attempts[key]
-  if(prev&&(prev.count>=3||Date.now()-prev.at<12*3600000))return false
+  if(prev&&prev.reason!=='no fresh track'&&(prev.count>=3||Date.now()-prev.at<12*3600000))return false
   const channels=kind==='video'?['instagram','facebook']:['threads','bluesky','mastodon','tumblr']
   const q=loadQueue()
   if(!channels.some(p=>eligible(q,p,row[0])))return false
@@ -531,11 +547,12 @@ async function recover(){
   }catch(e){reason=String(e.message).split('\n')[0].replace(/https?:\/\/\S+/g,'[link]').slice(0,220)}
   console.log('Catchup outcome',kind,row[0].slice(0,34),reason)
   state.attempts[key]={at:Date.now(),count:1+(prev?.count||0),reason}
-  save()
+  snapshot()
   return true
  }
+ if(!state.trackFix){state.cursor=0;state.trackFix=true}
  let tried=0
- for(let i=0;i<videoCandidates.length&&tried<8&&Date.now()<until;i++){
+ for(let i=0;i<videoCandidates.length&&tried<5&&Date.now()<until;i++){
   const entry=videoCandidates[state.cursor++%videoCandidates.length]
   if(await attempt(entry,'video'))tried++
  }
@@ -543,9 +560,7 @@ async function recover(){
   if(Date.now()>until)break
   await attempt(entry,'photo')
  }
- const q=loadQueue()
- state.unfilled=Object.fromEntries(Object.keys(goals).map(p=>[p,Math.max(0,left(q,p))]))
- state.updatedAt=new Date().toISOString()
+ snapshot()
  console.log('Catchup unfilled',JSON.stringify(state.unfilled))
  save()
 }
