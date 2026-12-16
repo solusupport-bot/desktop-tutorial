@@ -249,9 +249,34 @@
       "at": 1797440294966,
       "count": 1,
       "reason": "photo mismatch"
+    },
+    "video Learning to read Hangul in a weekend — and why romanized signs still confuse you https://videos.pexels.com/video-files/3584650/3584650-hd_1920_1080_30fps.mp4": {
+      "at": 1797440423283,
+      "count": 1,
+      "reason": "source resolution or duration"
+    },
+    "video Myeongdong shopping district https://videos.pexels.com/video-files/31801692/13548668_3840_2160_24fps.mp4": {
+      "at": 1797440456983,
+      "count": 1,
+      "reason": "cut rejected"
+    },
+    "video KTX vs. SRT vs. intercity bus for long-distance travel https://videos.pexels.com/video-files/41577293/17829420_2160_3840_60fps.mp4": {
+      "at": 1797440465017,
+      "count": 1,
+      "reason": "source check failed"
+    },
+    "video Food delivery apps in Korea: why signing up is harder than ordering https://videos.pexels.com/video-files/41128320/17609744_1920_1080_30fps.mp4": {
+      "at": 1797440473126,
+      "count": 1,
+      "reason": "source check failed"
+    },
+    "video Tax refund (Tax Free) shopping https://videos.pexels.com/video-files/41481590/17789693_1920_1080_30fps.mp4": {
+      "at": 1797440478853,
+      "count": 1,
+      "reason": "source check failed"
     }
   },
-  "cursor": 19,
+  "cursor": 24,
   "unfilled": {
     "threads": 3,
     "bluesky": 3,
@@ -260,13 +285,14 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-16T16:58:15.012Z",
+  "updatedAt": "2026-12-16T17:01:18.906Z",
   "channels": {
     "threads": {
       "goal": 10,
-      "confirmed": [],
+      "confirmed": [
+        "18094057577312211"
+      ],
       "waiting": [
-        "68fef1c1-e051-4329-ac3f-9fdaac43eed8",
         "36acbe9d-a889-44a1-9a60-fb5a93048688",
         "2b89809d-06b9-4e50-9f27-40ddd269a8db",
         "635ee4ef-58fa-41aa-b26f-56a23b0a5c5c",
@@ -274,14 +300,15 @@
         "ab1224cd-1f8e-492e-9e64-08ff6d55194a",
         "dca291ed-44f5-46e5-b182-fcd813aacd02"
       ],
-      "remaining": 10,
+      "remaining": 9,
       "unfilled": 3
     },
     "bluesky": {
       "goal": 10,
-      "confirmed": [],
+      "confirmed": [
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sgudsthi2z"
+      ],
       "waiting": [
-        "aeebf8ea-26b4-440c-bb06-97fd88cfd6aa",
         "d9b03970-67f7-4e31-a2ef-eaf9f3f227a1",
         "dc4e89e8-48b8-4514-939a-76ac19a12acc",
         "4d6428cd-6e8d-407a-b2e2-a72182237246",
@@ -289,14 +316,15 @@
         "ee55be19-ae82-4cd1-a573-44a3357c0be2",
         "735a3abf-4501-402a-8b36-00efff3cb3ca"
       ],
-      "remaining": 10,
+      "remaining": 9,
       "unfilled": 3
     },
     "mastodon": {
       "goal": 10,
-      "confirmed": [],
+      "confirmed": [
+        "117797054562145749"
+      ],
       "waiting": [
-        "86ada9d9-38d4-44ea-a761-d33ee029d224",
         "e321af20-3292-485f-9930-5527de1738d7",
         "1b00a386-d509-4582-879e-cd2cd55b48a8",
         "1716fb00-f8b1-4d9c-9bf2-179f5aadb319",
@@ -304,14 +332,15 @@
         "f55fb77a-7a64-481f-bda4-66d503624c83",
         "4dfe9368-0291-4cd6-83cc-cc1e60927fdb"
       ],
-      "remaining": 10,
+      "remaining": 9,
       "unfilled": 3
     },
     "tumblr": {
       "goal": 8,
-      "confirmed": [],
+      "confirmed": [
+        "836176879391326208"
+      ],
       "waiting": [
-        "1b24e0bc-45af-46fd-bb05-9ae58fb44c86",
         "3d91aaab-521e-4a94-b14d-ed35f4d0785f",
         "8b9bd800-ccd2-42cd-854f-4ef3e59ba531",
         "9a401fb6-7e62-4ded-87ec-94df0a6a2363",
@@ -319,7 +348,7 @@
         "299b7e8f-71ef-403f-8d69-3106d039662d",
         "690c5dbe-ba0e-4a67-a8d4-214d375ba1f8"
       ],
-      "remaining": 8,
+      "remaining": 7,
       "unfilled": 1
     },
     "instagram": {
