@@ -21,7 +21,7 @@ jobs:
       - run: command -v ffmpeg || (sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=15 update -qq && sudo apt-get install -y -qq ffmpeg)
         timeout-minutes: 3
         continue-on-error: true
-      - name: Resume previously checked sources and new cuts
+      - name: Check reachable licensed audio and resume outstanding cuts
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
