@@ -80932,8 +80932,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T03:57:32.600Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18124806203603397",
+        "linkReplyId": "18108721514561831",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18122725688081749"
+          },
+          {
+            "part": 3,
+            "id": "18086366654347750"
+          },
+          {
+            "part": 4,
+            "id": "18167179954498659"
+          },
+          {
+            "part": 5,
+            "id": "18359672209264821"
+          },
+          {
+            "part": 6,
+            "id": "18124906408962689"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-chuncheon-day-trip-from-seoul-the-itx-cheongchun-the-soyanggang-skywalk-dakgalbi-alley-and-choosing-the-right-station.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-14T16:54:18.589Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -80953,9 +80983,8 @@
       "pattern": "B"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-chuncheon-day-trip-from-seoul-the-itx-cheongchun-the-soyanggang-skywalk-dakgalbi-alley-and-choosing-the-right-station.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-15T17:23:53.646Z",
-    "claimRun": "50161033109/1"
+    "claimRun": "50161033109/1",
+    "processedAt": "2026-12-17T21:48:10.447Z"
   },
   {
     "id": "b92dc68f-1a2b-4c91-9582-c7ccba9ab873",
@@ -83185,10 +83214,11 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-17T16:30:00.000Z",
-    "status": "claimed",
+    "status": "published",
     "results": {
       "mastodon": {
-        "error": "publish failed"
+        "id": "117803757059949745",
+        "url": "https://mastodon.social/@landinkorea/117803757059949745"
       }
     },
     "createdAt": "2026-12-16T16:56:48.244Z",
@@ -83210,7 +83240,7 @@
     },
     "recoveryBatch": "2026-12-12..16",
     "claimRun": "50161033109/1",
-    "processedAt": "2026-12-17T18:25:05.137Z",
+    "processedAt": "2026-12-17T21:24:42.704Z",
     "retryCount": 1
   },
   {
@@ -83327,8 +83357,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-17T18:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4vg4mnmxc2k",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4vg4mnmxc2k"
+      }
+    },
     "createdAt": "2026-12-16T16:58:10.920Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -83347,7 +83382,8 @@
       "pattern": "C"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50161033109/1"
+    "claimRun": "50161033109/1",
+    "processedAt": "2026-12-17T21:24:44.844Z"
   },
   {
     "id": "4dfe9368-0291-4cd6-83cc-cc1e60927fdb",
@@ -83392,8 +83428,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-17T19:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836284120180146176",
+        "url": "https://landinkorea.tumblr.com/post/836284120180146176"
+      }
+    },
     "createdAt": "2026-12-16T16:58:10.999Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -83412,7 +83453,8 @@
       "pattern": "C"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50161033109/1"
+    "claimRun": "50161033109/1",
+    "processedAt": "2026-12-17T21:24:46.865Z"
   },
   {
     "id": "3078e7ff-b6b0-4ab8-bf15-99d5e4648b20",
