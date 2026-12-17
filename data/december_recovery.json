@@ -381,7 +381,7 @@
       "reason": "source check failed"
     }
   },
-  "cursor": 179,
+  "cursor": 224,
   "unfilled": {
     "threads": 3,
     "bluesky": 3,
@@ -390,30 +390,31 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T00:52:48.964Z",
+  "updatedAt": "2026-12-17T02:17:19.046Z",
   "channels": {
     "threads": {
       "goal": 10,
       "confirmed": [
         "18094057577312211",
         "18105193982559135",
-        "18125751416288335"
+        "18125751416288335",
+        "18160332841604623"
       ],
       "waiting": [
-        "635ee4ef-58fa-41aa-b26f-56a23b0a5c5c",
         "2ba1cfc4-8cb0-43f3-af05-d953a0d1d71e",
         "ab1224cd-1f8e-492e-9e64-08ff6d55194a",
         "dca291ed-44f5-46e5-b182-fcd813aacd02"
       ],
       "confirmedRecovery": [
-        "18125751416288335"
+        "18125751416288335",
+        "18160332841604623"
       ],
       "confirmedReserved": [
         "18094057577312211",
         "18105193982559135"
       ],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 7,
+      "remaining": 6,
       "unfilled": 3
     },
     "bluesky": {
@@ -469,10 +470,10 @@
       "confirmed": [
         "836176879391326208",
         "836187803135131648",
-        "836199126964355072"
+        "836199126964355072",
+        "836210456661311488"
       ],
       "waiting": [
-        "9a401fb6-7e62-4ded-87ec-94df0a6a2363",
         "c7d2b65d-da1c-4068-9b9a-78bac8043299",
         "299b7e8f-71ef-403f-8d69-3106d039662d",
         "690c5dbe-ba0e-4a67-a8d4-214d375ba1f8"
@@ -480,11 +481,12 @@
       "confirmedRecovery": [
         "836176879391326208",
         "836187803135131648",
-        "836199126964355072"
+        "836199126964355072",
+        "836210456661311488"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 5,
+      "remaining": 4,
       "unfilled": 1
     },
     "instagram": {
