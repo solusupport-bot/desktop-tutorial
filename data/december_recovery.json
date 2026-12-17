@@ -196,23 +196,23 @@
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Hongdae nightlife and youth culture district https://videos.pexels.com/video-files/8275531/8275531-hd_1920_1080_30fps.mp4": {
-      "at": 1797491123785,
-      "count": 2,
-      "reason": "unsuitable scene or incomplete languages"
+      "at": 1797537275606,
+      "count": 3,
+      "reason": "cut rejected"
     },
     "video Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours https://videos.pexels.com/video-files/31474610/13420365_1920_1080_30fps.mp4": {
-      "at": 1797491123987,
-      "count": 2,
+      "at": 1797537275803,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Hailing a taxi in Korea: Kakao T vs. street taxis vs. airport 'deluxe' cabs https://videos.pexels.com/video-files/31727050/13518121_1920_1080_30fps.mp4": {
-      "at": 1797491124112,
-      "count": 2,
+      "at": 1797537276004,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Bukchon Hanok Village https://videos.pexels.com/video-files/40156227/17151678_1920_1080_30fps.mp4": {
-      "at": 1797491124248,
-      "count": 2,
+      "at": 1797537276240,
+      "count": 3,
       "reason": "source check failed"
     },
     "edition2 photo Useful travel apps https://images.pexels.com/photos/36678403/pexels-photo-36678403.jpeg": {
@@ -426,7 +426,7 @@
       "reason": "photo mismatch"
     }
   },
-  "cursor": 600,
+  "cursor": 645,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -435,7 +435,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T19:41:29.305Z",
+  "updatedAt": "2026-12-17T19:54:36.895Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -574,5 +574,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 18,
-  "nextPhotoSearch": 99
+  "nextPhotoSearch": 101
 }
