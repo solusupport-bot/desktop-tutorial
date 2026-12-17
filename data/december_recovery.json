@@ -411,7 +411,7 @@
       "reason": "queued"
     }
   },
-  "cursor": 405,
+  "cursor": 450,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -420,7 +420,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T14:13:29.554Z",
+  "updatedAt": "2026-12-17T15:49:13.588Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -430,24 +430,25 @@
         "18125751416288335",
         "18160332841604623",
         "18657952546022446",
-        "17910881847344455"
+        "17910881847344455",
+        "18345515281279314"
       ],
       "waiting": [
-        "dca291ed-44f5-46e5-b182-fcd813aacd02",
         "bb026ad6-1d7e-465d-9fa8-7abd2b95a9cb"
       ],
       "confirmedRecovery": [
         "18125751416288335",
         "18160332841604623",
         "18657952546022446",
-        "17910881847344455"
+        "17910881847344455",
+        "18345515281279314"
       ],
       "confirmedReserved": [
         "18094057577312211",
         "18105193982559135"
       ],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 4,
+      "remaining": 3,
       "unfilled": 2
     },
     "bluesky": {
@@ -456,10 +457,10 @@
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sgudsthi2z",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sn34lopv2t",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4svo7oi3a2t",
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4t7pup4zb2y"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4t7pup4zb2y",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4us2l6vxh2b"
       ],
       "waiting": [
-        "46b904c0-2cc8-49ba-a106-3dfe761090cf",
         "ee55be19-ae82-4cd1-a573-44a3357c0be2",
         "735a3abf-4501-402a-8b36-00efff3cb3ca",
         "211c06db-665b-49c8-8d68-f703295fb016",
@@ -470,11 +471,12 @@
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sgudsthi2z",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sn34lopv2t",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4svo7oi3a2t",
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4t7pup4zb2y"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4t7pup4zb2y",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4us2l6vxh2b"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 6,
+      "remaining": 5,
       "unfilled": 0
     },
     "mastodon": {
@@ -483,10 +485,10 @@
         "117797054562145749",
         "117797491464453231",
         "117798096479385773",
-        "117798803816230432"
+        "117798803816230432",
+        "117802345691154487"
       ],
       "waiting": [
-        "b6072409-5b78-4e41-a00f-ac2934ad8147",
         "f55fb77a-7a64-481f-bda4-66d503624c83",
         "4dfe9368-0291-4cd6-83cc-cc1e60927fdb",
         "908665ac-e977-4f1a-954e-f7fb559dcebe",
@@ -497,11 +499,12 @@
         "117797054562145749",
         "117797491464453231",
         "117798096479385773",
-        "117798803816230432"
+        "117798803816230432",
+        "117802345691154487"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 6,
+      "remaining": 5,
       "unfilled": 0
     },
     "tumblr": {
@@ -510,10 +513,10 @@
         "836176879391326208",
         "836187803135131648",
         "836199126964355072",
-        "836210456661311488"
+        "836210456661311488",
+        "836261536094879744"
       ],
       "waiting": [
-        "c7d2b65d-da1c-4068-9b9a-78bac8043299",
         "299b7e8f-71ef-403f-8d69-3106d039662d",
         "690c5dbe-ba0e-4a67-a8d4-214d375ba1f8",
         "3ea64eb5-4d50-42db-939d-428ef103a424"
@@ -522,11 +525,12 @@
         "836176879391326208",
         "836187803135131648",
         "836199126964355072",
-        "836210456661311488"
+        "836210456661311488",
+        "836261536094879744"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 4,
+      "remaining": 3,
       "unfilled": 0
     },
     "instagram": {
@@ -553,6 +557,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 6,
-  "nextPhotoSearch": 60
+  "nextVideoSearch": 9,
+  "nextPhotoSearch": 64
 }
