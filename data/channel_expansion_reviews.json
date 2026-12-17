@@ -65,6 +65,37 @@
         "No Land in Korea visitor attribution"
       ],
       "nextAction": "Verify existing dedicated organization and approved connection before any test; do not create accounts, new permissions or paid services."
+    },
+    {
+      "channel": "line",
+      "reviewedAtKST": "2026-12-17T09:05:00+09:00",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Messaging API broadcast is limited to users who added the Official Account. Not public-post syndication.",
+      "travelAudience": "Japanese/Taiwanese travel audience is a hypothesis; actual subscribed Land in Korea audience unverified.",
+      "cost": "Official free plans exist; region/account quota and free eligibility remain unverified. No paid plan or extra messages enabled.",
+      "account": "Dedicated Land in Korea Official Account, approved channel token and publishing permission not found in accessible configuration.",
+      "tracking": {
+        "proposedUtmSource": "line",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://developers.line.biz/en/docs/messaging-api/pricing/",
+        "https://developers.line.biz/en/docs/messaging-api/sending-messages/"
+      ],
+      "blockers": [
+        "Existing brand account and official channel permission unverified",
+        "Friend-only distribution is not a publicly verifiable post",
+        "No attributable visit/product-click analytics"
+      ],
+      "nextAction": "Verify existing dedicated account and opt-in audience before connecting; do not message personal users, private conversations or groups."
     }
   ]
 }
