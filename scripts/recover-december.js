@@ -693,15 +693,55 @@ async function recover(){
    state.cursor=0
    for(const [k,v] of Object.entries(state.attempts))if(k.startsWith('video ')&&/hook failed|reaction failed|후킹/.test(v.reason))v.at=0
  }
+ // Refresh exhausted candidate lists without retrying an unchanged clip or relaxing review.
+ async function replenish(kind, limit){
+  const token=process.env.PEXELS_API_KEY
+  if(!token||Date.now()>=until)return
+  const video=kind==='video'
+  const platforms=video?['instagram','facebook']:['threads','bluesky','mastodon','tumblr']
+  const {topicQueries,findKoreaPhoto}=require('../lib/ingestion/pexels_image')
+  const {findKoreaVideo}=require('../lib/ingestion/pexels_video')
+  const pool=video?[...new Set([...videoCandidates.map(row=>row[0]),...notes.keys()])]:photos
+  if(!pool.length)return
+  const excluded=[...(video?r.getRecentVideoUrls():r.getRecentImageUrls()),...Object.keys(state.attempts).map(k=>k.match(/https:\/\/\S+$/)?.[0]).filter(Boolean)]
+  const field=video?'nextVideoSearch':'nextPhotoSearch'
+  let lookups=0
+  for(let i=0;i<pool.length&&lookups<limit&&Date.now()<until;i++){
+   const q=loadQueue()
+   if(!platforms.some(p=>!isPlatformPaused(p)&&left(q,p)>0))break
+   const index=state[field]||0
+   state[field]=index+1
+   const row=pool[index%pool.length],topic=video?row:row[0]
+   if(!notes.has(topic)||!platforms.some(p=>eligible(q,p,topic)))continue
+   const variants=topicQueries(topic)
+   if(!variants?.length)continue
+   const query=variants[Math.floor(index/pool.length)%variants.length]
+   lookups++
+   try{
+    await guide(topic)
+    if(video){
+     const url=await findKoreaVideo(token,query,excluded)
+     if(url){excluded.push(url);await attempt([topic,url,'Korea footage. Search terms only, not proof of location: '+query],kind)}
+    }else{
+     let author
+     const url=await findKoreaPhoto(token,query,excluded,r.getTopicPhotographers(topic),p=>{author=p.photographer})
+     if(url&&author){excluded.push(url);await attempt([topic,url,author,...row.slice(3)],kind)}
+    }
+   }catch{console.log('Recovery search deferred',kind,topic.slice(0,42))}
+   save()
+  }
+ }
  let tried=0
  for(let i=0;i<videoCandidates.length&&tried<5&&Date.now()<until;i++){
   const entry=videoCandidates[state.cursor++%videoCandidates.length]
   if(await attempt(entry,'video'))tried++
  }
+ if(tried<3)await replenish("video",3-tried)
  for(const entry of photos){
   if(Date.now()>until)break
   await attempt(entry,'photo')
  }
+ await replenish('photo',2)
  snapshot()
  console.log('Catchup unfilled',JSON.stringify(state.unfilled))
  save()
