@@ -23,6 +23,14 @@ function left(q,p){
  }
  return goals[p]-ids.size
 }
+// Allocation includes legacy reservations; actual recovery receipts must remain separate.
+function recoveryReceiptGroups(rows, platform){
+ const ids = predicate => [...new Set(rows.filter(predicate).map(x=>x.results?.[platform])
+  .filter(v=>v?.id&&!v.error&&!v.skipped&&!/^mock/i.test(String(v.id))).map(v=>String(v.id)))]
+ return {confirmedRecovery:ids(x=>x.recoveryBatch===batch),
+  confirmedReserved:ids(x=>x.recoveryBatch!==batch&&reserved.includes(x.id)),
+  receiptScope:'confirmed is allocation coverage; confirmedRecovery is tagged recovery only'}
+}
 function eligible(q,p,topic){
  return !isPlatformPaused(p)&&left(q,p)>0&&!recentTopicsFor(p,{queue:q,days:['instagram','facebook'].includes(p)?30:7}).has(topic)
 }
@@ -646,7 +654,8 @@ async function recover(){
    const rows=q.filter(x=>x.platforms.includes(p)&&(x.recoveryBatch===batch||reserved.includes(x.id)))
    const confirmed=[...new Set(rows.map(x=>x.results?.[p]).filter(v=>v?.id&&!v.error&&!v.skipped&&!/^mock/i.test(String(v.id))).map(v=>String(v.id)))]
    const waiting=rows.filter(x=>open(x)&&!x.results?.[p]?.id).map(x=>x.id)
-   state.channels[p]={goal:goals[p],confirmed,waiting,remaining:Math.max(0,goals[p]-confirmed.length),unfilled:Math.max(0,left(q,p))}
+   const receiptGroups = recoveryReceiptGroups(rows, p)
+   state.channels[p]={goal:goals[p],confirmed,waiting,...receiptGroups,remaining:Math.max(0,goals[p]-confirmed.length),unfilled:Math.max(0,left(q,p))}
   }
   state.unfilled=Object.fromEntries(Object.entries(state.channels).map(([p,v])=>[p,v.unfilled]))
   state.updatedAt=new Date().toISOString()
@@ -697,4 +706,4 @@ async function recover(){
  console.log('Catchup unfilled',JSON.stringify(state.unfilled))
  save()
 }
-module.exports={recover,left,slot,eligible}
+module.exports={recover,left,slot,eligible,recoveryReceiptGroups}
