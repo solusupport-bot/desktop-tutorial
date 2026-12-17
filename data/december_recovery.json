@@ -251,28 +251,28 @@
       "reason": "photo mismatch"
     },
     "video Learning to read Hangul in a weekend — and why romanized signs still confuse you https://videos.pexels.com/video-files/3584650/3584650-hd_1920_1080_30fps.mp4": {
-      "at": 1797440423283,
-      "count": 1,
+      "at": 1797495464812,
+      "count": 2,
       "reason": "source resolution or duration"
     },
     "video Myeongdong shopping district https://videos.pexels.com/video-files/31801692/13548668_3840_2160_24fps.mp4": {
-      "at": 1797440456983,
-      "count": 1,
+      "at": 1797495491760,
+      "count": 2,
       "reason": "cut rejected"
     },
     "video KTX vs. SRT vs. intercity bus for long-distance travel https://videos.pexels.com/video-files/41577293/17829420_2160_3840_60fps.mp4": {
-      "at": 1797440465017,
-      "count": 1,
+      "at": 1797495491993,
+      "count": 2,
       "reason": "source check failed"
     },
     "video Food delivery apps in Korea: why signing up is harder than ordering https://videos.pexels.com/video-files/41128320/17609744_1920_1080_30fps.mp4": {
-      "at": 1797440473126,
-      "count": 1,
+      "at": 1797495492118,
+      "count": 2,
       "reason": "source check failed"
     },
     "video Tax refund (Tax Free) shopping https://videos.pexels.com/video-files/41481590/17789693_1920_1080_30fps.mp4": {
-      "at": 1797440478853,
-      "count": 1,
+      "at": 1797495492289,
+      "count": 2,
       "reason": "source check failed"
     },
     "video Korean winter street food: bungeoppang, hotteok, and where the stalls went https://videos.pexels.com/video-files/40352939/17241136_3840_2160_24fps.mp4": {
@@ -411,7 +411,7 @@
       "reason": "queued"
     }
   },
-  "cursor": 334,
+  "cursor": 339,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -420,7 +420,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T07:05:35.132Z",
+  "updatedAt": "2026-12-17T08:18:16.498Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -429,24 +429,25 @@
         "18105193982559135",
         "18125751416288335",
         "18160332841604623",
-        "18657952546022446"
+        "18657952546022446",
+        "17910881847344455"
       ],
       "waiting": [
-        "ab1224cd-1f8e-492e-9e64-08ff6d55194a",
         "dca291ed-44f5-46e5-b182-fcd813aacd02",
         "bb026ad6-1d7e-465d-9fa8-7abd2b95a9cb"
       ],
       "confirmedRecovery": [
         "18125751416288335",
         "18160332841604623",
-        "18657952546022446"
+        "18657952546022446",
+        "17910881847344455"
       ],
       "confirmedReserved": [
         "18094057577312211",
         "18105193982559135"
       ],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 5,
+      "remaining": 4,
       "unfilled": 2
     },
     "bluesky": {
@@ -553,5 +554,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 3,
-  "nextPhotoSearch": 13
+  "nextPhotoSearch": 20
 }
