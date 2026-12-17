@@ -83396,8 +83396,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-17T18:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117804256815056351",
+        "url": "https://mastodon.social/@landinkorea/117804256815056351"
+      }
+    },
     "createdAt": "2026-12-16T16:58:10.959Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -83416,7 +83421,8 @@
       "pattern": "C"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50183682717/1"
+    "claimRun": "50183682717/1",
+    "processedAt": "2026-12-17T23:31:50.152Z"
   },
   {
     "id": "690c5dbe-ba0e-4a67-a8d4-214d375ba1f8",
