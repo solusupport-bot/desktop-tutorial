@@ -83057,8 +83057,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-17T00:12:55.612Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17910881847344455",
+        "linkReplyId": "18133939267650529",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18126360374063279"
+          },
+          {
+            "part": 3,
+            "id": "18150227032581327"
+          },
+          {
+            "part": 4,
+            "id": "17917684137487531"
+          },
+          {
+            "part": 5,
+            "id": "18359860534271434"
+          },
+          {
+            "part": 6,
+            "id": "18131374304475966"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-learning-to-read-hangul-in-a-weekend-and-why-romanized-signs-still-confuse-you.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-16T16:56:48.155Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -83077,7 +83107,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50004695909/1"
+    "claimRun": "50004695909/1",
+    "processedAt": "2026-12-17T08:17:38.335Z"
   },
   {
     "id": "ee55be19-ae82-4cd1-a573-44a3357c0be2",
