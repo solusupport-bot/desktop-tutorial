@@ -351,14 +351,14 @@
       "reason": "cut rejected"
     },
     "video Jeju Island https://videos.pexels.com/video-files/39329683/16736905_2160_3840_24fps.mp4": {
-      "at": 1797456315332,
-      "count": 1,
-      "reason": "source check failed"
+      "at": 1797515671540,
+      "count": 2,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: instagram: payoff failed - the body does not deliver details about booking a flight or ferry as promised by the hook."
     },
     "video Myeongdong shopping district https://videos.pexels.com/video-files/41481590/17789693_1920_1080_30fps.mp4": {
-      "at": 1797456341209,
-      "count": 1,
-      "reason": "unsuitable scene or incomplete languages"
+      "at": 1797515709439,
+      "count": 2,
+      "reason": "cut rejected"
     },
     "video Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying https://videos.pexels.com/video-files/41143087/17620186_1920_1080_30fps.mp4": {
       "at": 1797456355891,
@@ -366,19 +366,19 @@
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours https://videos.pexels.com/video-files/31474609/13420357_1920_1080_30fps.mp4": {
-      "at": 1797456358017,
-      "count": 1,
+      "at": 1797515709670,
+      "count": 2,
       "reason": "source check failed"
     },
     "video Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture https://videos.pexels.com/video-files/40156126/17151579_1920_1080_30fps.mp4": {
-      "at": 1797456362582,
-      "count": 1,
+      "at": 1797515709825,
+      "count": 2,
       "reason": "source check failed"
     },
     "video Bukchon Hanok Village https://videos.pexels.com/video-files/34267134/14518858_3840_2160_60fps.mp4": {
-      "at": 1797463046896,
-      "count": 1,
-      "reason": "source check failed"
+      "at": 1797515711818,
+      "count": 2,
+      "reason": "clip download: maxContentLength size of 125829120 exceeded"
     },
     "edition2 photo Useful travel apps https://images.pexels.com/photos/41451188/pexels-photo-41451188.jpeg": {
       "at": 1797479687714,
@@ -411,7 +411,7 @@
       "reason": "queued"
     }
   },
-  "cursor": 354,
+  "cursor": 360,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -420,7 +420,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T12:25:57.723Z",
+  "updatedAt": "2026-12-17T13:55:12.518Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -554,5 +554,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 3,
-  "nextPhotoSearch": 41
+  "nextPhotoSearch": 47
 }
