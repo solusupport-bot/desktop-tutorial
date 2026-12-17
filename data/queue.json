@@ -81823,7 +81823,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-17T03:18:04.266Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-16T03:31:23.522Z",
     "approved": true,
@@ -81841,7 +81841,8 @@
       "checkedAt": "2026-12-16T03:31:01.163Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "ecb4103b-6092-4786-ae1f-00e500576047",
@@ -81851,7 +81852,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-17T03:43:40.400Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-16T03:31:23.590Z",
     "approved": true,
@@ -81869,7 +81870,8 @@
       "checkedAt": "2026-12-16T03:31:01.163Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "d289e41e-a950-41a3-b511-0a5946a57d79",
@@ -81879,7 +81881,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-17T05:43:31.206Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-16T03:31:23.660Z",
     "approved": true,
@@ -81897,7 +81899,8 @@
       "checkedAt": "2026-12-16T03:31:01.163Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "2fa1a1af-af18-4066-b2df-b257ec291822",
@@ -82961,7 +82964,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-17T15:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:56:44.456Z",
     "approved": true,
@@ -82980,7 +82983,8 @@
       "checkedAt": "2026-12-16T16:55:26.353Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50087731755/1"
   },
   {
     "id": "b6072409-5b78-4e41-a00f-ac2934ad8147",
@@ -82993,7 +82997,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-17T15:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:56:44.517Z",
     "approved": true,
@@ -83012,7 +83016,8 @@
       "checkedAt": "2026-12-16T16:55:26.353Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50087731755/1"
   },
   {
     "id": "c7d2b65d-da1c-4068-9b9a-78bac8043299",
@@ -83025,7 +83030,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-17T15:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:56:44.561Z",
     "approved": true,
@@ -83044,7 +83049,8 @@
       "checkedAt": "2026-12-16T16:55:26.353Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50087731755/1"
   },
   {
     "id": "ab1224cd-1f8e-492e-9e64-08ff6d55194a",
@@ -83217,7 +83223,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-17T15:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:58:10.870Z",
     "approved": true,
@@ -83236,7 +83242,8 @@
       "checkedAt": "2026-12-16T16:56:53.619Z",
       "pattern": "C"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50087731755/1"
   },
   {
     "id": "735a3abf-4501-402a-8b36-00efff3cb3ca",
@@ -83345,7 +83352,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-17T05:23:54.936Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-17T03:27:23.260Z",
     "approved": true,
@@ -83365,7 +83372,8 @@
       "checkedAt": "2026-12-17T03:25:49.566Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "69f2372c-982c-4df4-83f3-0873aa1e4318",
@@ -83378,7 +83386,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-17T05:52:36.412Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-17T03:27:23.328Z",
     "approved": true,
@@ -83398,7 +83406,8 @@
       "checkedAt": "2026-12-17T03:25:49.566Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "9b6e1e10-79c0-47c2-8de9-72f560ad48af",
@@ -83411,7 +83420,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-17T07:52:19.794Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-17T03:27:23.380Z",
     "approved": true,
@@ -83431,7 +83440,8 @@
       "checkedAt": "2026-12-17T03:25:49.566Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "a6ba6141-5115-4a31-aef4-62ef032a510d",
@@ -83639,7 +83649,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-17T04:32:27.296Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-17T03:31:52.328Z",
     "approved": true,
@@ -83657,7 +83667,8 @@
       "checkedAt": "2026-12-17T03:31:38.051Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "4cd4508c-f0c2-419f-91b3-076677b71a58",
@@ -83667,7 +83678,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-17T04:59:47.138Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-17T03:31:52.387Z",
     "approved": true,
@@ -83685,7 +83696,8 @@
       "checkedAt": "2026-12-17T03:31:38.051Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "05075613-4f82-4026-8470-d42630903fa3",
@@ -83695,7 +83707,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-17T07:02:06.360Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-17T03:31:52.438Z",
     "approved": true,
@@ -83713,7 +83725,8 @@
       "checkedAt": "2026-12-17T03:31:38.051Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "bb026ad6-1d7e-465d-9fa8-7abd2b95a9cb",
