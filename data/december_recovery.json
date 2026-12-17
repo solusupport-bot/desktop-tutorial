@@ -379,9 +379,14 @@
       "at": 1797463046896,
       "count": 1,
       "reason": "source check failed"
+    },
+    "edition2 photo Useful travel apps https://images.pexels.com/photos/41451188/pexels-photo-41451188.jpeg": {
+      "at": 1797479687714,
+      "count": 1,
+      "reason": "photo mismatch"
     }
   },
-  "cursor": 269,
+  "cursor": 314,
   "unfilled": {
     "threads": 3,
     "bluesky": 3,
@@ -390,7 +395,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T03:25:03.438Z",
+  "updatedAt": "2026-12-17T03:54:51.560Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -512,5 +517,7 @@
   },
   "trackFix": true,
   "trackFix2": true,
-  "reviewRevision3": true
+  "reviewRevision3": true,
+  "nextVideoSearch": 3,
+  "nextPhotoSearch": 4
 }
