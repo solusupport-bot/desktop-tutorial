@@ -166,29 +166,29 @@
       "reason": "photo mismatch"
     },
     "video Seasonal packing & weather tips https://videos.pexels.com/video-files/40874398/17471025_1920_1440_30fps.mp4": {
-      "at": 1797440067272,
-      "count": 2,
+      "at": 1797488700660,
+      "count": 3,
       "reason": "cut rejected"
     },
     "video Korean public holidays that disrupt travel plans https://videos.pexels.com/video-files/9389380/9389380-uhd_3840_2160_30fps.mp4": {
-      "at": 1797439797368,
-      "count": 1,
+      "at": 1797488702381,
+      "count": 2,
       "reason": "source check failed"
     },
     "video Jagalchi Fish Market and Gukje Market in Busan: ordering raw fish upstairs, BIFF Square snacks, and the Nampo-dong walk https://videos.pexels.com/video-files/34267130/14518906_3840_2160_60fps.mp4": {
-      "at": 1797439803652,
-      "count": 1,
+      "at": 1797488704116,
+      "count": 2,
       "reason": "source check failed"
     },
     "video Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture https://videos.pexels.com/video-files/41169511/17631578_1920_1080_24fps.mp4": {
-      "at": 1797439884317,
-      "count": 1,
+      "at": 1797488716467,
+      "count": 2,
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying https://videos.pexels.com/video-files/40820060/17441166_3840_2160_30fps.mp4": {
-      "at": 1797439887479,
-      "count": 1,
-      "reason": "source check failed"
+      "at": 1797488754177,
+      "count": 2,
+      "reason": "unsuitable scene or incomplete languages"
     },
     "video Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount https://videos.pexels.com/video-files/41479903/17789238_1920_1080_24fps.mp4": {
       "at": 1797439917285,
@@ -389,9 +389,19 @@
       "at": 1797484740698,
       "count": 1,
       "reason": "queued"
+    },
+    "edition2 photo Han River picnics in Seoul: ramyeon machines, delivery zones, tent hours, and where the trash goes https://images.pexels.com/photos/32196430/pexels-photo-32196430.jpeg": {
+      "at": 1797488758618,
+      "count": 1,
+      "reason": "캡션이 한강 피크닉의 핵심 항목(라면 자판기, 배달 구역, 텐트 이용 시간, 쓰레기 처리)과 관련이 없어 주제와 무관합니다"
+    },
+    "edition2 photo Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount https://images.pexels.com/photos/29090185/pexels-photo-29090185.jpeg": {
+      "at": 1797488762845,
+      "count": 1,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: bluesky: hook failed – first line does not make a specific promise or name a specific confusion/mistake, it reads \"Going to Suncheon for the winding waterway?\" | mastodon: hook failed – first line do"
     }
   },
-  "cursor": 324,
+  "cursor": 329,
   "unfilled": {
     "threads": 2,
     "bluesky": 2,
@@ -400,7 +410,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T05:19:05.364Z",
+  "updatedAt": "2026-12-17T06:26:02.885Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -529,5 +539,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 3,
-  "nextPhotoSearch": 7
+  "nextPhotoSearch": 10
 }
