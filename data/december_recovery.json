@@ -301,28 +301,28 @@
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Namdaemun Market https://videos.pexels.com/video-files/29078508/12566609_1920_1080_30fps.mp4": {
-      "at": 1797447086148,
-      "count": 1,
+      "at": 1797504826815,
+      "count": 2,
       "reason": "source check failed"
     },
     "video Timing cherry blossoms and fall foliage in Korea without hitting peak crowds https://videos.pexels.com/video-files/40484976/17300483_1920_1080_30fps.mp4": {
-      "at": 1797447088525,
-      "count": 1,
-      "reason": "source check failed"
+      "at": 1797504847678,
+      "count": 2,
+      "reason": "unsuitable scene or incomplete languages"
     },
     "video Domestic flights vs. KTX for Jeju and long-distance trips https://videos.pexels.com/video-files/37723664/15998739_1920_1080_30fps.mp4": {
-      "at": 1797447106785,
-      "count": 1,
+      "at": 1797504865633,
+      "count": 2,
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Seoul Winter Festival 2026: Cheonggyecheon lanterns, the Gwanghwamun market, and the Seoul Plaza ice rink https://videos.pexels.com/video-files/38462442/16333385_1920_1080_60fps.mp4": {
-      "at": 1797447110803,
-      "count": 1,
+      "at": 1797504865830,
+      "count": 2,
       "reason": "source check failed"
     },
     "video Korean public holidays that disrupt travel plans https://videos.pexels.com/video-files/12263824/12263824-hd_1280_720_30fps.mp4": {
-      "at": 1797447147607,
-      "count": 1,
+      "at": 1797504894601,
+      "count": 2,
       "reason": "cut rejected"
     },
     "video Seasonal packing & weather tips https://videos.pexels.com/video-files/40575605/17337194_1920_1080_24fps.mp4": {
@@ -411,7 +411,7 @@
       "reason": "queued"
     }
   },
-  "cursor": 344,
+  "cursor": 349,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -420,7 +420,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T09:25:46.446Z",
+  "updatedAt": "2026-12-17T10:54:59.190Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -554,5 +554,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 3,
-  "nextPhotoSearch": 24
+  "nextPhotoSearch": 37
 }
