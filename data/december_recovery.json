@@ -276,28 +276,28 @@
       "reason": "source check failed"
     },
     "video Korean winter street food: bungeoppang, hotteok, and where the stalls went https://videos.pexels.com/video-files/40352939/17241136_3840_2160_24fps.mp4": {
-      "at": 1797499489327,
-      "count": 2,
+      "at": 1797548031303,
+      "count": 3,
       "reason": "unavailable guide"
     },
     "video War Memorial of Korea: free entry, Monday closure, the Korean War Room, and the outdoor tank yard near Samgakji https://videos.pexels.com/video-files/13301938/13301938-hd_1920_1080_30fps.mp4": {
-      "at": 1797499489566,
-      "count": 2,
+      "at": 1797548031484,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Airport transfer options https://videos.pexels.com/video-files/37723628/15998741_1920_1080_30fps.mp4": {
-      "at": 1797499511388,
-      "count": 2,
+      "at": 1797548049797,
+      "count": 3,
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Unmanned kiosk ordering in Korea: why humans are disappearing from the counter https://videos.pexels.com/video-files/41143102/17620181_1920_1080_30fps.mp4": {
-      "at": 1797499511610,
-      "count": 2,
+      "at": 1797548050073,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Seoul subway details nobody tells you: exit numbers, transfer walks, express trains, and the last train https://videos.pexels.com/video-files/41577293/17829420_2160_3840_60fps.mp4": {
-      "at": 1797499536841,
-      "count": 2,
+      "at": 1797548073133,
+      "count": 3,
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Namdaemun Market https://videos.pexels.com/video-files/29078508/12566609_1920_1080_30fps.mp4": {
@@ -426,7 +426,7 @@
       "reason": "photo mismatch"
     }
   },
-  "cursor": 654,
+  "cursor": 659,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -435,7 +435,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T21:48:43.617Z",
+  "updatedAt": "2026-12-17T22:54:34.228Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -578,5 +578,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 18,
-  "nextPhotoSearch": 107
+  "nextPhotoSearch": 120
 }
