@@ -83396,7 +83396,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-17T18:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:58:10.959Z",
     "approved": true,
@@ -83415,7 +83415,8 @@
       "checkedAt": "2026-12-16T16:56:53.619Z",
       "pattern": "C"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50183682717/1"
   },
   {
     "id": "690c5dbe-ba0e-4a67-a8d4-214d375ba1f8",
