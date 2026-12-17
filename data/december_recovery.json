@@ -381,7 +381,7 @@
       "reason": "source check failed"
     }
   },
-  "cursor": 89,
+  "cursor": 134,
   "unfilled": {
     "threads": 3,
     "bluesky": 3,
@@ -390,7 +390,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-16T23:17:26.964Z",
+  "updatedAt": "2026-12-17T00:25:04.215Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -405,8 +405,6 @@
         "ab1224cd-1f8e-492e-9e64-08ff6d55194a",
         "dca291ed-44f5-46e5-b182-fcd813aacd02"
       ],
-      "remaining": 7,
-      "unfilled": 3,
       "confirmedRecovery": [
         "18125751416288335"
       ],
@@ -414,53 +412,57 @@
         "18094057577312211",
         "18105193982559135"
       ],
-      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only"
+      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
+      "remaining": 7,
+      "unfilled": 3
     },
     "bluesky": {
       "goal": 10,
       "confirmed": [
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sgudsthi2z",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sn34lopv2t",
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4svo7oi3a2t"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4svo7oi3a2t",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4t7pup4zb2y"
       ],
       "waiting": [
-        "4d6428cd-6e8d-407a-b2e2-a72182237246",
         "46b904c0-2cc8-49ba-a106-3dfe761090cf",
         "ee55be19-ae82-4cd1-a573-44a3357c0be2",
         "735a3abf-4501-402a-8b36-00efff3cb3ca"
       ],
-      "remaining": 7,
-      "unfilled": 3,
       "confirmedRecovery": [
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sgudsthi2z",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sn34lopv2t",
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4svo7oi3a2t"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4svo7oi3a2t",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4t7pup4zb2y"
       ],
       "confirmedReserved": [],
-      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only"
+      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
+      "remaining": 6,
+      "unfilled": 3
     },
     "mastodon": {
       "goal": 10,
       "confirmed": [
         "117797054562145749",
         "117797491464453231",
-        "117798096479385773"
+        "117798096479385773",
+        "117798803816230432"
       ],
       "waiting": [
-        "1716fb00-f8b1-4d9c-9bf2-179f5aadb319",
         "b6072409-5b78-4e41-a00f-ac2934ad8147",
         "f55fb77a-7a64-481f-bda4-66d503624c83",
         "4dfe9368-0291-4cd6-83cc-cc1e60927fdb"
       ],
-      "remaining": 7,
-      "unfilled": 3,
       "confirmedRecovery": [
         "117797054562145749",
         "117797491464453231",
-        "117798096479385773"
+        "117798096479385773",
+        "117798803816230432"
       ],
       "confirmedReserved": [],
-      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only"
+      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
+      "remaining": 6,
+      "unfilled": 3
     },
     "tumblr": {
       "goal": 8,
@@ -475,35 +477,35 @@
         "299b7e8f-71ef-403f-8d69-3106d039662d",
         "690c5dbe-ba0e-4a67-a8d4-214d375ba1f8"
       ],
-      "remaining": 5,
-      "unfilled": 1,
       "confirmedRecovery": [
         "836176879391326208",
         "836187803135131648",
         "836199126964355072"
       ],
       "confirmedReserved": [],
-      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only"
+      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
+      "remaining": 5,
+      "unfilled": 1
     },
     "instagram": {
       "goal": 9,
       "confirmed": [],
       "waiting": [],
-      "remaining": 9,
-      "unfilled": 9,
       "confirmedRecovery": [],
       "confirmedReserved": [],
-      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only"
+      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
+      "remaining": 9,
+      "unfilled": 9
     },
     "facebook": {
       "goal": 9,
       "confirmed": [],
       "waiting": [],
-      "remaining": 9,
-      "unfilled": 9,
       "confirmedRecovery": [],
       "confirmedReserved": [],
-      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only"
+      "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
+      "remaining": 9,
+      "unfilled": 9
     }
   },
   "trackFix": true,
