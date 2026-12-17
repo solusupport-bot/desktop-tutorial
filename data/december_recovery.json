@@ -171,28 +171,28 @@
       "reason": "cut rejected"
     },
     "video Korean public holidays that disrupt travel plans https://videos.pexels.com/video-files/9389380/9389380-uhd_3840_2160_30fps.mp4": {
-      "at": 1797488702381,
-      "count": 2,
+      "at": 1797536413644,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Jagalchi Fish Market and Gukje Market in Busan: ordering raw fish upstairs, BIFF Square snacks, and the Nampo-dong walk https://videos.pexels.com/video-files/34267130/14518906_3840_2160_60fps.mp4": {
-      "at": 1797488704116,
-      "count": 2,
+      "at": 1797536413856,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture https://videos.pexels.com/video-files/41169511/17631578_1920_1080_24fps.mp4": {
-      "at": 1797488716467,
-      "count": 2,
+      "at": 1797536428709,
+      "count": 3,
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying https://videos.pexels.com/video-files/40820060/17441166_3840_2160_30fps.mp4": {
-      "at": 1797488754177,
-      "count": 2,
-      "reason": "unsuitable scene or incomplete languages"
+      "at": 1797536473169,
+      "count": 3,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: instagram: payoff failed, the body does not address checking posted price lists or ensuring a fair deal as promised in the hook \"Don't rely on verbal quotes and instead look for the posted price list"
     },
     "video Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount https://videos.pexels.com/video-files/41479903/17789238_1920_1080_24fps.mp4": {
-      "at": 1797491112028,
-      "count": 2,
+      "at": 1797536482460,
+      "count": 3,
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Hongdae nightlife and youth culture district https://videos.pexels.com/video-files/8275531/8275531-hd_1920_1080_30fps.mp4": {
@@ -419,9 +419,14 @@
       "at": 1797533337987,
       "count": 1,
       "reason": "photo mismatch"
+    },
+    "edition2 photo Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths https://images.pexels.com/photos/41610538/pexels-photo-41610538.jpeg": {
+      "at": 1797536489265,
+      "count": 1,
+      "reason": "photo mismatch"
     }
   },
-  "cursor": 594,
+  "cursor": 600,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -430,7 +435,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T18:48:58.046Z",
+  "updatedAt": "2026-12-17T19:41:29.305Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -569,5 +574,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 18,
-  "nextPhotoSearch": 95
+  "nextPhotoSearch": 99
 }
