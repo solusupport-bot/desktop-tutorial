@@ -83970,5 +83970,41 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16"
+  },
+  {
+    "id": "8af1ac62-fad3-482b-b39b-147e04342f3c",
+    "text": "Should you buy cheap household basics at Daiso or Olive Young?\nIf you need hangers, travel bottles or phone cables, Daiso’s fixed‑price tiers near major stations are the best pick 📦\nIf you’re after skincare, sunscreen or OTC hangover drinks, Olive Young offers frequent bundle promos.\nWhich store have you found most useful for everyday basics in Seoul?\n📖 Full guide: https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🎬 Video source: Pexels\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 Daisoやオリーブヤングで家庭用の基本品を買うべきか？\n駅近くの固定価格の層でハンガー、旅行用ボトル、電話ケーブルを購入するのはDaisoが最適です 📦\n肌荒れ、日焼け止め、OTCの回復飲み物を購入する場合は、オリーブヤングの頻繁な組み合わせプロモーションを活用してください。\nどの店でソウルで毎日使う基本品を最も便利に購入しましたか？\n\n🇨🇳 Daiso和Olive Young哪个店更适合购买日常用品？\n如果你需要衣架、旅行用瓶子或手机线，Daiso的固定价格层在大站附近是最佳选择 📦\n如果你需要护肤品、防晒霜或OTC抗暑解酒药，Olive Young经常推出组合促销。\n你在首尔哪个店购买日常用品更方便？\n\n🇹🇼 Daiso和Olive Young哪個店更適合購買日常用品？\n如果你需要衣架、旅行用瓶子或手機線，Daiso的固定價格層在大站附近是最佳選擇 📦\n如果你需要護膚品、防曬霜或OTC抗暑解酒藥，Olive Young經常推出組合促銷。\n你在首爾哪個店購買日常用品更方便？",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1797499691513-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-17T09:28:13.013Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-17T09:28:14.794Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": "https://videos.pexels.com/video-files/41481589/17789640_1920_1080_30fps.mp4",
+    "videoAttribution": "Pexels",
+    "topic": "Where Koreans actually buy everyday stuff: Daiso vs. Olive Young vs. hypermarkets vs. the traditional market",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook - first line is a generic question rather than a specific promise or named mistake; payoff - does not deliver a clear decision on whether to buy cheap basics at Daiso or Olive Young as the hook asks, only provides split advice | instagram: hook - first line is a generic confusion question, not a specific promise; payoff - similarly fails to give a decisive answer to the confusion; reaction - closing only says \"Save this for your Korea trip\" which is a generic save call, not a real reason to comment, share, or a specific save-worthy takeaway",
+      "failedPlatforms": [
+        "facebook",
+        "instagram"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-17T09:27:58.364Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-17T09:28:14.758Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
