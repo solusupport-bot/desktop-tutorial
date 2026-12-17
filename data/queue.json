@@ -83057,7 +83057,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-17T00:12:55.612Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:56:48.155Z",
     "approved": true,
@@ -83076,7 +83076,8 @@
       "checkedAt": "2026-12-16T16:56:46.671Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50004695909/1"
   },
   {
     "id": "ee55be19-ae82-4cd1-a573-44a3357c0be2",
