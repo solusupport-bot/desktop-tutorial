@@ -80932,7 +80932,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T03:57:32.600Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-14T16:54:18.589Z",
     "approved": true,
@@ -80954,7 +80954,8 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-chuncheon-day-trip-from-seoul-the-itx-cheongchun-the-soyanggang-skywalk-dakgalbi-alley-and-choosing-the-right-station.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-15T17:23:53.646Z"
+    "guideRetryAfter": "2026-12-15T17:23:53.646Z",
+    "claimRun": "50161033109/1"
   },
   {
     "id": "b92dc68f-1a2b-4c91-9582-c7ccba9ab873",
@@ -83184,7 +83185,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-17T16:30:00.000Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "mastodon": {
         "error": "publish failed"
@@ -83208,8 +83209,9 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50125485556/1",
-    "processedAt": "2026-12-17T18:25:05.137Z"
+    "claimRun": "50161033109/1",
+    "processedAt": "2026-12-17T18:25:05.137Z",
+    "retryCount": 1
   },
   {
     "id": "299b7e8f-71ef-403f-8d69-3106d039662d",
@@ -83325,7 +83327,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-17T18:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:58:10.920Z",
     "approved": true,
@@ -83344,7 +83346,8 @@
       "checkedAt": "2026-12-16T16:56:53.619Z",
       "pattern": "C"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50161033109/1"
   },
   {
     "id": "4dfe9368-0291-4cd6-83cc-cc1e60927fdb",
@@ -83389,7 +83392,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-17T19:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-16T16:58:10.999Z",
     "approved": true,
@@ -83408,7 +83411,8 @@
       "checkedAt": "2026-12-16T16:56:53.619Z",
       "pattern": "C"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50161033109/1"
   },
   {
     "id": "3078e7ff-b6b0-4ab8-bf15-99d5e4648b20",
@@ -83591,7 +83595,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-17T18:10:28.000Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-17T03:29:31.588Z",
     "approved": true,
@@ -83611,7 +83615,8 @@
       "checkedAt": "2026-12-17T03:29:14.206Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "b003ef7c-e22e-45db-af47-d30c7f9bcac9",
