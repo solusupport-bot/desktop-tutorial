@@ -251,28 +251,28 @@
       "reason": "photo mismatch"
     },
     "video Learning to read Hangul in a weekend — and why romanized signs still confuse you https://videos.pexels.com/video-files/3584650/3584650-hd_1920_1080_30fps.mp4": {
-      "at": 1797495464812,
-      "count": 2,
+      "at": 1797544095804,
+      "count": 3,
       "reason": "source resolution or duration"
     },
     "video Myeongdong shopping district https://videos.pexels.com/video-files/31801692/13548668_3840_2160_24fps.mp4": {
-      "at": 1797495491760,
-      "count": 2,
+      "at": 1797544122257,
+      "count": 3,
       "reason": "cut rejected"
     },
     "video KTX vs. SRT vs. intercity bus for long-distance travel https://videos.pexels.com/video-files/41577293/17829420_2160_3840_60fps.mp4": {
-      "at": 1797495491993,
-      "count": 2,
+      "at": 1797544122548,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Food delivery apps in Korea: why signing up is harder than ordering https://videos.pexels.com/video-files/41128320/17609744_1920_1080_30fps.mp4": {
-      "at": 1797495492118,
-      "count": 2,
+      "at": 1797544122753,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Tax refund (Tax Free) shopping https://videos.pexels.com/video-files/41481590/17789693_1920_1080_30fps.mp4": {
-      "at": 1797495492289,
-      "count": 2,
+      "at": 1797544122947,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Korean winter street food: bungeoppang, hotteok, and where the stalls went https://videos.pexels.com/video-files/40352939/17241136_3840_2160_24fps.mp4": {
@@ -426,16 +426,16 @@
       "reason": "photo mismatch"
     }
   },
-  "cursor": 645,
+  "cursor": 654,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
-    "mastodon": 1,
+    "mastodon": 0,
     "tumblr": 0,
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T19:54:36.895Z",
+  "updatedAt": "2026-12-17T21:48:43.617Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -474,10 +474,10 @@
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4svo7oi3a2t",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4t7pup4zb2y",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4us2l6vxh2b",
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4v436up6d2z"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4v436up6d2z",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4vg4mnmxc2k"
       ],
       "waiting": [
-        "735a3abf-4501-402a-8b36-00efff3cb3ca",
         "211c06db-665b-49c8-8d68-f703295fb016",
         "0b62302d-d557-4e46-aa09-2a95ce3ee3e2",
         "a3197c05-e69f-48b6-b283-6491ee163411"
@@ -488,11 +488,12 @@
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4svo7oi3a2t",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4t7pup4zb2y",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4us2l6vxh2b",
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4v436up6d2z"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4v436up6d2z",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4vg4mnmxc2k"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 4,
+      "remaining": 3,
       "unfilled": 0
     },
     "mastodon": {
@@ -502,7 +503,8 @@
         "117797491464453231",
         "117798096479385773",
         "117798803816230432",
-        "117802345691154487"
+        "117802345691154487",
+        "117803757059949745"
       ],
       "waiting": [
         "4dfe9368-0291-4cd6-83cc-cc1e60927fdb",
@@ -515,12 +517,13 @@
         "117797491464453231",
         "117798096479385773",
         "117798803816230432",
-        "117802345691154487"
+        "117802345691154487",
+        "117803757059949745"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 5,
-      "unfilled": 1
+      "remaining": 4,
+      "unfilled": 0
     },
     "tumblr": {
       "goal": 8,
@@ -530,10 +533,10 @@
         "836199126964355072",
         "836210456661311488",
         "836261536094879744",
-        "836272816357801984"
+        "836272816357801984",
+        "836284120180146176"
       ],
       "waiting": [
-        "690c5dbe-ba0e-4a67-a8d4-214d375ba1f8",
         "3ea64eb5-4d50-42db-939d-428ef103a424"
       ],
       "confirmedRecovery": [
@@ -542,11 +545,12 @@
         "836199126964355072",
         "836210456661311488",
         "836261536094879744",
-        "836272816357801984"
+        "836272816357801984",
+        "836284120180146176"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 2,
+      "remaining": 1,
       "unfilled": 0
     },
     "instagram": {
@@ -574,5 +578,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 18,
-  "nextPhotoSearch": 101
+  "nextPhotoSearch": 107
 }
