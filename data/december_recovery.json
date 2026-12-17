@@ -301,28 +301,28 @@
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Namdaemun Market https://videos.pexels.com/video-files/29078508/12566609_1920_1080_30fps.mp4": {
-      "at": 1797504826815,
-      "count": 2,
+      "at": 1797550312092,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Timing cherry blossoms and fall foliage in Korea without hitting peak crowds https://videos.pexels.com/video-files/40484976/17300483_1920_1080_30fps.mp4": {
-      "at": 1797504847678,
-      "count": 2,
+      "at": 1797550329589,
+      "count": 3,
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Domestic flights vs. KTX for Jeju and long-distance trips https://videos.pexels.com/video-files/37723664/15998739_1920_1080_30fps.mp4": {
-      "at": 1797504865633,
-      "count": 2,
-      "reason": "unsuitable scene or incomplete languages"
+      "at": 1797550359277,
+      "count": 3,
+      "reason": "cut rejected"
     },
     "video Seoul Winter Festival 2026: Cheonggyecheon lanterns, the Gwanghwamun market, and the Seoul Plaza ice rink https://videos.pexels.com/video-files/38462442/16333385_1920_1080_60fps.mp4": {
-      "at": 1797504865830,
-      "count": 2,
+      "at": 1797550359439,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Korean public holidays that disrupt travel plans https://videos.pexels.com/video-files/12263824/12263824-hd_1280_720_30fps.mp4": {
-      "at": 1797504894601,
-      "count": 2,
+      "at": 1797550403454,
+      "count": 3,
       "reason": "cut rejected"
     },
     "video Seasonal packing & weather tips https://videos.pexels.com/video-files/40575605/17337194_1920_1080_24fps.mp4": {
@@ -426,7 +426,7 @@
       "reason": "photo mismatch"
     }
   },
-  "cursor": 659,
+  "cursor": 664,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -435,7 +435,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-17T22:54:34.228Z",
+  "updatedAt": "2026-12-17T23:33:24.303Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -504,10 +504,10 @@
         "117798096479385773",
         "117798803816230432",
         "117802345691154487",
-        "117803757059949745"
+        "117803757059949745",
+        "117804256815056351"
       ],
       "waiting": [
-        "4dfe9368-0291-4cd6-83cc-cc1e60927fdb",
         "908665ac-e977-4f1a-954e-f7fb559dcebe",
         "796de2d4-e4d6-408d-a656-5f7a285669f6",
         "bc01fc61-032f-4b89-8c9e-838ee09b273a"
@@ -518,11 +518,12 @@
         "117798096479385773",
         "117798803816230432",
         "117802345691154487",
-        "117803757059949745"
+        "117803757059949745",
+        "117804256815056351"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 4,
+      "remaining": 3,
       "unfilled": 0
     },
     "tumblr": {
@@ -578,5 +579,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 18,
-  "nextPhotoSearch": 120
+  "nextPhotoSearch": 124
 }
