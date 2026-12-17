@@ -82716,8 +82716,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-16T19:12:55.612Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18160332841604623",
+        "linkReplyId": "18191645611411676",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18459862495133747"
+          },
+          {
+            "part": 3,
+            "id": "18134129764857468"
+          },
+          {
+            "part": 4,
+            "id": "18671677027038337"
+          },
+          {
+            "part": 5,
+            "id": "18134431901490167"
+          },
+          {
+            "part": 6,
+            "id": "18027907031945424"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-16T16:44:15.522Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82736,7 +82766,8 @@
       "pattern": "D"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "49954490224/1"
+    "claimRun": "49954490224/1",
+    "processedAt": "2026-12-17T02:17:17.217Z"
   },
   {
     "id": "4d6428cd-6e8d-407a-b2e2-a72182237246",
@@ -82827,8 +82858,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-16T22:41:27.824Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836210456661311488",
+        "url": "https://landinkorea.tumblr.com/post/836210456661311488"
+      }
+    },
     "createdAt": "2026-12-16T16:44:15.749Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -82847,7 +82883,8 @@
       "pattern": "D"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "49954490224/1"
+    "claimRun": "49954490224/1",
+    "processedAt": "2026-12-17T01:53:56.215Z"
   },
   {
     "id": "2ba1cfc4-8cb0-43f3-af05-d953a0d1d71e",
