@@ -81058,7 +81058,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T06:27:32.600Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-14T16:54:41.026Z",
     "approved": true,
@@ -81080,7 +81080,7 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-new-year-s-eve-in-korea-the-bosingak-bell-late-subways-and-first-sunrise-spots.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-18T00:54:48.882Z",
+    "guideRetryAfter": "2026-12-18T20:24:07.427Z",
     "claimRun": "50376025308/1"
   },
   {
@@ -84111,8 +84111,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xrj6owts2t",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4xrj6owts2t"
+      }
+    },
     "createdAt": "2026-12-17T07:05:29.880Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -84131,7 +84136,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50376025308/1"
+    "claimRun": "50376025308/1",
+    "processedAt": "2026-12-18T19:53:57.059Z"
   },
   {
     "id": "796de2d4-e4d6-408d-a656-5f7a285669f6",
@@ -84144,8 +84150,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117809062887625063",
+        "url": "https://mastodon.social/@landinkorea/117809062887625063"
+      }
+    },
     "createdAt": "2026-12-17T07:05:29.921Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -84164,7 +84175,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50376025308/1"
+    "claimRun": "50376025308/1",
+    "processedAt": "2026-12-18T19:54:07.316Z"
   },
   {
     "id": "a3197c05-e69f-48b6-b283-6491ee163411",
