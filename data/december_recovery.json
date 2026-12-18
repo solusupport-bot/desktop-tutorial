@@ -446,7 +446,7 @@
       "reason": "photo mismatch"
     }
   },
-  "cursor": 1435,
+  "cursor": 1480,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -455,7 +455,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-18T19:54:10.933Z",
+  "updatedAt": "2026-12-18T21:48:20.373Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -497,11 +497,10 @@
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4v436up6d2z",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4vg4mnmxc2k",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xci4hkg52t",
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xrj6owts2t"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xrj6owts2t",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xwlo22ui2r"
       ],
-      "waiting": [
-        "a3197c05-e69f-48b6-b283-6491ee163411"
-      ],
+      "waiting": [],
       "confirmedRecovery": [
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sgudsthi2z",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4sn34lopv2t",
@@ -511,11 +510,12 @@
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4v436up6d2z",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4vg4mnmxc2k",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xci4hkg52t",
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xrj6owts2t"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xrj6owts2t",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xwlo22ui2r"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 1,
+      "remaining": 0,
       "unfilled": 0
     },
     "mastodon": {
@@ -529,11 +529,10 @@
         "117803757059949745",
         "117804256815056351",
         "117808533329327530",
-        "117809062887625063"
+        "117809062887625063",
+        "117809420102333490"
       ],
-      "waiting": [
-        "bc01fc61-032f-4b89-8c9e-838ee09b273a"
-      ],
+      "waiting": [],
       "confirmedRecovery": [
         "117797054562145749",
         "117797491464453231",
@@ -543,11 +542,12 @@
         "117803757059949745",
         "117804256815056351",
         "117808533329327530",
-        "117809062887625063"
+        "117809062887625063",
+        "117809420102333490"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 1,
+      "remaining": 0,
       "unfilled": 0
     },
     "tumblr": {
@@ -602,6 +602,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 83,
-  "nextPhotoSearch": 260
+  "nextVideoSearch": 87,
+  "nextPhotoSearch": 264
 }
