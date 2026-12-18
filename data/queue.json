@@ -84630,7 +84630,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-18T06:14:27.247Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-18T02:21:40.128Z",
     "approved": true,
@@ -84650,7 +84650,8 @@
       "checkedAt": "2026-12-18T02:21:24.869Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "239293d1-3062-49e4-b869-bc5810a6f9d9",
