@@ -326,23 +326,23 @@
       "reason": "cut rejected"
     },
     "video Seasonal packing & weather tips https://videos.pexels.com/video-files/40575605/17337194_1920_1080_24fps.mp4": {
-      "at": 1797510303473,
-      "count": 2,
+      "at": 1797560245427,
+      "count": 3,
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Learning to read Hangul in a weekend — and why romanized signs still confuse you https://videos.pexels.com/video-files/29233121/12616330_3840_2160_24fps.mp4": {
-      "at": 1797510305230,
-      "count": 2,
+      "at": 1797560245613,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Hailing a taxi in Korea: Kakao T vs. street taxis vs. airport 'deluxe' cabs https://videos.pexels.com/video-files/31727227/13518324_1920_1080_30fps.mp4": {
-      "at": 1797510305446,
-      "count": 2,
+      "at": 1797560245731,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Tax refund (Tax Free) shopping https://videos.pexels.com/video-files/37600923/15937600_1920_1080_60fps.mp4": {
-      "at": 1797510305693,
-      "count": 2,
+      "at": 1797560245930,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish https://videos.pexels.com/video-files/39044463/16614575_3840_2160_25fps.mp4": {
@@ -351,9 +351,9 @@
       "reason": "cut rejected"
     },
     "video Jeju Island https://videos.pexels.com/video-files/39329683/16736905_2160_3840_24fps.mp4": {
-      "at": 1797515671540,
-      "count": 2,
-      "reason": "후킹-마무리 불일치/반응 유도 부족: instagram: payoff failed - the body does not deliver details about booking a flight or ferry as promised by the hook."
+      "at": 1797560280777,
+      "count": 3,
+      "reason": "cut rejected"
     },
     "video Myeongdong shopping district https://videos.pexels.com/video-files/41481590/17789693_1920_1080_30fps.mp4": {
       "at": 1797515709439,
@@ -426,7 +426,7 @@
       "reason": "photo mismatch"
     }
   },
-  "cursor": 709,
+  "cursor": 715,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -435,7 +435,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-18T00:24:56.170Z",
+  "updatedAt": "2026-12-18T02:18:01.583Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -579,5 +579,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 21,
-  "nextPhotoSearch": 137
+  "nextPhotoSearch": 141
 }
