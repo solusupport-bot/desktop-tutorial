@@ -84632,7 +84632,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-18T04:47:16.022Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-18T03:26:11.857Z",
     "approved": true,
@@ -84653,7 +84653,9 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-jongmyo-shrine-in-seoul-timed-english-tours-the-1-000-won-ticket-self-guided-days-and-the-tuesday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50227964270/1"
+    "claimRun": "50227964270/1",
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-18T05:23:45.219Z"
   },
   {
     "id": "8a32cd60-5aaa-4ef8-a118-5ee9c49c6213",
