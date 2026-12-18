@@ -83777,7 +83777,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-18T03:40:22.330Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-17T03:30:25.160Z",
     "approved": true,
@@ -83797,7 +83797,8 @@
       "checkedAt": "2026-12-17T03:30:09.393Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "c2003dc9-38bd-4a89-bbe5-1532c3595d27",
@@ -84221,7 +84222,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T04:22:53.525Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-18T02:18:56.111Z",
     "approved": true,
@@ -84241,7 +84242,8 @@
       "checkedAt": "2026-12-18T02:17:27.479Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "3b1b4e29-1504-4eae-8694-4f2e48fffe8c",
@@ -84529,7 +84531,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T03:41:24.652Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-18T02:21:40.019Z",
     "approved": true,
@@ -84549,7 +84551,8 @@
       "checkedAt": "2026-12-18T02:21:24.869Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "10a7120e-262f-46fb-a3e1-6d30918536d8",
@@ -84562,7 +84565,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T04:09:15.672Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-18T02:21:40.080Z",
     "approved": true,
@@ -84582,7 +84585,8 @@
       "checkedAt": "2026-12-18T02:21:24.869Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "ff2a991f-64d1-45d2-8148-7792087cdc74",
@@ -84628,7 +84632,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-18T04:47:16.022Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-18T03:26:11.857Z",
     "approved": true,
@@ -84648,7 +84652,8 @@
       "checkedAt": "2026-12-18T03:26:02.810Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-jongmyo-shrine-in-seoul-timed-english-tours-the-1-000-won-ticket-self-guided-days-and-the-tuesday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-jongmyo-shrine-in-seoul-timed-english-tours-the-1-000-won-ticket-self-guided-days-and-the-tuesday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50227964270/1"
   },
   {
     "id": "8a32cd60-5aaa-4ef8-a118-5ee9c49c6213",
