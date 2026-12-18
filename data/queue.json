@@ -84859,7 +84859,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-18T16:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-18T09:50:32.541Z",
     "approved": true,
@@ -84879,7 +84879,8 @@
       "checkedAt": "2026-12-18T09:50:29.557Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-incheon-airport-transit-tour-layover-rules-the-registration-desk-and-what-a-free-tour-covers.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-incheon-airport-transit-tour-layover-rules-the-registration-desk-and-what-a-free-tour-covers.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50335013845/1"
   },
   {
     "id": "c13c529e-8722-4b00-9f57-a21cb01f438b",
