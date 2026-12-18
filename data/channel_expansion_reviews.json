@@ -96,6 +96,39 @@
         "No attributable visit/product-click analytics"
       ],
       "nextAction": "Verify existing dedicated account and opt-in audience before connecting; do not message personal users, private conversations or groups."
+    },
+    {
+      "channel": "blogger",
+      "reviewedAtKST": "2026-12-18T09:06:00+09:00",
+      "previousDailyCandidate": "line",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official Blogger API v3 posts.insert creates posts and supports isDraft; write operations require an existing blogId and authorized blogger OAuth scope.",
+      "travelAudience": "Public travel-guide distribution is possible; actual Land in Korea audience and incremental visits are unverified.",
+      "cost": "No spend authorized. This account's free API eligibility, quota and Blogger configuration are unverified.",
+      "account": "No verified dedicated Land in Korea blogId or existing approved Blogger connection is available; personal accounts were not used.",
+      "sourceFeed": "Existing Land in Korea guide candidates retain individual-article destinations; no duplicate full-article publication attempted.",
+      "tracking": {
+        "proposedUtmSource": "blogger",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://developers.google.com/blogger/docs/3.0/reference/posts/insert",
+        "https://developers.google.com/blogger/docs/3.0/using"
+      ],
+      "blockers": [
+        "Dedicated brand blog and existing posting authorization unverified",
+        "Free operation and project quota not confirmed",
+        "No attributable Land in Korea visits/product-click analytics"
+      ],
+      "nextAction": "Verify existing brand blog, authorized connection, original-photo rights and individual-guide UTM before one test. Do not create accounts, grant new persistent scopes or enable paid services."
     }
   ]
 }
