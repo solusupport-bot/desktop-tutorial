@@ -366,18 +366,18 @@
       "reason": "unsuitable scene or incomplete languages"
     },
     "video Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours https://videos.pexels.com/video-files/31474609/13420357_1920_1080_30fps.mp4": {
-      "at": 1797515709670,
-      "count": 2,
+      "at": 1797564293976,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture https://videos.pexels.com/video-files/40156126/17151579_1920_1080_30fps.mp4": {
-      "at": 1797515709825,
-      "count": 2,
+      "at": 1797564294175,
+      "count": 3,
       "reason": "source check failed"
     },
     "video Bukchon Hanok Village https://videos.pexels.com/video-files/34267134/14518858_3840_2160_60fps.mp4": {
-      "at": 1797515711818,
-      "count": 2,
+      "at": 1797564294960,
+      "count": 3,
       "reason": "clip download: maxContentLength size of 125829120 exceeded"
     },
     "edition2 photo Useful travel apps https://images.pexels.com/photos/41451188/pexels-photo-41451188.jpeg": {
@@ -426,7 +426,7 @@
       "reason": "photo mismatch"
     }
   },
-  "cursor": 715,
+  "cursor": 760,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -435,7 +435,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-18T02:18:01.583Z",
+  "updatedAt": "2026-12-18T03:24:55.863Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -579,5 +579,5 @@
   "trackFix2": true,
   "reviewRevision3": true,
   "nextVideoSearch": 21,
-  "nextPhotoSearch": 141
+  "nextPhotoSearch": 147
 }
