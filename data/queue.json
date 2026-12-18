@@ -80929,7 +80929,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T01:27:32.600Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-14T15:27:33.899Z",
     "approved": true,
@@ -80949,7 +80949,8 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-starfield-library-at-coex-mall-free-entry-which-subway-exit-and-how-to-pair-it-with-bongeunsa-temple.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-16T11:23:49.083Z"
+    "guideRetryAfter": "2026-12-16T11:23:49.083Z",
+    "claimRun": "50228996441/1"
   },
   {
     "id": "5b25400f-acdd-4604-83a9-2fe50a9854b0",
@@ -84256,7 +84257,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T04:54:15.111Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-18T02:18:56.178Z",
     "approved": true,
@@ -84276,7 +84277,8 @@
       "checkedAt": "2026-12-18T02:17:27.479Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "77809789-d3d0-4cef-a2d0-64495ae02fe2",
