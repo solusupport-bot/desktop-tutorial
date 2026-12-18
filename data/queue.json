@@ -78690,8 +78690,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T20:56:39.753Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17962573356333597",
+        "linkReplyId": "18108496394051233",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18102521231233027"
+          },
+          {
+            "part": 3,
+            "id": "18147658036618550"
+          },
+          {
+            "part": 4,
+            "id": "17941850154408915"
+          },
+          {
+            "part": 5,
+            "id": "17921315910481390"
+          },
+          {
+            "part": 6,
+            "id": "18163438990520263"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "situation_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-han-river-picnics-in-seoul-ramyeon-machines-delivery-zones-tent-hours-and-where-the-trash-goes.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=situation_v1"
+      }
+    },
     "createdAt": "2026-12-12T02:26:38.109Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -78712,9 +78742,8 @@
       "checkedAt": "2026-12-12T02:26:15.173Z"
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-15T23:23:45.712Z",
-    "claimRun": "50204825652/1"
+    "claimRun": "50204825652/1",
+    "processedAt": "2026-12-18T02:17:16.022Z"
   },
   {
     "id": "879deb86-eb6d-4e62-b427-621f0b256336",
