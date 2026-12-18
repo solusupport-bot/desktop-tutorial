@@ -13,6 +13,13 @@ const batch='2026-12-12..16'
 const reserved=["68fef1c1-e051-4329-ac3f-9fdaac43eed8","f91f9d25-2588-4c23-a1b5-38b8b298b239","55086d5b-12bb-4b07-a044-6ee412f1cce2","36acbe9d-a889-44a1-9a60-fb5a93048688"]
 const goals={threads:10,bluesky:10,mastodon:10,tumblr:8,instagram:9,facebook:9}
 const open=x=>['pending','claimed'].includes(x.status)&&x.approved&&!x.guideHold&&!x.editorialHold&&!require('../data/editorial_holds.json').posts?.[x.id]
+function canAttemptRecovery(prev,kind,now=Date.now()){
+ if(!prev)return true
+ // A final visual rejection belongs to this source clip, not to a retry window.
+ // Fresh sources use a different attempt key and still follow all normal gates.
+ if(kind==='video'&&prev.reason==='cut rejected')return false
+ return prev.reason==='no fresh track'||(prev.count<3&&now-prev.at>=12*3600000)
+}
 function left(q,p){
  const ids=new Set()
  for(const x of q){
@@ -670,7 +677,7 @@ async function recover(){
  async function attempt(row,kind){
   const key=(kind==='photo'?'edition2 ':'')+kind+' '+row[0]+' '+row[1].split('?')[0]
   const prev=state.attempts[key]
-  if(prev&&prev.reason!=='no fresh track'&&(prev.count>=3||Date.now()-prev.at<12*3600000))return false
+  if(!canAttemptRecovery(prev,kind))return false
   const channels=kind==='video'?['instagram','facebook']:['threads','bluesky','mastodon','tumblr']
   const q=loadQueue()
   if(!channels.some(p=>eligible(q,p,row[0])))return false
@@ -746,4 +753,4 @@ async function recover(){
  console.log('Catchup unfilled',JSON.stringify(state.unfilled))
  save()
 }
-module.exports={recover,left,slot,eligible,recoveryReceiptGroups}
+module.exports={recover,left,slot,eligible,recoveryReceiptGroups,canAttemptRecovery}
