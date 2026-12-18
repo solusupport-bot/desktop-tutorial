@@ -429,9 +429,19 @@
       "at": 1797607507287,
       "count": 1,
       "reason": "source check failed"
+    },
+    "edition2 photo Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount https://images.pexels.com/photos/32955189/pexels-photo-32955189.jpeg": {
+      "at": 1797611771667,
+      "count": 1,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: mastodon: hook failed - first line \"Going to Suncheon for the winding waterway?\" does not make a specific promise or name a specific confusion/mistake."
+    },
+    "edition2 photo Jagalchi Fish Market and Gukje Market in Busan: ordering raw fish upstairs, BIFF Square snacks, and the Nampo-dong walk https://images.pexels.com/photos/37482242/pexels-photo-37482242.jpeg": {
+      "at": 1797611777904,
+      "count": 1,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: mastodon: hook fails - first line is a generic question, not a specific promise or confusion; payoff fails - does not deliver a promised specific answer to the hook; reaction fails - no closing call "
     }
   },
-  "cursor": 1210,
+  "cursor": 1255,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -440,7 +450,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-18T15:25:08.300Z",
+  "updatedAt": "2026-12-18T16:36:17.975Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -583,6 +593,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 61,
-  "nextPhotoSearch": 227
+  "nextVideoSearch": 64,
+  "nextPhotoSearch": 235
 }
