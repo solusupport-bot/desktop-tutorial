@@ -79613,7 +79613,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
@@ -79633,7 +79633,7 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-k-eta-and-the-e-arrival-card-what-to-submit-before-landing-and-what-the-2026-waiver-means-for-2027-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-16T16:55:07.873Z",
+    "guideRetryAfter": "2026-12-18T15:55:00.100Z",
     "claimRun": "50325967281/1"
   },
   {
@@ -83993,8 +83993,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T15:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xci4hkg52t",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4xci4hkg52t"
+      }
+    },
     "createdAt": "2026-12-17T05:19:00.581Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -84013,7 +84018,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50325967281/1"
+    "claimRun": "50325967281/1",
+    "processedAt": "2026-12-18T15:24:55.323Z"
   },
   {
     "id": "908665ac-e977-4f1a-954e-f7fb559dcebe",
@@ -84026,8 +84032,12 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T15:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "mastodon": {
+        "error": "publish failed"
+      }
+    },
     "createdAt": "2026-12-17T05:19:00.619Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -84046,7 +84056,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50325967281/1"
+    "claimRun": "50325967281/1",
+    "processedAt": "2026-12-18T15:24:58.218Z"
   },
   {
     "id": "3ea64eb5-4d50-42db-939d-428ef103a424",
@@ -84059,8 +84070,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-18T15:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836352081701027840",
+        "url": "https://landinkorea.tumblr.com/post/836352081701027840"
+      }
+    },
     "createdAt": "2026-12-17T05:19:00.657Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -84079,7 +84095,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50325967281/1"
+    "claimRun": "50325967281/1",
+    "processedAt": "2026-12-18T15:24:59.993Z"
   },
   {
     "id": "0b62302d-d557-4e46-aa09-2a95ce3ee3e2",
