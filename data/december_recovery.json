@@ -439,9 +439,14 @@
       "at": 1797611777904,
       "count": 1,
       "reason": "후킹-마무리 불일치/반응 유도 부족: mastodon: hook fails - first line is a generic question, not a specific promise or confusion; payoff fails - does not deliver a promised specific answer to the hook; reaction fails - no closing call "
+    },
+    "edition2 photo Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths https://images.pexels.com/photos/39050267/pexels-photo-39050267.jpeg": {
+      "at": 1797612842941,
+      "count": 1,
+      "reason": "photo mismatch"
     }
   },
-  "cursor": 1255,
+  "cursor": 1300,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -450,7 +455,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-18T16:36:17.975Z",
+  "updatedAt": "2026-12-18T16:54:03.024Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -593,6 +598,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 64,
-  "nextPhotoSearch": 235
+  "nextVideoSearch": 67,
+  "nextPhotoSearch": 239
 }
