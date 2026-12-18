@@ -327,6 +327,10 @@ const runSafely = async (name, fn) => {
 };
 
 const main = async () => {
+  // User ended comment work; keep scheduled posting independent of comment sending.
+  log.warn('Comments are disabled by the current user instruction. No comments will be sent.');
+  return;
+
   const opts = parseArgs();
   log.section(`다른 게시물 댓글 자동화 — ${opts.live ? '실제 게시' : 'DRY RUN (미리보기만)'}`);
   const logState = loadLog();
