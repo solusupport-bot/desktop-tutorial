@@ -84825,5 +84825,38 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-noryangjin-fish-market-in-seoul-line-1-vs-line-9-exits-buying-downstairs-and-the-upstairs-cooking-fees.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "931d61ff-677c-48b6-b8bd-1e85a6f73e6e",
+    "text": "You have a 4-hour layover at Incheon Airport and think you can't see Seoul.\n\nUnder five hours you can tour Gyeongbokgung Palace and Insa-dong on the free Incheon transit tour.\n\nIf time is tight, the airport offers a 30-minute culture program with hanbok and Hangeul experiences. For overnight layovers the free tour isn’t available; use the K-Stopover program instead. Did you ever miss a chance to explore Seoul during a layover? Open the Land in Korea link in my profile. 📷 AI-generated image\n\n🇯🇵 インチョン空港で5時間以内に京城宮と仁寺洞をツアーできる。\n\n🇨🇳 在机场的4小时空余时间想不到可以去探索首尔吗？\n\n🇹🇼 在機場的4小時空餘時間，想不到可以去探索首爾嗎？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797587431224-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797587431224-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-18T16:00:00.000Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-18T09:50:32.541Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1797587324524.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Incheon Airport transit tour: layover rules, the registration desk, and what a free tour covers",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 사실도 크게 과장되지 않아 여행 정보로 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-18T09:50:29.557Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-incheon-airport-transit-tour-layover-rules-the-registration-desk-and-what-a-free-tour-covers.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
