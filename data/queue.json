@@ -84189,8 +84189,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xwlo22ui2r",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n4xwlo22ui2r"
+      }
+    },
     "createdAt": "2026-12-17T07:05:35.003Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -84209,7 +84214,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50391356164/1"
+    "claimRun": "50391356164/1",
+    "processedAt": "2026-12-18T21:24:49.159Z"
   },
   {
     "id": "bc01fc61-032f-4b89-8c9e-838ee09b273a",
@@ -84222,8 +84228,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117809420102333490",
+        "url": "https://mastodon.social/@landinkorea/117809420102333490"
+      }
+    },
     "createdAt": "2026-12-17T07:05:35.041Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -84242,7 +84253,8 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50391356164/1"
+    "claimRun": "50391356164/1",
+    "processedAt": "2026-12-18T21:24:58.256Z"
   },
   {
     "id": "8af1ac62-fad3-482b-b39b-147e04342f3c",
@@ -84712,8 +84724,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-18T04:47:16.022Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18066643037541480",
+        "linkReplyId": "18120461138119312",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18002581041061127"
+          },
+          {
+            "part": 3,
+            "id": "18148992709717859"
+          },
+          {
+            "part": 4,
+            "id": "18109501046021066"
+          },
+          {
+            "part": 5,
+            "id": "18147490186723611"
+          },
+          {
+            "part": 6,
+            "id": "18030052541948436"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-jongmyo-shrine-in-seoul-timed-english-tours-the-1-000-won-ticket-self-guided-days-and-the-tuesday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-18T03:26:11.857Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -84734,8 +84776,7 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-jongmyo-shrine-in-seoul-timed-english-tours-the-1-000-won-ticket-self-guided-days-and-the-tuesday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "50391356164/1",
-    "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-18T05:23:45.219Z"
+    "processedAt": "2026-12-18T21:48:13.641Z"
   },
   {
     "id": "8a32cd60-5aaa-4ef8-a118-5ee9c49c6213",
