@@ -2997,6 +2997,15 @@
           "\"Integrated Palace Ticket at 6,000 won covers Gyeongbokgung, Changdeokgung, Changgyeonggung, Deoksugung and Jongmyo\" – the price and coverage of the integrated palace pass are incorrect; the official combined ticket costs more (around 10,000 won) and does not traditionally include Jongmyo Shrine."
         ],
         "at": "2026-12-13T13:17:42.930Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "1211276a3b3d5cfff4b55652d14d394ece055d08b07187c1748501f55b579f57",
+        "pass": false,
+        "issues": [
+          "States a specific fact that is likely wrong for Korea as of 2026: 'Jongmyo is closed on Tuesdays.' While the royal ancestral rite is performed on specific days and the complex is often closed to self-guided tours on most weekdays in favor of timed guided entries, it is not strictly 'closed' on Tuesdays in the sense of being inaccessible indefinitely. More critically, the post creates a contradiction: it claims the site is 'closed on Tuesdays' but later states that English tours run on 'Monday, Wednesday, Thursday, Friday and Sunday' (implicitly excluding Tuesday), yet it also says self-guided days are weekends/holidays. However, the specific claim that it is 'closed' is misleading because the Royal Palaces and Tombs Center typically keeps the site open for timed guided tours on Tuesdays as well, or at least does not have a blanket weekly closure day like Gyeongbokgung has for Mondays. In reality, Jongmyo is open 365 days a year with timed entry, and the 'Tuesday closure' rule applied to some other sites (like Gyeongbokgung's certain facilities or Changdeokgung's secret garden) does not apply to Jongmyo in the way described. The text says 'Jongmyo is closed on Tuesdays' which is factually incorrect; it is open but often requires guided entry. Furthermore, the statement that 'Monday, Thursday and Friday [are] regular timed-entry days' implies Wednesday and Sunday are not, contradicting the earlier list which includes Wednesday and Sunday for English tours. The internal inconsistency regarding which days require guides vs. self-guided access is confusing and likely inaccurate regarding the 2026 operational rules which generally enforce timed entry for all visitors on non-holiday days, with specific variations."
+        ],
+        "at": "2026-12-18T02:21:42.347Z"
       }
     ]
   },
@@ -3193,6 +3202,13 @@
           "Desk location details such as \"Terminal 1 the first‑floor desk is after immigration near Gates 1 and 2, desk numbers 19 and 20\" and \"Terminal 2 … desk numbers 5 and 6\" are outdated or incorrect according to the latest Incheon Airport guide (2026), which lists different desk numbers and locations."
         ],
         "at": "2026-12-15T19:28:59.023Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "ebc3d298a942c724d0fd91484b34469c554a52aa218acddb913da832d13668eb",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-18T02:22:27.655Z"
       }
     ]
   },
@@ -3255,6 +3271,13 @@
           "Ask the restaurant about table-setting and cooking charges before you buy, because the seafood price does not cover the whole meal. … the restaurants are on the second or fifth floor. – Noryangjin’s upstairs eateries are located on the 2nd floor only; there is no fifth‑floor restaurant area, making this statement factually inaccurate."
         ],
         "at": "2026-12-15T19:29:35.718Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "62dc19785d28c5a85acd738f5293e86d08587030854a595e1396d9a46b72e00a",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-18T02:23:18.150Z"
       }
     ]
   },
