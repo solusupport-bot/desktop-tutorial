@@ -79613,7 +79613,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
@@ -79633,7 +79633,8 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-k-eta-and-the-e-arrival-card-what-to-submit-before-landing-and-what-the-2026-waiver-means-for-2027-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-16T16:55:07.873Z"
+    "guideRetryAfter": "2026-12-16T16:55:07.873Z",
+    "claimRun": "50325967281/1"
   },
   {
     "id": "b3e3f3ed-b4e6-43bc-8245-5953e8cbfcba",
@@ -83992,7 +83993,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T15:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-17T05:19:00.581Z",
     "approved": true,
@@ -84011,7 +84012,8 @@
       "checkedAt": "2026-12-17T05:17:43.540Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50325967281/1"
   },
   {
     "id": "908665ac-e977-4f1a-954e-f7fb559dcebe",
@@ -84024,7 +84026,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T15:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-17T05:19:00.619Z",
     "approved": true,
@@ -84043,7 +84045,8 @@
       "checkedAt": "2026-12-17T05:17:43.540Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50325967281/1"
   },
   {
     "id": "3ea64eb5-4d50-42db-939d-428ef103a424",
@@ -84056,7 +84059,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-18T15:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-17T05:19:00.657Z",
     "approved": true,
@@ -84075,7 +84078,8 @@
       "checkedAt": "2026-12-17T05:17:43.540Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50325967281/1"
   },
   {
     "id": "0b62302d-d557-4e46-aa09-2a95ce3ee3e2",
@@ -84824,7 +84828,8 @@
       "checkedAt": "2026-12-18T04:57:54.452Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-noryangjin-fish-market-in-seoul-line-1-vs-line-9-exits-buying-downstairs-and-the-upstairs-cooking-fees.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-noryangjin-fish-market-in-seoul-line-1-vs-line-9-exits-buying-downstairs-and-the-upstairs-cooking-fees.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "editorialHold": "Translated clock time differs from original"
   },
   {
     "id": "931d61ff-677c-48b6-b8bd-1e85a6f73e6e",
