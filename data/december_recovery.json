@@ -424,18 +424,23 @@
       "at": 1797536489265,
       "count": 1,
       "reason": "photo mismatch"
+    },
+    "video Where Koreans actually buy everyday stuff: Daiso vs. Olive Young vs. hypermarkets vs. the traditional market https://videos.pexels.com/video-files/41254936/17677107_1920_1440_30fps.mp4": {
+      "at": 1797607507287,
+      "count": 1,
+      "reason": "source check failed"
     }
   },
-  "cursor": 1165,
+  "cursor": 1210,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
-    "mastodon": 0,
+    "mastodon": 1,
     "tumblr": 0,
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-18T13:53:51.488Z",
+  "updatedAt": "2026-12-18T15:25:08.300Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -475,10 +480,10 @@
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4t7pup4zb2y",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4us2l6vxh2b",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4v436up6d2z",
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4vg4mnmxc2k"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4vg4mnmxc2k",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xci4hkg52t"
       ],
       "waiting": [
-        "211c06db-665b-49c8-8d68-f703295fb016",
         "0b62302d-d557-4e46-aa09-2a95ce3ee3e2",
         "a3197c05-e69f-48b6-b283-6491ee163411"
       ],
@@ -489,11 +494,12 @@
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4t7pup4zb2y",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4us2l6vxh2b",
         "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4v436up6d2z",
-        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4vg4mnmxc2k"
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4vg4mnmxc2k",
+        "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n4xci4hkg52t"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 3,
+      "remaining": 2,
       "unfilled": 0
     },
     "mastodon": {
@@ -508,7 +514,6 @@
         "117804256815056351"
       ],
       "waiting": [
-        "908665ac-e977-4f1a-954e-f7fb559dcebe",
         "796de2d4-e4d6-408d-a656-5f7a285669f6",
         "bc01fc61-032f-4b89-8c9e-838ee09b273a"
       ],
@@ -524,7 +529,7 @@
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
       "remaining": 3,
-      "unfilled": 0
+      "unfilled": 1
     },
     "tumblr": {
       "goal": 8,
@@ -535,11 +540,10 @@
         "836210456661311488",
         "836261536094879744",
         "836272816357801984",
-        "836284120180146176"
+        "836284120180146176",
+        "836352081701027840"
       ],
-      "waiting": [
-        "3ea64eb5-4d50-42db-939d-428ef103a424"
-      ],
+      "waiting": [],
       "confirmedRecovery": [
         "836176879391326208",
         "836187803135131648",
@@ -547,11 +551,12 @@
         "836210456661311488",
         "836261536094879744",
         "836272816357801984",
-        "836284120180146176"
+        "836284120180146176",
+        "836352081701027840"
       ],
       "confirmedReserved": [],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 1,
+      "remaining": 0,
       "unfilled": 0
     },
     "instagram": {
@@ -578,6 +583,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 57,
-  "nextPhotoSearch": 221
+  "nextVideoSearch": 61,
+  "nextPhotoSearch": 227
 }
