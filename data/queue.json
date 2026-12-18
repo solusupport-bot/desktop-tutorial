@@ -84032,7 +84032,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T15:00:00.000Z",
-    "status": "partial",
+    "status": "claimed",
     "results": {
       "mastodon": {
         "error": "publish failed"
@@ -84056,8 +84056,9 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50325967281/1",
-    "processedAt": "2026-12-18T15:24:58.218Z"
+    "claimRun": "50351553518/1",
+    "processedAt": "2026-12-18T15:24:58.218Z",
+    "retryCount": 1
   },
   {
     "id": "3ea64eb5-4d50-42db-939d-428ef103a424",
@@ -84375,7 +84376,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T16:01:54.698Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-18T02:20:23.135Z",
     "approved": true,
@@ -84398,7 +84399,8 @@
       "pattern": "D",
       "checkedAt": "2026-12-18T02:20:19.144Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50351553518/1"
   },
   {
     "id": "318b7520-366c-4a68-97b7-5ab7dd695fa8",
@@ -84551,7 +84553,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-18T02:20:57.730Z",
     "approved": true,
@@ -84571,7 +84573,8 @@
       "checkedAt": "2026-12-18T02:20:48.992Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "0db9ef8a-ad1a-4c4d-82d6-7801f8a9fb04",
