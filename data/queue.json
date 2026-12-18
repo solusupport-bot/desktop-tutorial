@@ -84689,5 +84689,76 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-seonamsa-temple-in-suncheon-the-seungseongyo-stone-bridge-the-forest-path-and-what-the-world-heritage-listing-means.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "12ed6bc6-5f65-4d56-8157-5acf46dbd19c",
+    "text": "You have a 6‑hour layover at Incheon Airport and want to see Seoul before your next flight.\nThe free transit tour gets you into the city and back in under five hours, stopping at Gyeongbokgung Palace and Hongdae.\nIf your gap is tighter, Incheon offers a 30‑minute culture program with hanbok and Hangeul experiences right in the terminal.\nFor overnight stops, the short tour isn’t available—use the K‑Stopover program instead.\nWhich Seoul spot would you sprint to first? Open the Land in Korea link in my profile for details.\n\n📷 AI-generated image\n\n🇯🇵 インチョン空港で6時間の連絡待機の間、ソウルを見にいきますか?\n\n🇨🇳 您在仁川机场有6小时的等待时间，想在飞行前到达首尔?\n\n🇹🇼 您在仁川機場有6小時的等待時間，想在飛行前到達首爾?",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797569808745-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797569808745-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-18T09:47:16.022Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-18T04:56:50.056Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1797569681587.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Incheon Airport transit tour: layover rules, the registration desk, and what a free tour covers",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: threads: hook failed - first line does not make a specific promise or name a specific confusion/mistake, it only states a scenario",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-18T04:56:48.744Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-18T04:56:50.033Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-incheon-airport-transit-tour-layover-rules-the-registration-desk-and-what-a-free-tour-covers.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "1f7212ab-7819-4e02-826b-7c8f9a045e1f",
+    "text": "Arriving at Noryangjin Fish Market after midnight and wondering which subway exit to take.\n\nTake Line 1 to Exit 9 or Line 9 to Exit 7 – both stations lead directly to the market.\n\nThe live and premium seafood area stays open 24 hours, while general fish runs from 1:30 AM to 10 PM. Remember each stall sets its own hours, so a shop may close earlier than the market’s schedule. Which exit did you use, and did the hours match your plan? Open the Land in Korea link in the profile. 📷 AI-generated image\n\n🇯🇵 夜のノリヤンジン市場に到着しました。どのエリアから出て行くのがよいか迷っています。1号線9番出口または9号線7番出口から市場に行くことができます。生鮮品とプレミアム品の売り場は24時間営業ですが、一般の魚屋は1:30～10:00までです。各店舗の営業時間は異なります。\n\n🇨🇳 凌晨到达诺良镇鱼市场，迷着哪个地铁出口。1号线9站出口或9号线7站出口都可以直接到达市场。生鲜和高级海鲜区域24小时营业，而普通的鱼市场1:30-10:00。注意每个店的营业时间可能早于市场的时间表。\n\n🇹🇼 凌晨到達諾良鎮魚市場，迷着哪個地鐵出口。1號線9站出口或9號線7站出口都可以直接到達市場。生鮮和高級海鮮區域24小時營業，而普通的魚市場1:30-10:00。注意每個店的營業時間可能早於市場的時間表。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797569875289-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797569875289-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-18T09:47:16.022Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-18T04:57:57.077Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1797569869819.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Noryangjin Fish Market in Seoul: Line 1 vs Line 9 exits, buying downstairs, and the upstairs cooking fees",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 사실도 의심되지 않아 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-18T04:57:54.452Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-noryangjin-fish-market-in-seoul-line-1-vs-line-9-exits-buying-downstairs-and-the-upstairs-cooking-fees.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
