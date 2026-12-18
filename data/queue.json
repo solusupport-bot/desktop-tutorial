@@ -84189,7 +84189,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-17T07:05:35.003Z",
     "approved": true,
@@ -84208,7 +84208,8 @@
       "checkedAt": "2026-12-17T07:05:33.024Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50391356164/1"
   },
   {
     "id": "bc01fc61-032f-4b89-8c9e-838ee09b273a",
@@ -84221,7 +84222,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-17T07:05:35.041Z",
     "approved": true,
@@ -84240,7 +84241,8 @@
       "checkedAt": "2026-12-17T07:05:33.024Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50391356164/1"
   },
   {
     "id": "8af1ac62-fad3-482b-b39b-147e04342f3c",
@@ -84710,7 +84712,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-18T04:47:16.022Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-18T03:26:11.857Z",
     "approved": true,
@@ -84731,7 +84733,7 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-jongmyo-shrine-in-seoul-timed-english-tours-the-1-000-won-ticket-self-guided-days-and-the-tuesday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50227964270/1",
+    "claimRun": "50391356164/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-18T05:23:45.219Z"
   },
