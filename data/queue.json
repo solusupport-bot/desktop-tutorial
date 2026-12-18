@@ -84616,5 +84616,71 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "239293d1-3062-49e4-b869-bc5810a6f9d9",
+    "text": "Do I need to book an English tour at Jongmyo Shrine, or can I just walk in on a Saturday?\n\nEnglish tours are timed and require a ticket; you can self‑guide on Saturdays and the last Wednesday of each month.\n\nThe nearest stop is Jongno 3‑ga (Lines 1, 3, 5), exit 8 – it’s a 220 m walk to the shrine. Remember: Jongmyo is closed every Tuesday, so avoid planning a visit that day. Did you ever miss the last‑Wednesday slot? Open the Land in Korea link in the profile.\n\n🇯🇵 Jongmyo Shrineの英語ツアーは予約必要？土曜日は自主案内可能か？\n\n🇨🇳 我需要预订Jongmyo Shrine的英语游览，还是可以自行导游？\n\n🇹🇼 我需要預訂Jongmyo Shrine的英語遊覽，還是可以自行導覽？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797564370368-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797564370368-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-18T04:47:16.022Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-18T03:26:11.857Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/31593686/pexels-photo-31593686.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Jongmyo Shrine in Seoul: timed English tours, the 1,000 won ticket, self-guided days, and the Tuesday closure",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 정보(투어 예약 여부, 티켓 필요, 자율 안내일, 교통 및 화요일 폐관)만을 자연스럽게 전달하고 사실에 문제가 없어 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-18T03:26:02.810Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-jongmyo-shrine-in-seoul-timed-english-tours-the-1-000-won-ticket-self-guided-days-and-the-tuesday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "8a32cd60-5aaa-4ef8-a118-5ee9c49c6213",
+    "text": "Is the Seungseongyo bridge at Seonamsa Temple a UNESCO-listed treasure?\n\nYes-- Seonamsa was added to UNESCO's Sansa World Heritage list in 2018, and the Seungseongyo stone arch is designated Treasure No. 400.\n\nThe bridge sits on the main forest path, so you'll spot it right after the temple's entrance gates. Step lightly and avoid touching the rail; the stone is a protected cultural asset. Which Korean heritage spot surprised you most? Open the Land in Korea link in my profile for more.\n\n🇯🇵 「仙岩庵」にある「昇聖橋」はUNESCOの宝物か？ yes-- 仙岩庵は2018年にサナ世界遺産リストに登録され、昇聖橋は文化財No.400に指定されている。橋は本堂の前入口にあります。注意して歩きましょう。石材は文化財なので触らないでください。\n\n🇨🇳 「仙岩庵」里的「昇圣桥」是UNESCO的宝物吗？ 是的-- 仙岩庵在2018年被列入为Sansa世界遗产，昇圣桥被指定为文化财产No.400。桥梁位于本堂的前入口处。请注意，石材是文化财产，不要触摸。\n\n🇹🇼 「仙岩庵」中的「昇聖橋」是UNESCO的寶物嗎？ 是的-- 仙岩庵在2018年被列入為Sansa世界遺產，昇聖橋被指定為文化財產No.400。橋梁位於本堂的前入口處。請注意，石材是文化財產，不要觸摸。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797564407507-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797564407507-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-18T07:17:16.022Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-18T03:26:49.898Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/11019494/pexels-photo-11019494.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seonamsa Temple in Suncheon: the Seungseongyo stone bridge, the forest path, and what the World Heritage listing means",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 내용이 자연스럽고 사실도 정확해 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-18T03:26:46.270Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seonamsa-temple-in-suncheon-the-seungseongyo-stone-bridge-the-forest-path-and-what-the-world-heritage-listing-means.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
