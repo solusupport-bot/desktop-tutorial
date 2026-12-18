@@ -84858,5 +84858,40 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-incheon-airport-transit-tour-layover-rules-the-registration-desk-and-what-a-free-tour-covers.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c13c529e-8722-4b00-9f57-a21cb01f438b",
+    "text": "Seonamsa Temple in Suncheon lets you walk across Seungseongyo, a stone arch bridge that’s a UNESCO treasure.\nIt was added to UNESCO’s Sansa list in 2018 as one of seven Buddhist mountain monasteries.\nSeungseongyo is officially Treasure No. 400, highlighted for its historic stonework.\nIs it like this where you're from?\n📖 Full guide: https://landinkorea.com/posts/korea-seonamsa-temple-in-suncheon-the-seungseongyo-stone-bridge-the-forest-path-and-what-the-world-heritage-listing-means.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body\n\n🎬 Video source: Pixabay\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 선암사(Seonamsa)에서 선성교(Seungseongyo)를 걸어보세요! 선성교는 유네스코 세계유산으로 유명한 돌다리입니다. 2018년 유네스코의 산사 목록에 등재되었으며, 선성교는 공식적으로 보물 400호로 지정되어 있습니다. 역사적인 석재 공법으로 인해 선성교는 유명합니다. \n\n🇨🇳 在韩国的善岩寺(Seonamsa)中可以走过世界遗产的石拱桥——胜成桥(Seungseongyo)。2018年,它被列入了联合国教科文组织的山寺名录。胜成桥是韩国的宝物 400 号,因其历史性的石料工艺而闻名。 \n\n🇹🇼 在韓國的善岩寺(Seonamsa)中可以走過世界遺產的石拱橋——勝成橋(Seungseongyo)。2018年,它被列入了聯合國教科文組織的山寺名錄。勝成橋是韓國的寶物 400 號,因其歷史性的石料工藝而聞名。 ",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1797592323745-instagram.mp4",
+    "platforms": [
+      "facebook"
+    ],
+    "scheduledAt": "2026-12-18T22:00:00.000Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-18T11:12:06.217Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2023/06/10/166693-835203679_large.mp4",
+    "videoAttribution": "Pixabay",
+    "topic": "Seonamsa Temple in Suncheon: the Seungseongyo stone bridge, the forest path, and what the World Heritage listing means",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: facebook: hook failed – first line is a generic teaser rather than a specific promise or confusion; payoff incomplete – does not deliver promised walk experience.",
+      "failedPlatforms": [
+        "facebook"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2026-12-18T11:11:51.374Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-18T11:12:06.189Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-seonamsa-temple-in-suncheon-the-seungseongyo-stone-bridge-the-forest-path-and-what-the-world-heritage-listing-means.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_body",
+    "linkVariant": "body"
   }
 ]
