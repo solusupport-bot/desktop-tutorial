@@ -78690,7 +78690,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T20:56:39.753Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T02:26:38.109Z",
     "approved": true,
@@ -78713,7 +78713,8 @@
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-15T23:23:45.712Z"
+    "guideRetryAfter": "2026-12-15T23:23:45.712Z",
+    "claimRun": "50204825652/1"
   },
   {
     "id": "879deb86-eb6d-4e62-b427-621f0b256336",
@@ -83679,7 +83680,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T01:09:30.187Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-17T03:30:25.048Z",
     "approved": true,
@@ -83699,7 +83700,8 @@
       "checkedAt": "2026-12-17T03:30:09.393Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "b38079b8-495c-4f0e-8357-d99d3053fbeb",
@@ -83712,7 +83714,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T01:35:50.877Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-17T03:30:25.109Z",
     "approved": true,
@@ -83732,7 +83734,8 @@
       "checkedAt": "2026-12-17T03:30:09.393Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "3e25bbd9-748d-4ec5-9273-b1b875c1e78e",
