@@ -3006,6 +3006,13 @@
           "States a specific fact that is likely wrong for Korea as of 2026: 'Jongmyo is closed on Tuesdays.' While the royal ancestral rite is performed on specific days and the complex is often closed to self-guided tours on most weekdays in favor of timed guided entries, it is not strictly 'closed' on Tuesdays in the sense of being inaccessible indefinitely. More critically, the post creates a contradiction: it claims the site is 'closed on Tuesdays' but later states that English tours run on 'Monday, Wednesday, Thursday, Friday and Sunday' (implicitly excluding Tuesday), yet it also says self-guided days are weekends/holidays. However, the specific claim that it is 'closed' is misleading because the Royal Palaces and Tombs Center typically keeps the site open for timed guided tours on Tuesdays as well, or at least does not have a blanket weekly closure day like Gyeongbokgung has for Mondays. In reality, Jongmyo is open 365 days a year with timed entry, and the 'Tuesday closure' rule applied to some other sites (like Gyeongbokgung's certain facilities or Changdeokgung's secret garden) does not apply to Jongmyo in the way described. The text says 'Jongmyo is closed on Tuesdays' which is factually incorrect; it is open but often requires guided entry. Furthermore, the statement that 'Monday, Thursday and Friday [are] regular timed-entry days' implies Wednesday and Sunday are not, contradicting the earlier list which includes Wednesday and Sunday for English tours. The internal inconsistency regarding which days require guides vs. self-guided access is confusing and likely inaccurate regarding the 2026 operational rules which generally enforce timed entry for all visitors on non-holiday days, with specific variations."
         ],
         "at": "2026-12-18T02:21:42.347Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "1211276a3b3d5cfff4b55652d14d394ece055d08b07187c1748501f55b579f57",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-18T03:24:49.498Z"
       }
     ]
   },
@@ -3376,6 +3383,22 @@
           "Incorrect religious affiliation: \"Seonamsa belongs to the Taego Order of Korean Buddhism, although Wikipedia notes the Jogye Order also claims it\" – Seonamsa is actually a temple of the Jogye Order, not the Taego Order."
         ],
         "at": "2026-12-15T03:33:16.394Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "3fff66a6991124745fa7287ae560394332d9f09342961ffe4023b924b609792d",
+        "pass": false,
+        "issues": [
+          "The text states 'In 2018 UNESCO inscribed seven temples as Sansa... and Seonamsa is one of them.' This is factually incorrect. Seonamsa is not part of the 'Sansa, Buddhist Mountain Monasteries in Korea' World Heritage listing (inscribed in 2018). Seonamsa is the only temple listed separately as a historic monument (National Historic Site No.61). The seven temples in the 2018 listing are Muryangsa, Soryangsa, Dancheongsa, Beomeosa, Bulguksa, Seondeungsan, and Baekjangsa. Including it in the count of seven and claiming it is part of that specific listing is a hard fail for factual inaccuracy."
+        ],
+        "at": "2026-12-18T03:24:52.065Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "3fff66a6991124745fa7287ae560394332d9f09342961ffe4023b924b609792d",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-18T03:25:27.839Z"
       }
     ]
   }
