@@ -81058,7 +81058,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T06:27:32.600Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-14T16:54:41.026Z",
     "approved": true,
@@ -81081,7 +81081,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-new-year-s-eve-in-korea-the-bosingak-bell-late-subways-and-first-sunrise-spots.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-18T00:54:48.882Z",
-    "claimRun": "50191927001/1"
+    "claimRun": "50376025308/1"
   },
   {
     "id": "42a63983-6224-4f75-9aff-765c79500947",
@@ -84111,7 +84111,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-17T07:05:29.880Z",
     "approved": true,
@@ -84130,7 +84130,8 @@
       "checkedAt": "2026-12-17T07:05:27.675Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50376025308/1"
   },
   {
     "id": "796de2d4-e4d6-408d-a656-5f7a285669f6",
@@ -84143,7 +84144,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-17T07:05:29.921Z",
     "approved": true,
@@ -84162,7 +84163,8 @@
       "checkedAt": "2026-12-17T07:05:27.675Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50376025308/1"
   },
   {
     "id": "a3197c05-e69f-48b6-b283-6491ee163411",
