@@ -108,6 +108,10 @@ const listReplies = async (postId, accessToken) => {
 };
 
 const main = async () => {
+  // User ended comment work; keep scheduled posting independent of comment sending.
+  log.warn('Comments are disabled by the current user instruction. No comments will be sent.');
+  return;
+
   const opts = parseArgs();
   log.section(`Threads 댓글 자동 답글 — ${opts.live ? '실제 게시' : 'DRY RUN (미리보기만)'}`);
 
