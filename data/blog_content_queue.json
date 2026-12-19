@@ -3452,6 +3452,15 @@
           "Minor factual inaccuracy: The post states the temple was 'renamed Haedong Yonggung' in the 1970s or 2000s. The temple has been known as Yonggungsa for centuries; the prefix 'Haedong' is part of the full geocultural name, but it wasn't 'renamed' from a different primary name like 'Bomun' (which was the original, but it was restored as Yonggungsa later). The narrative implies a specific modern renaming event that is historically imprecise."
         ],
         "at": "2026-12-19T03:30:30.125Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "947f5fa7a83075e97e3f6f473b141a9f0417c5d4f8554e4bdf7718b9c45bceb8",
+        "pass": false,
+        "issues": [
+          "The post states specific opening hours that are likely inaccurate: \"VisitBusan lists the temple as open every day from 04:30 to 19:20, with last entry by 18:50.\" Official sources and most travel guides list Haedong Yonggungsa opening around 5:00 am (often 5:00 – 5:30) and closing earlier than 19:20, making the 04:30 opening time a probable factual error."
+        ],
+        "at": "2026-12-19T04:59:43.457Z"
       }
     ]
   },
