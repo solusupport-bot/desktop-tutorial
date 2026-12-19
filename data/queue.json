@@ -85548,8 +85548,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-19T15:26:08.546Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17966827878000137",
+        "linkReplyId": "18102134210404188",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18664087705056465"
+          },
+          {
+            "part": 3,
+            "id": "17933890371184354"
+          },
+          {
+            "part": 4,
+            "id": "18451194898178985"
+          },
+          {
+            "part": 5,
+            "id": "18229217716338237"
+          },
+          {
+            "part": 6,
+            "id": "17984039040152433"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "situation_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-taebaeksan-snow-festival-2027-free-entry-january-31-to-february-8-dates-the-bus-from-dong-seoul-and-what-to-wear.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=situation_v1"
+      }
+    },
     "createdAt": "2026-12-19T15:26:09.258Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -85569,7 +85599,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-taebaeksan-snow-festival-2027-free-entry-january-31-to-february-8-dates-the-bus-from-dong-seoul-and-what-to-wear.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50513681077/1"
+    "claimRun": "50513681077/1",
+    "processedAt": "2026-12-19T17:17:15.384Z"
   },
   {
     "id": "78745d75-f217-4f5b-b795-b3dc99fae433",
