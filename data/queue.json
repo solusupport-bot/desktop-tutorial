@@ -84448,7 +84448,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-18T02:20:23.196Z",
     "approved": true,
@@ -84471,7 +84471,8 @@
       "pattern": "D",
       "checkedAt": "2026-12-18T02:20:19.144Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50417714286/1"
   },
   {
     "id": "7fb18ace-6281-4cac-b711-f56e6144b9b8",
@@ -84892,7 +84893,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-18T09:47:16.022Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-18T04:57:57.077Z",
     "approved": true,
@@ -84913,7 +84914,7 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-noryangjin-fish-market-in-seoul-line-1-vs-line-9-exits-buying-downstairs-and-the-upstairs-cooking-fees.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "editorialHold": "Translated clock time differs from original"
+    "claimRun": "50417714286/1"
   },
   {
     "id": "931d61ff-677c-48b6-b8bd-1e85a6f73e6e",
