@@ -3441,7 +3441,19 @@
         "url": "https://thesoulofseoul.net/haedong-yonggung-temple-the-seaside-view/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "947f5fa7a83075e97e3f6f473b141a9f0417c5d4f8554e4bdf7718b9c45bceb8",
+        "pass": false,
+        "issues": [
+          "Invalid/Non-existent bus routes: The post states 'Haeundae Station, Exit 7, then bus 181, 100, or Haeundae 9.' There is no 'Haeundae 9' in Busan numbering (private buses are numbered HAE-###, there is no 3-digit local system called 'Haeundae 9' in this context, and standard inter-district bus 100 does not serve Haeundae to Gijang). Bus 181 runs from Dongcheon (Jangsan area), not from Haeundae station exit 7; while it might be reachable, the description is factually muddled and likely wrong for a 2026 guide.",
+          "Outdated/Non-existent railway station: The post instructs readers to take the 'Donghae Line to Osiria Station'. Osiria Station was demolished and the line was upgraded; while the station name is being reused or the station is far from the temple, describing it as a primary bus transfer point for Yonggungsa alongside the outdated 'Haeundae Station' route suggests reliance on pre-2023/2024 data. More critically, the main bus route described (181) does not connect directly from Haeundae Station Exit 7 as implied; you must transfer at Dongcheon or take a private bus from a different hub.",
+          "Minor factual inaccuracy: The post states the temple was 'renamed Haedong Yonggung' in the 1970s or 2000s. The temple has been known as Yonggungsa for centuries; the prefix 'Haedong' is part of the full geocultural name, but it wasn't 'renamed' from a different primary name like 'Bomun' (which was the original, but it was restored as Yonggungsa later). The narrative implies a specific modern renaming event that is historically imprecise."
+        ],
+        "at": "2026-12-19T03:30:30.125Z"
+      }
+    ]
   },
   "Gwangmyeong Cave near Seoul: the Monday closure, ticket prices, the cool 12 degree temperature, and the bus from the station": {
     "title": "Gwangmyeong Cave Near Seoul: Tickets, Hours and Bus 77",
@@ -3476,7 +3488,18 @@
         "url": "https://www.trvlogue.com/en/gwangmyeong-cave-guide"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "fa033036457d8e2eabc6844a502de054e4281e519c83ad71c5a286686d278aa7",
+        "pass": false,
+        "issues": [
+          "When the body states 'Non-residents with three or more children under 19 can receive 50 percent off, according to one guide', it attributes a specific discount policy to 'one guide' rather than the official source or general knowledge, which suggests unverifiable or potentially invented information. More critically, the post fails criterion 1 by stating 'The official page lists opening hours of 09:00 to 18:00' and 'The cave is closed every Monday' as current facts, but then immediately admits 'One English-language guide notes that hours were extended to 19:00 for a stretch of summer 2026'. Presenting conflicting schedules without clarifying the current status for the reader (especially given the 2026 context of the site) makes the specific fact of the closing time unreliable/likely wrong for the current period.",
+          "The post states 'The official page says long sleeves are required.' While layering is recommended, framing it as a strict *requirement* (implying entry denial) is a specific rule claim that is not standard for this attraction and is likely an exaggeration of the 'advisory' to wear warm clothes, falling under criterion 1 (wrong/likely wrong rule)."
+        ],
+        "at": "2026-12-19T03:31:22.289Z"
+      }
+    ]
   },
   "Namhansanseong fortress from Seoul: Line 8 to Sanseong Station, bus 9, the five hiking courses, and the 1636 winter siege": {
     "title": "Namhansanseong Fortress From Seoul: Bus 9 and Hike Plan",
@@ -3511,7 +3534,18 @@
         "url": "https://www.timeout.com/asia/news/tired-of-the-hustle-and-bustle-of-seoul-visit-this-beautiful-unesco-heritage-site-just-25-kilometers-away-from-the-city-122325"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "bfaa0e669b1b9ea19d5d971fe25b42bccf6eb9204e978fb43684d20366890991",
+        "pass": false,
+        "issues": [
+          "Rule 1: The post states 'The fortress itself is free to enter.' This is factually incorrect for the main interior sites of Namhansanseong. While the exterior walls/gates are free, entering the southern gate (Namdaemun) involves passing through the Ticket Office where an admission fee (approx. 2,000-3,000 KRW) is charged to enter the inner fortress grounds where the 'five hiking courses' and 'Temporary Palace' are located. Stating it is free misleads visitors about the mandatory ticket check at the main entrance.",
+          "Rule 1: The post claims the site is 'closed on Mondays' (quoting Time Out). According to the property owner (Korea Forest Service / Heritage Management Office), Namhansanseong's fortress grounds (including the walkable courses and exterior) are open on Mondays; typically only specific administrative buildings or the Temporary Palace interior may have restricted hours, but the World Heritage Site's main attraction (the wall walk) is accessible. Telling a hiker to 'not plan the trip for a Monday' based on a 'Monday closure' of the fortress itself is likely inaccurate for the specific subject (hiking the walls) and contradicts the site's general public access status on weekdays outside of national holidays."
+        ],
+        "at": "2026-12-19T03:32:18.639Z"
+      }
+    ]
   },
   "Seongsan Ilchulbong on Jeju: the winter 6 am opening, the 182 meter climb, ticket price, and New Year sunrise planning": {
     "title": "Seongsan Ilchulbong Winter Guide for Jeju Sunrise Seekers",
@@ -3546,6 +3580,16 @@
         "url": "https://codecorea.github.io/posts/new-years-day-jeju-seongsan-sunrise-festival-324"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "d4941ccc3d3836e6af8be27c4066a3b334365fb11ba95c7072284ef6df029db3",
+        "pass": false,
+        "issues": [
+          "It states a specific fact that is likely wrong: The ticket price for adult entry to Seongsan Ilchulbong is currently 2,000 KRW, not 5,000 KRW as claimed in the body ('One 2026 guide lists admission at 5,000 won for adults') and the FAQ ('reported at 5,000 won for adults'). While older guides mentioned in the text confirmed 2,000 KRW, the post presents the incorrect higher price as the current working figure, misleading visitors about costs."
+        ],
+        "at": "2026-12-19T03:32:38.830Z"
+      }
+    ]
   }
 }
