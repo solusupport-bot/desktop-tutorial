@@ -449,9 +449,14 @@
       "at": 1797717607910,
       "count": 1,
       "reason": "photo mismatch"
+    },
+    "video Chuseok in Korea: free palace days, songpyeon, and how to wish someone a happy holiday https://videos.pexels.com/video-files/29233126/12616328_3840_2160_60fps.mp4": {
+      "at": 1797720890065,
+      "count": 1,
+      "reason": "cut rejected"
     }
   },
-  "cursor": 2470,
+  "cursor": 2515,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -460,7 +465,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-19T22:00:07.982Z",
+  "updatedAt": "2026-12-19T22:54:50.553Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -607,6 +612,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 165,
-  "nextPhotoSearch": 439
+  "nextVideoSearch": 169,
+  "nextPhotoSearch": 441
 }
