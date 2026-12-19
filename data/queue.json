@@ -85117,7 +85117,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-19T06:51:45.423Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-19T03:25:37.929Z",
     "approved": true,
@@ -85135,7 +85135,8 @@
       "checkedAt": "2026-12-19T03:25:34.451Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "dc0b73de-6542-4a55-96ea-8d2a6c0fb3ad",
@@ -85412,7 +85413,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-19T06:46:11.528Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-19T03:30:27.870Z",
     "approved": true,
@@ -85432,7 +85433,8 @@
       "checkedAt": "2026-12-19T03:30:12.992Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "external-threads-18103812683542214",
@@ -85466,7 +85468,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-19T06:25:40.906Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-19T06:25:41.554Z",
     "approved": true,
@@ -85486,6 +85488,7 @@
       "checkedAt": "2026-12-19T06:25:38.951Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seongsan-ilchulbong-sunrise-peak.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seongsan-ilchulbong-sunrise-peak.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50461315625/1"
   }
 ]
