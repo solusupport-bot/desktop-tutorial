@@ -85075,7 +85075,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-19T04:22:19.173Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-19T03:25:37.841Z",
     "approved": true,
@@ -85093,7 +85093,8 @@
       "checkedAt": "2026-12-19T03:25:34.451Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "0e579987-0c37-4a2f-a138-20598d0b05a7",
@@ -85103,7 +85104,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-19T04:56:40.606Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-19T03:25:37.887Z",
     "approved": true,
@@ -85121,7 +85122,8 @@
       "checkedAt": "2026-12-19T03:25:34.451Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "7c38e626-57cf-43f3-948a-48f7c29a50db",
@@ -85163,7 +85165,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-19T13:47:25.735Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-19T03:27:51.377Z",
     "approved": true,
@@ -85183,7 +85185,8 @@
       "checkedAt": "2026-12-19T03:27:37.935Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "87e19828-7fef-4dfa-b892-9c8964ca4f8e",
@@ -85196,7 +85199,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-19T14:18:30.096Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-19T03:27:51.434Z",
     "approved": true,
@@ -85216,7 +85219,8 @@
       "checkedAt": "2026-12-19T03:27:37.935Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "8aac11ee-25ee-49ff-8df1-1dada5a8f59e",
@@ -85362,7 +85366,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-19T04:20:35.617Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-19T03:30:27.772Z",
     "approved": true,
@@ -85382,7 +85386,8 @@
       "checkedAt": "2026-12-19T03:30:12.992Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "ebeaf437-fcd2-4e39-bcaf-152a3ca55cfb",
@@ -85395,7 +85400,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-19T04:51:55.388Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-19T03:30:27.829Z",
     "approved": true,
@@ -85415,7 +85420,8 @@
       "checkedAt": "2026-12-19T03:30:12.992Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "05544dd4-539a-43c9-bb71-1bfec3a99b4e",
