@@ -85535,5 +85535,71 @@
     "blogUrl": "https://landinkorea.com/posts/korea-seongsan-ilchulbong-sunrise-peak.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "50461315625/1",
     "processedAt": "2026-12-19T08:08:32.679Z"
+  },
+  {
+    "id": "e3a0b6b4-23be-4550-aeda-994967a0e5f1",
+    "text": "Boarding the bus at Dong Seoul Terminal for the Taebaeksan Snow Festival and wondering how long it takes.\n\nThe ride to Taebaek takes about 3.5 hours, then a local bus to Danggol near the national park.\n\nThe festival runs Jan 31-Feb 8 with free entry, but dress in thermal layers for the icy weather. Since timetables change, always verify the current bus schedule and festival updates before you go. Did you ever misjudge travel time for a Korean festival? Share your story. Open the Land in Korea link in the profile for more.\n\n🇯🇵 ソウルの東駅でバスに乗車し、太白山雪祭りに向かって3.5時間かかる。\n\n🇨🇳 从东首尔总站乘坐公交车前往太白山雪祭，车程约3.5小时，然后换乘当地公交车到达丹戎附近的国家公园。\n\n🇹🇼 從東首爾總站乘坐公車前往太白山雪祭，車程約3.5小時，然後換乘當地公車到達丹戎附近的國家公園。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797693967632-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797693967632-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-19T15:26:08.546Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-19T15:26:09.258Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/11553789/pexels-photo-11553789.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Taebaeksan Snow Festival 2027: free entry, January 31 to February 8 dates, the bus from Dong Seoul, and what to wear",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant, coherent, factual and provides useful travel info",
+      "model": "groq",
+      "checkedAt": "2026-12-19T15:26:06.785Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-taebaeksan-snow-festival-2027-free-entry-january-31-to-february-8-dates-the-bus-from-dong-seoul-and-what-to-wear.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "78745d75-f217-4f5b-b795-b3dc99fae433",
+    "text": "Don't plan your ice‑fishing day without checking the festival dates first.\n\nThe Pyeongchang Trout Festival runs Jan 1‑31 2027, gates open 09:00‑17:00 each day on the frozen Odaecheon Stream.\n\nYou can try golden trout bare‑handed catching, tent fishing, or the kids’ zone right on the ice in Jinbu‑myeon. Entry is paid, so have cash or a card ready before you step onto the ice. Which activity are you most excited to try at the Trout Festival? Check the Land in Korea link in my profile for details.\n\n🇯🇵 ピョンチャン・トラウト・フェスティバルは1月1日～31日まで開催！\n\n🇨🇳 请在1月1日～31日参加皮阳昌鱼虾节！\n\n🇹🇼 皮陽昌魚虾節將於1月1日至31日舉行！",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797694009636-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797694009636-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-19T17:56:50.296Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-19T15:26:50.792Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/6418163/pexels-photo-6418163.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Pyeongchang Trout Festival 2027: January 1 to 31 dates, tent fishing, bare-hand catching, and getting to Jinbu",
+    "qualityGate": {
+      "pass": true,
+      "reason": "내용이 주제와 일치하고 문장이 자연스럽게 구성돼 있어 발행 가능",
+      "model": "groq",
+      "checkedAt": "2026-12-19T15:26:48.696Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-pyeongchang-trout-festival-2027-january-1-to-31-dates-tent-fishing-bare-hand-catching-and-getting-to-jinbu.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
