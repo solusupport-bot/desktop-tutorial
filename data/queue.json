@@ -85454,5 +85454,38 @@
     "publicationOrigin": "verified_external_receipt",
     "sourceRunUrl": "https://github.com/solusupport-bot/desktop-tutorial/actions/runs/50428702948",
     "reconciledAt": "2026-12-19T05:12:00.000Z"
+  },
+  {
+    "id": "8fa35db8-2b36-4e52-9cdb-6c88271ee801",
+    "text": "Planning a sunrise hike at Seongsan Ilchulbong and need to know the gate opening time.\n\nFrom Oct 27 2024, gates open at 6 a.m. Oct‑Feb, 5 a.m. Mar‑Sep, and you can enter as early as 4:30 a.m. May‑Aug.\n\nEarly entry lets you watch the sunrise before the crowds gather on the crater rim. Dress warmly; pre‑dawn temperatures on Jeju can be surprisingly chilly even in summer. What time did you catch your first Jeju sunrise? Open the Land in Korea link in the profile.\n\n🇯🇵 Jeju島の初日の出を見に来た方、ゲートの開閉時間を教えてください。\n\n🇨🇳 在韩国Land in Korea团队，想问一下，去年10月27日之后，仙岩日出峰的门口什么时候开放？\n\n🇹🇼 想問一下去年10月27日之後，仙岩日出峰門口什麼時候開放？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797661539877-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797661539877-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-19T06:25:40.906Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-19T06:25:41.554Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/18023250/pexels-photo-18023250.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seongsan Ilchulbong on Jeju: the winter 6 am opening, the 182 meter climb, ticket price, and New Year sunrise planning",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 개장 시간과 일출 계획을 제공하며 문장이 자연스럽고 사실도 의심되지 않아 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-19T06:25:38.951Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seongsan-ilchulbong-sunrise-peak.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
