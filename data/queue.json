@@ -85229,7 +85229,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-19T16:18:39.615Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-19T03:27:51.475Z",
     "approved": true,
@@ -85249,7 +85249,8 @@
       "checkedAt": "2026-12-19T03:27:37.935Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "e552d0d0-529f-46ff-859c-3a958d346571",
@@ -85547,7 +85548,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-19T15:26:08.546Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-19T15:26:09.258Z",
     "approved": true,
@@ -85567,7 +85568,8 @@
       "checkedAt": "2026-12-19T15:26:06.785Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-taebaeksan-snow-festival-2027-free-entry-january-31-to-february-8-dates-the-bus-from-dong-seoul-and-what-to-wear.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-taebaeksan-snow-festival-2027-free-entry-january-31-to-february-8-dates-the-bus-from-dong-seoul-and-what-to-wear.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50513681077/1"
   },
   {
     "id": "78745d75-f217-4f5b-b795-b3dc99fae433",
