@@ -129,6 +129,38 @@
         "No attributable Land in Korea visits/product-click analytics"
       ],
       "nextAction": "Verify existing brand blog, authorized connection, original-photo rights and individual-guide UTM before one test. Do not create accounts, grant new persistent scopes or enable paid services."
+    },
+    {
+      "channel": "whatsapp_channels",
+      "reviewedAtKST": "2026-12-19T09:05:00+09:00",
+      "previousDailyCandidate": "blogger",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official Channels is one-way broadcast in Updates. Official Cloud API material inspected describes messages; an approved Channels publishing endpoint was not verified. Do not substitute private customer messaging.",
+      "travelAudience": "Topic-directory discovery exists; actual Land in Korea followers and travel audience are unverified.",
+      "cost": "Free account eligibility and publishing quota for this brand are unverified; no paid promotion authorized.",
+      "account": "No verified dedicated Land in Korea Channel or existing approved publishing connection.",
+      "tracking": {
+        "proposedUtmSource": "whatsapp_channels",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://about.fb.com/news/2023/09/whatsapp-channels-heres-everything-you-need-to-know/",
+        "https://developers.facebook.com/documentation/business-messaging/whatsapp/overview"
+      ],
+      "blockers": [
+        "Dedicated brand channel and posting authority not verified",
+        "Official automatic channel publishing and free allowance not verified",
+        "Attributable visit/product-click measurement unavailable"
+      ],
+      "nextAction": "Use only an existing approved official connection after channel, original media rights and individual-guide UTM are verified. No QR-linked unofficial clients, new accounts, new scopes, groups or private messages."
     }
   ]
 }
