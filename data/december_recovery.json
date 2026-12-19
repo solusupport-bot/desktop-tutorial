@@ -444,9 +444,14 @@
       "at": 1797612842941,
       "count": 1,
       "reason": "photo mismatch"
+    },
+    "edition2 photo Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths https://images.pexels.com/photos/41752416/pexels-photo-41752416.jpeg": {
+      "at": 1797717607910,
+      "count": 1,
+      "reason": "photo mismatch"
     }
   },
-  "cursor": 2425,
+  "cursor": 2470,
   "unfilled": {
     "threads": 2,
     "bluesky": 0,
@@ -455,7 +460,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-19T21:25:00.815Z",
+  "updatedAt": "2026-12-19T22:00:07.982Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -602,6 +607,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 161,
-  "nextPhotoSearch": 427
+  "nextVideoSearch": 165,
+  "nextPhotoSearch": 439
 }
