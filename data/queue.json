@@ -81058,7 +81058,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T06:27:32.600Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-14T16:54:41.026Z",
     "approved": true,
@@ -81081,7 +81081,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-new-year-s-eve-in-korea-the-bosingak-bell-late-subways-and-first-sunrise-spots.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-19T14:24:23.667Z",
-    "claimRun": "50495461416/1"
+    "claimRun": "50504535986/1"
   },
   {
     "id": "42a63983-6224-4f75-9aff-765c79500947",
@@ -84529,7 +84529,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-18T02:20:57.626Z",
     "approved": true,
@@ -84549,7 +84549,8 @@
       "checkedAt": "2026-12-18T02:20:48.992Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50504535986/1"
   },
   {
     "id": "19ea9dfc-338d-415d-8ef9-807da7721d88",
@@ -84562,7 +84563,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-18T16:10:48.556Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-18T02:20:57.679Z",
     "approved": true,
@@ -84582,7 +84583,8 @@
       "checkedAt": "2026-12-18T02:20:48.992Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50504535986/1"
   },
   {
     "id": "d14a264b-ab1c-4db7-9d2a-9f837bf5c555",
