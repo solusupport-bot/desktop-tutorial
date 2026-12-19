@@ -85433,5 +85433,26 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "external-threads-18103812683542214",
+    "text": "Dinner or a walk first at Gwangalli Beach in Busan? Go for the walk. At dusk you can catch the last color in the sky as the lights come on along the shore. Heading out from Geumnyeonsan Station (금련산역)? Take Exit 1 and allow about 15 minutes to reach the beach. Save 광안리해수욕장 in your map app so you get directions to the sand instead of the bridge.",
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-19T01:59:36.651Z",
+    "processedAt": "2026-12-19T01:59:36.651Z",
+    "createdAt": "2026-12-19T01:59:36.651Z",
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18103812683542214",
+        "url": "https://www.threads.com/@landinkorea/post/DhHNDzdlO2D"
+      }
+    },
+    "topic": "Gwangalli Beach sunset walk from Geumnyeonsan Station",
+    "publicationOrigin": "verified_external_receipt",
+    "sourceRunUrl": "https://github.com/solusupport-bot/desktop-tutorial/actions/runs/50428702948",
+    "reconciledAt": "2026-12-19T05:12:00.000Z"
   }
 ]
