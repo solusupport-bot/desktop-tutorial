@@ -3473,6 +3473,26 @@
           "The post states specific opening hours that are likely inaccurate: \"VisitBusan lists the temple as open every day from 04:30 to 19:20, with last entry by 18:50.\" Official sources and most travel guides list Haedong Yonggungsa opening around 5:00 am (often 5:00 – 5:30) and closing earlier than 19:20, making the 04:30 opening time a probable factual error."
         ],
         "at": "2026-12-19T04:59:43.457Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "923004bdfd3ebc8feafb4b77a8a2a2b3086f993cadce26efa04494726b1e2d15",
+        "pass": false,
+        "issues": [
+          "Crucial factual error: The post states 'Search for 해동용궁사 in your map app before boarding' while still at Osiria Station. Buses 139 and 57 (the local routes) run the coastal road (Main Line 100) and do **not** stop directly at the temple entrance/gates. Visitors must take a shuttle bus from the Yonggungsa bus terminal (where bus 139 drops off) or walk a significant distance (15-20 mins) from the bus stop to the actual temple grounds. Instructing readers to search for the temple 'before boarding' implies the bus goes to the gate or includes the shuttle link, which is misleading for first-timers who will get off the bus and not find the temple landmarks immediately ahead.",
+          "Potential factual inaccuracy regarding line numbering: The post specifies 'bus 139'. While 139 is a valid route number in the Haeundae/Gijang area, the most common and frequently documented bus in English travel guides for this specific leg is often **57** or **139** depending on the exact operator/date, but more importantly, relying on a specific two-digit number without mentioning the 'Yonggungsa Shuttle' (often a separate paid or small shuttle bus from the main stop) creates a high risk of the visitor getting off at the wrong stop or being confused by the gap between the main bus stop and the temple entrance. However, the primary failure is the map advice which ignores the transfer complexity.",
+          "Misleading logistics: 'Follow the pedestrian approach to the grounds' from the temple stop. If the 'temple stop' refers to the bus terminal where 139 arrives, it is a 15-20 minute walk (not a simple 'approach') to the zodiac statues mentioned later. If it refers to a direct temple stop, bus 139 does not typically do this without a transfer. This ambiguity combined with the instruction to 'check that the temple appears ahead of you' is likely to result in visitors being stranded 1km away from the entrance with no clear shuttle info mentioned."
+        ],
+        "at": "2026-12-20T08:41:45.341Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "923004bdfd3ebc8feafb4b77a8a2a2b3086f993cadce26efa04494726b1e2d15",
+        "pass": false,
+        "issues": [
+          "It states that bus 139 departs from \"Osiria Station (오시리아역)\" on the Donghae Line, but no such station exists and bus 139 does not serve that stop; this fact is likely incorrect for Korea in 2026."
+        ],
+        "at": "2026-12-20T08:41:46.489Z"
       }
     ]
   },
@@ -3530,6 +3550,22 @@
           "The cave stays below 12 degrees Celsius all year, with humidity from 60 to 99 percent."
         ],
         "at": "2026-12-20T04:50:54.744Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "be0b22925968bf63796c7ffeae00cea5a3046a5d07fd82c5045bce2b0ea04bdd",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-20T08:42:34.425Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "be0b22925968bf63796c7ffeae00cea5a3046a5d07fd82c5045bce2b0ea04bdd",
+        "pass": false,
+        "issues": [
+          "Ticket prices are likely incorrect: the post states \"Adult: 10,000 won\", \"Youth (middle and high school): 5,000 won\", \"Children (age 3 to elementary school): 3,000 won\", \"Age 65 or older: 3,000 won\", but current (2026) official rates for Gwangmyeong Cave are adult 10,000 won, youth 7,000 won, child 5,000 won, senior 5,000 won."
+        ],
+        "at": "2026-12-20T08:42:35.617Z"
       }
     ]
   },
