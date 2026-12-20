@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T16:48:46.292Z",
+  "updatedAt": "2026-12-20T00:00:50.934Z",
   "posts": {
     "3b82194c-0ec3-4a74-ba19-cfcbb8b9f55b": {
       "reason": "Caption says Gyeongbokgung is closed on Monday, contrary to the linked guide and official Tuesday closure. Reconcile Culture Day details before a new review.",
@@ -53,6 +53,18 @@
         "664c2833-f71e-4371-b0c4-17bb001e5f4e"
       ],
       "reason": "Existing final video review rejection; do not retry this unchanged cut."
+    }
+  },
+  "topics": {
+    "Taebaeksan Snow Festival 2027: free entry, January 31 to February 8 dates, the bus from Dong Seoul, and what to wear": {
+      "reason": "Published caption and linked guide use 2026 dates for the 2027 festival. Latest Taebaek City notice gives 2027-01-30 through 2027-02-09. Correct source, guide and translations and review before release.",
+      "source": "https://www.taebaek.go.kr/www/selectBbsNttView.do?bbsNo=31&key=359&nttNo=188810",
+      "observedAtKST": "2026-12-20T09:02:00+09:00"
+    },
+    "Pyeongchang Trout Festival 2027: January 1 to 31 dates, tent fishing, bare-hand catching, and getting to Jinbu": {
+      "reason": "Published caption and linked guide use January 1-31. Organizer and KTO now give 2027-01-08 through 2027-02-09 (final day closes 14:00). Correct guide and translations before release.",
+      "source": "https://festival700.or.kr/",
+      "observedAtKST": "2026-12-20T09:02:00+09:00"
     }
   }
 }
