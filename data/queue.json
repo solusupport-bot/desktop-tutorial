@@ -85792,8 +85792,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-20T14:59:55.605Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n54e2mq4qd2x",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n54e2mq4qd2x"
+      }
+    },
     "createdAt": "2026-12-20T03:28:39.149Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -85813,7 +85818,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50643443891/1"
+    "claimRun": "50643443891/1",
+    "processedAt": "2026-12-20T15:36:28.756Z"
   },
   {
     "id": "6e5651ee-08e3-4585-b317-8caa6c9b2261",
@@ -85826,8 +85832,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-20T15:27:28.683Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117819375033723519",
+        "url": "https://mastodon.social/@landinkorea/117819375033723519"
+      }
+    },
     "createdAt": "2026-12-20T03:28:39.189Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -85847,7 +85858,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50643443891/1"
+    "claimRun": "50643443891/1",
+    "processedAt": "2026-12-20T15:36:34.665Z"
   },
   {
     "id": "c99c0a09-739f-4b1a-bff1-880106d54f88",
@@ -86275,8 +86287,34 @@
       "threads"
     ],
     "scheduledAt": "2026-12-20T13:49:33.223Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18113477378525366",
+        "linkReplyId": "18125059499517718",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18225534094354777"
+          },
+          {
+            "part": 3,
+            "id": "18124581485067875"
+          },
+          {
+            "part": 4,
+            "id": "17949682680370872"
+          },
+          {
+            "part": 5,
+            "id": "18162592900517243"
+          }
+        ],
+        "expectedReplies": 4,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-gwangmyeong-cave-near-seoul-the-monday-closure-ticket-prices-the-cool-12-degree-temperature-and-the-bus-from-the-station.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-20T08:52:25.030Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -86308,7 +86346,8 @@
       "reviewedBy": "Codex",
       "scope": "Current multilingual copy, live guide and attached media. Automated qualityGate applies to the original caption only."
     },
-    "claimRun": "50643443891/1"
+    "claimRun": "50643443891/1",
+    "processedAt": "2026-12-20T15:52:46.478Z"
   },
   {
     "id": "a24f268d-d57a-4540-95c9-89232b284114",
