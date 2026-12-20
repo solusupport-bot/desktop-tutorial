@@ -486,7 +486,7 @@
       "reason": "후킹-마무리 불일치/반응 유도 부족: threads: reaction missing – no closing call to comment, save, or share (ends with “Save the building name and check its retail hours before riding over.”)"
     }
   },
-  "cursor": 3460,
+  "cursor": 3505,
   "unfilled": {
     "threads": 1,
     "bluesky": 0,
@@ -495,7 +495,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-20T21:26:54.784Z",
+  "updatedAt": "2026-12-20T22:53:58.383Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -644,6 +644,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 245,
-  "nextPhotoSearch": 580
+  "nextVideoSearch": 248,
+  "nextPhotoSearch": 584
 }
