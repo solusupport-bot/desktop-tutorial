@@ -464,9 +464,14 @@
       "at": 1797764050188,
       "count": 1,
       "reason": "queued"
+    },
+    "edition2 photo Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect https://images.pexels.com/photos/34416825/pexels-photo-34416825.jpeg": {
+      "at": 1797774869923,
+      "count": 1,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: threads: reaction missing; no clear call to comment, save, or share"
     }
   },
-  "cursor": 3100,
+  "cursor": 3145,
   "unfilled": {
     "threads": 1,
     "bluesky": 0,
@@ -475,7 +480,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-20T12:25:07.598Z",
+  "updatedAt": "2026-12-20T13:54:30.301Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -624,6 +629,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 221,
-  "nextPhotoSearch": 527
+  "nextVideoSearch": 224,
+  "nextPhotoSearch": 537
 }
