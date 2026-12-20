@@ -474,9 +474,19 @@
       "at": 1797786655131,
       "count": 1,
       "reason": "photo mismatch"
+    },
+    "edition2 photo Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect https://images.pexels.com/photos/5755632/pexels-photo-5755632.jpeg": {
+      "at": 1797801901850,
+      "count": 1,
+      "reason": "photo mismatch"
+    },
+    "edition2 photo Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours https://images.pexels.com/photos/27459660/pexels-photo-27459660.jpeg": {
+      "at": 1797801907264,
+      "count": 1,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: threads: reaction missing – no closing call to comment, save, or share (ends with “Save the building name and check its retail hours before riding over.”)"
     }
   },
-  "cursor": 3370,
+  "cursor": 3415,
   "unfilled": {
     "threads": 1,
     "bluesky": 0,
@@ -485,7 +495,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-20T19:54:24.108Z",
+  "updatedAt": "2026-12-20T21:25:07.340Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -634,6 +644,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 239,
-  "nextPhotoSearch": 567
+  "nextVideoSearch": 242,
+  "nextPhotoSearch": 574
 }
