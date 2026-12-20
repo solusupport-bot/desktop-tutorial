@@ -79613,7 +79613,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
@@ -79634,7 +79634,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-k-eta-and-the-e-arrival-card-what-to-submit-before-landing-and-what-the-2026-waiver-means-for-2027-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-20T01:15:39.217Z",
-    "claimRun": "50560977883/1"
+    "claimRun": "50575363745/1"
   },
   {
     "id": "b3e3f3ed-b4e6-43bc-8245-5953e8cbfcba",
@@ -85347,7 +85347,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-20T02:01:45.893Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-19T03:28:46.303Z",
     "approved": true,
@@ -85367,7 +85367,8 @@
       "checkedAt": "2026-12-19T03:28:34.087Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/index.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50575363745/1"
   },
   {
     "id": "bf8daa69-c532-4989-a4fe-ae4d8dc94abe",
