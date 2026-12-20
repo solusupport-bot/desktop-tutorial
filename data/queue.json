@@ -86196,8 +86196,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-20T11:19:33.223Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17924614473544325",
+        "linkReplyId": "18000830085102781",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18045743729846341"
+          },
+          {
+            "part": 3,
+            "id": "18021441197999397"
+          },
+          {
+            "part": 4,
+            "id": "18125518174978469"
+          },
+          {
+            "part": 5,
+            "id": "17939769510142501"
+          },
+          {
+            "part": 6,
+            "id": "18039738119911489"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-haedong-yonggungsa-in-busan-the-early-opening-hours-the-108-stairs-and-which-bus-gets-you-to-the-sea-temple.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-20T08:51:38.423Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -86231,7 +86261,8 @@
       "reviewedBy": "Codex",
       "scope": "Current multilingual copy, live guide and attached media. Automated qualityGate applies to the original caption only."
     },
-    "claimRun": "50622092652/1"
+    "claimRun": "50622092652/1",
+    "processedAt": "2026-12-20T12:23:12.737Z"
   },
   {
     "id": "d0edb0bd-2ed7-448c-9daf-b95ffb3baa91",
