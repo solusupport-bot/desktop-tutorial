@@ -86131,7 +86131,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-20T07:54:27.865Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-20T07:54:28.406Z",
     "approved": true,
@@ -86151,6 +86151,7 @@
       "checkedAt": "2026-12-20T07:54:26.310Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-myeongdong-shopping-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-myeongdong-shopping-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50601672089/1"
   }
 ]
