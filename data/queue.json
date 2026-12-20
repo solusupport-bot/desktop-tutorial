@@ -81058,7 +81058,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T06:27:32.600Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-14T16:54:41.026Z",
     "approved": true,
@@ -81081,7 +81081,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-new-year-s-eve-in-korea-the-bosingak-bell-late-subways-and-first-sunrise-spots.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-20T02:24:04.634Z",
-    "claimRun": "50567283127/1"
+    "claimRun": "50583007455/1"
   },
   {
     "id": "42a63983-6224-4f75-9aff-765c79500947",
@@ -85702,7 +85702,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-20T04:33:39.980Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-20T03:27:32.696Z",
     "approved": true,
@@ -85720,7 +85720,8 @@
       "checkedAt": "2026-12-20T03:27:25.373Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "61212d38-55ae-4c7b-81a9-98b1e872fca1",
@@ -85993,7 +85994,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-20T04:14:41.118Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-20T03:33:31.172Z",
     "approved": true,
@@ -86013,7 +86014,8 @@
       "checkedAt": "2026-12-20T03:33:14.797Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "d35efa04-31a9-4005-9971-9ba31b5e78fe",
@@ -86026,7 +86028,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-20T04:45:59.644Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-20T03:33:31.221Z",
     "approved": true,
@@ -86046,7 +86048,8 @@
       "checkedAt": "2026-12-20T03:33:14.797Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "6aed0e82-c372-40ae-a3df-d1884cd55026",
