@@ -161,6 +161,38 @@
         "Attributable visit/product-click measurement unavailable"
       ],
       "nextAction": "Use only an existing approved official connection after channel, original media rights and individual-guide UTM are verified. No QR-linked unofficial clients, new accounts, new scopes, groups or private messages."
+    },
+    {
+      "channel": "youtube_shorts",
+      "reviewedAtKST": "2026-12-20T09:04:00+09:00",
+      "previousDailyCandidate": "whatsapp_channels",
+      "status": "prepared_not_connected",
+      "officialAutomation": "YouTube Data API videos.insert supports authenticated video uploads. Official revision history dated 2026-11-02 removes the old blanket private-only restriction for unverified projects; project/account permissions and privacy settings still require verification.",
+      "travelAudience": "Travel discovery audience is plausible; actual brand audience unverified.",
+      "cost": "No spending authorized; existing project free quota and eligibility unverified.",
+      "account": "No verified dedicated Land in Korea channel ID or approved upload connection available.",
+      "tracking": {
+        "proposedUtmSource": "youtube",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://developers.google.com/youtube/data/reference/rest/v3/videos/insert",
+        "https://developers.google.com/youtube/data/revision_history"
+      ],
+      "blockers": [
+        "Existing dedicated channel and posting permission unverified",
+        "No new clip with verified rights and opening/closing scenes",
+        "Guide-click path and visit attribution unverified"
+      ],
+      "nextAction": "Verify existing dedicated channel and approved upload connection, free quota, licensed real video and clickable guide path before one test. No new account, persistent scopes, paid quota or comment posting."
     }
   ]
 }
