@@ -3497,6 +3497,22 @@
           "It states that bus 139 departs from \"Osiria Station (오시리아역)\" on the Donghae Line, but no such station exists and bus 139 does not serve that stop; this fact is likely incorrect for Korea in 2026."
         ],
         "at": "2026-12-20T08:41:46.489Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "2fe8987e52ac3645e36e06893686a922568301d07140f334c483e1223f904353",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-20T08:49:38.643Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "2fe8987e52ac3645e36e06893686a922568301d07140f334c483e1223f904353",
+        "pass": false,
+        "issues": [
+          "The post refers to \"Osiria Station (오시리아역)\" which does not exist in Busan’s transit system, making the routing information inaccurate."
+        ],
+        "at": "2026-12-20T08:49:40.403Z"
       }
     ]
   },
