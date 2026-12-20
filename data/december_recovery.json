@@ -476,7 +476,7 @@
       "reason": "photo mismatch"
     }
   },
-  "cursor": 3325,
+  "cursor": 3370,
   "unfilled": {
     "threads": 1,
     "bluesky": 0,
@@ -485,7 +485,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-20T18:48:54.686Z",
+  "updatedAt": "2026-12-20T19:54:24.108Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -634,6 +634,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 236,
-  "nextPhotoSearch": 561
+  "nextVideoSearch": 239,
+  "nextPhotoSearch": 567
 }
