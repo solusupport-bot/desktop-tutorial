@@ -86184,5 +86184,71 @@
     "blogUrl": "https://landinkorea.com/posts/korea-myeongdong-shopping-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "50601672089/1",
     "processedAt": "2026-12-20T08:49:33.223Z"
+  },
+  {
+    "id": "3e9f42c2-c0c4-45b7-af69-d76ad4d144af",
+    "text": "Is it worth arriving at Haedong Yonggungsa before 5 am to beat the crowds?\n\nThe temple opens at 04:30 and last entry is 18:50, so showing up at 05:00 lets you explore before most visitors arrive.\n\nYou’ll climb 108 steps to the seaside shrine, and entry is completely free. Remember the last entry is 18:50; plan your descent before sunset to avoid missing the exit. When did you first see the ocean view from the top? Open the Land in Korea link in our profile for more tips.\n\n🇯🇵 早朝に海東龍宮寺に到着する価値があるか？\n\n🇨🇳 是否值得早上5点到达海东龙宫寺避免人群？\n\n🇹🇼 是否值得早上5點到達海東龍宮寺避免人群？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797756696700-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797756696700-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-20T11:19:33.223Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-20T08:51:38.423Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/18183152/pexels-photo-18183152.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Haedong Yonggungsa in Busan: the early opening hours, the 108 stairs, and which bus gets you to the sea temple",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션은 주제와 관련된 개방 시간과 108계단 정보를 자연스럽게 제공하며, 내용이 정확하고 유용해 발행이 가능하다",
+      "model": "groq",
+      "checkedAt": "2026-12-20T08:51:22.960Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-haedong-yonggungsa-in-busan-the-early-opening-hours-the-108-stairs-and-which-bus-gets-you-to-the-sea-temple.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d0edb0bd-2ed7-448c-9daf-b95ffb3baa91",
+    "text": "Should I bring a jacket when visiting Gwangmyeong Cave on a Monday?\n\nThe cave stays below 12°C all year, so a light jacket is essential even on Monday.\n\nTake the local bus from Gwangmyeong Station – it stops right at the cave entrance in about 10 min. Remember: the cave is closed on Mondays, and no food, smoking, or pets are allowed inside. How do you adjust your gear for cool underground sites? Check the Land in Korea link in my profile.\n\n🇯🇵 光明洞窟は月曜日は閉館です。\n\n🇨🇳 光明洞窟周一闭馆，请安排好行程。\n\n🇹🇼 光明洞窟周一閉館，請安排好行程。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797756737133-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797756737133-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-20T13:49:33.223Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-20T08:52:25.030Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gc54f206dc309a2b49fd610b4a6265aa508fa9928e2f55b21ef9bea0aed0fbd369f5a8297b2dcac9e9675b4494808986317442e423f7df3d4b3a0755543d0637d_1280.jpg#pixabay=518008"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gwangmyeong Cave near Seoul: the Monday closure, ticket prices, the cool 12 degree temperature, and the bus from the station",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용(월요일 휴무, 12°C 온도, 역에서 버스) 모두 포함하고 문장이 자연하며 사실 주장에 과장이 없어 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-20T08:52:10.007Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-gwangmyeong-cave-near-seoul-the-monday-closure-ticket-prices-the-cool-12-degree-temperature-and-the-bus-from-the-station.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
