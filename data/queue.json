@@ -86119,5 +86119,38 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "511ac961-ed55-47fd-a75c-bc1d5c82da7f",
+    "text": "Is it worth hunting street‑food stalls in Myeongdong at lunch?\n\nThey only show up after 3 pm, so lunchtime is just the shops.\n\nWeekday evenings let you enjoy the stalls and avoid the biggest crowds. Weekends get packed, slowing the food‑stall flow – plan accordingly. Did you ever miss the stalls by arriving early? Open the Land in Korea link in my profile for more.\n\n🇯🇵 ランチ時はマヨンドンでストリートフードスタンドは見つかりません。\n\n🇨🇳 在午餐时间，明洞的街头小吃摊位并不会出现。\n\n🇹🇼 午餐時間，明洞的街頭小吃攤位並不會出現。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797753267071-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797753267071-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-20T07:54:27.865Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-20T07:54:28.406Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/41451188/pexels-photo-41451188.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Myeongdong shopping district",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제인 명동 쇼핑 거리와 관련된 내용이며, 문장이 자연스럽고 사실 주장도 크게 과장되지 않아 여행 정보로 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-20T07:54:26.310Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-myeongdong-shopping-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
