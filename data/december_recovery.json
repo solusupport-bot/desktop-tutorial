@@ -471,7 +471,7 @@
       "reason": "후킹-마무리 불일치/반응 유도 부족: threads: reaction missing; no clear call to comment, save, or share"
     }
   },
-  "cursor": 3145,
+  "cursor": 3190,
   "unfilled": {
     "threads": 1,
     "bluesky": 0,
@@ -480,7 +480,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-20T13:54:30.301Z",
+  "updatedAt": "2026-12-20T15:52:54.765Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -629,6 +629,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 224,
-  "nextPhotoSearch": 537
+  "nextVideoSearch": 227,
+  "nextPhotoSearch": 541
 }
