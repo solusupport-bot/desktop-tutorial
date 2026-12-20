@@ -3573,6 +3573,13 @@
           "Rule 1: The post claims the site is 'closed on Mondays' (quoting Time Out). According to the property owner (Korea Forest Service / Heritage Management Office), Namhansanseong's fortress grounds (including the walkable courses and exterior) are open on Mondays; typically only specific administrative buildings or the Temporary Palace interior may have restricted hours, but the World Heritage Site's main attraction (the wall walk) is accessible. Telling a hiker to 'not plan the trip for a Monday' based on a 'Monday closure' of the fortress itself is likely inaccurate for the specific subject (hiking the walls) and contradicts the site's general public access status on weekdays outside of national holidays."
         ],
         "at": "2026-12-19T03:32:18.639Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "698019eb99e3a8de0cce3cebf70348b4e8b34f318d3180c44a937bd0ba4257f4",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-20T03:33:32.707Z"
       }
     ]
   },
