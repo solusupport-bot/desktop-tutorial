@@ -86187,7 +86187,7 @@
   },
   {
     "id": "3e9f42c2-c0c4-45b7-af69-d76ad4d144af",
-    "text": "Is it worth arriving at Haedong Yonggungsa before 5 am to beat the crowds?\n\nThe temple opens at 04:30 and last entry is 18:50, so showing up at 05:00 lets you explore before most visitors arrive.\n\nYou’ll climb 108 steps to the seaside shrine, and entry is completely free. Remember the last entry is 18:50; plan your descent before sunset to avoid missing the exit. When did you first see the ocean view from the top? Open the Land in Korea link in our profile for more tips.\n\n🇯🇵 早朝に海東龍宮寺に到着する価値があるか？\n\n🇨🇳 是否值得早上5点到达海东龙宫寺避免人群？\n\n🇹🇼 是否值得早上5點到達海東龍宮寺避免人群？",
+    "text": "At Haedong Yonggungsa in Busan, does the bus drop you at the temple gate?\n\nSave this stop name first: 용궁사.국립수산과학원. From Osiria Station Exit 1, check bus 139 or express 1001 for that stop.\n\nAllow about 15 minutes on foot from the stop. The 108 steps lead DOWN toward the sea, so leave time to climb back up.\n\nAn hour at the temple means about 90 minutes from bus stop to bus stop, plus your wait. Save the Korean stop name for the ride back.\n\n🇯🇵 海東龍宮寺はバス停から徒歩約15分。海へ向かって108段下り、帰りは上ります。\n🇨🇳 从车站步行约15分钟到海东龙宫寺。下108级台阶看海，回程要爬上来。\n🇹🇼 從公車站步行約15分鐘到海東龍宮寺。往海邊下108階，回程記得留時間爬上來。\n\n📷 Pexels · 18183152",
     "imageUrl": "https://landinkorea.com/sns-media/images/1797756696700-v0-0.jpg",
     "imageUrls": [
       "https://landinkorea.com/sns-media/images/1797756696700-v0-0.jpg"
@@ -86216,15 +86216,27 @@
       "checkedAt": "2026-12-20T08:51:22.960Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-haedong-yonggungsa-in-busan-the-early-opening-hours-the-108-stairs-and-which-bus-gets-you-to-the-sea-temple.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-haedong-yonggungsa-in-busan-the-early-opening-hours-the-108-stairs-and-which-bus-gets-you-to-the-sea-temple.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "editorialCorrection": {
+      "note": "Verified direction of descent, 15-minute walk and bus stop against VisitBusan and checked temple photo.",
+      "source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000201001001000&uc_seq=261",
+      "date": "2026-12-20",
+      "originalQualityGate": {
+        "pass": true,
+        "reason": "캡션은 주제와 관련된 개방 시간과 108계단 정보를 자연스럽게 제공하며, 내용이 정확하고 유용해 발행이 가능하다",
+        "model": "groq",
+        "checkedAt": "2026-12-20T08:51:22.960Z",
+        "pattern": "O"
+      },
+      "reviewedBy": "Codex",
+      "scope": "Current multilingual copy, live guide and attached media. Automated qualityGate applies to the original caption only."
+    }
   },
   {
     "id": "d0edb0bd-2ed7-448c-9daf-b95ffb3baa91",
-    "text": "Should I bring a jacket when visiting Gwangmyeong Cave on a Monday?\n\nThe cave stays below 12°C all year, so a light jacket is essential even on Monday.\n\nTake the local bus from Gwangmyeong Station – it stops right at the cave entrance in about 10 min. Remember: the cave is closed on Mondays, and no food, smoking, or pets are allowed inside. How do you adjust your gear for cool underground sites? Check the Land in Korea link in my profile.\n\n🇯🇵 光明洞窟は月曜日は閉館です。\n\n🇨🇳 光明洞窟周一闭馆，请安排好行程。\n\n🇹🇼 光明洞窟周一閉館，請安排好行程。",
-    "imageUrl": "https://landinkorea.com/sns-media/images/1797756737133-v0-0.jpg",
-    "imageUrls": [
-      "https://landinkorea.com/sns-media/images/1797756737133-v0-0.jpg"
-    ],
+    "text": "At Gwangmyeong Cave near Seoul, can you arrive at 5:15 pm if the gates close at 6?\n\nYou’d miss last entry. The regular cutoff is 5 pm, an hour before closing. The cave closes on Mondays.\n\nFor a full 90-minute visit, aim for 4 pm at the ticket office. Allow extra time for bus 77B from Gwangmyeong Station Exit 8.\n\nBring long sleeves for temperatures of 12°C or lower. Save the last entry time with the bus number before choosing your train.\n\n🇯🇵 光明洞窟は月曜休み。通常の最終入場は17時、閉館は18時。光明駅8番出口から77B番バスで。\n🇨🇳 光明洞窟周一闭馆，通常17点停止入场，18点闭馆。从光明站8号出口乘77B路公交车。\n🇹🇼 光明洞窟週一休館，通常17點停止入場，18點閉館。從光明站8號出口搭77B公車。",
+    "imageUrl": null,
+    "imageUrls": [],
     "platforms": [
       "threads"
     ],
@@ -86236,9 +86248,7 @@
     "factCheckStatus": "pending",
     "reviewedBy": null,
     "reviewedAt": null,
-    "sourceImageUrls": [
-      "https://pixabay.com/get/gc54f206dc309a2b49fd610b4a6265aa508fa9928e2f55b21ef9bea0aed0fbd369f5a8297b2dcac9e9675b4494808986317442e423f7df3d4b3a0755543d0637d_1280.jpg#pixabay=518008"
-    ],
+    "sourceImageUrls": [],
     "sourceVideoUrl": null,
     "videoAttribution": null,
     "topic": "Gwangmyeong Cave near Seoul: the Monday closure, ticket prices, the cool 12 degree temperature, and the bus from the station",
@@ -86249,6 +86259,20 @@
       "checkedAt": "2026-12-20T08:52:10.007Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gwangmyeong-cave-near-seoul-the-monday-closure-ticket-prices-the-cool-12-degree-temperature-and-the-bus-from-the-station.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gwangmyeong-cave-near-seoul-the-monday-closure-ticket-prices-the-cool-12-degree-temperature-and-the-bus-from-the-station.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "editorialCorrection": {
+      "note": "Removed unrelated rail tunnel. Verified Monday closure, 17:00 last entry and 77B boarding stop.",
+      "source": "https://www.gm.go.kr/cv/gc/CVGC_14000.jsp",
+      "date": "2026-12-20",
+      "originalQualityGate": {
+        "pass": true,
+        "reason": "주제와 관련된 내용(월요일 휴무, 12°C 온도, 역에서 버스) 모두 포함하고 문장이 자연하며 사실 주장에 과장이 없어 통과합니다.",
+        "model": "groq",
+        "checkedAt": "2026-12-20T08:52:10.007Z",
+        "pattern": "O"
+      },
+      "reviewedBy": "Codex",
+      "scope": "Current multilingual copy, live guide and attached media. Automated qualityGate applies to the original caption only."
+    }
   }
 ]
