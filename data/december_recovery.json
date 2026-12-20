@@ -476,7 +476,7 @@
       "reason": "photo mismatch"
     }
   },
-  "cursor": 3280,
+  "cursor": 3325,
   "unfilled": {
     "threads": 1,
     "bluesky": 0,
@@ -485,7 +485,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-20T17:10:55.414Z",
+  "updatedAt": "2026-12-20T18:48:54.686Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -497,25 +497,25 @@
         "18657952546022446",
         "17910881847344455",
         "18345515281279314",
-        "18423990304157876"
+        "18423990304157876",
+        "17921370969503316"
       ],
-      "waiting": [
-        "a24f268d-d57a-4540-95c9-89232b284114"
-      ],
+      "waiting": [],
       "confirmedRecovery": [
         "18125751416288335",
         "18160332841604623",
         "18657952546022446",
         "17910881847344455",
         "18345515281279314",
-        "18423990304157876"
+        "18423990304157876",
+        "17921370969503316"
       ],
       "confirmedReserved": [
         "18094057577312211",
         "18105193982559135"
       ],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 2,
+      "remaining": 1,
       "unfilled": 1
     },
     "bluesky": {
@@ -634,6 +634,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 233,
-  "nextPhotoSearch": 557
+  "nextVideoSearch": 236,
+  "nextPhotoSearch": 561
 }
