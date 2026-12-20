@@ -3519,6 +3519,17 @@
           "The post states 'The official page says long sleeves are required.' While layering is recommended, framing it as a strict *requirement* (implying entry denial) is a specific rule claim that is not standard for this attraction and is likely an exaggeration of the 'advisory' to wear warm clothes, falling under criterion 1 (wrong/likely wrong rule)."
         ],
         "at": "2026-12-19T03:31:22.289Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "fa033036457d8e2eabc6844a502de054e4281e519c83ad71c5a286686d278aa7",
+        "pass": false,
+        "issues": [
+          "The page also lists a separate Dinosaur Exploration exhibition at 12,000 won individually, and a combined ticket for an adult at 20,000 won outside the local jurisdiction.",
+          "Non-residents with three or more children under 19 can receive 50 percent off, according to one guide.",
+          "The cave stays below 12 degrees Celsius all year, with humidity from 60 to 99 percent."
+        ],
+        "at": "2026-12-20T04:50:54.744Z"
       }
     ]
   },
