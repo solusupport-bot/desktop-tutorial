@@ -85872,8 +85872,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-20T17:28:09.205Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836544606535548928",
+        "url": "https://landinkorea.tumblr.com/post/836544606535548928"
+      }
+    },
     "createdAt": "2026-12-20T03:28:39.229Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -85893,7 +85898,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50662772518/1"
+    "claimRun": "50662772518/1",
+    "processedAt": "2026-12-20T18:25:06.108Z"
   },
   {
     "id": "e373ee11-78c7-403d-a2e8-e8d3fb14b5de",
@@ -86361,8 +86367,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-20T16:19:33.223Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17921370969503316",
+        "linkReplyId": "18118697440879315",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18123185741584670"
+          },
+          {
+            "part": 3,
+            "id": "18107128319386869"
+          },
+          {
+            "part": 4,
+            "id": "18153337297584840"
+          },
+          {
+            "part": 5,
+            "id": "17917477779575121"
+          },
+          {
+            "part": 6,
+            "id": "18117030050124049"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-20T10:54:10.121Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -86381,6 +86417,7 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50662772518/1"
+    "claimRun": "50662772518/1",
+    "processedAt": "2026-12-20T18:48:51.663Z"
   }
 ]
