@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:00:50.934Z",
+  "updatedAt": "2026-12-20T05:09:00Z",
   "posts": {
     "3b82194c-0ec3-4a74-ba19-cfcbb8b9f55b": {
       "reason": "Caption says Gyeongbokgung is closed on Monday, contrary to the linked guide and official Tuesday closure. Reconcile Culture Day details before a new review.",
@@ -14,6 +14,11 @@
     },
     "55086d5b-12bb-4b07-a044-6ee412f1cce2": {
       "reason": "Remove unverified medical triage and walk-in promises. Review replacement and media before release."
+    },
+    "4d250e00-d149-41f8-a788-1d9b1f5c13df": {
+      "reason": "Linked Namhansanseong guide returns HTTP 404 after draft storage. Caption place-name translations require correction; verify current routes/timings, full caption and source image before review and release. Preserve existing queue; no resend.",
+      "source": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html",
+      "observedAtKST": "2026-12-20T14:09:00+09:00"
     }
   },
   "videos": {
