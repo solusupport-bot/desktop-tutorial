@@ -86274,5 +86274,37 @@
       "reviewedBy": "Codex",
       "scope": "Current multilingual copy, live guide and attached media. Automated qualityGate applies to the original caption only."
     }
+  },
+  {
+    "id": "a24f268d-d57a-4540-95c9-89232b284114",
+    "text": "Where does a Seoul bike rental actually end?\n\nReturn your Ttareungyi to a designated station and check the return message before walking away. Save 따릉이 for your map.\n\n🇯🇵 ソウルの公共自転車は指定の場所に返し、返却通知を確認。\n\n🇨🇳 首尔公共自行车要在指定站点归还，记得查还车通知。\n\n🇹🇼 首爾公共自行車要在指定站點歸還，記得查還車通知。\n📷 Junsu Park / Pexels\n#Seoul #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797764049123-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797764049123-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-20T16:19:33.223Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-20T10:54:10.121Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths",
+    "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/19535710/pexels-photo-19535710.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 자전거 반납 팁으로 내용이 적절하고 문장이 자연스럽습니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-20T10:54:07.855Z",
+      "pattern": "O"
+    },
+    "recoveryBatch": "2026-12-12..16"
   }
 ]
