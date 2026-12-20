@@ -86196,7 +86196,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-20T11:19:33.223Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-20T08:51:38.423Z",
     "approved": true,
@@ -86230,7 +86230,8 @@
       },
       "reviewedBy": "Codex",
       "scope": "Current multilingual copy, live guide and attached media. Automated qualityGate applies to the original caption only."
-    }
+    },
+    "claimRun": "50622092652/1"
   },
   {
     "id": "d0edb0bd-2ed7-448c-9daf-b95ffb3baa91",
