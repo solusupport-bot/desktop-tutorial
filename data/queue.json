@@ -85792,7 +85792,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-20T14:59:55.605Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-20T03:28:39.149Z",
     "approved": true,
@@ -85812,7 +85812,8 @@
       "checkedAt": "2026-12-20T03:28:35.012Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50643443891/1"
   },
   {
     "id": "6e5651ee-08e3-4585-b317-8caa6c9b2261",
@@ -85825,7 +85826,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-20T15:27:28.683Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-20T03:28:39.189Z",
     "approved": true,
@@ -85845,7 +85846,8 @@
       "checkedAt": "2026-12-20T03:28:35.012Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "50643443891/1"
   },
   {
     "id": "c99c0a09-739f-4b1a-bff1-880106d54f88",
@@ -86273,7 +86275,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-20T13:49:33.223Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-20T08:52:25.030Z",
     "approved": true,
@@ -86305,7 +86307,8 @@
       },
       "reviewedBy": "Codex",
       "scope": "Current multilingual copy, live guide and attached media. Automated qualityGate applies to the original caption only."
-    }
+    },
+    "claimRun": "50643443891/1"
   },
   {
     "id": "a24f268d-d57a-4540-95c9-89232b284114",
