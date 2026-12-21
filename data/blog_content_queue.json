@@ -3865,6 +3865,19 @@
         "url": "https://thesoulofseoul.net/korean-folk-village-yongin/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "c0d207581cc70dd7949537652e79051ad963ab7db34f0aa3cb3a65501f1d50f9",
+        "pass": false,
+        "issues": [
+          "It states a specific fact about the location that is inaccurate: 'The Korea Tourism Organization describes the Korean Folk Village as ... with over 270 structures including tile-roofed homes.' The Korean Folk Village (Yongin) is famous for its **hanok** (traditional wooden houses with tiled roofs), but it does not neatly fit the description of recreated structures in the way implied by comparing it to a specific theme park description that might be conflating it with the Korean Culture and Arts Complex or other specific sites. More importantly, the post is generic filler regarding the 'discrepancy'.",
+          "The core premise of the post—that major guides 'disagree' significantly on hours and prices to the point where verification is the main value—contradicts Rule 3 (generic filler) and Rule 1 (inaccuracy/uncertainty). As of 2024-2026, the Korean Folk Village in Yongin has standard, publicly available hours (typically 09:00–18:00 in summer, 09:00–17:00 in winter) and fixed ticket prices (e.g., ~16,000-19,000 KRW for adults, not the 32,000-37,000 KRW listed in the text which is an inflation by more than 100%). The text presents wildly divergent prices (30k-37k won) as if they are all potentially valid, when in reality the correct price is in the 15,000-20,000 KRW range. Publishing a guide that asks the vet to 'check the official website' because the cited sources are 50-100% off the actual price fails Rule 1 (states a specific fact... that is wrong) and Rule 3 (thin/vague advice).",
+          "The specific price facts cited (32,000, 35,000, 37,000 won) are likely wrong for Korea as of 2026. Adult admission to the Korean Folk Village is typically around 16,000-19,000 KRW. Listing prices nearly double the actual value creates inaccurate information.",
+          "The post leans heavily on 'sources disagree' as a reason to defer to the user's own research, which is low-substance advice for a travel guide. It fails to provide a concrete actionable takeaway based on verified correct data, instead presenting a cloud of potentially incorrect numbers."
+        ],
+        "at": "2026-12-21T03:30:28.052Z"
+      }
+    ]
   }
 }
