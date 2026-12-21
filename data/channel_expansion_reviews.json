@@ -193,6 +193,38 @@
         "Guide-click path and visit attribution unverified"
       ],
       "nextAction": "Verify existing dedicated channel and approved upload connection, free quota, licensed real video and clickable guide path before one test. No new account, persistent scopes, paid quota or comment posting."
+    },
+    {
+      "channel": "line_official_account",
+      "reviewedAtKST": "2026-12-21T09:01:00+09:00",
+      "previousDailyCandidate": "youtube_shorts",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official Messaging API supports broadcast to an Official Account's friends; image and text messages are supported. A public post permalink and public-discovery distribution have not been verified.",
+      "travelAudience": "Potential Japanese/Taiwanese travel audience; actual Land in Korea subscribers unverified.",
+      "cost": "Official Japan Communication Plan example: free fixed fee, up to 200 messages/month, no paid additional messages. Account country/region eligibility and actual free allowance unverified; no spending authorized.",
+      "account": "Existing dedicated Land in Korea Official Account, channel ID and approved publishing scope not verified.",
+      "tracking": {
+        "proposedUtmSource": "line",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://developers.line.biz/en/docs/messaging-api/pricing/",
+        "https://developers.line.biz/en/docs/messaging-api/sending-messages/"
+      ],
+      "blockers": [
+        "Existing dedicated brand account and persistent publishing authorization unverified",
+        "Public permalink/discovery path not established; do not send to arbitrary chats/groups",
+        "Country-specific free allowance and attributable visits/product clicks unverified"
+      ],
+      "nextAction": "Keep prepared only. Verify an existing approved dedicated account, subscriber broadcast authority, original media/license, individual guide UTM and public click path before any trial. No account creation, new scopes, private chat/group delivery or paid messages."
     }
   ]
 }
