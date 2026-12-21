@@ -86814,5 +86814,37 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c12953b2-8ff6-44ea-b741-8ebcc5146aa3",
+    "text": "Does arriving at Dongdaemun at night guarantee the shop is open?\n\nDDP exhibitions and fashion malls keep separate hours. Save the building name and check its retail hours before riding over.\n\n🇯🇵 東大門の展示と服飾ビルは営業時間が別です。小売の時間を確認。\n\n🇨🇳 东大门展览和商场营业时间不同，先查零售时段。\n\n🇹🇼 東大門展覽和商場營業時間不同，先查零售時段。\n📷 caleb charles / Pexels\n#Dongdaemun #KoreaTravel",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797828852093-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797828852093-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-21T04:54:12.810Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-21T04:54:12.831Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "topic": "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
+    "blogUrl": "https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/37688782/pexels-photo-37688782.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 전시·쇼핑몰 영업시간 확인을 권장하며 내용이 자연스럽고 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-21T04:54:10.971Z",
+      "pattern": "O"
+    },
+    "recoveryBatch": "2026-12-12..16"
   }
 ]
