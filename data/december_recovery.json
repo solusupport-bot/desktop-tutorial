@@ -489,9 +489,14 @@
       "at": 1797812700997,
       "count": 1,
       "reason": "photo mismatch"
+    },
+    "edition2 photo Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours https://images.pexels.com/photos/29381899/pexels-photo-29381899.jpeg": {
+      "at": 1797815304384,
+      "count": 1,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: threads: missing reaction closing that prompts comment, save, or share"
     }
   },
-  "cursor": 3550,
+  "cursor": 3595,
   "unfilled": {
     "threads": 1,
     "bluesky": 0,
@@ -500,7 +505,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-21T00:25:01.050Z",
+  "updatedAt": "2026-12-21T01:08:24.543Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -649,6 +654,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 254,
-  "nextPhotoSearch": 589
+  "nextVideoSearch": 257,
+  "nextPhotoSearch": 597
 }
