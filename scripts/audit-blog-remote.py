@@ -59,7 +59,11 @@ if token:
             if re.search(r"skip|publish|draft|held|hold|quality|quota|limit|error|exception|validation|검수|발행|보류|검증",line,re.I):
                 rows.append(line[:400])
         return rows[-60:]
-    result["latestJobReasons"]=safe_reasons(text_get("/jobs/18931028592/trace"))
+    result["latestJobReasons"]=[]
+    for pipeline in result.get("recentJobs", []):
+        for job in pipeline.get("jobs", {}).get("items", []):
+            if job.get("status") in ["failed", "success"] and re.search(r"publish|review|build|deploy",job.get("name",""),re.I):
+                result["latestJobReasons"].append({"jobId":job["id"],"pipelineId":pipeline["pipelineId"],"name":job["name"],"reasons":safe_reasons(text_get("/jobs/"+str(job["id"])+"/trace"))})
     result["mr3Pipelines"]=read_list("/pipelines?per_page=5&sha=f284440476d755b2774fb825242b2a23bc158dbb",["id","status","created_at","updated_at","web_url","sha"])
 
 
@@ -81,4 +85,39 @@ if token:
         front=txt.split("---",2)[1] if txt.startswith("---") else ""
         result["draftCovers"].append({"path":p,"fields":[x for x in front.splitlines() if re.match(r"^(title|date|image|cover|status|review|publish)",x)],"last_commit_id":obj["data"]["last_commit_id"]})
 
+
+# Public verification is independent of GitLab authentication and never sends its token.
+from concurrent.futures import ThreadPoolExecutor
+from html.parser import HTMLParser
+from urllib.parse import urljoin,urlparse
+import re
+class PublicHTML(HTMLParser):
+    def __init__(self):
+        super().__init__();self.links=[];self.images=[];self.text=[]
+    def handle_starttag(self,tag,attrs):
+        a=dict(attrs)
+        if tag=="a" and a.get("href"):self.links.append(a["href"])
+        if tag=="img":self.images.append(a.get("src"))
+    def handle_data(self,data):self.text.append(data)
+def public_get(url):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":"LandInKoreaReadOnlyAudit/1.0"}),timeout=15) as response:
+            data=response.read();return {"url":url,"status":response.status,"finalUrl":response.url,"bytes":len(data),"html":data.decode("utf-8","replace") if "text/html" in response.headers.get("Content-Type","") else ""}
+    except urllib.error.HTTPError as exc:return {"url":url,"status":exc.code}
+    except Exception as exc:return {"url":url,"errorType":type(exc).__name__}
+def parse_public(page):
+    parser=PublicHTML();parser.feed(page.get("html",""));return parser
+guides=public_get("https://landinkorea.com/guides")
+parser=parse_public(guides)
+urls=sorted(set(urljoin(guides["url"],u).split("?")[0].split("#")[0] for u in parser.links if urlparse(urljoin(guides["url"],u)).netloc=="landinkorea.com" and urlparse(urljoin(guides["url"],u)).path.startswith("/posts/")))
+with ThreadPoolExecutor(max_workers=12) as pool:posts=list(pool.map(public_get,urls))
+images=set();missing=[];dates={}
+for page in [guides]+posts:
+    parsed=parse_public(page)
+    if not parsed.images or any(not src for src in parsed.images):missing.append(page["url"])
+    for src in parsed.images:
+        if src:images.add(urljoin(page["url"],src))
+    for date in re.findall(r'"datePublished"\\s*:\\s*"([^"]+)',page.get("html","")):dates[date[:10]]=dates.get(date[:10],0)+1
+with ThreadPoolExecutor(max_workers=12) as pool:image_reads=list(pool.map(public_get,sorted(images)))
+result["publicAudit"]={"guidesStatus":guides.get("status"),"posts":len(posts),"publicDateMetadata":dates,"postFailures":[{k:v for k,v in p.items() if k!="html"} for p in posts if p.get("status")!=200],"missingImagePages":missing,"uniqueImages":len(images),"imageFailures":[{k:v for k,v in p.items() if k!="html"} for p in image_reads if p.get("status")!=200],"completedAtUTC":__import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()}
 print(json.dumps(result,ensure_ascii=False))
