@@ -86428,7 +86428,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-21T04:41:24.917Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-21T03:25:17.231Z",
     "approved": true,
@@ -86446,7 +86446,8 @@
       "checkedAt": "2026-12-21T03:25:14.221Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "a9992026-fc3c-4a15-abf1-66baf6c00cea",
@@ -86456,7 +86457,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-21T05:11:31.978Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-21T03:25:17.270Z",
     "approved": true,
@@ -86474,7 +86475,8 @@
       "checkedAt": "2026-12-21T03:25:14.221Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "2c3c3bba-8496-443f-9010-9cc927e63e93",
@@ -86826,7 +86828,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-21T04:54:12.810Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-21T04:54:12.831Z",
     "approved": true,
@@ -86845,6 +86847,7 @@
       "checkedAt": "2026-12-21T04:54:10.971Z",
       "pattern": "O"
     },
-    "recoveryBatch": "2026-12-12..16"
+    "recoveryBatch": "2026-12-12..16",
+    "claimRun": "50742570384/1"
   }
 ]
