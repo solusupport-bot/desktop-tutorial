@@ -79613,7 +79613,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
@@ -79634,7 +79634,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-k-eta-and-the-e-arrival-card-what-to-submit-before-landing-and-what-the-2026-waiver-means-for-2027-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-21T05:23:59.159Z",
-    "claimRun": "50731159341/1"
+    "claimRun": "50784585156/1"
   },
   {
     "id": "b3e3f3ed-b4e6-43bc-8245-5953e8cbfcba",
@@ -86486,7 +86486,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-21T07:08:11.634Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-21T03:25:17.307Z",
     "approved": true,
@@ -86504,7 +86504,8 @@
       "checkedAt": "2026-12-21T03:25:14.221Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "3aa3a134-df3d-43fd-b459-6e3bf17f7b7c",
