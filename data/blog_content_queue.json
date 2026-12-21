@@ -3965,6 +3965,27 @@
           "Express bus from “Seoul Express Bus Terminal in Gangnam” is inaccurate; the Seoul Express Bus Terminal is located in Seocho, not Gangnam"
         ],
         "at": "2026-12-21T05:15:39.281Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "8d4800168c236ce8d6c046103dbfda15cbee38c6a1fc42ad5ab52b9762253564",
+        "pass": false,
+        "issues": [
+          "States a specific fact (price) that is likely wrong: 'Regular adult admission costs 37,000 won on weekdays or 39,000 won on weekends' is an extremely high and unsubstantiated price for a standard theme park in Korea (typically ~20-25k KRW). This appears to be a hallucination or error, failing the accuracy criterion.",
+          "States a specific fact (price) that is likely wrong or confusing without context that implies it is the standard, while admitting it's an 'offer' later: 'A separate foreign visitor offer costs 22,000 won... through 2026' is presented as a core fact in the intro, but Korean Folk Village standard foreigner discounts are usually smaller or require specific conditions; however, the primary failure is the implausibly high 'regular' price.",
+          "The title 'Getting There and Hours' promises specific hours information, but the body explicitly states 'This guide therefore does not repeat the older 09:00 winter opening... as current facts' and directs the user to a live calendar that 'were not readable'. While it provides *advice* on how to get hours, it fails to deliver the specific content promised by the title ('Hours') for a general reader who likely wants the standard season times or at least a reliable range, relying instead on a negative proof of accuracy which is weak for a general guide."
+        ],
+        "at": "2026-12-21T05:20:22.798Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "8d4800168c236ce8d6c046103dbfda15cbee38c6a1fc42ad5ab52b9762253564",
+        "pass": false,
+        "issues": [
+          "Regular adult admission costs 37,000 won on weekdays or 39,000 won on weekends (likely inaccurate price for 2026).",
+          "A separate foreign visitor offer costs 22,000 won with a passport or alien registration card through 2026 (price seems unlikely/incorrect)."
+        ],
+        "at": "2026-12-21T05:20:23.833Z"
       }
     ]
   }
