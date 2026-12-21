@@ -79613,7 +79613,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
@@ -79633,7 +79633,7 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-k-eta-and-the-e-arrival-card-what-to-submit-before-landing-and-what-the-2026-waiver-means-for-2027-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-21T02:23:55.788Z",
+    "guideRetryAfter": "2026-12-21T05:23:59.159Z",
     "claimRun": "50731159341/1"
   },
   {
@@ -86713,8 +86713,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-21T04:20:42.975Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n55qmh4n7u2g",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n55qmh4n7u2g"
+      }
+    },
     "createdAt": "2026-12-21T03:29:27.422Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -86734,7 +86739,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50731159341/1"
+    "claimRun": "50731159341/1",
+    "processedAt": "2026-12-21T04:53:51.605Z"
   },
   {
     "id": "3ecabf71-5ada-49b4-a0f0-9573f5efe78d",
@@ -86747,8 +86753,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-21T04:50:26.229Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117822510452643215",
+        "url": "https://mastodon.social/@landinkorea/117822510452643215"
+      }
+    },
     "createdAt": "2026-12-21T03:29:27.480Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -86768,7 +86779,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50731159341/1"
+    "claimRun": "50731159341/1",
+    "processedAt": "2026-12-21T04:53:58.990Z"
   },
   {
     "id": "e41671db-39ff-43fb-b455-cf73b8d09012",
