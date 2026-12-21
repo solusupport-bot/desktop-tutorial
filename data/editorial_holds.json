@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:05:00Z",
+  "updatedAt": "2026-12-21T11:11:28Z",
   "posts": {
     "3b82194c-0ec3-4a74-ba19-cfcbb8b9f55b": {
       "reason": "Caption says Gyeongbokgung is closed on Monday, contrary to the linked guide and official Tuesday closure. Reconcile Culture Day details before a new review.",
@@ -19,6 +19,21 @@
       "reason": "Public guide now returns HTTP 200 (2026-12-20 evening); the earlier 404 is resolved. Keep this existing unsent item on hold until route/timing claims, full corrected translations, and source image/license are verified. No resend or new duplicate item.",
       "source": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html",
       "observedAtKST": "2026-12-20T20:05:00+09:00"
+    },
+    "3aa3a134-df3d-43fd-b459-6e3bf17f7b7c": {
+      "reason": "Unsent item: confirm the Garden of Morning Calm location and winter lighting scene for Pexels 6307198, plus current last-bus time and translations, before release. The source only establishes South Korea and a lake gazebo photographed 2020-08-21. Use a verified relevant original through existing review; do not change scheduling or resend.",
+      "source": "https://www.pexels.com/photo/asian-style-gazebo-on-lake-illuminated-at-night-6307198/",
+      "observedAtKST": "2026-12-21T20:11:28+09:00"
+    },
+    "cde2322a-b0ee-47b1-9cfb-f1b4381d74ee": {
+      "reason": "Unsent item: confirm the Garden of Morning Calm location and winter lighting scene for Pexels 6307198, plus current last-bus time and translations, before release. The source only establishes South Korea and a lake gazebo photographed 2020-08-21. Use a verified relevant original through existing review; do not change scheduling or resend.",
+      "source": "https://www.pexels.com/photo/asian-style-gazebo-on-lake-illuminated-at-night-6307198/",
+      "observedAtKST": "2026-12-21T20:11:28+09:00"
+    },
+    "7780b8cf-01dd-4f09-a669-8aaa44e141d3": {
+      "reason": "Unsent item: confirm the Garden of Morning Calm location and winter lighting scene for Pexels 6307198, plus current last-bus time and translations, before release. The source only establishes South Korea and a lake gazebo photographed 2020-08-21. Use a verified relevant original through existing review; do not change scheduling or resend.",
+      "source": "https://www.pexels.com/photo/asian-style-gazebo-on-lake-illuminated-at-night-6307198/",
+      "observedAtKST": "2026-12-21T20:11:28+09:00"
     }
   },
   "videos": {
