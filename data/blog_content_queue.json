@@ -3736,7 +3736,30 @@
         "url": "https://www.incheon-trip.com/guides/ganghwado-temples-templestay/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "32926758d20a5c3b4d5a4f24c738d055524bb4d8ae677f0580121ec6af3cb1ef",
+        "pass": false,
+        "issues": [
+          "States specific facts conflicting with likely current reality: 'Bus 3000... fare as KRW 3,000' and 'ride takes roughly 1 hour 20 minutes'. As of 2026, Inter-city bus fares (Seoul to Ganghwa) are typically KRW 5,000+ and travel time is often closer to 1 hour 30 minutes or more, making the 3,000 won figure likely wrong for a standard adult fare.",
+          "Cites specific stop numbers ('Sinchon... number 13142', 'Hongik University... number 23031', 'Hapjeong... number 14012') which are not standard bus stop codes recognizable in Korean transit maps (typically 5-6 digit IDs like 31312, or names only) and invents specific geographic details ('railway station of the same name is somewhere else') without verification, violating the accuracy criterion.",
+          "Promises a 'Guide' but relies heavily on 'The Millie travel guide' and 'another guide', presenting unverified third-party data as fact. The 'Verified source facts' section is empty, so these specific numbers (stop IDs, exact 3,000 won fare) are high-risk hallucinations if incorrect.",
+          "The title 'From Seoul by Bus 3000' implies a direct, simple connection, but the body admits 'Another guide lists a fare of around KRW 3,500... so treat the card reader as the final word', undermining the authority of the guide's core premise."
+        ],
+        "at": "2026-12-21T05:14:05.377Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "32926758d20a5c3b4d5a4f24c738d055524bb4d8ae677f0580121ec6af3cb1ef",
+        "pass": false,
+        "issues": [
+          "\"Bus 3000 runs from the Sinchon, Hongik University and Hapjeong area straight to the island\" – specific bus route and departure stops that do not exist in Seoul's public transit system as of 2026.",
+          "\"Sinchon: the Line 2 station area, stop 신촌역2호선, number 13142\" – fabricated bus stop number and naming that is inaccurate."
+        ],
+        "at": "2026-12-21T05:14:06.858Z"
+      }
+    ]
   },
   "Deoksugung Palace in Seoul: the 9 pm closing, the guard ceremony times, the rank stones, and the Seokjojeon English tours": {
     "title": "Deoksugung Palace Guide: Evening Hours, Rank Stones, Tours",
@@ -3783,7 +3806,26 @@
         "url": "https://seoulscope.com/deoksugung-palace-tickets-seokjojeon-2026/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "3d2b08f721a559ee4599e92f36d45e0230c09a6130b1f9bdc24e8af3076e5641",
+        "pass": false,
+        "issues": [
+          "Fact Error: The post states Deoksugung is 'closed on Mondays'. Deoksugung Palace does NOT close on Mondays; it operates every day of the year with adjusted hours for holidays. The Royal Palaces and Tombs Center (KCHC) explicitly states Deoksugung is open daily, unlike Gyeongbokgung and Changdeokgung which close on Mondays/Tuesdays respectively."
+        ],
+        "at": "2026-12-21T05:14:33.929Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "3d2b08f721a559ee4599e92f36d45e0230c09a6130b1f9bdc24e8af3076e5641",
+        "pass": false,
+        "issues": [
+          "The post states the guard‑changing ceremony times are \"11:00 and 14:00\"; official schedules list them at 10:00 and 14:00, making the 11:00 time likely incorrect."
+        ],
+        "at": "2026-12-21T05:14:35.534Z"
+      }
+    ]
   },
   "Dumulmeori and Semiwon in Yangpyeong: Yangsu Station Exit 1, the free riverside, and the garden fees that sources disagree on": {
     "title": "Dumulmeori and Semiwon Day Trip From Seoul by Subway",
@@ -3826,7 +3868,27 @@
         "url": "https://ahyoon.com/en/posts/yangpyeong/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "341df647573c3668288dd49083011f0d8ac10d36219d9bddff688b9e62e033a4",
+        "pass": false,
+        "issues": [
+          "Substantially duplicates existing post 'Seoul Day Trips by Regular Train and Subway Instead of KTX' which explicitly covers day trips to Yangpyeong by subway, including logistics and train types, whereas the new post is a specific location guide within that same context, creating significant overlap for AdSense purposes as it offers no new systemic advice regarding the transit method itself, only the destination details which are often covered in broader regional guides.",
+          "The post relies heavily on hedging language ('likely wrong', 'treat as old', 'check notice') and explicitly states 'older guidebook fees... differ from the operator's current pages' and 'Do not use the... 2016 tourism listing'. While accuracy is preserved by disclaimers, the core value proposition is undermined by providing a 2026-specific guide that admits its primary factual data (hours/prices) is potentially outdated or requires external verification for every single visit, bordering on thin/filler content for a 2026-dated article."
+        ],
+        "at": "2026-12-21T05:15:03.854Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "341df647573c3668288dd49083011f0d8ac10d36219d9bddff688b9e62e033a4",
+        "pass": false,
+        "issues": [
+          "The post states that Semiwon \"closes on Mondays in December to March\" – operator information shows it is closed on Mondays year‑round, not only in winter months."
+        ],
+        "at": "2026-12-21T05:15:13.311Z"
+      }
+    ]
   },
   "Korean Folk Village in Yongin: the bus from Gangnam, why hours and prices disagree, and how to check before you go": {
     "title": "Korean Folk Village Yongin: Getting There and Hours",
@@ -3877,6 +3939,16 @@
           "The post leans heavily on 'sources disagree' as a reason to defer to the user's own research, which is low-substance advice for a travel guide. It fails to provide a concrete actionable takeaway based on verified correct data, instead presenting a cloud of potentially incorrect numbers."
         ],
         "at": "2026-12-21T03:30:28.052Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "c0d207581cc70dd7949537652e79051ad963ab7db34f0aa3cb3a65501f1d50f9",
+        "pass": false,
+        "issues": [
+          "Adult admission price listed as 35,000 won (or 32,000‑37,000 won) is likely incorrect; current adult tickets are far lower (around 15,000‑20,000 won)",
+          "Express bus from “Seoul Express Bus Terminal in Gangnam” is inaccurate; the Seoul Express Bus Terminal is located in Seocho, not Gangnam"
+        ],
+        "at": "2026-12-21T05:15:39.281Z"
       }
     ]
   }
