@@ -678,16 +678,23 @@
   },
   "pexels:6913922|Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount|v2": {
     "pass": false,
-    "at": "2026-12-21T05:18:00Z",
+    "at": "2026-12-21T05:19:09Z",
     "previousVerdict": {
       "pass": true,
       "at": "2026-12-15T15:26:20.621Z"
     },
-    "reason": "Direct public-post visual review: an isolated green-roofed pavilion on a lake is visible, but this source has not been verified as Suncheon Bay Wetland or Suncheonman National Garden. Do not reuse it for this location without source verification.",
+    "reason": "Public image/source mismatch: Pexels 6913922 identifies Seoul, South Korea and describes a Korean pavilion by a lake; it is not a verified Suncheon Bay Wetland or Suncheonman National Garden source. Keep this topic-specific source blocked.",
     "reviewEvidence": {
       "publicUrl": "https://www.threads.com/@landinkorea/post/DhBCLPDGlXj",
       "observedAtKST": "2026-12-21T14:16:00+09:00",
       "scope": "Public image and source mapping; no public edit, deletion or resend."
+    },
+    "sourceEvidence": {
+      "url": "https://www.pexels.com/photo/pagoda-national-museum-of-korea-6913922/",
+      "location": "Seoul, South Korea",
+      "takenAt": "2018-02-26",
+      "photographer": "poppy suga",
+      "observedAtKST": "2026-12-21T14:19:09+09:00"
     }
   },
   "pexels:13956829|Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount|v2": {
