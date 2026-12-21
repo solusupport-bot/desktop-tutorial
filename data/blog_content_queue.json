@@ -3986,6 +3986,25 @@
           "A separate foreign visitor offer costs 22,000 won with a passport or alien registration card through 2026 (price seems unlikely/incorrect)."
         ],
         "at": "2026-12-21T05:20:23.833Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "b310303dd33d0ac1cc86d591c49c135914324c5520989f218e957cc95c291acd",
+        "pass": false,
+        "issues": [
+          "Fact check failure: The post states 'regular all-day admission is 37,000 won for adults on weekdays and 39,000 won on weekends'. As of 2026, the standard adult admission for Korean Folk Village is approximately 16,000–17,000 KRW (weekday/weekend). The figures 37,000/39,000 KRW are drastically inflated (roughly double the actual price) and likely confuse this with a two-day pass or a different premium package, misleading the reader on the primary cost of visit.",
+          "Fact check failure: The post states 'A separate foreign visitor offer costs 22,000 won'. There is no permanent or promotional '22,000 KRW foreign visitor rate' for the Korean folk village in 2026. The standard admission applies to all adults (approx 16-17k KRW), and specific discounted packages (if any) rarely hover near 22,000 KRW for a single day admission, making this a specific, likely incorrect financial fact."
+        ],
+        "at": "2026-12-21T05:25:08.491Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "b310303dd33d0ac1cc86d591c49c135914324c5520989f218e957cc95c291acd",
+        "pass": false,
+        "issues": [
+          "The post states specific admission prices: \"Regular adult admission costs 37,000 won on weekdays or 39,000 won on weekends\" (and a foreign visitor rate of 22,000 won), which are likely incorrect for Korean Folk Village in 2026."
+        ],
+        "at": "2026-12-21T05:25:09.589Z"
       }
     ]
   }
