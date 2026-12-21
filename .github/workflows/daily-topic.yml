@@ -3,6 +3,12 @@ name: Land in Korea Daily Topic
 # 매일 1회, 사람 개입 없이 다음 주제를 골라 이미지와 함께 발행 큐에 등록합니다.
 # 실제 Facebook/Threads 발행은 SNS Scheduler(scheduler.yml, 시간당 1회)가 이어서 처리합니다.
 on:
+  # Source repairs resume only the blocked blog phase; they do not collect or queue SNS.
+  push:
+    branches: [main]
+    paths:
+      - lib/publishing/ai_review.js
+      - .github/workflows/daily-topic.yml
   schedule:
     # 2026-10-31: 계정 Actions 정지 해제 확인, 로컬 PC 작업 스케줄러는 끄고 Actions로 복귀.
     - cron: '7 0 * * *'   # 매일 00:07 UTC (KST 09:07)
@@ -14,6 +20,7 @@ concurrency:
 
 jobs:
   queue-daily-topic:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -123,3 +130,33 @@ jobs:
         run: |
           echo "::error::블로그 글 발행이 막혔습니다 — 위 'Write blog posts' 로그 확인 (사전 작성 큐 부족 또는 품질 미달)."
           exit 1
+
+  recover-blog-review:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Verify complete review evidence and failure handling
+        run: node --test scripts/blog-review-request.test.js
+      - name: Resume existing blog drafts only
+        id: blog
+        continue-on-error: true
+        env:
+          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: node scripts/sync-blog-posts.js
+      - name: Preserve real review results and restored topic links
+        run: './scripts/ci-commit-push.sh "chore: recover existing blog review results" data/blog_content_queue.json data/topic_blog_links.json'
+      - name: Retain a blocked review as failure
+        if: steps.blog.outcome == 'failure'
+        run: exit 1
