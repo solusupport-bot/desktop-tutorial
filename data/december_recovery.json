@@ -506,7 +506,7 @@
       "reason": "queued"
     }
   },
-  "cursor": 3730,
+  "cursor": 3775,
   "unfilled": {
     "threads": 0,
     "bluesky": 0,
@@ -515,7 +515,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-21T04:54:12.936Z",
+  "updatedAt": "2026-12-21T06:48:14.837Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -528,11 +528,10 @@
         "17910881847344455",
         "18345515281279314",
         "18423990304157876",
-        "17921370969503316"
+        "17921370969503316",
+        "18119609642034534"
       ],
-      "waiting": [
-        "c12953b2-8ff6-44ea-b741-8ebcc5146aa3"
-      ],
+      "waiting": [],
       "confirmedRecovery": [
         "18125751416288335",
         "18160332841604623",
@@ -540,14 +539,15 @@
         "17910881847344455",
         "18345515281279314",
         "18423990304157876",
-        "17921370969503316"
+        "17921370969503316",
+        "18119609642034534"
       ],
       "confirmedReserved": [
         "18094057577312211",
         "18105193982559135"
       ],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
-      "remaining": 1,
+      "remaining": 0,
       "unfilled": 0
     },
     "bluesky": {
@@ -666,6 +666,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 267,
+  "nextVideoSearch": 271,
   "nextPhotoSearch": 614
 }
