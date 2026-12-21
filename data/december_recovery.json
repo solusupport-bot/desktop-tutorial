@@ -484,9 +484,14 @@
       "at": 1797801907264,
       "count": 1,
       "reason": "후킹-마무리 불일치/반응 유도 부족: threads: reaction missing – no closing call to comment, save, or share (ends with “Save the building name and check its retail hours before riding over.”)"
+    },
+    "edition2 photo Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect https://images.pexels.com/photos/7016626/pexels-photo-7016626.jpeg": {
+      "at": 1797812700997,
+      "count": 1,
+      "reason": "photo mismatch"
     }
   },
-  "cursor": 3505,
+  "cursor": 3550,
   "unfilled": {
     "threads": 1,
     "bluesky": 0,
@@ -495,7 +500,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-20T22:53:58.383Z",
+  "updatedAt": "2026-12-21T00:25:01.050Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -644,6 +649,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 248,
-  "nextPhotoSearch": 584
+  "nextVideoSearch": 254,
+  "nextPhotoSearch": 589
 }
