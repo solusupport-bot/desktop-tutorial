@@ -86828,8 +86828,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-21T04:54:12.810Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18119609642034534",
+        "linkReplyId": "18124824443177776",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "17979737469185068"
+          },
+          {
+            "part": 3,
+            "id": "18103647323667341"
+          },
+          {
+            "part": 4,
+            "id": "18021964748984288"
+          },
+          {
+            "part": 5,
+            "id": "17960429055338160"
+          },
+          {
+            "part": 6,
+            "id": "18133246636919325"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-21T04:54:12.831Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -86848,6 +86878,7 @@
       "pattern": "O"
     },
     "recoveryBatch": "2026-12-12..16",
-    "claimRun": "50742570384/1"
+    "claimRun": "50742570384/1",
+    "processedAt": "2026-12-21T06:48:07.511Z"
   }
 ]
