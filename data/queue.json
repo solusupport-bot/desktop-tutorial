@@ -79509,7 +79509,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-12T19:36:11.856Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T04:54:56.870Z",
     "approved": true,
@@ -79537,7 +79537,8 @@
         "source": "https://landinkorea.com/posts/korea-seoraksan-national-park-from-seoul-the-express-bus-to-sokcho-the-cable-car-ulsanbawi-and-winter-trail-rules"
       },
       "note": "Replaced hiking hours, fines and access claims with transfer guidance. Reviewed the two images in the 6s montage. Original qualityGate applies to previous text only. Automatic final video review required."
-    }
+    },
+    "claimRun": "51028314847/1"
   },
   {
     "id": "87df2333-4618-4961-89c9-22de24724ccc",
@@ -87413,7 +87414,7 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-22T09:58:22.881Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-22T09:58:22.875Z",
     "approved": true,
@@ -87435,6 +87436,7 @@
       },
       "note": "Replaced hiking hours, fines and access claims with transfer guidance. Reviewed the two images in the 6s montage. Original qualityGate applies to previous text only. Automatic final video review required."
     },
-    "linkVariant": "body"
+    "linkVariant": "body",
+    "claimRun": "51028314847/1"
   }
 ]
