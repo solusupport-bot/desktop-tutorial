@@ -506,7 +506,7 @@
       "reason": "queued"
     }
   },
-  "cursor": 4855,
+  "cursor": 4900,
   "unfilled": {
     "threads": 0,
     "bluesky": 0,
@@ -515,7 +515,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-22T09:24:53.871Z",
+  "updatedAt": "2026-12-22T09:57:36.883Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -531,7 +531,10 @@
         "17921370969503316",
         "18119609642034534"
       ],
-      "waiting": [],
+      "waiting": [
+        "f91f9d25-2588-4c23-a1b5-38b8b298b239",
+        "55086d5b-12bb-4b07-a044-6ee412f1cce2"
+      ],
       "confirmedRecovery": [
         "18125751416288335",
         "18160332841604623",
@@ -666,6 +669,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 360,
+  "nextVideoSearch": 363,
   "nextPhotoSearch": 614
 }
