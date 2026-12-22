@@ -506,7 +506,7 @@
       "reason": "queued"
     }
   },
-  "cursor": 5080,
+  "cursor": 5125,
   "unfilled": {
     "threads": 0,
     "bluesky": 0,
@@ -515,7 +515,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-22T12:28:43.566Z",
+  "updatedAt": "2026-12-22T13:53:55.567Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -669,6 +669,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 378,
+  "nextVideoSearch": 381,
   "nextPhotoSearch": 614
 }
