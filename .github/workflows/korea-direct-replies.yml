@@ -1,5 +1,8 @@
 name: Land in Korea direct replies
 on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/korea-direct-replies.yml']
   schedule:
     - cron: '12,32,52 * * * *'
 concurrency:
@@ -9,7 +12,9 @@ permissions:
   contents: write
 jobs:
   reply:
+    if: github.event_name == 'schedule' || (github.event.before == '64356c6b30746250ca91686e281e6d1c8bdfef1b' && github.run_attempt == 1)
     env:
+      REPLY_START_PARENT: ${{ github.event.before }}
       REPLY_REPORT_FILE: ${{ github.workspace }}/.reply-observations
     runs-on: ubuntu-latest
     timeout-minutes: 16
