@@ -504,9 +504,14 @@
       "at": 1797828852892,
       "count": 1,
       "reason": "queued"
+    },
+    "video Everland vs. Lotte World theme parks https://videos.pexels.com/video-files/38259257/16244794_3840_2160_30fps.mp4": {
+      "at": 1797969241355,
+      "count": 1,
+      "reason": "source check failed"
     }
   },
-  "cursor": 5305,
+  "cursor": 5350,
   "unfilled": {
     "threads": 0,
     "bluesky": 0,
@@ -515,7 +520,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-22T18:29:37.533Z",
+  "updatedAt": "2026-12-22T19:54:02.304Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -669,6 +674,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 394,
+  "nextVideoSearch": 399,
   "nextPhotoSearch": 614
 }
