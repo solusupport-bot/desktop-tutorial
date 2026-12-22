@@ -1,15 +1,6 @@
 name: Auto-reply to Facebook comments
-
-# scripts/auto-reply-facebook.js를 돌리는 워크플로 — 우리 Facebook 페이지 글에 달린 새
-# 댓글을 스스로 찾아 AI로 답글을 작성해 올린다(2026-11-09 사용자 요청: "돈 안들이고
-# 할 수 있는 건 해보자" — auto-reply-threads.yml과 동일 패턴). 간격/일일한도는
-# lib/scheduler/api_safety.js의 facebook_reply 정책을 따르고, 봇 탐지 신호가 오면
-# lib/scheduler/engagement_halt.js가 즉시 영구정지한다.
+# Scheduled runs are consolidated in korea-direct-replies.yml.
 on:
-  schedule:
-    # 기존 규칙(크론/자동화 고빈도 금지) — 시간당 1회. :07(scheduler.yml)/:22
-    # (engage-other-posts)/:37(auto-reply-threads)와 겹치지 않게 :52 오프셋.
-    - cron: '52 * * * *'
   workflow_dispatch:
     inputs:
       live:

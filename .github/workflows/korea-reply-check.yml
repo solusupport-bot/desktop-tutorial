@@ -5,6 +5,7 @@ on:
     paths:
       - 'lib/korea-replies/**'
       - '.github/workflows/korea-reply-check.yml'
+      - '.github/workflows/korea-direct-replies.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -19,6 +20,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Validate direct reply schedules
+        run: |
+          ruby -ryaml -e '
+            files=%w[korea-direct-replies auto-reply-facebook auto-reply-threads engage-other-posts]
+            flows=files.map { |name| YAML.load_file(".github/workflows/#{name}.yml") }
+            triggers=flows.map { |f| f["on"] || f[true] }
+            abort unless triggers.first.fetch("schedule").first.fetch("cron") == "12,32,52 * * * *"
+            abort unless triggers.drop(1).all? { |t| !t.key?("schedule") && t.key?("workflow_dispatch") }
+            abort unless flows.first["jobs"]["reply"]["steps"].count { |s| s["run"].to_s.include?("--live") } == 3
+          '
       - run: npm ci
       - run: node --test lib/korea-replies/review.test.js
       - name: Verify public guide and model

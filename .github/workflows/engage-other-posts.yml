@@ -1,21 +1,6 @@
 name: Engage other posts (comments)
-
-# scripts/engage-other-posts.js를 돌리는 워크플로. 로컬 PC/네트워크와 무관하게
-# GitHub Actions 러너에서 실행된다.
-# 2026-11-08 사용자 지시("진짜 자동화로 가자", "공격적으로"): 15분마다 스케줄 실행을
-# 추가, live=true가 기본. 실제 속도는 lib/scheduler/api_safety.js의 플랫폼별
-# minIntervalMs/dailyMax가 정하고(이 워크플로는 그 안에서 기회가 될 때마다 시도만
-# 한다), 봇 탐지 신호가 오면 lib/scheduler/engagement_halt.js가 즉시 영구정지한다.
-# workflow_dispatch는 수동 테스트/미리보기용으로 그대로 남겨둔다(기본 dry-run).
+# Scheduled runs are consolidated in korea-direct-replies.yml.
 on:
-  schedule:
-    # 2026-11-08 사용자 지시: "GitHub 같은 저장소에 트래픽이 몰려서 지난번처럼
-    # 정지되는 일이 없도록" — 기존 규칙(크론/자동화 고빈도 금지, 과거 Actions 정지
-    # 이력 있음)을 처음엔 놓치고 15분 간격으로 만들었다가 되돌림. 메인
-    # scheduler.yml과 같은 시간당 1회로 낮춘다 — "공격적으로"는 체크 빈도가 아니라
-    # lib/scheduler/api_safety.js의 dailyMax로 이미 반영돼 있어 시간당 1회로도
-    # 하루 목표치는 그대로 채울 수 있다. :07(scheduler.yml)과 겹치지 않게 :22 오프셋.
-    - cron: '22 * * * *'
   workflow_dispatch:
     inputs:
       live:

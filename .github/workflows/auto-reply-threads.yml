@@ -1,19 +1,6 @@
 name: Auto-reply to Threads comments
-
-# scripts/auto-reply-threads.js를 돌리는 워크플로 — 우리 Threads 게시물에 달린 새
-# 댓글을 스스로 찾아 AI로 답글을 작성해 올린다(2026-11-08 사용자 요청: "진짜
-# 자동화로 가자"). 간격/일일한도는 lib/scheduler/api_safety.js의 threads_reply
-# 정책을 따르고, 봇 탐지 신호가 오면 lib/scheduler/engagement_halt.js가 즉시
-# 영구정지한다. 특정 댓글을 직접 지정해서 답하는 기존 수동 도구
-# (.github/workflows/reply-to-thread.yml)와는 별개 — 그쪽은 그대로 둔다.
+# Scheduled runs are consolidated in korea-direct-replies.yml.
 on:
-  schedule:
-    # 2026-11-08 사용자 지시: "GitHub 같은 저장소에 트래픽이 몰려서 지난번처럼
-    # 정지되는 일이 없도록" — 기존 규칙(크론/자동화 고빈도 금지, 과거 Actions 정지
-    # 이력 있음)을 처음엔 놓치고 10분 간격으로 만들었다가 되돌림. 메인
-    # scheduler.yml과 같은 시간당 1회로 낮춘다. :07(scheduler.yml)/:22
-    # (engage-other-posts)와 겹치지 않게 :37 오프셋.
-    - cron: '37 * * * *'
   workflow_dispatch:
     inputs:
       live:
