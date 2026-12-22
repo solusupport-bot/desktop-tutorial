@@ -81058,7 +81058,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T06:27:32.600Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-14T16:54:41.026Z",
     "approved": true,
@@ -81081,7 +81081,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-new-year-s-eve-in-korea-the-bosingak-bell-late-subways-and-first-sunrise-spots.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-22T01:48:43.332Z",
-    "claimRun": "50943157875/1"
+    "claimRun": "50962702078/1"
   },
   {
     "id": "42a63983-6224-4f75-9aff-765c79500947",
@@ -86685,7 +86685,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-22T02:02:07.131Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-21T03:27:29.051Z",
     "approved": true,
@@ -86705,7 +86705,8 @@
       "checkedAt": "2026-12-21T03:27:11.490Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "a629e698-1732-4e98-b58b-6be82cbfdc87",
