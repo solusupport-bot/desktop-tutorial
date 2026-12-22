@@ -4037,7 +4037,22 @@
         "url": "https://blog.waug.com/camellia-hill-jeju/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "3274301fe7571cf4abb21f83c73774b59533c93166189ce09a94d8a8399253ef",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-22T03:42:12.936Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "3274301fe7571cf4abb21f83c73774b59533c93166189ce09a94d8a8399253ef",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-22T03:43:23.746Z"
+      }
+    ]
   },
   "Daejeon day trip from Seoul: the 50-minute KTX, the Seongsimdang bakery lines, and the free Yuseong hot spring foot spa": {
     "title": "Daejeon Day Trip from Seoul: KTX, Seongsimdang, Foot Spa",
@@ -4080,7 +4095,19 @@
         "url": "https://en.wikipedia.org/wiki/Yuseong_Hot_Spring"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "8724c0988e4eab77b0bc4c8174d16ac290661b09d241932f7f2e526f970455f8",
+        "pass": false,
+        "issues": [
+          "The body states specific facts (KTX fare 23,700 won, Seongsimdang address 15 Daejong-ro 480beon-gil, 16 locations, 110,000 visitors) without internal consistency or 2026 verification; Seongsimdang changed addresses and expanded significantly after 2019, making '16 locations' and that specific 2019-era address highly likely wrong for 2026 without context.",
+          "The body references 'Our guide to public bathhouses' linking to a mogyoktang post, but the existing post list shows a Mogyoktang guide and a Jjimjilbang etiquette post; however, the main failure is the reliance on outdated/incorrect specific details like the 1956 origin date which is correct, but the '23,700 won' fare is likely outdated for 2026 KTX pricing which has increased, and the specific address '15 Daejong-ro 480beon-gil' is the old location; the new main store is at 1, Seongdeok-ro 124-gil (or similar, moved to a larger space).",
+          "The post relies on 'sources disagree' and 'confirm hours' for critical operational details (opening hours of the key attraction Seongsimdang), failing to provide the concrete, actionable information required for a 'strict' review, and the specific KTX fare of 23,700 won is outdated (current KTX Seoul-Daejeon fare is higher, typically around 25,000-27,000 KRW depending on discount, and 23,700 was a pre-2023/2024 price point)."
+        ],
+        "at": "2026-12-22T03:43:28.244Z"
+      }
+    ]
   },
   "Heyri Art Village and Paju Book City from Seoul: bus 2200 from Hapjeong, Monday closures, and how to plan the day": {
     "title": "Heyri Art Village and Paju Book City: Bus 2200 Day Trip",
@@ -4115,7 +4142,18 @@
         "url": "https://thesoulofseoul.net/heyri-art-village-paju-guide/"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "f1e1c2e2868e023b6efea31ec7539d0d1980e9798ff13b1da8220788f10b22bb",
+        "pass": false,
+        "issues": [
+          "Contains invented first-person experience: 'The older guide also says there were few people when it arrived between 10 and 11 a.m.' (uses 'it arrived' implying the author's trip).",
+          "Relies on unverified source facts: Cites specific prices 'Hangil Book Museum was listed at 6,000 won' and 'World Mineral Museum at 5,000 won' without any provided verification, violating the hard fail rule for specific facts."
+        ],
+        "at": "2026-12-22T03:43:55.987Z"
+      }
+    ]
   },
   "Gongju day trip from Seoul: Gongsanseong Fortress, the Muryeong royal tomb area, and why winter closing time is 5 pm": {
     "title": "Gongju Day Trip from Seoul: Gongsanseong and Royal Tombs",
@@ -4158,6 +4196,16 @@
         "url": "https://www.rome2rio.com/s/Seoul/Gongju"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "78c7e6810a6840c388b8a9ec2d73783dd9e72ce78bff58c0d61de9c4e606a7c3",
+        "pass": false,
+        "issues": [
+          "The post states \"A route comparison page lists a KTX from Yongsan Station to Gongju Station at about 1 hour 17 minutes,\" but Gongju is not served by KTX; the nearest KTX stations are Daejeon or Iksan, making this fact likely wrong."
+        ],
+        "at": "2026-12-22T03:44:29.089Z"
+      }
+    ]
   }
 }
