@@ -61,3 +61,11 @@ test('oversized evidence is held rather than truncated or omitted', async () => 
   await assert.rejects(h.api.reviewPost(post, GROQ_REVIEWERS[0], { existingPosts: [{ title: 'Huge', description: 'Y'.repeat(20000) }] }), /한도/);
   assert.equal(h.calls.length, 0);
 });
+
+test('retry hints in milliseconds are parsed without shortening Retry-After', () => {
+  const {sandbox}=harness(()=>({pass:true,issues:[]}));
+  const parse=vm.runInNewContext('retryDelayMs',sandbox);
+  assert.equal(parse({},'Please try again in 847.5ms.'),847.5);
+  assert.equal(parse({headers:{get:()=> '2'}},'try again in 500ms'),2000);
+  assert.equal(parse({},'try again in 17.79s.'),17790);
+});

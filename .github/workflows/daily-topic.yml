@@ -173,3 +173,24 @@ jobs:
       - name: Retain a blocked review as failure
         if: steps.blog.outcome == 'failure'
         run: exit 1
+
+      - name: Check public pages for newly queued guides
+        if: always()
+        run: |
+          node <<'NODE'
+          const {checkLiveGuide}=require('./lib/scheduler/guide_destination');
+          const axios=require('axios');
+          const fs=require('fs');
+          const links=Object.values(require('./data/topic_blog_links.json')).slice(-3);
+          (async()=>{
+            for(const slug of links){
+              if(!/^[a-z0-9-]+$/.test(slug))continue;
+              const url='https://landinkorea.com/posts/'+slug+'.html';
+              let ok=false;
+              try {ok=await checkLiveGuide(url,(u,opts)=>axios.get(u,opts));}catch{}
+              const line=(ok?'LIVE_GUIDE ':'PUBLIC_UNCONFIRMED ')+url;
+              console.log(line);
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,line+'\n\n');
+            }
+          })();
+          NODE

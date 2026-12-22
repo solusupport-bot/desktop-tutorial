@@ -138,7 +138,11 @@ const main = async () => {
     }
     if (!checkPostQuality(generated).length && checkReviews(generated).length) {
       const existingPosts = Object.entries(blogContentQueue.load()).filter(([k]) => slugs[k]).map(([, v]) => v);
-      generated = await addReviews(generated, { existingPosts }, (err) => log.warn(`"${topic.source}" 검수 보류: ${err.message}`));
+      const sources = new Set((generated.sources || []).map(s => s.url));
+      const facts = (generated.editorialEvidence || [])
+        .filter(e => sources.has(e.url) && e.checked && e.note)
+        .map(e => e.checked + ' | ' + e.note + ' (' + e.url + ')');
+      generated = await addReviews(generated, { existingPosts, facts }, (err) => log.warn(`"${topic.source}" 검수 보류: ${err.message}`));
       blogContentQueue.set(topic.source, generated);
     }
     const problems = checkPublishable(generated);
