@@ -81058,7 +81058,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T06:27:32.600Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-14T16:54:41.026Z",
     "approved": true,
@@ -81081,7 +81081,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-new-year-s-eve-in-korea-the-bosingak-bell-late-subways-and-first-sunrise-spots.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-22T03:54:59.055Z",
-    "claimRun": "50962702078/1"
+    "claimRun": "51004600382/1"
   },
   {
     "id": "42a63983-6224-4f75-9aff-765c79500947",
@@ -86903,7 +86903,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-22T04:56:24.171Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-22T03:38:26.340Z",
     "approved": true,
@@ -86924,7 +86924,7 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50989844131/1",
+    "claimRun": "51004600382/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-22T06:54:48.948Z"
   },
@@ -86939,7 +86939,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-22T05:28:26.644Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-22T03:38:26.405Z",
     "approved": true,
@@ -86960,7 +86960,7 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50989844131/1",
+    "claimRun": "51004600382/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-22T06:54:49.031Z"
   },
@@ -87261,7 +87261,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-22T06:48:05.816Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-22T03:41:17.661Z",
     "approved": true,
@@ -87279,7 +87279,8 @@
       "checkedAt": "2026-12-22T03:40:53.734Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51004600382/1"
   },
   {
     "id": "fb1e66af-b897-4efe-ba51-299f559d0d1c",
