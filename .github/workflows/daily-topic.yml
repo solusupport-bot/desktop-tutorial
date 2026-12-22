@@ -157,6 +157,19 @@ jobs:
         run: node scripts/sync-blog-posts.js
       - name: Preserve real review results and restored topic links
         run: './scripts/ci-commit-push.sh "chore: recover existing blog review results" data/blog_content_queue.json data/topic_blog_links.json'
+      - name: Summarize blog delivery and remaining reviews
+        if: always()
+        run: |
+          node <<'NODE'
+          const fs = require('node:fs');
+          const queue = require('./data/blog_content_queue.json');
+          const links = require('./data/topic_blog_links.json');
+          const {checkPublishable} = require('./lib/publishing/blog_quality');
+          const pending = Object.entries(queue).filter(([topic])=>!links[topic]);
+          const ready = pending.filter(([,p])=>!checkPublishable(p).length).length;
+          const report = ['## 랜드인코리아 원고 현황', '', '링크 미등록 '+pending.length+'편 · 검수 기준 충족 '+ready+'편 · 검수 필요 '+(pending.length-ready)+'편', '', '링크 등록은 공개 페이지 확인과 별개입니다.'];
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,report.join('\n')+'\n');
+          NODE
       - name: Retain a blocked review as failure
         if: steps.blog.outcome == 'failure'
         run: exit 1
