@@ -78620,7 +78620,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:46:54.434Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T00:29:15.265Z",
     "approved": true,
@@ -78646,7 +78646,8 @@
         "reason": "Caption says Gyeongbokgung is closed on Monday, contrary to the linked guide and official Tuesday closure. Reconcile Culture Day details before a new review.",
         "source": "https://english.visitseoul.net/PalaceArea/Gyeongbokgung/ENP000072"
       }
-    }
+    },
+    "claimRun": "51056596639/1"
   },
   {
     "id": "605551e6-c738-49d0-8983-bcd797d70fa4",
