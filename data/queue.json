@@ -81757,8 +81757,26 @@
       "threads"
     ],
     "scheduledAt": "2026-12-16T03:58:50.658Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17888805720627239",
+        "linkReplyId": "18173021341488156",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "17921724330550927"
+          },
+          {
+            "part": 3,
+            "id": "18005076762042746"
+          }
+        ],
+        "expectedReplies": 2,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-sokcho-abai-village-the-hand-pulled-gaetbae-ferry-ojingeo-sundae-and-the-jungang-fish-market-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-15T15:28:52.063Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81784,7 +81802,8 @@
         "reason": "Correct the Japanese ferry description and mistranslated dish names before a fresh review."
       }
     },
-    "claimRun": "51173550809/1"
+    "claimRun": "51173550809/1",
+    "processedAt": "2026-12-22T21:28:35.882Z"
   },
   {
     "id": "55086d5b-12bb-4b07-a044-6ee412f1cce2",
