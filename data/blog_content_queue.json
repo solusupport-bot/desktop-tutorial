@@ -4106,6 +4106,15 @@
           "The post relies on 'sources disagree' and 'confirm hours' for critical operational details (opening hours of the key attraction Seongsimdang), failing to provide the concrete, actionable information required for a 'strict' review, and the specific KTX fare of 23,700 won is outdated (current KTX Seoul-Daejeon fare is higher, typically around 25,000-27,000 KRW depending on discount, and 23,700 was a pre-2023/2024 price point)."
         ],
         "at": "2026-12-22T03:43:28.244Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "8724c0988e4eab77b0bc4c8174d16ac290661b09d241932f7f2e526f970455f8",
+        "pass": false,
+        "issues": [
+          "FAQ section repeats information already covered in the main body, e.g., \"Q: How long is the KTX from Seoul to Daejeon? A: One travel guide lists about 50 minutes...\" which is generic filler per policy."
+        ],
+        "at": "2026-12-22T06:37:25.157Z"
       }
     ]
   },
@@ -4152,6 +4161,15 @@
           "Relies on unverified source facts: Cites specific prices 'Hangil Book Museum was listed at 6,000 won' and 'World Mineral Museum at 5,000 won' without any provided verification, violating the hard fail rule for specific facts."
         ],
         "at": "2026-12-22T03:43:55.987Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "f1e1c2e2868e023b6efea31ec7539d0d1980e9798ff13b1da8220788f10b22bb",
+        "pass": false,
+        "issues": [
+          "The address is given as \"70-21 Heyrimaeul-gil, Paju-si\", but the correct address for Heyri Art Village is 70-1 Heyri‑maeul‑gil, Paju‑si (the listed number is likely incorrect)."
+        ],
+        "at": "2026-12-22T06:38:33.014Z"
       }
     ]
   },
@@ -4205,6 +4223,15 @@
           "The post states \"A route comparison page lists a KTX from Yongsan Station to Gongju Station at about 1 hour 17 minutes,\" but Gongju is not served by KTX; the nearest KTX stations are Daejeon or Iksan, making this fact likely wrong."
         ],
         "at": "2026-12-22T03:44:29.089Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "78c7e6810a6840c388b8a9ec2d73783dd9e72ce78bff58c0d61de9c4e606a7c3",
+        "pass": false,
+        "issues": [
+          "Factual inaccuracy: The post states Gongju was the capital of the Baekje kingdom for 63 years. The article itself notes that Ungjin (the first location of Gongju) was the capital from 475 to 538 (63 years), but the Baekje kingdom moved its capital to Sabi (Buyeo) in 538 and is not typically described as having 'Gongju' as its capital for the subsequent 122 years. Furthermore, standard historical accounts often cite the Baekje period at Ungjin as 475–538, but claiming the entire 'Gongju' capital duration was 63 years is misleading when the city name 'Gongju' was much later, and the capital tenure in Gongju/Sabi spanned 475-660 (185 years) or similar ranges depending on interpretation (Hanul-to/Ungjin/Sabi). The text conflates the specific Ungjin period with the broader Gongju identity in a way that contradicts the subsequent mention of Buyeo serving as capital from 538. More critically, the text says 'Gongju was the capital... for 63 years' while citing sources that say 'Ungjin served as the capital for some 60 years' (475-538 is 63 yrs, but 475-538 is often cited as 63, so this is borderline). However, a stronger issue is the ticket price potential: Gongsanseong admission is 1,500 KRW for adults, not 3,000 KRW. Songsan-ri Tombs admission is 1,000 KRW for adults, not 3,000 KRW. The post lists 3,000 won for adults for both sites, which is incorrect for both locations in 2025/2026 tourism data."
+        ],
+        "at": "2026-12-22T06:38:34.311Z"
       }
     ]
   }
