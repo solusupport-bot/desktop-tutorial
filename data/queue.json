@@ -87450,5 +87450,50 @@
     "linkVariant": "body",
     "claimRun": "51028314847/1",
     "processedAt": "2026-12-22T10:00:07.453Z"
+  },
+  {
+    "id": "camellia-clock-20261222-instagram",
+    "topic": "Camellia Hill on Jeju: the Nov-Feb hours, ticket tiers by age, why guides disagree on prices, and timing your visit before dusk",
+    "platforms": [
+      "instagram"
+    ],
+    "text": "17:15 at Camellia Hill. Can you still get in? Try the clock quiz before you swipe.\n\nIn winter (November–February), last entry is 17:00 and the garden closes at 18:00. Save both times for Jeju.\n\nOpen our profile link and search “Camellia Hill” for the full guide.\n\n🇯🇵 11月〜2月は17時に入園受付終了、18時に閉園です。\n🇨🇳 11月至次年2月，17点停止入园，18点闭园。\n🇹🇼 11月至翌年2月，17點停止入園，18點閉園。\n\nAI illustration · Land in Korea\n#Jeju #CamelliaHill #KoreaTravel",
+    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=instagram&utm_medium=social&utm_campaign=auto_post",
+    "videoUrl": "https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/db05417c0430f0bbb439286edaf0999b73138e4d/images/editorial-202612/jeju-camellia-clock.mp4",
+    "imageUrl": null,
+    "imageUrls": [],
+    "sourceImageUrls": [],
+    "approved": true,
+    "createdAt": "2026-12-22T10:05:04.531Z",
+    "scheduledAt": "2026-12-22T10:05:04.531Z",
+    "status": "pending",
+    "results": {},
+    "editorialRevision": {
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000001195&menuId=DOM_000001917007000000",
+      "note": "Original animated time quiz reviewed against Visit Jeju. Silent. Background is an AI illustration."
+    }
+  },
+  {
+    "id": "camellia-clock-20261222-facebook",
+    "topic": "Camellia Hill on Jeju: the Nov-Feb hours, ticket tiers by age, why guides disagree on prices, and timing your visit before dusk",
+    "platforms": [
+      "facebook"
+    ],
+    "text": "Which time belongs in your Jeju itinerary, 17:00 or 18:00? Our clock quiz shows why arriving at 17:15 misses the cutoff.\n\nFrom November through February at Camellia Hill, last entry is at 17:00. The garden closes at 18:00. Leave extra time if you want to stop for photos.\n\n📖 Full guide: https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post\n\n🇯🇵 11月〜2月は17時に入園受付終了、18時に閉園です。\n🇨🇳 11月至次年2月，17点停止入园，18点闭园。\n🇹🇼 11月至翌年2月，17點停止入園，18點閉園。\n\nAI illustration · Land in Korea\n#Jeju #CamelliaHill #KoreaTravel",
+    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=facebook&utm_medium=social&utm_campaign=auto_post",
+    "videoUrl": "https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/db05417c0430f0bbb439286edaf0999b73138e4d/images/editorial-202612/jeju-camellia-clock.mp4",
+    "imageUrl": null,
+    "imageUrls": [],
+    "sourceImageUrls": [],
+    "approved": true,
+    "createdAt": "2026-12-22T10:05:04.531Z",
+    "scheduledAt": "2026-12-22T10:05:04.531Z",
+    "status": "pending",
+    "results": {},
+    "editorialRevision": {
+      "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000001195&menuId=DOM_000001917007000000",
+      "note": "Original animated time quiz reviewed against Visit Jeju. Silent. Background is an AI illustration."
+    },
+    "linkVariant": "body"
   }
 ]
