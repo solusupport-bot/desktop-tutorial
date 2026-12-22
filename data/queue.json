@@ -86551,7 +86551,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-21T14:47:14.249Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-21T03:26:43.513Z",
     "approved": true,
@@ -86578,7 +86578,8 @@
         "source": "https://www.pexels.com/photo/asian-style-gazebo-on-lake-illuminated-at-night-6307198/",
         "observedAtKST": "2026-12-21T20:11:28+09:00"
       }
-    }
+    },
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "cde2322a-b0ee-47b1-9cfb-f1b4381d74ee",
@@ -86589,7 +86590,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-21T15:16:20.056Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-21T03:26:43.561Z",
     "approved": true,
@@ -86616,7 +86617,8 @@
         "source": "https://www.pexels.com/photo/asian-style-gazebo-on-lake-illuminated-at-night-6307198/",
         "observedAtKST": "2026-12-21T20:11:28+09:00"
       }
-    }
+    },
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "7780b8cf-01dd-4f09-a669-8aaa44e141d3",
