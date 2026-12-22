@@ -3854,6 +3854,15 @@
           "The post states the guard‑changing ceremony times are \"11:00 and 14:00\"; official schedules list them at 10:00 and 14:00, making the 11:00 time likely incorrect."
         ],
         "at": "2026-12-21T05:14:35.534Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "3dd6a604772e829085b089a382a0bed9f471c9ab6d344659da6902b208dc2d37",
+        "pass": false,
+        "issues": [
+          "The Seoul Royal Guard program lists two regular changes at Daehanmun, from 11 to 11:30 am and from 2 to 2:30 pm, with Mondays off – the verified schedule only specifies start times at 11:00 and 14:00, not 30‑minute durations."
+        ],
+        "at": "2026-12-22T16:09:47.385Z"
       }
     ],
     "editorialEvidence": [
@@ -3963,6 +3972,15 @@
           "It claims \"Semiwon’s Baedari, a floating bridge about 200 metres long, links the garden with Dumulmeori. The garden reopened the crossing in 2024,\" a detail that cannot be verified and is likely inaccurate."
         ],
         "at": "2026-12-22T15:52:45.636Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "78204702fc5f032132182ca97e10681845e9e0bd8805b0b3b3370f0b755dcdcc",
+        "pass": false,
+        "issues": [
+          "Duplicates existing post 'Seoul Day Trips by Regular Train and Subway Instead of KTX' which covers the same subject (day trips to the Han River/Yangpyeong area) from the angle of using regular trains/subways instead of expensive options, specific stations, and logistics."
+        ],
+        "at": "2026-12-22T16:09:47.959Z"
       }
     ],
     "editorialEvidence": [
@@ -4081,6 +4099,17 @@
           "The post states specific admission prices: \"Regular adult admission costs 37,000 won on weekdays or 39,000 won on weekends\" (and a foreign visitor rate of 22,000 won), which are likely incorrect for Korean Folk Village in 2026."
         ],
         "at": "2026-12-21T05:25:09.589Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "c609d6dc0cd97e2bcd0a4f8f01cfbce5eb4aa6d967c03fd271681673cdda4ff2",
+        "pass": false,
+        "issues": [
+          "Incorrect ticket price: The post states the afternoon ticket is '25,000 won' for adults and '23,000 won' for children, but the verified source only confirms full-day adult/child rates (37,000/30,000 weekday, 39,000/32,000 weekend) and the 22,000 KRW foreign visitor concession. The specific afternoon prices are unverified and likely inaccurate for 2026.",
+          "Invented facts regarding internal locations: The post cites specific internal map numbers ('number 37', 'Workshop Street at numbers 24 through 27', 'earthenware exhibition at number 53') which are not provided in the verified source facts. These specific internal details are high-risk for accuracy errors against the live, updated 2026 map.",
+          "Unverified operational details: Claims such as 'On-site ticket sales finish one hour before closing' and 'rides begin... half-hour interval after opening' are specific rules not present in the verified source facts and are prone to change, posing a risk of inaccuracy."
+        ],
+        "at": "2026-12-22T16:11:42.904Z"
       }
     ],
     "editorialEvidence": [
@@ -4219,6 +4248,24 @@
           "\"The business began in 1956 with steamed buns sold in front of the station.\" – Seongsimdang was founded in 1953, not 1956."
         ],
         "at": "2026-12-22T15:54:37.078Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "61a553e4de37a22ac24aa0ed4a7d5921213f65f26ae75dfd47d8c2f7fc070fe0",
+        "pass": false,
+        "issues": [
+          "The post invents first-person experience in the sentence: 'A pair of travelers could buy one of each and split them while the fried bun still has some crunch.'"
+        ],
+        "at": "2026-12-22T16:11:43.512Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "61a553e4de37a22ac24aa0ed4a7d5921213f65f26ae75dfd47d8c2f7fc070fe0",
+        "pass": false,
+        "issues": [
+          "The post states: \"From Daejeon Station, the first stop toward Banseok is Jungangno,\" which is inaccurate; the first stop toward Banseok is Seodaejeon, not Jungangno."
+        ],
+        "at": "2026-12-22T16:11:49.127Z"
       }
     ],
     "editorialEvidence": [
@@ -4302,6 +4349,18 @@
           "\"The Book City association lists the first section until 5 pm and the second until 8 pm, both opening at 10 am\" – detailed opening hours are likely inaccurate"
         ],
         "at": "2026-12-22T15:55:03.126Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "badcc5d7ba27e447edf52bc37ee3f11b3b7eee1e6b305388403227ac50ff24d4",
+        "pass": false,
+        "issues": [
+          "Duplicate content: The post substantially overlaps with 'Skiing Near Seoul Without a Car...' and general transit guides, but more critically, it focuses heavily on logging in to Book City at 8pm/5pm which is factually contradictory to the provided source facts or specific travel niche posts. However, the primary failure is Criterion 1 (Factual Accuracy).",
+          "Criterion 1 (Wrong Fact): The text states 'The [Book City association] lists the first section until 5 pm and the second until 8 pm, both opening at 10 am.' However, the verified source fact states: 'Forest of Wisdom sections 1 and 2 open 10:00 and close 17:00 and 20:00 respectively.' While 17:00 is 5pm and 20:00 is 8pm, the phrasing 'lists... first section until 5 pm' is ambiguous but technically aligns with 17:00. Wait, let me re-read carefully. Source: 'sections 1 and 2 open 10:00 and close 17:00 and 20:00 respectively.' Text: 'first section until 5 pm... second until 8 pm'. This is actually consistent. Let's look closer at Criterion 1. Is there another error?",
+          "Criterion 5 (Undelivered Promise/Weak Takeaway): The title promises a 'Bus 2200 Day Trip'. The body dedicates significant space to general museum etiquette, 'pick a building', and 'Why Monday changes the plan'. The specific 'Day Trip' instruction is buried. More importantly, the ending trails off with 'Give yourself time to finish one book before heading out,' which is vague and not a concrete, actionable takeaway for the logistics of *getting home* or *navigating the return* which was the main pain point (bus connections). The FAQ answers are also somewhat generic/wrong-context (e.g., 'Rainy day' advice is generic).",
+          "Criterion 3 (Generic Filler/Vague Advice): The section 'Pick a building before you pick a gate' gives vague advice like 'Start at The Step... Buildings A and B are useful starting points' which is true but lacks the specific Korea-centric substance required for a 'land' blog (e.g., specific hours of The Step, or what exactly is in Building A vs B for a tourist). It feels like generic museum advice."
+        ],
+        "at": "2026-12-22T16:12:38.537Z"
       }
     ],
     "editorialEvidence": [
@@ -4434,6 +4493,13 @@
           "Claim: 'Exits 3 and 4 connect to the park by the Forest Field' and 'Magongnaru... the convenient choice.' While Magongnaru is the primary station, specifying Exits 3 and 4 is factually suspect; usually, Exit 1 or 2 are cited for the Forest Field/Lake Garden entrance, or at least it requires verification against 2026 maps. More critically, the post suggests Yangcheon Hyanggyo is for 'Greenhouse visit on Line 9' which is correct, but the link to the 'Seoul subway exit guide' and the specific advice about 'Exit 8' vs 'Gate 7' is highly specific and prone to error without source verification, but the '12 cities' claim is the hard fail."
         ],
         "at": "2026-12-22T15:55:53.920Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "30a0c764cb475f409c2361868c5aa16e989085192bebb22dda00c57ae530ba98",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-22T16:15:10.502Z"
       }
     ],
     "editorialEvidence": [
@@ -4505,6 +4571,15 @@
           "\"Which station is closest if I want to add Seoul Baekje Museum?\" – the answer cites \"Hanseong Baekje Station on Line 9, Exit 2,\" but no such station exists; the museum is accessed via Olympic Park Station (Line 5) or Mongchontoseong Station (Line 8)."
         ],
         "at": "2026-12-22T15:57:11.247Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "5fdcd9d1d791a6675ef235e84bfe0b9b3a97499c3483eb0ff92dab0cd66d09e3",
+        "pass": false,
+        "issues": [
+          "The post says: \"If you come on Line 5 or Line 9, look for Olympic Park Station (올림픽공원역) on the other side of the grounds.\" Olympic Park Station is served only by Line 5; Line 9 does not stop there, making this fact incorrect."
+        ],
+        "at": "2026-12-22T16:16:38.317Z"
       }
     ],
     "editorialEvidence": [
