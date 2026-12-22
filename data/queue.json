@@ -78620,8 +78620,26 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:46:54.434Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18027608066712725",
+        "linkReplyId": "17989727397124167",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "17935493475428133"
+          },
+          {
+            "part": 3,
+            "id": "18136310408514382"
+          }
+        ],
+        "expectedReplies": 2,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-12T00:29:15.265Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -78647,7 +78665,8 @@
         "source": "https://english.visitseoul.net/PalaceArea/Gyeongbokgung/ENP000072"
       }
     },
-    "claimRun": "51056596639/1"
+    "claimRun": "51056596639/1",
+    "processedAt": "2026-12-22T12:28:36.842Z"
   },
   {
     "id": "605551e6-c738-49d0-8983-bcd797d70fa4",
