@@ -81117,7 +81117,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T06:27:32.600Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-14T16:54:41.026Z",
     "approved": true,
@@ -81136,7 +81136,7 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51004600382/1",
+    "claimRun": "51135314765/1",
     "editorialRevision": {
       "source": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train",
       "note": "Rewritten as a text-only guide. Previous qualityGate covers prior copy. Reviewed facts and translations separately.",
@@ -87195,7 +87195,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-22T17:47:16.566Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-22T03:39:16.966Z",
     "approved": true,
@@ -87215,7 +87215,8 @@
       "checkedAt": "2026-12-22T03:38:54.310Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51135314765/1"
   },
   {
     "id": "9b616cb6-577e-45b8-9b0a-d1e3e2ef4952",
