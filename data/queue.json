@@ -81117,8 +81117,26 @@
       "threads"
     ],
     "scheduledAt": "2026-12-15T06:27:32.600Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17961222045321366",
+        "linkReplyId": "17996258439120310",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18352200307281576"
+          },
+          {
+            "part": 3,
+            "id": "18126492863288003"
+          }
+        ],
+        "expectedReplies": 2,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-14T16:54:41.026Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81141,7 +81159,8 @@
       "source": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train",
       "note": "Rewritten as a text-only guide. Previous qualityGate covers prior copy. Reviewed facts and translations separately.",
       "previousHold": "The linked article could not be verified on the public site"
-    }
+    },
+    "processedAt": "2026-12-22T18:29:34.285Z"
   },
   {
     "id": "42a63983-6224-4f75-9aff-765c79500947",
@@ -87195,8 +87214,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-22T17:47:16.566Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836725837134970880",
+        "url": "https://landinkorea.tumblr.com/post/836725837134970880"
+      }
+    },
     "createdAt": "2026-12-22T03:39:16.966Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -87216,7 +87240,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51135314765/1"
+    "claimRun": "51135314765/1",
+    "processedAt": "2026-12-22T18:25:41.212Z"
   },
   {
     "id": "9b616cb6-577e-45b8-9b0a-d1e3e2ef4952",
