@@ -79613,7 +79613,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
@@ -79634,7 +79634,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-k-eta-and-the-e-arrival-card-what-to-submit-before-landing-and-what-the-2026-waiver-means-for-2027-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-21T21:54:49.821Z",
-    "claimRun": "50902485698/1"
+    "claimRun": "50934560307/1"
   },
   {
     "id": "b3e3f3ed-b4e6-43bc-8245-5953e8cbfcba",
@@ -86617,7 +86617,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-21T23:35:20.905Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-21T03:27:28.972Z",
     "approved": true,
@@ -86637,7 +86637,8 @@
       "checkedAt": "2026-12-21T03:27:11.490Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "f7dccc05-c958-42b4-ae95-4d763d45db1f",
@@ -86650,7 +86651,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-22T00:05:27.645Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-21T03:27:29.016Z",
     "approved": true,
@@ -86670,7 +86671,8 @@
       "checkedAt": "2026-12-21T03:27:11.490Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "0d5eeeb0-c8d4-4afe-8f5a-6ceb445b3f59",
