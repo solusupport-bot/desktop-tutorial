@@ -86901,8 +86901,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-22T04:56:24.171Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n5ap54sgfz2z",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n5ap54sgfz2z"
+      }
+    },
     "createdAt": "2026-12-22T03:38:26.340Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -86921,11 +86926,11 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "51017564279/1",
-    "guideHold": "The linked article could not be verified on the public site",
     "editorialRevision": {
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000001195&menuId=DOM_000001917007000000",
       "note": "Corrected last admission vs closing and removed unrelated mountain image. Prior qualityGate describes the original draft."
-    }
+    },
+    "processedAt": "2026-12-22T09:05:22.285Z"
   },
   {
     "id": "20f5da22-9894-45e2-9111-2a0aee00e950",
@@ -86936,8 +86941,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-22T05:28:26.644Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117829161676503915",
+        "url": "https://mastodon.social/@landinkorea/117829161676503915"
+      }
+    },
     "createdAt": "2026-12-22T03:38:26.405Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -86956,11 +86966,11 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "51017564279/1",
-    "guideHold": "The linked article could not be verified on the public site",
     "editorialRevision": {
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000001195&menuId=DOM_000001917007000000",
       "note": "Corrected last admission vs closing and removed unrelated mountain image. Prior qualityGate describes the original draft."
-    }
+    },
+    "processedAt": "2026-12-22T09:05:24.843Z"
   },
   {
     "id": "19684955-9f51-4389-8d00-0f98d307a258",
@@ -87294,8 +87304,30 @@
       "threads"
     ],
     "scheduledAt": "2026-12-22T04:54:50.568Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18105137009423098",
+        "linkReplyId": "18346211422273546",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18185962963430802"
+          },
+          {
+            "part": 3,
+            "id": "18114574142245155"
+          },
+          {
+            "part": 4,
+            "id": "18486429940115818"
+          }
+        ],
+        "expectedReplies": 3,
+        "openingVariant": "situation_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=situation_v1"
+      }
+    },
     "createdAt": "2026-12-22T04:54:52.095Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -87314,11 +87346,11 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "51017564279/1",
-    "guideHold": "The linked article could not be verified on the public site",
     "imageUrls": [],
     "editorialRevision": {
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000001195&menuId=DOM_000001917007000000",
       "note": "Corrected last admission vs closing and removed unrelated mountain image. Prior qualityGate describes the original draft."
-    }
+    },
+    "processedAt": "2026-12-22T09:14:12.816Z"
   }
 ]
