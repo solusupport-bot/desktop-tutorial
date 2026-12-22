@@ -511,7 +511,7 @@
       "reason": "source check failed"
     }
   },
-  "cursor": 5350,
+  "cursor": 5395,
   "unfilled": {
     "threads": 0,
     "bluesky": 0,
@@ -520,12 +520,13 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-22T19:54:02.304Z",
+  "updatedAt": "2026-12-22T21:28:38.955Z",
   "channels": {
     "threads": {
       "goal": 10,
       "confirmed": [
         "18094057577312211",
+        "17888805720627239",
         "18105193982559135",
         "18125751416288335",
         "18160332841604623",
@@ -537,7 +538,6 @@
         "18119609642034534"
       ],
       "waiting": [
-        "f91f9d25-2588-4c23-a1b5-38b8b298b239",
         "55086d5b-12bb-4b07-a044-6ee412f1cce2"
       ],
       "confirmedRecovery": [
@@ -552,6 +552,7 @@
       ],
       "confirmedReserved": [
         "18094057577312211",
+        "17888805720627239",
         "18105193982559135"
       ],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
@@ -674,6 +675,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 399,
+  "nextVideoSearch": 402,
   "nextPhotoSearch": 614
 }
