@@ -1,0 +1,10 @@
+{
+  "enabled": false,
+  "channels": [
+    "threads",
+    "facebook",
+    "bluesky",
+    "mastodon",
+    "instagram"
+  ]
+}
