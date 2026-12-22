@@ -79613,7 +79613,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
@@ -79634,7 +79634,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-k-eta-and-the-e-arrival-card-what-to-submit-before-landing-and-what-the-2026-waiver-means-for-2027-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-22T02:23:54.229Z",
-    "claimRun": "50948703296/1"
+    "claimRun": "50975913420/1"
   },
   {
     "id": "b3e3f3ed-b4e6-43bc-8245-5953e8cbfcba",
@@ -87197,7 +87197,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-22T04:19:30.122Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-22T03:41:17.545Z",
     "approved": true,
@@ -87215,7 +87215,8 @@
       "checkedAt": "2026-12-22T03:40:53.734Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "e355c42f-6863-47ea-b484-79de495cad2b",
@@ -87225,7 +87226,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-22T04:51:32.840Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-22T03:41:17.594Z",
     "approved": true,
@@ -87243,7 +87244,8 @@
       "checkedAt": "2026-12-22T03:40:53.734Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "12c24243-cb22-4f2a-8fb7-7a4b021804b9",
