@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T09:58:22.875Z",
+  "updatedAt": "2026-12-22T11:04:00.000Z",
   "posts": {},
   "videos": {
     "https://landinkorea.com/sns-media/videos/1796662547030-instagram.mp4": {
@@ -38,6 +38,14 @@
         "664c2833-f71e-4371-b0c4-17bb001e5f4e"
       ],
       "reason": "Existing final video review rejection; do not retry this unchanged cut."
+    },
+    "https://raw.githubusercontent.com/solusupport-bot/land-in-korea-blog/db05417c0430f0bbb439286edaf0999b73138e4d/images/editorial-202612/jeju-camellia-clock.mp4": {
+      "queueIds": [
+        "camellia-clock-20261222-facebook"
+      ],
+      "reason": "Do not resend this unchanged cut: existing automatedAttempt rejected it before upload, and 2026-12-22 evening public review confirms an AI-illustrated clock/text animation rather than verified real Korean travel footage. Facebook manual success 1440885351586703 is already public; preserve its receipt and do not retry or duplicate it.",
+      "observedAtKST": "2026-12-22T20:04:00+09:00",
+      "publicUrl": "https://www.facebook.com/reel/1440885351586703/"
     }
   },
   "topics": {
