@@ -79651,7 +79651,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
@@ -79670,7 +79670,7 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-k-eta-visa-waiver-requirements?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51013568928/1",
+    "claimRun": "51094970521/1",
     "imageUrls": [],
     "editorialRevision": {
       "source": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
@@ -87096,7 +87096,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-22T15:13:04.144Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-22T03:39:16.844Z",
     "approved": true,
@@ -87116,7 +87116,8 @@
       "checkedAt": "2026-12-22T03:38:54.310Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51094970521/1"
   },
   {
     "id": "00ec06a5-013f-406e-bc55-cec9b3a9008f",
