@@ -511,7 +511,7 @@
       "reason": "source check failed"
     }
   },
-  "cursor": 5395,
+  "cursor": 5440,
   "unfilled": {
     "threads": 0,
     "bluesky": 0,
@@ -520,7 +520,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-22T21:28:38.955Z",
+  "updatedAt": "2026-12-22T21:52:32.855Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -675,6 +675,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 402,
+  "nextVideoSearch": 406,
   "nextPhotoSearch": 614
 }
