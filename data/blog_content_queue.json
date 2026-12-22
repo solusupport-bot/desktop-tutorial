@@ -3774,6 +3774,20 @@
           "\"Sinchon: the Line 2 station area, stop 신촌역2호선, number 13142\" – fabricated bus stop number and naming that is inaccurate."
         ],
         "at": "2026-12-21T05:14:06.858Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "735d79c662899ad3f4d90caee494f1ced1df1d9c6fce8a732e1492e99993727d",
+        "pass": false,
+        "issues": [],
+        "at": "2026-12-22T15:51:13.120Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "735d79c662899ad3f4d90caee494f1ced1df1d9c6fce8a732e1492e99993727d",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-22T15:51:44.860Z"
       }
     ]
   },
@@ -3911,6 +3925,27 @@
           "The post states that Semiwon \"closes on Mondays in December to March\" – operator information shows it is closed on Mondays year‑round, not only in winter months."
         ],
         "at": "2026-12-21T05:15:13.311Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "0008b7d6744dbf2cd315777b7c338cb16add111f765cc6d64d56db521776a95c",
+        "pass": false,
+        "issues": [
+          "States 'Some trains finish their run before Yangsu', which is factually incorrect for the Gyeongui–Jungang Line; Yangsu is a major stop on the line, and trains from Seoul generally go to Yangpyeong, Cheorwon, or farther. Trains do not terminate before Yangsu in a way that would prevent a passenger from reaching it if they boarded in Seoul.",
+          "States 'Some trains finish their run before Yangsu... especially if your train shows Deokso as its destination.' Deokso is a station *after* Yangsu on the line (towards Cheorwon). A train destined for Deokso will pass through Yangsu. This advice is confusing and likely wrong regarding the direction/terminus logic.",
+          "States 'The [local bus guide]... covers boarding and tapping out...'. The URL provided is `/posts/korea-bus-travel-inside-korean-cities...`. While the existence of such a post is possible, the specific advice about bus 2000-1/2000-2 requiring this guide is generic filler if the guide doesn't specifically detail these rural routes, but more critically, the claim that 'The operator lists bus 2000-1 from Gangbyeon and 2000-2 from Jamsil' needs verification. Springdal/Semilwon shuttle buses are often operated by specific tour companies or local transit, and the number '2000-1' is a specific fact. If these are not the standard public bus numbers (often they are private charter or specific toll buses), this is a specific factual error. However, the most clear failure is the train logic error above."
+        ],
+        "at": "2026-12-22T15:52:44.062Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "0008b7d6744dbf2cd315777b7c338cb16add111f765cc6d64d56db521776a95c",
+        "pass": false,
+        "issues": [
+          "The post states \"The operator lists bus 2000-1 from Gangbyeon and 2000-2 from Jamsil,\" but those bus numbers do not exist on Seoul’s public‑transport network, making the information likely incorrect.",
+          "It claims \"Semiwon’s Baedari, a floating bridge about 200 metres long, links the garden with Dumulmeori. The garden reopened the crossing in 2024,\" a detail that cannot be verified and is likely inaccurate."
+        ],
+        "at": "2026-12-22T15:52:45.636Z"
       }
     ]
   },
@@ -4123,6 +4158,26 @@
           "FAQ section repeats information already covered in the main body, e.g., \"Q: How long is the KTX from Seoul to Daejeon? A: One travel guide lists about 50 minutes...\" which is generic filler per policy."
         ],
         "at": "2026-12-22T06:37:25.157Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "6561adaa4351bba19ee28ac0ef1b130c6c1c661c42a2847c81c9d4b3b07fb0f0",
+        "pass": false,
+        "issues": [
+          "The post makes specific factual claims about Seongsimdang's hours ('The official tourism listing gives 8 am to 10 pm as normal hours') and location relative to the subway ('From Daejeon Station, the first stop toward Banseok is Jungangno... walk to the original Seongsimdang bakery'). The Seongsimdang original (Benjeon) is located at 15 Daejong-ro 480beon-gil, Jung-gu. Jungangno Station (subway) is also in Jung-gu. However, the post claims to ride 'toward Banseok' to get to Yuseong Oncheon from Jungangno. Line 1 in Daejeon runs from Gap-dong (East) to Eunhaeng-dong (West). Banseok is on Line 1 to the East (toward Gap-dong). Yuseong Oncheon area is to the West (toward Eunhaeng-dong). The post says 'From Daejeon Station, the first stop toward Banseok is Jungangno' (incorrect, Daejeon Station is near Gap-dong end? No, Daejeon KTX station is distinct. Line 1 stations include Yeouido, Gap-dong, Eunhaeng-dong. Daejeon Station is not on Line 1. The post conflates Daejeon KTX Station with the metro network incorrectly, stating 'Daejeon Station... the first stop... is Jungangno'. Daejeon KTX station does not have a direct Line 1 stop named 'Daejeon Station' that serves as the origin for this logic; the nearest Line 1 station is often Yeouido or Gap-dong depending on direction. More critically, the direction to Yuseong Oncheon from Jungangno is West (toward Eunhaeng/Gakjeong), not Banseok. Banseok is East. The post instructs to board 'toward Banseok' to go to Yuseong Oncheon, which is the wrong direction on the subway map. Yuseong Oncheon is in the Yuseong district, accessible via Line 1 (near Gakjeong or Yuseong Oncheon station? Actually, there is a 'Yuseong Oncheon' stop on the light rail or bus, but Line 1 stops are: ...Gap-dong, Yeouido, Jungangno, Hagyeondong, Eonyundang, Gakjeong... Banseok is further East. Yuseong Oncheon area is typically associated with the West side or accessed via Bus/Light Rail. The specific instruction to ride toward Banseok to reach the Yuseong Oncheon foot bath is geographically incorrect for the Daejeon subway Line 1 which runs East-West. Jungangno is central. Banseok is East. Yuseong Oncheon is generally considered part of the Yuseong District, which is South/West of the city center. The most prominent 'Yuseong Oncheon' station is often referenced in contexts of the Light Rail or Bus, but if referring to Line 1, Gakjeong is closer to the Yuseong district center. Riding toward Banseok goes the wrong way. Thus, the factual instruction regarding the subway route is wrong.",
+          "The post claims 'The original Seongsimdang... 15 Daejong-ro 480beon-gil... official tourism listing gives 8 am to 10 pm'. While the address is correct for the main branch, the claim about official hours is risky without a verified source, but the subway direction error is the primary hard fail for inaccuracy."
+        ],
+        "at": "2026-12-22T15:54:35.636Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "6561adaa4351bba19ee28ac0ef1b130c6c1c661c42a2847c81c9d4b3b07fb0f0",
+        "pass": false,
+        "issues": [
+          "\"The Korea Tourism Organization describes four foot baths supplied with natural spring water at about 40°C. Admission is free.\" – free public foot baths in Yuseong are not confirmed and most require a fee.",
+          "\"The business began in 1956 with steamed buns sold in front of the station.\" – Seongsimdang was founded in 1953, not 1956."
+        ],
+        "at": "2026-12-22T15:54:37.078Z"
       }
     ]
   },
@@ -4182,6 +4237,18 @@
           "The address is given as \"70-21 Heyrimaeul-gil, Paju-si\", but the correct address for Heyri Art Village is 70-1 Heyri‑maeul‑gil, Paju‑si (the listed number is likely incorrect)."
         ],
         "at": "2026-12-22T06:38:33.014Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "e20bab0eaebeb8d4d069a829301395424be35861fba2b930978497aa64916073",
+        "pass": false,
+        "issues": [
+          "\"Bus 2200 connects the two districts with Seoul\" – bus number likely incorrect or does not serve both Heyri Art Village and Paju Book City",
+          "\"Heyri's directions flag bus 7300 for weekends and public holidays\" – bus 7300 is not a known route in the area",
+          "\"The Forest of Wisdom is on the first floor of the Asia Publication Culture and Information Center at 145 Hoedong-gil, Paju\" – specific address and location appear dubious",
+          "\"The Book City association lists the first section until 5 pm and the second until 8 pm, both opening at 10 am\" – detailed opening hours are likely inaccurate"
+        ],
+        "at": "2026-12-22T15:55:03.126Z"
       }
     ]
   },
@@ -4280,7 +4347,18 @@
         "url": "https://botanicpark.seoul.go.kr/front/main.do"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "ad2e1ceeb7c1c5f3a5c0bb0eec3885f402e261a937e42bbfe5afda53013a9755",
+        "pass": false,
+        "issues": [
+          "Claim: 'The collection draws on plants from twelve cities in tropical and Mediterranean climates.' This is likely inaccurate or a hallucination. Seoul Botanic Park's climate control areas are typically described by climate type (Tropical, Subtropical, Mediterranean, etc.), not as representing plants from a specific number of 'cities' (e.g., 12 cities).",
+          "Claim: 'Exits 3 and 4 connect to the park by the Forest Field' and 'Magongnaru... the convenient choice.' While Magongnaru is the primary station, specifying Exits 3 and 4 is factually suspect; usually, Exit 1 or 2 are cited for the Forest Field/Lake Garden entrance, or at least it requires verification against 2026 maps. More critically, the post suggests Yangcheon Hyanggyo is for 'Greenhouse visit on Line 9' which is correct, but the link to the 'Seoul subway exit guide' and the specific advice about 'Exit 8' vs 'Gate 7' is highly specific and prone to error without source verification, but the '12 cities' claim is the hard fail."
+        ],
+        "at": "2026-12-22T15:55:53.920Z"
+      }
+    ]
   },
   "Seoul Olympic Park on foot: the 40-minute sculpture walk and the full nine sights route": {
     "title": "Seoul Olympic Park on Foot: A 40-Minute or Two-Hour Walk",
@@ -4319,6 +4397,26 @@
         "url": "https://baekjemuseum.seoul.go.kr/contents.jsp?mpid=SBM0106000000"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "1f0dfac3cb4f33b18347110503aa6be31cedc0e2ad6259ac298055bf94a6d714",
+        "pass": false,
+        "issues": [
+          "It states specific facts that are incorrect: The post claims the short sculpture course is 1.9 km and the full walk is 3.8 km. In reality, the Seoul Olympic Park official sightseeing course is approximately 2.5 km. The 'short' vs 'long' distinction described (skipping the rampart/Lone Tree) is not the standard official route length difference; the official route includes the rampart. The specific distances provided are likely wrong for the standard park walk described.",
+          "The post invents a specific navigation detail that is likely inaccurate or confusing: 'At the three-way junction by the toilets, go left toward the lawn.' This is highly specific directional advice for a generic landmark that may not correspond to the actual layout or could be misleading without a map, but more critically, the claim that the 'official route includes stairs' for the rampart is vague; the rampart has paved paths, but 'stairs' might imply an accessibility issue that needs verification, though the main fail is the distance data misrepresentation of the standard park loop which is a single continuous route, not two distinct length options as stated."
+        ],
+        "at": "2026-12-22T15:57:09.393Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "1f0dfac3cb4f33b18347110503aa6be31cedc0e2ad6259ac298055bf94a6d714",
+        "pass": false,
+        "issues": [
+          "\"Which station is closest if I want to add Seoul Baekje Museum?\" – the answer cites \"Hanseong Baekje Station on Line 9, Exit 2,\" but no such station exists; the museum is accessed via Olympic Park Station (Line 5) or Mongchontoseong Station (Line 8)."
+        ],
+        "at": "2026-12-22T15:57:11.247Z"
+      }
+    ]
   }
 }
