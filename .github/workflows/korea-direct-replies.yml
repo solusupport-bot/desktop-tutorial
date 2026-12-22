@@ -9,6 +9,8 @@ permissions:
   contents: write
 jobs:
   reply:
+    env:
+      REPLY_REPORT_FILE: ${{ github.workspace }}/.reply-observations
     runs-on: ubuntu-latest
     timeout-minutes: 16
     steps:
@@ -58,3 +60,7 @@ jobs:
           git commit -m "chore: persist channel reply limits and stops"
           git pull --rebase origin main
           git push origin HEAD:refs/heads/main
+
+      - name: Summarize direct replies in Korean
+        if: always()
+        run: node lib/korea-replies/report.js
