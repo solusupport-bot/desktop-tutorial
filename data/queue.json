@@ -87017,8 +87017,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-22T07:25:29.736Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836693864822734848",
+        "url": "https://landinkorea.tumblr.com/post/836693864822734848"
+      }
+    },
     "createdAt": "2026-12-22T03:38:26.459Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -87040,7 +87045,8 @@
       "source": "https://www.visitjeju.net/kr/detail/view?contentsid=CNTS_000000000001195&menuId=DOM_000001917007000000",
       "note": "Corrected last admission vs closing and removed unrelated mountain image. Prior qualityGate describes the original draft."
     },
-    "claimRun": "51027870690/1"
+    "claimRun": "51027870690/1",
+    "processedAt": "2026-12-22T09:57:29.800Z"
   },
   {
     "id": "d2aa79aa-79f1-4700-bda6-383fd0ebf721",
