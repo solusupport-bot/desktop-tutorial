@@ -1,0 +1,656 @@
+{
+ "korea-esim-mobile-data": [
+  "韓國eSIM",
+  "韩国eSIM",
+  "韓国eSIM",
+  "eSIM & mobile data"
+ ],
+ "korea-t-money-transit-card": [
+  "韓國交通卡",
+  "韩国交通卡",
+  "韓国交通カード",
+  "T-money transit card"
+ ],
+ "korea-tax-refund-tax-free-shopping": [
+  "韓國退稅",
+  "韩国退税",
+  "韓国免税",
+  "Tax refund"
+ ],
+ "korea-currency-card-payments": [
+  "韓國刷卡",
+  "韩国刷卡",
+  "韓国カード決済",
+  "Currency & card payments"
+ ],
+ "korea-emergency-numbers-24hr-pharmacies": [
+  "韓國藥局",
+  "韩国药店",
+  "韓国薬局",
+  "Emergency numbers & 24hr pharmacies"
+ ],
+ "korea-useful-travel-apps": [
+  "韓國旅行App",
+  "韩国旅行软件",
+  "韓国旅行アプリ",
+  "Useful travel apps"
+ ],
+ "korea-convenience-store-hacks": [
+  "韓國便利商店",
+  "韩国便利店",
+  "韓国コンビニ",
+  "Convenience store hacks"
+ ],
+ "korea-seasonal-packing-weather-tips": [
+  "韓國穿搭",
+  "韩国天气",
+  "韓国服装",
+  "Seasonal packing & weather tips"
+ ],
+ "korea-luggage-storage-forwarding-services": [
+  "首爾行李寄放",
+  "首尔行李寄存",
+  "ソウル荷物預かり",
+  "Luggage storage & forwarding services"
+ ],
+ "korea-trash-and-recycling-rules-for-residents": [
+  "韓國垃圾分類",
+  "韩国垃圾分类",
+  "韓国ゴミ分別",
+  "Trash and recycling rules for"
+ ],
+ "korea-dmz-and-jsa-tours": [
+  "韓國DMZ",
+  "韩国DMZ",
+  "韓国DMZ",
+  "DMZ and JSA tours"
+ ],
+ "korea-jjimjilbang-etiquette": [
+  "韓國汗蒸幕",
+  "韩国汗蒸",
+  "チムジルバン",
+  "Jjimjilbang etiquette"
+ ],
+ "korea-gyeongbokgung-palace": [
+  "景福宮",
+  "景福宫",
+  "景福宮",
+  "Gyeongbokgung Palace"
+ ],
+ "korea-bukchon-hanok-village": [
+  "北村韓屋村",
+  "北村韩屋村",
+  "北村韓屋村",
+  "Bukchon Hanok Village"
+ ],
+ "korea-n-seoul-tower-namsan": [
+  "南山首爾塔",
+  "南山首尔塔",
+  "南山タワー",
+  "N Seoul Tower"
+ ],
+ "korea-myeongdong-shopping-district": [
+  "明洞購物",
+  "明洞购物",
+  "明洞ショッピング",
+  "Myeongdong shopping district"
+ ],
+ "korea-busan-haeundae-beach-gamcheon-culture-village": [
+  "釜山海雲臺",
+  "釜山海云台",
+  "釜山海雲台",
+  "Busan Haeundae Beach & Gamcheon"
+ ],
+ "korea-jeju-island": [
+  "濟州島",
+  "济州岛",
+  "済州島",
+  "Jeju Island"
+ ],
+ "korea-travel-advisories-safety-notices": [
+  "韓國旅遊安全",
+  "韩国旅行安全",
+  "韓国旅行安全",
+  "Travel advisories & safety notices"
+ ],
+ "korea-airport-transfer-options": [
+  "仁川機場交通",
+  "仁川机场交通",
+  "仁川空港アクセス",
+  "Airport transfer options"
+ ],
+ "korea-first-timer-etiquette-common-mistakes": [
+  "韓國禮儀",
+  "韩国礼仪",
+  "韓国マナー",
+  "First-timer etiquette & common mistakes"
+ ],
+ "korea-ktx-vs-srt-vs-intercity-bus-for-long-distance-travel": [
+  "韓國高鐵",
+  "韩国高铁",
+  "韓国高速鉄道",
+  "KTX vs. SRT vs. intercity"
+ ],
+ "korea-namdaemun-market": [
+  "南大門市場",
+  "南大门市场",
+  "南大門市場",
+  "Namdaemun Market"
+ ],
+ "korea-insadong-traditional-culture-street": [
+  "仁寺洞",
+  "仁寺洞",
+  "仁寺洞",
+  "Insadong traditional culture street"
+ ],
+ "korea-everland-vs-lotte-world-theme-parks": [
+  "愛寶樂園",
+  "爱宝乐园",
+  "エバーランド",
+  "Everland vs. Lotte World theme"
+ ],
+ "korea-hongdae-nightlife-and-youth-culture-district": [
+  "弘大夜生活",
+  "弘大夜生活",
+  "弘大ナイトライフ",
+  "Hongdae nightlife and youth culture"
+ ],
+ "korea-nami-island-and-petite-france-day-trip": [
+  "南怡島",
+  "南怡岛",
+  "南怡島",
+  "Nami Island and Petite France"
+ ],
+ "korea-suwon-hwaseong-fortress": [
+  "水原華城",
+  "水原华城",
+  "水原華城",
+  "Suwon Hwaseong Fortress"
+ ],
+ "korea-domestic-flights-vs-ktx-for-jeju-and-long-distance-trips": [
+  "韓國國內線",
+  "韩国国内航班",
+  "韓国国内線",
+  "Domestic flights vs. KTX for"
+ ],
+ "korea-seoul-attraction-pass-comparison": [
+  "首爾轉轉卡",
+  "首尔旅游通票",
+  "ソウル観光パス",
+  "Seoul attraction pass comparison"
+ ],
+ "korea-korean-public-holidays-that-disrupt-travel-plans": [
+  "韓國連假",
+  "韩国假期",
+  "韓国祝日",
+  "Korean public holidays that disrupt"
+ ],
+ "korea-hailing-a-taxi-in-korea-kakao-t-vs-street-taxis-vs-airport-deluxe-cabs": [
+  "韓國叫車",
+  "韩国打车",
+  "韓国タクシー",
+  "Hailing a taxi in Korea"
+ ],
+ "korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works": [
+  "韓國地圖",
+  "韩国地图",
+  "韓国地図",
+  "Why Google Maps fails in"
+ ],
+ "korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train": [
+  "首爾地鐵",
+  "首尔地铁",
+  "ソウル地下鉄",
+  "Seoul subway details nobody tells"
+ ],
+ "korea-short-term-vs-long-term-housing-in-korea-guesthouse-goshiwon-officetel-and-the-deposit-system": [
+  "韓國租屋",
+  "韩国租房",
+  "韓国賃貸",
+  "Short-term vs. long-term housing in"
+ ],
+ "korea-opening-a-korean-bank-account-as-a-foreigner-and-why-your-arc-and-phone-number-come-first": [
+  "韓國開戶",
+  "韩国开户",
+  "韓国口座開設",
+  "Opening a Korean bank account"
+ ],
+ "korea-eating-alone-in-korea-which-restaurants-refuse-solo-diners-and-where-honbap-works": [
+  "韓國一人食",
+  "韩国一人食",
+  "韓国ひとりご飯",
+  "Eating alone in Korea"
+ ],
+ "korea-food-delivery-apps-in-korea-why-signing-up-is-harder-than-ordering": [
+  "韓國外送",
+  "韩国外卖",
+  "韓国デリバリー",
+  "Food delivery apps in Korea"
+ ],
+ "korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for": [
+  "韓國租車",
+  "韩国租车",
+  "韓国レンタカー",
+  "Renting a car in Korea"
+ ],
+ "korea-timing-cherry-blossoms-and-fall-foliage-in-korea-without-hitting-peak-crowds": [
+  "韓國櫻花",
+  "韩国樱花",
+  "韓国桜",
+  "Timing cherry blossoms and fall"
+ ],
+ "korea-learning-to-read-hangul-in-a-weekend-and-why-romanized-signs-still-confuse-you": [
+  "學韓文",
+  "学韩语",
+  "ハングル",
+  "Learning to read Hangul in"
+ ],
+ "korea-hospital-vs-clinic-vs-pharmacy-in-korea-where-to-actually-go-when-you-get-sick": [
+  "韓國看病",
+  "韩国看病",
+  "韓国病院",
+  "Hospital vs. clinic vs. pharmacy"
+ ],
+ "korea-cafes-as-workspaces-in-korea-unspoken-rules-of-study-cafes-franchise-chains-and-no-laptop-signs": [
+  "首爾咖啡廳",
+  "首尔咖啡厅",
+  "ソウルカフェ",
+  "Cafes as workspaces in Korea"
+ ],
+ "korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus": [
+  "首爾公車",
+  "首尔公交",
+  "ソウルバス",
+  "Bus travel inside Korean cities"
+ ],
+ "korea-reserving-restaurants-and-joining-waitlists-in-korea-catch-table-naver-booking-and-the-tabling-tablet": [
+  "韓國餐廳訂位",
+  "韩国餐厅预约",
+  "韓国レストラン予約",
+  "Reserving restaurants and joining waitlists"
+ ],
+ "korea-day-tripping-from-seoul-by-regular-train-mugunghwa-itx-saemaeul-and-the-gyeongui-jungang-line": [
+  "首爾近郊",
+  "首尔周边",
+  "ソウル近郊",
+  "Day-tripping from Seoul by regular"
+ ],
+ "korea-doing-laundry-in-korea-coin-laundromats-the-dryer-problem-and-neighborhood-dry-cleaners": [
+  "韓國自助洗衣",
+  "韩国自助洗衣",
+  "韓国コインランドリー",
+  "Doing laundry in Korea"
+ ],
+ "korea-the-closed-on-monday-trap-how-korean-palaces-and-museums-schedule-their-days-off": [
+  "首爾休館日",
+  "首尔闭馆日",
+  "ソウル休館日",
+  "The closed-on-Monday trap"
+ ],
+ "korea-hiking-in-korea-like-a-local-subway-accessible-peaks-seasonal-trail-closures-and-the-gear-culture": [
+  "韓國登山",
+  "韩国爬山",
+  "韓国登山",
+  "Hiking in Korea like a"
+ ],
+ "korea-where-koreans-actually-buy-everyday-stuff-daiso-vs-olive-young-vs-hypermarkets-vs-the-traditional-market": [
+  "韓國日用品",
+  "韩国日用品",
+  "韓国日用品",
+  "Where Koreans actually buy everyday"
+ ],
+ "korea-jinju-namgang-yudeung-lantern-festival-when-to-go-and-how-to-get-there-from-seoul": [
+  "晉州南江流燈節",
+  "晋州南江流灯节",
+  "晋州南江流灯祭り",
+  "Jinju Namgang Yudeung lantern festival"
+ ],
+ "korea-chuseok-in-korea-free-palace-days-songpyeon-and-how-to-wish-someone-a-happy-holiday": [
+  "韓國中秋",
+  "韩国中秋",
+  "韓国秋夕",
+  "Chuseok in Korea"
+ ],
+ "korea-tipping-and-service-charges": [
+  "韓國小費",
+  "韩国小费",
+  "韓国チップ",
+  "Tipping in Korea"
+ ],
+ "korea-noraebang-etiquette-how-korean-karaoke-actually-works-for-first-timers": [
+  "韓國練歌房",
+  "韩国练歌房",
+  "韓国カラオケ",
+  "Noraebang etiquette"
+ ],
+ "korea-unmanned-kiosk-ordering-in-korea-why-humans-are-disappearing-from-the-counter": [
+  "韓國自助點餐",
+  "韩国自助点餐",
+  "韓国キオスク",
+  "Unmanned kiosk ordering in Korea"
+ ],
+ "korea-mobile-payments-in-korea-kakao-pay-naver-pay-and-why-apple-pay-doesn-t-work": [
+  "韓國行動支付",
+  "韩国移动支付",
+  "韓国スマホ決済",
+  "Mobile payments in Korea"
+ ],
+ "korea-public-bathhouse-culture-in-korea-beyond-the-jjimjilbang-the-mogyoktang-rules": [
+  "韓國澡堂",
+  "韩国澡堂",
+  "韓国銭湯",
+  "Public bathhouse culture in Korea"
+ ],
+ "korea-korean-winter-street-food-bungeoppang-hotteok-and-where-the-stalls-went": [
+  "韓國冬季小吃",
+  "韩国冬季小吃",
+  "韓国冬グルメ",
+  "Korean winter street food"
+ ],
+ "korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses": [
+  "首爾滑雪",
+  "首尔滑雪",
+  "ソウルスキー",
+  "Skiing near Seoul without a"
+ ],
+ "korea-new-year-s-eve-in-korea-the-bosingak-bell-late-subways-and-first-sunrise-spots": [
+  "首爾跨年",
+  "首尔跨年",
+  "ソウル年越し",
+  "New Year's Eve in Korea"
+ ],
+ "korea-shipping-souvenirs-home-from-a-korean-post-office-ems-small-packets-and-sea-mail": [
+  "韓國郵局",
+  "韩国邮局",
+  "韓国郵便局",
+  "Shipping souvenirs home from a"
+ ],
+ "korea-gwangjang-market-what-to-eat-when-stalls-close-and-how-to-avoid-overpaying": [
+  "廣藏市場",
+  "广藏市场",
+  "広蔵市場",
+  "Gwangjang Market"
+ ],
+ "korea-changdeokgung-secret-garden-how-the-timed-huwon-tickets-actually-work": [
+  "昌德宮後苑",
+  "昌德宫后苑",
+  "昌徳宮後苑",
+  "Changdeokgung Secret Garden"
+ ],
+ "korea-hwacheon-sancheoneo-ice-festival-ice-fishing-for-trout-dates-and-getting-there-from-seoul": [
+  "華川山鱒魚節",
+  "华川山鳟鱼节",
+  "華川ヤマメ祭り",
+  "Hwacheon Sancheoneo Ice Festival"
+ ],
+ "korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25": [
+  "首爾聖誕節",
+  "首尔圣诞节",
+  "ソウルクリスマス",
+  "Christmas in Korea"
+ ],
+ "korea-gyeongju-from-seoul-the-ktx-the-bus-to-bulguksa-and-which-tombs-to-see-first": [
+  "慶州一日遊",
+  "庆州一日游",
+  "慶州日帰り",
+  "Gyeongju from Seoul"
+ ],
+ "korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths": [
+  "首爾腳踏車",
+  "首尔共享单车",
+  "ソウル自転車",
+  "Ttareungyi"
+ ],
+ "korea-seoul-winter-festival-2026-cheonggyecheon-lanterns-the-gwanghwamun-market-and-the-seoul-plaza-ice-rink": [
+  "首爾冬季慶典",
+  "首尔冬季庆典",
+  "ソウルウィンターフェスタ",
+  "Seoul Winter Festival 2026"
+ ],
+ "korea-jeonju-hanok-village-from-seoul-ktx-vs-express-bus-the-station-to-village-bus-and-day-trip-vs-hanok-stay": [
+  "全州韓屋村",
+  "全州韩屋村",
+  "全州韓屋村",
+  "Jeonju Hanok Village from Seoul"
+ ],
+ "korea-templestay-in-korea-booking-on-templestay-com-day-vs-overnight-programs-and-108-bows-at-seoul-temples": [
+  "韓國寺廟寄宿",
+  "韩国寺庙住宿",
+  "韓国テンプルステイ",
+  "Templestay in Korea"
+ ],
+ "korea-seoul-city-wall-hanyangdoseong-the-six-trail-sections-naksan-at-night-baegak-rules-and-the-free-wall-museum": [
+  "漢陽都城",
+  "汉阳都城",
+  "漢陽都城",
+  "Seoul City Wall"
+ ],
+ "korea-korean-drinking-etiquette-soju-pouring-rules-pojangmacha-tents-and-year-end-hoesik-nights": [
+  "韓國酒桌禮儀",
+  "韩国酒桌礼仪",
+  "韓国お酒マナー",
+  "Korean drinking etiquette"
+ ],
+ "korea-national-museum-of-korea-free-entry-the-galleries-to-see-first-and-the-room-of-quiet-contemplation": [
+  "國立中央博物館",
+  "国立中央博物馆",
+  "国立中央博物館",
+  "National Museum of Korea"
+ ],
+ "korea-andong-hahoe-village-from-seoul-the-ktx-eum-the-bus-to-the-village-and-the-mask-dance-schedule": [
+  "安東河回村",
+  "安东河回村",
+  "安東河回村",
+  "Andong Hahoe Village from Seoul"
+ ],
+ "korea-korean-bbq-restaurants-two-portion-minimums-who-does-the-grilling-ssam-wraps-and-the-fried-rice-finish": [
+  "韓式烤肉",
+  "韩式烤肉",
+  "韓国焼肉",
+  "Korean BBQ restaurants"
+ ],
+ "korea-seoraksan-national-park-from-seoul-the-express-bus-to-sokcho-the-cable-car-ulsanbawi-and-winter-trail-rules": [
+  "雪嶽山",
+  "雪岳山",
+  "雪岳山",
+  "Seoraksan National Park from Seoul"
+ ],
+ "korea-seongsu-dong-and-seoul-forest-which-station-to-use-how-pop-up-stores-work-and-the-old-factory-cafes": [
+  "聖水洞",
+  "圣水洞",
+  "聖水洞",
+  "Seongsu-dong and Seoul Forest"
+ ],
+ "korea-incheon-chinatown-day-trip-line-1-to-incheon-station-jjajangmyeon-s-birthplace-and-songwol-dong-fairy-tale-village": [
+  "仁川中華街",
+  "仁川中华街",
+  "仁川チャイナタウン",
+  "Incheon Chinatown day trip"
+ ],
+ "korea-lotte-world-tower-seoul-sky-ticket-types-timing-the-sunset-the-glass-floor-and-seokchon-lake-below": [
+  "樂天世界塔",
+  "乐天世界塔",
+  "ロッテワールドタワー",
+  "Lotte World Tower Seoul Sky"
+ ],
+ "korea-seollal-2027-in-korea-holiday-dates-what-closes-free-palace-days-and-how-to-say-happy-new-year": [
+  "韓國春節",
+  "韩国春节",
+  "ソルラル",
+  "Seollal 2027 in Korea"
+ ],
+ "korea-gangneung-day-trip-from-seoul-the-ktx-from-seoul-station-anmok-coffee-street-gyeongpo-beach-and-ojukheon": [
+  "江陵一日遊",
+  "江陵一日游",
+  "江陵日帰り",
+  "Gangneung day trip from Seoul"
+ ],
+ "korea-jagalchi-fish-market-and-gukje-market-in-busan-ordering-raw-fish-upstairs-biff-square-snacks-and-the-nampo-dong-walk": [
+  "札嘎其市場",
+  "札嘎其市场",
+  "チャガルチ市場",
+  "Jagalchi Fish Market and Gukje"
+ ],
+ "korea-dongdaemun-design-plaza-and-the-night-fashion-malls-which-exit-free-vs-paid-exhibitions-and-wholesale-vs-retail-hours": [
+  "東大門設計廣場",
+  "东大门设计广场",
+  "東大門デザインプラザ",
+  "Dongdaemun Design Plaza and the"
+ ],
+ "korea-k-eta-and-the-e-arrival-card-what-to-submit-before-landing-and-what-the-2026-waiver-means-for-2027-trips": [
+  "韓國入境卡",
+  "韩国入境卡",
+  "韓国入国カード",
+  "K-ETA and the e-Arrival Card"
+ ],
+ "korea-jeju-winter-tangerine-picking-season-dates-how-farms-measure-your-haul-and-which-varieties-to-expect": [
+  "濟州採橘子",
+  "济州摘橘子",
+  "済州みかん狩り",
+  "Jeju winter tangerine picking"
+ ],
+ "korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing": [
+  "晨靜樹木園",
+  "晨静树木园",
+  "アチムゴヨ樹木園",
+  "Garden of Morning Calm light"
+ ],
+ "korea-starfield-library-at-coex-mall-free-entry-which-subway-exit-and-how-to-pair-it-with-bongeunsa-temple": [
+  "星空圖書館",
+  "星空图书馆",
+  "ピョルマダン図書館",
+  "Starfield Library at COEX Mall"
+ ],
+ "korea-ikseon-dong-hanok-alley-jongno-3-ga-exits-cafe-hours-and-when-the-lanes-empty-out": [
+  "益善洞",
+  "益善洞",
+  "益善洞",
+  "Ikseon-dong hanok alley"
+ ],
+ "korea-wearing-a-hanbok-to-the-royal-palaces-which-five-palaces-waive-admission-rental-time-limits-and-what-to-wear-underneath": [
+  "韓服體驗",
+  "韩服体验",
+  "韓服体験",
+  "Wearing a hanbok to the"
+ ],
+ "korea-war-memorial-of-korea-free-entry-monday-closure-the-korean-war-room-and-the-outdoor-tank-yard-near-samgakji": [
+  "韓國戰爭紀念館",
+  "韩国战争纪念馆",
+  "戦争記念館",
+  "War Memorial of Korea"
+ ],
+ "korea-chuncheon-day-trip-from-seoul-the-itx-cheongchun-the-soyanggang-skywalk-dakgalbi-alley-and-choosing-the-right-station": [
+  "春川一日遊",
+  "春川一日游",
+  "春川日帰り",
+  "Chuncheon day trip from Seoul"
+ ],
+ "korea-han-river-picnics-in-seoul-ramyeon-machines-delivery-zones-tent-hours-and-where-the-trash-goes": [
+  "漢江野餐",
+  "汉江野餐",
+  "漢江ピクニック",
+  "Han River picnics in Seoul"
+ ],
+ "korea-busan-blueline-park-beach-train-vs-sky-capsule-fares-which-stations-to-pair-booking-windows-and-the-locker-rules": [
+  "釜山膠囊列車",
+  "釜山胶囊列车",
+  "釜山スカイカプセル",
+  "Busan Blueline Park"
+ ],
+ "korea-taebaeksan-snow-festival-2027-free-entry-january-31-to-february-8-dates-the-bus-from-dong-seoul-and-what-to-wear": [
+  "太白山雪花節",
+  "太白山雪花节",
+  "太白山雪祭り",
+  "Taebaeksan Snow Festival 2027"
+ ],
+ "korea-pyeongchang-trout-festival-2027-january-1-to-31-dates-tent-fishing-bare-hand-catching-and-getting-to-jinbu": [
+  "平昌鱒魚節",
+  "平昌鳟鱼节",
+  "平昌マス祭り",
+  "Pyeongchang Trout Festival 2027"
+ ],
+ "korea-daegu-day-trip-from-seoul-the-ktx-seomun-market-night-stalls-cheongna-hill-and-dongseong-ro": [
+  "大邱一日遊",
+  "大邱一日游",
+  "大邱日帰り",
+  "Daegu day trip from Seoul"
+ ],
+ "korea-hallasan-summit-hike-reserving-seongpanak-or-gwaneumsa-winter-cut-off-times-and-the-trails-that-need-no-booking": [
+  "漢拏山",
+  "汉拿山",
+  "漢拏山",
+  "Hallasan summit hike"
+ ],
+ "korea-sokcho-abai-village-the-hand-pulled-gaetbae-ferry-ojingeo-sundae-and-the-jungang-fish-market-walk": [
+  "束草阿爸村",
+  "束草阿爸村",
+  "束草アバイ村",
+  "Sokcho Abai Village"
+ ],
+ "korea-suncheon-bay-wetland-and-national-garden-from-seoul-opening-hours-the-10-000-won-tickets-and-the-evening-discount": [
+  "順天灣",
+  "顺天湾",
+  "順天湾",
+  "Suncheon Bay Wetland and National"
+ ],
+ "korea-incheon-airport-transit-tour-layover-rules-the-registration-desk-and-what-a-free-tour-covers": [
+  "仁川機場轉機",
+  "仁川机场转机",
+  "仁川空港乗り継ぎ",
+  "Incheon Airport transit tour"
+ ],
+ "korea-noryangjin-fish-market-in-seoul-line-1-vs-line-9-exits-buying-downstairs-and-the-upstairs-cooking-fees": [
+  "鷺梁津水產市場",
+  "鹭梁津水产市场",
+  "ノリャンジン水産市場",
+  "Noryangjin Fish Market in Seoul"
+ ],
+ "korea-jongmyo-shrine-in-seoul-timed-english-tours-the-1-000-won-ticket-self-guided-days-and-the-tuesday-closure": [
+  "首爾宗廟",
+  "首尔宗庙",
+  "ソウル宗廟",
+  "Jongmyo Shrine in Seoul"
+ ],
+ "korea-seonamsa-temple-in-suncheon-the-seungseongyo-stone-bridge-the-forest-path-and-what-the-world-heritage-listing-means": [
+  "順天仙巖寺",
+  "顺天仙岩寺",
+  "順天仙巌寺",
+  "Seonamsa Temple in Suncheon"
+ ],
+ "korea-seongsan-ilchulbong-sunrise-peak": [
+  "城山日出峰",
+  "城山日出峰",
+  "城山日出峰",
+  "Seongsan Ilchulbong on Jeju"
+ ],
+ "korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege": [
+  "南漢山城",
+  "南汉山城",
+  "南漢山城",
+  "Namhansanseong fortress from Seoul"
+ ],
+ "korea-gwangmyeong-cave-near-seoul-the-monday-closure-ticket-prices-the-cool-12-degree-temperature-and-the-bus-from-the-station": [
+  "光明洞窟",
+  "光明洞窟",
+  "光明洞窟",
+  "Gwangmyeong Cave near Seoul"
+ ],
+ "korea-haedong-yonggungsa-in-busan-the-early-opening-hours-the-108-stairs-and-which-bus-gets-you-to-the-sea-temple": [
+  "海東龍宮寺",
+  "海东龙宫寺",
+  "海東龍宮寺",
+  "Haedong Yonggungsa in Busan"
+ ],
+ "korea-first-timer-mistakes-part-2": [
+  "韓國自由行",
+  "韩国自由行",
+  "韓国個人旅行",
+  "First-timer mistakes part 2"
+ ],
+ "korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk": [
+  "濟州山茶花之丘",
+  "济州山茶花之丘",
+  "済州カメリアヒル",
+  "Camellia Hill on Jeju"
+ ]
+}
