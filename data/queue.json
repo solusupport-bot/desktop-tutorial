@@ -86903,7 +86903,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-22T04:56:24.171Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-22T03:38:26.340Z",
     "approved": true,
@@ -86924,7 +86924,9 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50989844131/1"
+    "claimRun": "50989844131/1",
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-22T06:54:48.948Z"
   },
   {
     "id": "20f5da22-9894-45e2-9111-2a0aee00e950",
@@ -86937,7 +86939,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-22T05:28:26.644Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-22T03:38:26.405Z",
     "approved": true,
@@ -86958,7 +86960,9 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/index.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50989844131/1"
+    "claimRun": "50989844131/1",
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-22T06:54:49.031Z"
   },
   {
     "id": "19684955-9f51-4389-8d00-0f98d307a258",
@@ -87285,7 +87289,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-22T04:54:50.568Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-22T04:54:52.095Z",
     "approved": true,
@@ -87304,6 +87308,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "50989844131/1"
+    "claimRun": "50989844131/1",
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-22T06:54:49.112Z"
   }
 ]
