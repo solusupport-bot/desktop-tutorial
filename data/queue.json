@@ -87155,8 +87155,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-22T15:43:52.780Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117830946376302280",
+        "url": "https://mastodon.social/@landinkorea/117830946376302280"
+      }
+    },
     "createdAt": "2026-12-22T03:39:16.903Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -87176,7 +87181,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51111863225/1"
+    "claimRun": "51111863225/1",
+    "processedAt": "2026-12-22T16:39:21.514Z"
   },
   {
     "id": "f066eaad-0927-49d7-8316-86f34e827fcd",
