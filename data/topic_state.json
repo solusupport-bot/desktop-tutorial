@@ -3,12 +3,6 @@
   "history": [
     {
       "index": 0,
-      "topic": "Hwacheon Sancheoneo Ice Festival: ice fishing for trout, dates, and getting there from Seoul",
-      "at": "2026-12-21T22:54:45.598Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
       "topic": "Seoul subway details nobody tells you: exit numbers, transfer walks, express trains, and the last train",
       "at": "2026-12-22T00:25:22.046Z",
       "source": "instagram-fill"
@@ -1200,6 +1194,12 @@
       "topic": "Hospital vs. clinic vs. pharmacy in Korea: where to actually go when you get sick",
       "at": "2026-12-22T16:39:51.387Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Ganghwa Island day trip from Seoul: Bus 3000 from Sinchon, the Bugeun-ri dolmen, the old town, and the Peace Observatory",
+      "at": "2026-12-22T16:39:58.253Z",
+      "source": "threads-fill"
     }
   ],
   "recentImageUrls": [
@@ -3168,7 +3168,8 @@
     "https://images.pexels.com/photos/37688782/pexels-photo-37688782.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "https://landinkorea.com/sns-media/images/ai-1797910654840.jpg",
     "https://images.pexels.com/photos/41794165/pexels-photo-41794165.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "https://landinkorea.com/sns-media/images/ai-1797910774977.jpg"
+    "https://landinkorea.com/sns-media/images/ai-1797910774977.jpg",
+    "https://images.pexels.com/photos/36679862/pexels-photo-36679862.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -4908,6 +4909,9 @@
     "Camellia Hill on Jeju: the Nov-Feb hours, ticket tiers by age, why guides disagree on prices, and timing your visit before dusk": [
       "Lucas Park",
       "Mohammed  Mehdaoui"
+    ],
+    "Ganghwa Island day trip from Seoul: Bus 3000 from Sinchon, the Bugeun-ri dolmen, the old town, and the Peace Observatory": [
+      "Seongpack Cho"
     ]
   }
 }

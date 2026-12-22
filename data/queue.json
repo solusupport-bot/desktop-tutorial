@@ -87586,5 +87586,38 @@
         }
       }
     }
+  },
+  {
+    "id": "5e631d93-a559-425f-8474-0608471c9366",
+    "text": "Should I catch the 3000 bus at Sinchon Station or at Hongik University Station when heading to Ganghwa Island?\n\nBoard at Hongik University (홍대입구역) – it’s the second stop, so you skip the backtrack to Sinchon.\n\nThe bus then runs through Gimpo and crosses onto Ganghwa by road, no ferry needed. Make sure the bus display reads '3000' and that you’re at the correct stop; missing it means waiting for the next hour. Which stop did you start from for Ganghwa? Open the Land in Korea link in our profile for more.\n\n🇯🇵 3000バスを捕まえるには、弘大駅か広喜大駅からどうするか？\n\n🇨🇳 是否在弘大站还是广喜大站乘坐3000路公交车前往江华岛？\n\n🇹🇼 是否在弘大站或廣喜大站乘坐3000號公車前往江華島？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1797957611417-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1797957611417-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-23T03:58:40.605Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-22T16:40:13.269Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/36679862/pexels-photo-36679862.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Ganghwa Island day trip from Seoul: Bus 3000 from Sinchon, the Bugeun-ri dolmen, the old town, and the Peace Observatory",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션이 강화도 여행에 필요한 3000번 버스 정보와 관련돼 있어 주제와 일치하고, 문장도 자연스럽습니다",
+      "model": "groq",
+      "checkedAt": "2026-12-22T16:40:10.566Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-ganghwa-island-day-trip-from-seoul-bus-3000-from-sinchon-the-bugeun-ri-dolmen-the-old-town-and-the-peace-observatory.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
