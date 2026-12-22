@@ -225,6 +225,38 @@
         "Country-specific free allowance and attributable visits/product clicks unverified"
       ],
       "nextAction": "Keep prepared only. Verify an existing approved dedicated account, subscriber broadcast authority, original media/license, individual guide UTM and public click path before any trial. No account creation, new scopes, private chat/group delivery or paid messages."
+    },
+    {
+      "channel": "flipboard",
+      "reviewedAtKST": "2026-12-22T09:03:00+09:00",
+      "previousDailyCandidate": "line_official_account",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official RSS guidelines describe feed discovery into Magazines. Feed ownership, original regular content, bylines and contact identity are required. Existing dedicated publisher/Magazine approval and an authorized connection have not been verified.",
+      "travelAudience": "Topic-based discovery and direct website traffic are described by Flipboard; actual Land in Korea travel audience unverified.",
+      "cost": "No paid promotion authorized. Free organic eligibility and actual account-specific costs not verified; do not infer a paid plan is necessary.",
+      "account": "Existing dedicated Land in Korea publisher account, Magazine and approved feed connection unverified.",
+      "tracking": {
+        "proposedUtmSource": "flipboard",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://about.flipboard.com/rss-guidelines/",
+        "https://about.flipboard.com/forpublishers/"
+      ],
+      "blockers": [
+        "Dedicated account and approved publisher/RSS authority unverified",
+        "Owned feed endpoint, item images, bylines and final guide links need validation",
+        "Free eligibility, public publication URL and attributable visits/product clicks unverified"
+      ],
+      "nextAction": "Prepared only. Verify existing approved account and owned feed, recent article/image rights and individual-guide click path before one test. No account creation, new persistent scopes, private/group messages, spending or trial publication."
     }
   ]
 }
