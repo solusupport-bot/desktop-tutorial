@@ -1,0 +1,53 @@
+name: Land in Korea reply validation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'lib/korea-replies/**'
+      - '.github/workflows/korea-reply-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: node --test lib/korea-replies/review.test.js
+      - name: Verify public guide and model
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: node lib/korea-replies/probe.js
+        if: ${{ !cancelled() }}
+      - name: Check Meta inboxes
+        if: ${{ !cancelled() }}
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+        run: node scripts/auto-reply-facebook.js --dry-run
+      - name: Check Threads inbox
+        if: ${{ !cancelled() }}
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          THREADS_USER_ID: ${{ secrets.THREADS_USER_ID }}
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: node scripts/auto-reply-threads.js --dry-run
+      - name: Check search and notifications
+        if: ${{ !cancelled() }}
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          BLUESKY_IDENTIFIER: ${{ secrets.BLUESKY_IDENTIFIER }}
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+          MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
+          MASTODON_ACCESS_TOKEN: ${{ secrets.MASTODON_ACCESS_TOKEN }}
+        run: node scripts/engage-other-posts.js --dry-run
