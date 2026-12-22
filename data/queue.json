@@ -81757,7 +81757,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-16T03:58:50.658Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-15T15:28:52.063Z",
     "approved": true,
@@ -81783,7 +81783,8 @@
       "previousHold": {
         "reason": "Correct the Japanese ferry description and mistranslated dish names before a fresh review."
       }
-    }
+    },
+    "claimRun": "51173550809/1"
   },
   {
     "id": "55086d5b-12bb-4b07-a044-6ee412f1cce2",
