@@ -79509,8 +79509,13 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-12T19:36:11.856Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "instagram": {
+        "error": "Video held before upload: peopleNecessary, visibleEnding: The video progresses from a bus interior to a rocky mountain ridge, but the closing samples only show the scenery without the promised 'destination reached' (Sogongwon entrance) being explicitly visible or legible. No identifiable faces are present, only the backs of passengers.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1797051295673-instagram.mp4"
+      }
+    },
     "createdAt": "2026-12-12T04:54:56.870Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -79538,7 +79543,8 @@
       },
       "note": "Replaced hiking hours, fines and access claims with transfer guidance. Reviewed the two images in the 6s montage. Original qualityGate applies to previous text only. Automatic final video review required."
     },
-    "claimRun": "51028314847/1"
+    "claimRun": "51028314847/1",
+    "processedAt": "2026-12-22T10:00:03.276Z"
   },
   {
     "id": "87df2333-4618-4961-89c9-22de24724ccc",
@@ -87414,8 +87420,13 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-22T09:58:22.881Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "facebook": {
+        "error": "Video held before upload: peopleNecessary, visibleEnding: The video progresses from an illustrated bus scene to a mountain landscape, but the closing samples only show scenery and do not visibly demonstrate the completed travel step of arriving at the specific park entrance or transferring to the local bus.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1797051295673-instagram.mp4"
+      }
+    },
     "createdAt": "2026-12-22T09:58:22.875Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -87437,6 +87448,7 @@
       "note": "Replaced hiking hours, fines and access claims with transfer guidance. Reviewed the two images in the 6s montage. Original qualityGate applies to previous text only. Automatic final video review required."
     },
     "linkVariant": "body",
-    "claimRun": "51028314847/1"
+    "claimRun": "51028314847/1",
+    "processedAt": "2026-12-22T10:00:07.453Z"
   }
 ]
