@@ -79651,8 +79651,26 @@
       "threads"
     ],
     "scheduledAt": "2026-12-12T21:52:12.120Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18502190269096976",
+        "linkReplyId": "18494522809128959",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18140263009845989"
+          },
+          {
+            "part": 3,
+            "id": "18083509559733793"
+          }
+        ],
+        "expectedReplies": 2,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-k-eta-visa-waiver-requirements?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-12T15:27:24.845Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -79676,7 +79694,8 @@
       "source": "https://www.k-eta.go.kr/portal/guide/viewetaapplication.do?locale=EN",
       "note": "Rewritten as a text-only guide. Previous qualityGate covers prior copy. Reviewed facts and translations separately.",
       "previousHold": "The linked article could not be verified on the public site"
-    }
+    },
+    "processedAt": "2026-12-22T15:28:40.605Z"
   },
   {
     "id": "b3e3f3ed-b4e6-43bc-8245-5953e8cbfcba",
@@ -87096,8 +87115,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-22T15:13:04.144Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n5bedqyrzx2y",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n5bedqyrzx2y"
+      }
+    },
     "createdAt": "2026-12-22T03:39:16.844Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -87117,7 +87141,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51094970521/1"
+    "claimRun": "51094970521/1",
+    "processedAt": "2026-12-22T15:24:53.830Z"
   },
   {
     "id": "00ec06a5-013f-406e-bc55-cec9b3a9008f",
