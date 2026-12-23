@@ -88264,5 +88264,38 @@
     "blogUrl": "https://landinkorea.com/posts/korea-seoul-botanic-park-in-magok-winter-greenhouse-hours-and-two-subway-approaches.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "51280423407/1",
     "processedAt": "2026-12-23T08:17:38.053Z"
+  },
+  {
+    "id": "f69d544a-136d-4423-b25f-62a02de617d1",
+    "text": "Don't head to Dumulmeori on a winter Monday without checking the schedule.\n\n09:00‑18:00 opening, ticket sales end 17:30, and many winter Mondays are closed—verify the date.\n\nIn December the riverside walk is free, so you can explore without a ticket. If a public holiday lands on Monday, the park often closes the next day; plan an alternate day. Did a Monday closure ever ruin your plans? Open the Land in Korea link in our profile for details.\n\n🇯🇵 冬の月曜日、ドゥムルメオリに足を運ぶ前に、営業時間やチケットの販売終了時間を確認すること。12月は、川沿いの散歩道は無料で楽しめます。国民の祝日が月曜日に当たる場合は、公園が火曜日に休みになる場合があります。予備日を計画しておきましょう。\n\n🇨🇳 冬季周日去杜姆勒美里前，務必查詢營業時間、門票售票截止時間，12月的河濱步道免費，無需門票。\n\n🇹🇼 冬季周日去杜姆勒美里前，務必查詢營業時間、門票售票截止時間，12月的河濱步道免費，無需門票。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798017950034-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798017950034-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-23T16:00:00.000Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-23T09:25:51.926Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/10998056/pexels-photo-10998056.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Dumulmeori and Semiwon in Yangpyeong: Yangsu Station Exit 1, the free riverside, and the garden fees that sources disagree on",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션이 Dumulmeori와 관련된 실제 운영 정보와 무료 강변 이용 안내를 제공하며, 주제와 무관한 내용이 없고 문장이 자연스럽고 사실성에 문제 없어 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-23T09:25:49.259Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-dumulmeori-and-semiwon-in-yangpyeong-yangsu-station-exit-1-the-free-riverside-and-the-garden-fees-that-sources-disagree-on.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
