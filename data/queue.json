@@ -88335,7 +88335,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-23T16:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T09:25:51.926Z",
     "approved": true,
@@ -88355,7 +88355,8 @@
       "checkedAt": "2026-12-23T09:25:49.259Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-dumulmeori-and-semiwon-in-yangpyeong-yangsu-station-exit-1-the-free-riverside-and-the-garden-fees-that-sources-disagree-on.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-dumulmeori-and-semiwon-in-yangpyeong-yangsu-station-exit-1-the-free-riverside-and-the-garden-fees-that-sources-disagree-on.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51423952116/1"
   },
   {
     "id": "00eb09f6-7d9e-438b-b9a9-3a0799a5e28c",
