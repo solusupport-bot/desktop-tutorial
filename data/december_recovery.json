@@ -509,9 +509,14 @@
       "at": 1797969241355,
       "count": 1,
       "reason": "source check failed"
+    },
+    "video Chuseok in Korea: free palace days, songpyeon, and how to wish someone a happy holiday https://videos.pexels.com/video-files/40352277/17240974_3840_2160_24fps.mp4": {
+      "at": 1797985783326,
+      "count": 1,
+      "reason": "cut rejected"
     }
   },
-  "cursor": 5485,
+  "cursor": 5530,
   "unfilled": {
     "threads": 0,
     "bluesky": 0,
@@ -520,13 +525,14 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-22T22:53:56.256Z",
+  "updatedAt": "2026-12-23T00:29:48.459Z",
   "channels": {
     "threads": {
       "goal": 10,
       "confirmed": [
         "18094057577312211",
         "17888805720627239",
+        "18022118399987076",
         "18105193982559135",
         "18125751416288335",
         "18160332841604623",
@@ -537,9 +543,7 @@
         "17921370969503316",
         "18119609642034534"
       ],
-      "waiting": [
-        "55086d5b-12bb-4b07-a044-6ee412f1cce2"
-      ],
+      "waiting": [],
       "confirmedRecovery": [
         "18125751416288335",
         "18160332841604623",
@@ -553,6 +557,7 @@
       "confirmedReserved": [
         "18094057577312211",
         "17888805720627239",
+        "18022118399987076",
         "18105193982559135"
       ],
       "receiptScope": "confirmed is allocation coverage; confirmedRecovery is tagged recovery only",
@@ -675,6 +680,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 410,
+  "nextVideoSearch": 414,
   "nextPhotoSearch": 614
 }
