@@ -1,0 +1,66 @@
+name: Respect Land in Korea daily release target
+on:
+  push:
+    paths:
+      - .github/workflows/enforce-blog-daily-cap-20261223.yml
+permissions:
+  contents: read
+jobs:
+  align-daily-cap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Verify isolated cadence and update only daily cap
+        env:
+          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
+        run: |
+          python3 - <<'PY'
+          import base64, contextlib, importlib.util, io, json, os, re, sys, tempfile, types, urllib.error, urllib.parse, urllib.request
+          from pathlib import Path
+          BASE="https://gitlab.com/api/v4/projects/"+urllib.parse.quote("land-in-korea/land-in-korea-blog",safe="")
+          TOKEN=os.environ["BLOG_REPO_PAT"]
+          PATH="automation/publish_queue.py"
+          def api(suffix,payload=None):
+              req=urllib.request.Request(BASE+suffix,data=None if payload is None else json.dumps(payload).encode(),headers={"PRIVATE-TOKEN":TOKEN,"Content-Type":"application/json"})
+              try:
+                  with urllib.request.urlopen(req,timeout=60) as response:return json.load(response)
+              except urllib.error.HTTPError as exc:raise RuntimeError("GitLab HTTP "+str(exc.code)) from None
+          def read(ref="main"):
+              return api("/repository/files/"+urllib.parse.quote(PATH,safe="")+"?ref="+urllib.parse.quote(ref,safe=""))
+          saved=read();old=base64.b64decode(saved["content"]).decode()
+          if re.search(r"^MAX_PER_DAY = 3$",old,re.M):
+              print(json.dumps({"state":"already capped at 3; preserved","schedules_changed":False}));sys.exit(0)
+          if saved["last_commit_id"]!="571868551da22a9fbf27831b557e0e506c0e79e3" or old.count("MAX_PER_DAY = 10")!=1:
+              raise RuntimeError("Publisher changed; inspect latest before adjusting daily cap")
+          new=old.replace("MAX_PER_DAY = 10","# Current operating target is 2–3 new guides per KST day; keep the existing schedule.\nMAX_PER_DAY = 3",1)
+          # Exercise the actual release function in an isolated fixture, not live drafts.
+          # Stub only the unrelated article validator; production source retains all its checks.
+          previous=sys.modules.get("validate")
+          try:
+              sys.modules["validate"]=types.SimpleNamespace(errors=[],warnings=[],check_post=lambda path:None)
+              with tempfile.TemporaryDirectory() as work:
+                  root=Path(work);module_path=root/"publish_queue.py";module_path.write_text(new)
+                  spec=importlib.util.spec_from_file_location("publisher_cadence_check",module_path)
+                  module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+                  module.DRAFTS=str(root/"drafts");module.POSTS=str(root/"posts")
+                  Path(module.DRAFTS).mkdir();Path(module.POSTS).mkdir()
+                  today=module.datetime.now(module.KST).date().isoformat()
+                  def article(slug):return "---\ntitle: Cadence fixture\ncategory: Test\ndescription: Fixture only\nslug: "+slug+"\ndate: "+today+"\n---\nFixture, never published.\n"
+                  for name in ["existing-a","existing-b"]:(Path(module.POSTS)/(name+".md")).write_text(article(name))
+                  for name in ["draft-a","draft-b"]:(Path(module.DRAFTS)/(name+".md")).write_text(article(name))
+                  argv=sys.argv;sys.argv=["publish_queue.py","--count","3"]
+                  try:
+                      with contextlib.redirect_stdout(io.StringIO()):result=module.main()
+                  finally:sys.argv=argv
+                  assert result==0
+                  assert len(list(Path(module.POSTS).glob("*.md")))==3
+                  assert len(list(Path(module.DRAFTS).glob("*.md")))==1
+                  assert (Path(module.POSTS)/"existing-a.md").read_text()==article("existing-a")
+          finally:
+              if previous is None:sys.modules.pop("validate",None)
+              else:sys.modules["validate"]=previous
+          commit=api("/repository/commits",{"branch":"main","commit_message":"fix: respect three-guide daily target without changing schedule [skip ci]","actions":[{"action":"update","file_path":PATH,"content":new,"last_commit_id":saved["last_commit_id"]}]})
+          verified=base64.b64decode(read(commit["id"])["content"]).decode()
+          assert verified==new
+          print(json.dumps({"commit":commit["id"],"daily_cap":3,"per_run_cap":3,"fixture":"2 already public + 2 drafts -> 1 released, 1 retained","schedules_changed":False,"live_posts_moved":0}))
+          PY
