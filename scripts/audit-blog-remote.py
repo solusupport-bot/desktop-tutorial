@@ -98,7 +98,7 @@ if token:
         source=base64.b64decode(obj["data"]["content"]).decode()
         lines=source.splitlines();indexes=set()
         for i,line in enumerate(lines):
-            if re.search(r"image_alt|image_caption|image_credit|image_source|image_license|cover unavailable|prepare_draft|photo_review|cover_ready",line,re.I):
+            if re.search(r"image_alt|image_caption|image_credit|image_source|image_license|date_taken|cover unavailable|prepare_draft|photo_review|cover_ready",line,re.I):
                 indexes.update(range(max(0,i-4),min(len(lines),i+7)))
         result["coverContract"][path]={"last_commit_id":obj["data"]["last_commit_id"],"lines":[str(i+1)+": "+lines[i] for i in (sorted(indexes) if path=="automation/build.py" else range(len(lines))) if not re.search(r"password|secret|authorization|PRIVATE-TOKEN|export ",lines[i],re.I)]}
 
