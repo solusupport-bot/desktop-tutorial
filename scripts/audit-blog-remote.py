@@ -56,7 +56,7 @@ if token:
         error_context=0
         for line in trace.splitlines():
             line=re.sub(r"\\x1b\\[[0-9;]*m","",line)
-            if re.search(r'"errors"\\s*:',line):error_context=16
+            if '"errors":' in line:error_context=16
             if error_context:
                 error_context-=1
                 if not re.search(r"token|password|secret|authorization|PRIVATE-TOKEN|export |curl |CLOUDFLARE_|access.key",line,re.I):
