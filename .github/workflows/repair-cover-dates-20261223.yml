@@ -1,0 +1,49 @@
+name: Repair verified cover capture dates
+on:
+  push:
+    paths:
+      - .github/workflows/repair-cover-dates-20261223.yml
+permissions:
+  contents: read
+jobs:
+  repair-cover-dates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Preserve manifest and validate deployed renderer contract
+        env:
+          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
+        run: |
+          python3 - <<'PY'
+          import base64,json,os,urllib.request,urllib.parse,ast,html
+          BASE="https://gitlab.com/api/v4/projects/"+urllib.parse.quote("land-in-korea/land-in-korea-blog",safe="")
+          def api(path,payload=None):
+           r=urllib.request.Request(BASE+path,data=None if payload is None else json.dumps(payload).encode(),headers={"PRIVATE-TOKEN":os.environ["BLOG_REPO_PAT"],"Content-Type":"application/json"})
+           with urllib.request.urlopen(r,timeout=60) as f:return json.load(f)
+          def file(path,ref="main"):return api("/repository/files/"+urllib.parse.quote(path,safe="")+"?ref="+ref)
+          path="automation/editorial-covers.json";saved=file(path);manifest=json.loads(base64.b64decode(saved["content"]))
+          targets={k:v for k,v in manifest.items() if v.get("key") in ["dumulmeori-2019","heyri-studio-2010"]}
+          assert len(targets)==2
+          changed=False
+          for slug,entry in targets.items():
+           expected={"dumulmeori-2019":"2019-11-11","heyri-studio-2010":"2010-09-12"}[entry["key"]]
+           assert entry["capture_date"]==expected
+           if "date_taken" in entry:assert entry["date_taken"]==expected
+           else:entry["date_taken"]=expected;changed=True
+          # Check the actual renderer's required metadata keys against these entries.
+          checks=[]
+          for name in ["automation/build.py","automation/source_reviewed_photo.py","automation/verify_release.py"]:
+           obj=file(name);source=base64.b64decode(obj["content"]).decode();tree=ast.parse(source)
+           for node in ast.walk(tree):
+            if isinstance(node,ast.FunctionDef) and node.name=="reviewed_photo_markup":
+             required={n.slice.value for n in ast.walk(node) if isinstance(n,ast.Subscript) and isinstance(n.value,ast.Name) and n.value.id=="item" and isinstance(n.slice,ast.Constant) and isinstance(n.slice.value,str)}
+             for entry in targets.values():assert not (required-set(entry)-{"variants","image"}),(name,required-set(entry))
+             checks.append({"module":name,"required":sorted(required)})
+          assert checks,"Renderer not located; inspect before write"
+          if changed:
+           commit=api("/repository/commits",{"branch":"main","commit_message":"fix: supply verified capture dates required by cover renderer [skip ci]","actions":[{"action":"update","file_path":path,"last_commit_id":saved["last_commit_id"],"content":json.dumps(manifest,ensure_ascii=False,indent=2)+"\n"}]})
+           check=json.loads(base64.b64decode(file(path,commit["id"])["content"]))
+           assert all(check[k]==v for k,v in targets.items())
+           print(json.dumps({"commit":commit["id"],"corrected":list(targets),"rendererChecks":checks,"published":0}))
+          else:print(json.dumps({"already_correct":True,"rendererChecks":checks}))
+          PY
