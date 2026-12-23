@@ -87682,7 +87682,7 @@
   },
   {
     "id": "5e631d93-a559-425f-8474-0608471c9366",
-    "text": "Should I catch the 3000 bus at Sinchon Station or at Hongik University Station when heading to Ganghwa Island?\n\nBoard at Hongik University (홍대입구역) – it’s the second stop, so you skip the backtrack to Sinchon.\n\nThe bus then runs through Gimpo and crosses onto Ganghwa by road, no ferry needed. Make sure the bus display reads '3000' and that you’re at the correct stop; missing it means waiting for the next hour. Which stop did you start from for Ganghwa? Open the Land in Korea link in our profile for more.\n\n🇯🇵 3000バスを捕まえるには、弘大駅か広喜大駅からどうするか？\n\n🇨🇳 是否在弘大站还是广喜大站乘坐3000路公交车前往江华岛？\n\n🇹🇼 是否在弘大站或廣喜大站乘坐3000號公車前往江華島？",
+    "text": "Should I board Bus 3000 at Sinchon or Hongik University for Ganghwa Island?\n\nBoth are listed by Ganghwa County, with Sinchon before Hongik University. Staying near Hongdae? Join at 홍대입구역 instead of going back to Sinchon.\n\nCheck 강화터미널 on the bus display and the live arrivals at your exact stop. Save the return timetable before exploring the island.\n\n🇯🇵 江華島へ向かう3000番バスは、新村駅（신촌역）と弘大入口駅（홍대입구역）の両方から乗れます。弘大周辺に滞在するなら弘大入口駅が便利です。乗り場と「강화터미널」行きを確認し、帰りの時刻表も保存しましょう。\n\n🇨🇳 前往江华岛的3000路公交车在新村站（신촌역）和弘大入口站（홍대입구역）均设站。住在弘大附近，可从弘大入口站上车，无需返回新村。核对具体站点和「강화터미널」方向，并保存返程时刻表。\n\n🇹🇼 前往江華島的3000號公車在新村站（신촌역）和弘大入口站（홍대입구역）均設站。住在弘大附近，可從弘大入口站上車，無需返回新村。核對具體站點和「강화터미널」方向，並儲存回程時刻表。",
     "imageUrl": "https://landinkorea.com/sns-media/images/1797957611417-v0-0.jpg",
     "imageUrls": [
       "https://landinkorea.com/sns-media/images/1797957611417-v0-0.jpg"
@@ -87694,7 +87694,7 @@
     "status": "pending",
     "results": {},
     "createdAt": "2026-12-22T16:40:13.269Z",
-    "approved": true,
+    "approved": false,
     "factCheckStatus": "pending",
     "reviewedBy": null,
     "reviewedAt": null,
@@ -87711,7 +87711,17 @@
       "checkedAt": "2026-12-22T16:40:10.566Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-ganghwa-island-day-trip-from-seoul-bus-3000-from-sinchon-the-bugeun-ri-dolmen-the-old-town-and-the-peace-observatory.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-ganghwa-island-day-trip-from-seoul-bus-3000-from-sinchon-the-bugeun-ri-dolmen-the-old-town-and-the-peace-observatory.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "editorialCorrection": {
+      "checkedAtKST": "2026-12-23T14:05:00+09:00",
+      "previousText": "Should I catch the 3000 bus at Sinchon Station or at Hongik University Station when heading to Ganghwa Island?\n\nBoard at Hongik University (홍대입구역) – it’s the second stop, so you skip the backtrack to Sinchon.\n\nThe bus then runs through Gimpo and crosses onto Ganghwa by road, no ferry needed. Make sure the bus display reads '3000' and that you’re at the correct stop; missing it means waiting for the next hour. Which stop did you start from for Ganghwa? Open the Land in Korea link in our profile for more.\n\n🇯🇵 3000バスを捕まえるには、弘大駅か広喜大駅からどうするか？\n\n🇨🇳 是否在弘大站还是广喜大站乘坐3000路公交车前往江华岛？\n\n🇹🇼 是否在弘大站或廣喜大站乘坐3000號公車前往江華島？",
+      "reason": "Correct translated station names and remove unsupported one-hour headway claim; retain existing queue and require quality/media verification before release.",
+      "sources": [
+        "https://www.ganghwa.go.kr/main/ganghwa/office/location.jsp",
+        "https://www.ganghwa.go.kr/main/part/traffic/guide.jsp"
+      ],
+      "reviewPending": true
+    }
   },
   {
     "id": "11b57b13-27cc-42ae-9569-018ccff7d875",
