@@ -86,6 +86,22 @@ if token:
         result["draftCovers"].append({"path":p,"fields":[x for x in front.splitlines() if re.match(r"^(title|date|image|cover|status|review|publish)",x)],"last_commit_id":obj["data"]["last_commit_id"]})
 
 
+
+# Inspect the deployed cover contract without changing drafts or publishing.
+if token:
+    result["coverAutomationTree"]=read_list("/repository/tree?path=automation&recursive=true&per_page=100",["path","type"])
+    result["coverContract"]={}
+    paths=["automation/build.py","automation/publish_queue.py"]+[x["path"] for x in result["coverAutomationTree"].get("items",[]) if x.get("type")=="blob" and re.search(r"cover",x["path"],re.I) and x["path"].endswith(".py")]
+    for path in dict.fromkeys(paths):
+        obj=get("/repository/files/"+urllib.parse.quote(path,safe="")+"?ref=main")
+        if not obj["ok"]:continue
+        source=base64.b64decode(obj["data"]["content"]).decode()
+        lines=source.splitlines();indexes=set()
+        for i,line in enumerate(lines):
+            if re.search(r"image_alt|image_caption|image_credit|image_source|image_license|cover unavailable|prepare_draft|photo_review|cover_ready",line,re.I):
+                indexes.update(range(max(0,i-4),min(len(lines),i+7)))
+        result["coverContract"][path]={"last_commit_id":obj["data"]["last_commit_id"],"lines":[str(i+1)+": "+lines[i] for i in sorted(indexes) if not re.search(r"password|secret|authorization|PRIVATE-TOKEN|export ",lines[i],re.I)]}
+
 # Public verification is independent of GitLab authentication and never sends its token.
 from concurrent.futures import ThreadPoolExecutor
 from html.parser import HTMLParser
