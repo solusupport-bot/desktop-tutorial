@@ -87753,7 +87753,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-23T05:23:29.741Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T02:11:29.473Z",
     "approved": true,
@@ -87773,7 +87773,8 @@
       "checkedAt": "2026-12-23T02:11:11.775Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51265357569/1"
   },
   {
     "id": "cc77dd78-6421-4cb1-88d3-d81086b9f65b",
@@ -87786,7 +87787,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-23T05:50:11.064Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T02:11:29.531Z",
     "approved": true,
@@ -87806,7 +87807,8 @@
       "checkedAt": "2026-12-23T02:11:11.775Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51265357569/1"
   },
   {
     "id": "d3010301-225b-45f1-9e0a-3d2493f4a7c7",
@@ -88118,7 +88120,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-23T06:01:44.632Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T02:14:35.537Z",
     "approved": true,
@@ -88138,6 +88140,7 @@
       "checkedAt": "2026-12-23T02:14:24.456Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51265357569/1"
   }
 ]
