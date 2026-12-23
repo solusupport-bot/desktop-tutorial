@@ -1,0 +1,46 @@
+name: Land in Korea 2026-12-23 recovery preflight
+on:
+  push:
+    paths:
+      - .github/workflows/recover-preflight-20261223.yml
+permissions:
+  contents: read
+jobs:
+  prepare-existing-draft-covers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m pip install --quiet Pillow
+      - name: Prepare only the two existing draft covers without publishing
+        env:
+          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
+        run: python3 scripts/prepare-draft-covers-20261223.py
+  review-corrected-existing-caption:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: git pull --ff-only origin main
+      - name: Reuse existing quality gates; never send
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: node scripts/review-ganghwa-correction-20261223.js
+      - name: Preserve actual review result in the existing queue
+        run: |
+          if git diff --quiet -- data/queue.json; then
+            exit 0
+          fi
+          git config user.name "sns-automation-bot"
+          git config user.email "actions@github.com"
+          git add data/queue.json
+          git commit -m "chore: record real review of corrected Ganghwa caption; retain media hold"
+          git push origin HEAD:main
