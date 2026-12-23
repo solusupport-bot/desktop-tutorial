@@ -88204,7 +88204,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-23T06:26:35.882Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T06:26:36.425Z",
     "approved": true,
@@ -88224,6 +88224,7 @@
       "checkedAt": "2026-12-23T06:26:34.087Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seoul-botanic-park-in-magok-winter-greenhouse-hours-and-two-subway-approaches.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-botanic-park-in-magok-winter-greenhouse-hours-and-two-subway-approaches.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51280423407/1"
   }
 ]
