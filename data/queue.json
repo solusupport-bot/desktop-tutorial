@@ -88420,5 +88420,38 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-23T15:26:55.668Z",
     "blogUrl": "https://landinkorea.com/posts/korea-korean-folk-village-in-yongin-the-bus-from-gangnam-why-hours-and-prices-disagree-and-how-to-check-before-you-go.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "de4c0855-6105-42c0-a0b9-d6fff1352403",
+    "text": "Don’t hop on the train to Korean Folk Village right before a performance.\n\nTake the Suin‑Bundang Line to Sanggal Station, exit 3, then catch bus 37 or 10‑5 – it gives you a reliable route. Save this for your trip.\n\nBus 37 runs every 10‑15 minutes, while 10‑5 is a bit less frequent but still reaches the village. If your train arrives just minutes before the show, you’ll likely miss the start – always allow at least 30 minutes extra. How do you plan your arrival to avoid missing a Folk Village show? Open the Land in Korea link in the profile.\n\n🇯🇵 Suin- Bundang Line の電車に乗って、Sanggal Station からバス 37 または 10-5 に乗って Korean Folk Village に行くことをお勧めします。\n\n🇨🇳 建议乘坐 Suin- Bundang Line 的电车，到达 Sanggal Station 后乘坐公交 37 或 10-5 到达韩国民俗村。\n\n🇹🇼 建議乘坐 Suin- Bundang Line 的電車，到達 Sanggal Station 後乘坐公交 37 或 10-5 到達韓國民俗村。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798042802429-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798042802429-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-23T23:48:36.780Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-23T16:20:04.051Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/36153261/pexels-photo-36153261.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean Folk Village in Yongin: the bus from Gangnam, why hours and prices disagree, and how to check before you go",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션이 한국민속촌 방문 시 버스 이용 방법을 적절히 안내하며 주제와 관련돼 있고 문장도 자연스럽고 사실성에 문제 없어 통과합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-23T16:19:55.450Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-folk-village-in-yongin-the-bus-from-gangnam-why-hours-and-prices-disagree-and-how-to-check-before-you-go.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
