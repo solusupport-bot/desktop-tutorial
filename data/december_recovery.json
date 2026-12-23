@@ -516,7 +516,7 @@
       "reason": "cut rejected"
     }
   },
-  "cursor": 6250,
+  "cursor": 6295,
   "unfilled": {
     "threads": 0,
     "bluesky": 0,
@@ -525,7 +525,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-23T18:25:02.802Z",
+  "updatedAt": "2026-12-23T19:58:14.295Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -680,6 +680,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 476,
+  "nextVideoSearch": 479,
   "nextPhotoSearch": 614
 }
