@@ -56,7 +56,7 @@ if token:
         for line in trace.splitlines():
             line=re.sub(r"\\x1b\\[[0-9;]*m","",line)
             if re.search(r"token|password|secret|authorization|PRIVATE-TOKEN|export |curl |CLOUDFLARE_|access.key",line,re.I):continue
-            if re.search(r"skip|publish|draft|held|hold|quality|quota|limit|error|exception|validation|검수|발행|보류|검증",line,re.I):
+            if re.search(r"skip|publish|draft|held|hold|quality|quota|limit|error|exception|validation|검수|발행|보류|검증|sha256|mismatch|cover|image|photo|license|missing|caption",line,re.I):
                 rows.append(line[:400])
         return rows[-60:]
     result["latestJobReasons"]=[]
