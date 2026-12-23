@@ -3863,6 +3863,25 @@
           "The Seoul Royal Guard program lists two regular changes at Daehanmun, from 11 to 11:30 am and from 2 to 2:30 pm, with Mondays off – the verified schedule only specifies start times at 11:00 and 14:00, not 30‑minute durations."
         ],
         "at": "2026-12-22T16:09:47.385Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "76ec6e587c38fb875f128ed2726921e77e092477080286226d69af28fe2bfbad",
+        "pass": false,
+        "issues": [
+          "The post states 'Standard individual adult admission is 1,000 won', but the verified source (https://royal.khs.go.kr/ROYAL/contents/R702000000.do?grpCode=dsg) lists the standard admission for adults as 3,000 won (1,000 won is often the price for children, youth, or seniors, or a discounted rate, not the standard adult price).",
+          "The post states 'The museum lists its English sessions at 11:50 am and 2:50 pm', but the verified source (https://royal.khs.go.kr/ROYAL/contents/R706040000.do) confirms the times are 11:50 and 14:50. There is no mention of a '2:50 pm' session in the provided facts, making this specific time likely incorrect or unsupported."
+        ],
+        "at": "2026-12-23T02:14:37.903Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "76ec6e587c38fb875f128ed2726921e77e092477080286226d69af28fe2bfbad",
+        "pass": false,
+        "issues": [
+          "Standard individual adult admission is 1,000 won – likely inaccurate; Deoksugung Palace admission is generally free, with only museum fees charged."
+        ],
+        "at": "2026-12-23T02:14:49.570Z"
       }
     ],
     "editorialEvidence": [
@@ -3986,6 +4005,23 @@
           "Duplicates existing post 'Seoul Day Trips by Regular Train and Subway Instead of KTX' which covers the same subject (day trips to the Han River/Yangpyeong area) from the angle of using regular trains/subways instead of expensive options, specific stations, and logistics."
         ],
         "at": "2026-12-22T16:09:47.959Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "95a8041a89e620203816feeeb42c603ed33e38bd3a4343f9c34f8e08ada7fd7c",
+        "pass": false,
+        "issues": [
+          "States 'Two adults still pay 14,000 won at the gate,' which contradicts the verified fact that the 7,000 won admission includes a 2,000 won voucher, implying a net payment of 5,000 won per adult (10,000 total) or a confusing distinction between face value and out-of-pocket cost that is not clearly explained for a tourist transaction.",
+          "States 'The English and Korean calendars differ on the seasonal boundaries,' which is an unsupported and likely incorrect factual claim regarding the provided sources; the verified facts specify the closure period, and the discrepancy mentioned is not established in the verified data."
+        ],
+        "at": "2026-12-23T02:16:31.899Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "95a8041a89e620203816feeeb42c603ed33e38bd3a4343f9c34f8e08ada7fd7c",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-23T02:17:46.231Z"
       }
     ],
     "editorialEvidence": [
@@ -4120,6 +4156,15 @@
           "Unverified operational details: Claims such as 'On-site ticket sales finish one hour before closing' and 'rides begin... half-hour interval after opening' are specific rules not present in the verified source facts and are prone to change, posing a risk of inaccuracy."
         ],
         "at": "2026-12-22T16:11:42.904Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "9b0721a5781747c6a82eec0a06cb4df083dea4dc57b41006f38f532811aa09b7",
+        "pass": false,
+        "issues": [
+          "Inaccurate fact: The post claims the foreign visitor concession is '3,000 won less per adult' compared to the weekend full-day price, which is mathematically incorrect (39,000 - 22,000 = 17,000 difference). The statement implies a direct 3,000 discount off the standard adult rate, confuses the comparison baseline, and ignores that the 22,000 rate likely applies to the standard ticket type, making the specific savings claim misleading and wrong."
+        ],
+        "at": "2026-12-23T02:17:48.478Z"
       }
     ],
     "editorialEvidence": [
@@ -4291,6 +4336,15 @@
           "The post states: \"From Daejeon Station, the first stop toward Banseok is Jungangno,\" which is inaccurate; the first stop toward Banseok is Seodaejeon, not Jungangno."
         ],
         "at": "2026-12-22T16:11:49.127Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "14526f6dd02b5848a8bf31edb2b9c3d7418edcfc60b398509dc48065004676b9",
+        "pass": false,
+        "issues": [
+          "States a specific route instruction that is likely wrong: 'From Jungangno (중앙로), board toward Banseok (반석) and get off at Yuseong Oncheon'. On Daejeon Metro Line 1, to reach Yuseongseong (유성, the nearest station to the foot spa district/Yuseong Oncheon travel hub) from Jungangno, one must travel west toward **Ojeong** (or **Seodaejeon**), not Banseok. Banseok is a terminus on the east/northeast side. Traveling toward Banseok would take the reader in the wrong direction."
+        ],
+        "at": "2026-12-23T02:19:14.857Z"
       }
     ],
     "editorialEvidence": [
@@ -4386,6 +4440,22 @@
           "Criterion 3 (Generic Filler/Vague Advice): The section 'Pick a building before you pick a gate' gives vague advice like 'Start at The Step... Buildings A and B are useful starting points' which is true but lacks the specific Korea-centric substance required for a 'land' blog (e.g., specific hours of The Step, or what exactly is in Building A vs B for a tourist). It feels like generic museum advice."
         ],
         "at": "2026-12-22T16:12:38.537Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "5d0e8573e79161a42d2f0b4d48758e81a0c8449063f45fc403d86723ccda9aa2",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-23T02:20:33.730Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "5d0e8573e79161a42d2f0b4d48758e81a0c8449063f45fc403d86723ccda9aa2",
+        "pass": false,
+        "issues": [
+          "Q: What if I am coming from Geumchon instead of Seoul?\nA: The village guide lists bus 900 from Geumchon Station. (No verified source; likely inaccurate or unverified bus number)"
+        ],
+        "at": "2026-12-23T02:20:35.025Z"
       }
     ],
     "editorialEvidence": [
