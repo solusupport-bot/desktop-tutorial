@@ -81814,7 +81814,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-16T06:28:50.658Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-15T16:56:54.933Z",
     "approved": true,
@@ -81839,7 +81839,8 @@
       "previousHold": {
         "reason": "Remove unverified medical triage and walk-in promises. Review replacement and media before release."
       }
-    }
+    },
+    "claimRun": "51207673603/1"
   },
   {
     "id": "a3efa2fd-9a0f-4d5c-8e6d-c25625af8e30",
@@ -87274,7 +87275,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-23T00:15:33.807Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-22T03:39:49.455Z",
     "approved": true,
@@ -87294,7 +87295,8 @@
       "checkedAt": "2026-12-22T03:39:41.541Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "97cba704-a05d-4d73-920a-bb27144c2ed4",
