@@ -87833,8 +87833,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-23T07:54:05.124Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836779770372030464",
+        "url": "https://landinkorea.tumblr.com/post/836779770372030464"
+      }
+    },
     "createdAt": "2026-12-23T02:11:29.577Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -87854,7 +87859,8 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51289267423/1"
+    "claimRun": "51289267423/1",
+    "processedAt": "2026-12-23T08:42:55.805Z"
   },
   {
     "id": "ad235881-8353-4d07-859f-6b9e48949f05",
