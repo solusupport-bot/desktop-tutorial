@@ -87689,7 +87689,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-23T03:58:40.605Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-22T16:40:13.269Z",
     "approved": true,
@@ -87746,7 +87746,8 @@
         ]
       },
       "resolution": "Text only with the Ganghwa guide. Unverified pavilion omitted. Keep live link, duplicate and delivery checks."
-    }
+    },
+    "claimRun": "51368036796/3"
   },
   {
     "id": "11b57b13-27cc-42ae-9569-018ccff7d875",
@@ -87919,7 +87920,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-23T15:48:39.658Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T02:12:06.298Z",
     "approved": true,
@@ -87939,7 +87940,8 @@
       "checkedAt": "2026-12-23T02:11:58.066Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51368036796/3"
   },
   {
     "id": "1092b380-06a2-4470-8f7c-cb7ea4acf38a",
