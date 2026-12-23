@@ -117,7 +117,7 @@ for page in [guides]+posts:
     if not parsed.images or any(not src for src in parsed.images):missing.append(page["url"])
     for src in parsed.images:
         if src:images.add(urljoin(page["url"],src))
-    for date in re.findall(r'"datePublished"\\s*:\\s*"([^"]+)',page.get("html","")):dates[date[:10]]=dates.get(date[:10],0)+1
+    for date in re.findall(r'"datePublished"\s*:\s*"([^"]+)',page.get("html","")):dates[date[:10]]=dates.get(date[:10],0)+1
 with ThreadPoolExecutor(max_workers=12) as pool:image_reads=list(pool.map(public_get,sorted(images)))
 result["publicAudit"]={"guidesStatus":guides.get("status"),"posts":len(posts),"publicDateMetadata":dates,"postFailures":[{k:v for k,v in p.items() if k!="html"} for p in posts if p.get("status")!=200],"missingImagePages":missing,"uniqueImages":len(images),"imageFailures":[{k:v for k,v in p.items() if k!="html"} for p in image_reads if p.get("status")!=200],"completedAtUTC":__import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat()}
 print(json.dumps(result,ensure_ascii=False))
