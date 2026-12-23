@@ -88160,5 +88160,37 @@
     "blogUrl": "https://landinkorea.com/posts/korea-suwon-hwaseong-fortress.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "51265357569/1",
     "processedAt": "2026-12-23T06:25:07.770Z"
+  },
+  {
+    "id": "db757681-8eab-4ed8-ad64-92ace9911ea2",
+    "text": "Weekend child ticket at Korean Folk Village costs ₩32,000, but the same ticket on a weekday is only ₩30,000 – which day should you choose?\nKnowing the price split helps you plan a budget‑friendly family day.\nThe regular weekend full‑day price is ₩39,000 for adults and ₩32,000 for children (ages 36 months to elementary). On weekdays, children pay ₩30,000 while younger kids under 36 months enter free with proof of age. So if you’re traveling with a child, visiting on a weekday saves ₩2,000 on the ticket.\nWhat day will you pick for your Korean Folk Village adventure? Save this tip for your trip!\n\n📖 Profile link → Find a guide → search “Korean Folk Village in”.\n\n🎬 Video source: Pixabay\n\n#KoreaTravel #VisitKorea #SeoulTrip #KoreanFolkVillage #FolkVillage\n\n🎵 \"Anima Pop - Save Me\" by Vienna In Love is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/.\n\n🇯🇵 週末の韓国民俗村チケットは ₩32,000 ですが、同じチケットは平日は ₩30,000 だけ – どの日を選ぶべきですか?\n\n🇨🇳 韩国民俗村周末儿童票价为 ₩32,000，但同一票价在周日仅为 ₩30,000 – 选择哪一天?\n\n🇹🇼 韓國民俗村週末兒童票價為 ₩32,000，但同一票價在星期日僅為 ₩30,000 – 選擇哪一天?",
+    "imageUrl": null,
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1798007161263-instagram.mp4",
+    "platforms": [
+      "instagram"
+    ],
+    "scheduledAt": "2026-12-23T06:26:02.249Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-23T06:26:03.205Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": "https://cdn.pixabay.com/video/2018/07/05/17082-278405132_large.mp4",
+    "videoAttribution": "Pixabay",
+    "topic": "Korean Folk Village in Yongin: the bus from Gangnam, why hours and prices disagree, and how to check before you go",
+    "qualityGate": {
+      "pass": false,
+      "reason": "원본 자료에 없는 금액: instagram: ₩2,000",
+      "model": "rule",
+      "failedPlatforms": [
+        "instagram"
+      ],
+      "checkedAt": "2026-12-23T06:25:50.664Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-23T06:26:03.179Z"
   }
 ]
