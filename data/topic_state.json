@@ -1,5 +1,5 @@
 {
-  "lastIndex": 0,
+  "lastIndex": 8,
   "history": [
     {
       "index": 3,
@@ -690,6 +690,24 @@
       "topic": "Seoul Botanic Park in Magok: winter greenhouse hours and two subway approaches",
       "at": "2026-12-23T06:26:26.408Z",
       "source": "threads-fill"
+    },
+    {
+      "index": 0,
+      "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+      "at": "2026-12-23T06:26:38.498Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 7,
+      "topic": "Gwangmyeong Cave near Seoul: the Monday closure, ticket prices, the cool 12 degree temperature, and the bus from the station",
+      "at": "2026-12-23T06:27:47.041Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 8,
+      "topic": "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
+      "at": "2026-12-23T06:27:49.329Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -3342,7 +3360,10 @@
     "https://cdn.pixabay.com/video/2024/07/31/224059_large.mp4",
     "https://cdn.pixabay.com/video/2020/07/02/43617-436237616_large.mp4",
     "https://cdn.pixabay.com/video/2018/07/05/17082-278405132_large.mp4",
-    "https://cdn.pixabay.com/video/2020/06/06/41290-431511244_large.mp4"
+    "https://cdn.pixabay.com/video/2020/06/06/41290-431511244_large.mp4",
+    "https://cdn.pixabay.com/video/2026/10/27/385477_large.mp4",
+    "https://cdn.pixabay.com/video/2026/07/03/362024_large.mp4",
+    "https://cdn.pixabay.com/video/2025/09/30/307145_large.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -3593,6 +3614,7 @@
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=38831&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=431036&format=mp32",
+    "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32",
     "https://prod-1.storage.jamendo.com/?trackid=665882&format=mp32"
   ],
