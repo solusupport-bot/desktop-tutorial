@@ -88371,7 +88371,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-23T18:30:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T15:25:40.105Z",
     "approved": true,
@@ -88391,7 +88391,8 @@
       "checkedAt": "2026-12-23T15:25:37.744Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51441440682/1"
   },
   {
     "id": "0d031ab7-98cb-4cb0-9072-4ef55805dcb2",
