@@ -87683,10 +87683,8 @@
   {
     "id": "5e631d93-a559-425f-8474-0608471c9366",
     "text": "Should I board Bus 3000 at Sinchon or Hongik University for Ganghwa Island?\n\nBoth are listed by Ganghwa County, with Sinchon before Hongik University. Staying near Hongdae? Join at 홍대입구역 instead of going back to Sinchon.\n\nCheck 강화터미널 on the bus display and the live arrivals at your exact stop. Save the return timetable before exploring the island.\n\n🇯🇵 江華島へ向かう3000番バスは、新村駅（신촌역）と弘大入口駅（홍대입구역）の両方から乗れます。弘大周辺に滞在するなら弘大入口駅が便利です。乗り場と「강화터미널」行きを確認し、帰りの時刻表も保存しましょう。\n\n🇨🇳 前往江华岛的3000路公交车在新村站（신촌역）和弘大入口站（홍대입구역）均设站。住在弘大附近，可从弘大入口站上车，无需返回新村。核对具体站点和「강화터미널」方向，并保存返程时刻表。\n\n🇹🇼 前往江華島的3000號公車在新村站（신촌역）和弘大入口站（홍대입구역）均設站。住在弘大附近，可從弘大入口站上車，無需返回新村。核對具體站點和「강화터미널」方向，並儲存回程時刻表。",
-    "imageUrl": "https://landinkorea.com/sns-media/images/1797957611417-v0-0.jpg",
-    "imageUrls": [
-      "https://landinkorea.com/sns-media/images/1797957611417-v0-0.jpg"
-    ],
+    "imageUrl": null,
+    "imageUrls": [],
     "platforms": [
       "threads"
     ],
@@ -87694,13 +87692,11 @@
     "status": "pending",
     "results": {},
     "createdAt": "2026-12-22T16:40:13.269Z",
-    "approved": false,
+    "approved": true,
     "factCheckStatus": "pending",
-    "reviewedBy": null,
-    "reviewedAt": null,
-    "sourceImageUrls": [
-      "https://images.pexels.com/photos/36679862/pexels-photo-36679862.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
-    ],
+    "reviewedBy": "Codex",
+    "reviewedAt": "2026-12-23T15:52:50.000Z",
+    "sourceImageUrls": [],
     "sourceVideoUrl": null,
     "videoAttribution": null,
     "topic": "Ganghwa Island day trip from Seoul: Bus 3000 from Sinchon, the Bugeun-ri dolmen, the old town, and the Peace Observatory",
@@ -87720,7 +87716,7 @@
         "https://www.ganghwa.go.kr/main/ganghwa/office/location.jsp",
         "https://www.ganghwa.go.kr/main/part/traffic/guide.jsp"
       ],
-      "reviewPending": true,
+      "reviewPending": false,
       "qualityReview": {
         "quality": {
           "pass": true,
@@ -87739,7 +87735,17 @@
         "checkedAt": "2026-12-23T05:09:21.215Z",
         "textHash": "34989a7ff08454cee0fb6ba2935d48b5472e0e48a67086e302cd7d8e679ae76a"
       },
-      "mediaHold": "Existing Pexels pavilion photo loaded, but its specific Ganghwa location and source metadata are not verified."
+      "excludedMedia": {
+        "reason": "Existing Pexels pavilion photo loaded, but its specific Ganghwa location and source metadata are not verified.",
+        "imageUrl": "https://landinkorea.com/sns-media/images/1797957611417-v0-0.jpg",
+        "imageUrls": [
+          "https://landinkorea.com/sns-media/images/1797957611417-v0-0.jpg"
+        ],
+        "sourceImageUrls": [
+          "https://images.pexels.com/photos/36679862/pexels-photo-36679862.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+        ]
+      },
+      "resolution": "Text only with the Ganghwa guide. Unverified pavilion omitted. Keep live link, duplicate and delivery checks."
     }
   },
   {
