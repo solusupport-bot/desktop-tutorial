@@ -87720,7 +87720,26 @@
         "https://www.ganghwa.go.kr/main/ganghwa/office/location.jsp",
         "https://www.ganghwa.go.kr/main/part/traffic/guide.jsp"
       ],
-      "reviewPending": true
+      "reviewPending": true,
+      "qualityReview": {
+        "quality": {
+          "pass": true,
+          "reason": "캡션이 강화섬 가는 3000번 버스 정보와 탑승 안내를 제공해 주제와 관련성이 충분하고, 문장도 자연스럽고 유용합니다",
+          "model": "groq",
+          "checkedAt": "2026-12-23T05:09:20.325Z"
+        },
+        "hook": {
+          "pass": true,
+          "reason": "후킹-마무리-반응 유도 검사 통과",
+          "failedPlatforms": [],
+          "model": "groq",
+          "pattern": "O",
+          "checkedAt": "2026-12-23T05:09:21.215Z"
+        },
+        "checkedAt": "2026-12-23T05:09:21.215Z",
+        "textHash": "34989a7ff08454cee0fb6ba2935d48b5472e0e48a67086e302cd7d8e679ae76a"
+      },
+      "mediaHold": "Existing Pexels pavilion photo loaded, but its specific Ganghwa location and source metadata are not verified."
     }
   },
   {
