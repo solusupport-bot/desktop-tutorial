@@ -86245,8 +86245,30 @@
       "threads"
     ],
     "scheduledAt": "2026-12-20T04:55:41.366Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18022766159971488",
+        "linkReplyId": "18026762465952504",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18112722173194215"
+          },
+          {
+            "part": 3,
+            "id": "17878197936601725"
+          },
+          {
+            "part": 4,
+            "id": "18019188869761424"
+          }
+        ],
+        "expectedReplies": 3,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-20T04:55:42.788Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -86273,7 +86295,8 @@
         "observedAtKST": "2026-12-20T20:05:00+09:00"
       }
     },
-    "claimRun": "51237206211/1"
+    "claimRun": "51237206211/1",
+    "processedAt": "2026-12-23T03:33:42.052Z"
   },
   {
     "id": "511ac961-ed55-47fd-a75c-bc1d5c82da7f",
