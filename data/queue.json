@@ -87689,8 +87689,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-23T03:58:40.605Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18382576807214147",
+        "linkReplyId": "18223430809357878",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18034175195874769"
+          },
+          {
+            "part": 3,
+            "id": "18215784598374814"
+          },
+          {
+            "part": 4,
+            "id": "18201098059398429"
+          },
+          {
+            "part": 5,
+            "id": "18083562950759812"
+          },
+          {
+            "part": 6,
+            "id": "18177016840462037"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-ganghwa-island-day-trip-from-seoul-bus-3000-from-sinchon-the-bugeun-ri-dolmen-the-old-town-and-the-peace-observatory.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-22T16:40:13.269Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -87747,7 +87777,8 @@
       },
       "resolution": "Text only with the Ganghwa guide. Unverified pavilion omitted. Keep live link, duplicate and delivery checks."
     },
-    "claimRun": "51368036796/3"
+    "claimRun": "51368036796/3",
+    "processedAt": "2026-12-23T16:18:36.780Z"
   },
   {
     "id": "11b57b13-27cc-42ae-9569-018ccff7d875",
@@ -87920,8 +87951,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-23T15:48:39.658Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117836435353782196",
+        "url": "https://mastodon.social/@landinkorea/117836435353782196"
+      }
+    },
     "createdAt": "2026-12-23T02:12:06.298Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -87941,7 +87977,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51368036796/3"
+    "claimRun": "51368036796/3",
+    "processedAt": "2026-12-23T15:55:24.943Z"
   },
   {
     "id": "1092b380-06a2-4470-8f7c-cb7ea4acf38a",
