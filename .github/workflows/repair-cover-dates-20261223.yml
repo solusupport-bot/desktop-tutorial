@@ -26,6 +26,8 @@ jobs:
           assert len(targets)==2
           changed=False
           for slug,entry in targets.items():
+           caption={"dumulmeori-2019":"Dumulmeori riverside, photographed 11 November 2019 by Foxy1219. Display copies resized; card thumbnails may be cropped.","heyri-studio-2010":"Art-Service Studio in Heyri, photographed 12 September 2010 by Seongbin Im. Display copies resized; card thumbnails may be cropped."}[entry["key"]]
+           if "cover_caption" not in entry:entry["cover_caption"]=caption;changed=True
            expected={"dumulmeori-2019":"2019-11-11","heyri-studio-2010":"2010-09-12"}[entry["key"]]
            assert entry["capture_date"]==expected
            if "date_taken" in entry:assert entry["date_taken"]==expected
