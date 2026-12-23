@@ -81814,8 +81814,26 @@
       "threads"
     ],
     "scheduledAt": "2026-12-16T06:28:50.658Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18022118399987076",
+        "linkReplyId": "18158532385537093",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "17957221692050134"
+          },
+          {
+            "part": 3,
+            "id": "18138214024687789"
+          }
+        ],
+        "expectedReplies": 2,
+        "openingVariant": "situation_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-hospital-vs-clinic-vs-pharmacy-in-korea-where-to-actually-go-when-you-get-sick.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=situation_v1"
+      }
+    },
     "createdAt": "2026-12-15T16:56:54.933Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -81840,7 +81858,8 @@
         "reason": "Remove unverified medical triage and walk-in promises. Review replacement and media before release."
       }
     },
-    "claimRun": "51207673603/1"
+    "claimRun": "51207673603/1",
+    "processedAt": "2026-12-23T00:29:06.678Z"
   },
   {
     "id": "a3efa2fd-9a0f-4d5c-8e6d-c25625af8e30",
