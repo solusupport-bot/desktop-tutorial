@@ -88304,5 +88304,76 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-dumulmeori-and-semiwon-in-yangpyeong-yangsu-station-exit-1-the-free-riverside-and-the-garden-fees-that-sources-disagree-on.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "00eb09f6-7d9e-438b-b9a9-3a0799a5e28c",
+    "text": "Take bus 2200 at Hapjeong and risk being late for your Heyri workshop.\n\nIt’s about a 50‑minute ride, plus extra time for the walk from the stop or morning traffic.\n\nBoard either outside Exit 1 at Hapjeong Station or Exit 1 at Hongik University Station. Both stops are closed on Mondays, so choose another day or add a buffer if you have a reservation. What timing surprise have you faced in Korea? Open the Land in Korea link in our profile for more.\n\n🇯🇵 ハプジョンでバス2200に乗ると、ヘイリワークショップに遅れてしまうかもしれない。\n\n🇨🇳 在韩国乘2200路线公交车去Heyri工作室，可能会迟到。\n\n🇹🇼 在韓國乘2200路線公交車去Heyri工作室，可能會遲到。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798039538658-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798039538658-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-23T18:30:00.000Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-23T15:25:40.105Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/23106808/pexels-photo-23106808.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Heyri Art Village and Paju Book City from Seoul: bus 2200 from Hapjeong, Monday closures, and how to plan the day",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 버스 정보와 월요일 폐쇄 등 내용이 포함되어 있어 적합합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-23T15:25:37.744Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "0d031ab7-98cb-4cb0-9072-4ef55805dcb2",
+    "text": "Weekend tickets at Korean Folk Village are ₩39,000 for adults, but children pay only ₩32,000.\n\nOn weekdays, the child price drops to ₩30,000, and kids under 36 months enter free with age proof.\n\nThe adult fare stays unchanged, so families save most by traveling on a weekday with kids. Check the schedule before you go—weekend rates are higher, and the village closes on major holidays. Will you plan your Folk Village visit on a weekday to keep the kids' fee low?\n\n🇯🇵 休日チケットは ₩39,000、子供は ₩32,000 ですが、平日は子供の料金が ₩30,000 になります。\n\n🇨🇳 周末票价为 ₩39,000，儿童票价为 ₩32,000，但周日票价为 ₩30,000，36个月以下的儿童免票需要提供年龄证明。\n\n🇹🇼 周末票價為 ₩39,000，兒童票價為 ₩32,000，但平日票價為 ₩30,000，三十六個月以下的兒童免票需要提供年齡證明。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798039614110-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798039614110-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-23T21:00:00.000Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-23T15:26:55.696Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/11774465/pexels-photo-11774465.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Korean Folk Village in Yongin: the bus from Gangnam, why hours and prices disagree, and how to check before you go",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: threads: hook failed because the first line does not make a specific promise or name a specific confusion/mistake, it only states a price (\"Weekend tickets at Korean Folk Village are ₩39,000 for adults, but children pay only ₩32,000.\")",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "model": "groq",
+      "pattern": "B",
+      "checkedAt": "2026-12-23T15:26:54.110Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-23T15:26:55.668Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-korean-folk-village-in-yongin-the-bus-from-gangnam-why-hours-and-prices-disagree-and-how-to-check-before-you-go.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
