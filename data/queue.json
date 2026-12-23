@@ -88192,5 +88192,38 @@
     },
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-23T06:26:03.179Z"
+  },
+  {
+    "id": "9dd8d075-edd1-4dfa-b207-caa62b10d486",
+    "text": "Arriving at Magongnaru Station for Seoul Botanic Park and wondering which exit leads to the lake garden.\n\nTake Exit 3 or 4; both bring you straight to the Forest Field (열린숲) and the Lake Garden signs.\n\nIf you rode the Airport Railroad, Magongnaru is the most convenient stop versus other lines. Avoid Exit 1‑2—they head to different areas; stick to 3 or 4 for the park. Which exit did you find most convenient at Magongnaru? Open the Land in Korea link in our profile for more.\n\n🇯🇵 Magongnaru駅で湖の庭園に行くためにどの出口が便利か？\n\n🇨🇳 在 Magongnaru站出站去 Seoul Botanic Park 时，哪个出口最方便？\n\n🇹🇼 在 Magongnaru 車站下車去 서울植物園 時，哪個出口最方便？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798007194828-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798007194828-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-23T06:26:35.882Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-23T06:26:36.425Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/31603126/pexels-photo-31603126.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seoul Botanic Park in Magok: winter greenhouse hours and two subway approaches",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 유용한 정보를 제공한다.",
+      "model": "groq",
+      "checkedAt": "2026-12-23T06:26:34.087Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-botanic-park-in-magok-winter-greenhouse-hours-and-two-subway-approaches.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
