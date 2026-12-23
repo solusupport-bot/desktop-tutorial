@@ -4165,6 +4165,13 @@
           "Inaccurate fact: The post claims the foreign visitor concession is '3,000 won less per adult' compared to the weekend full-day price, which is mathematically incorrect (39,000 - 22,000 = 17,000 difference). The statement implies a direct 3,000 discount off the standard adult rate, confuses the comparison baseline, and ignores that the 22,000 rate likely applies to the standard ticket type, making the specific savings claim misleading and wrong."
         ],
         "at": "2026-12-23T02:17:48.478Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "9b0721a5781747c6a82eec0a06cb4df083dea4dc57b41006f38f532811aa09b7",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-23T05:54:01.676Z"
       }
     ],
     "editorialEvidence": [
@@ -4675,6 +4682,15 @@
           "The post says: \"If you come on Line 5 or Line 9, look for Olympic Park Station (올림픽공원역) on the other side of the grounds.\" Olympic Park Station is served only by Line 5; Line 9 does not stop there, making this fact incorrect."
         ],
         "at": "2026-12-22T16:16:38.317Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "5aa47b5ad83643e5241fb394c1f68ff79eae1eaec3897b464eedde4f4aa54c1e",
+        "pass": false,
+        "issues": [
+          "The second stop on Seoul Olympic Park’s nine-sight walk is number three – this contradicts the official numbering where the second stop should be #2 (source only provides distances, not numbering, making this claim likely inaccurate)."
+        ],
+        "at": "2026-12-23T05:54:44.718Z"
       }
     ],
     "editorialEvidence": [
