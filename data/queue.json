@@ -86245,7 +86245,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-20T04:55:41.366Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-20T04:55:42.788Z",
     "approved": true,
@@ -86272,7 +86272,8 @@
         "source": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html",
         "observedAtKST": "2026-12-20T20:05:00+09:00"
       }
-    }
+    },
+    "claimRun": "51237206211/1"
   },
   {
     "id": "511ac961-ed55-47fd-a75c-bc1d5c82da7f",
@@ -87362,7 +87363,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-23T02:45:17.230Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-22T03:39:49.558Z",
     "approved": true,
@@ -87382,7 +87383,8 @@
       "checkedAt": "2026-12-22T03:39:41.541Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "06fb7962-aaf3-4d50-9909-5cc29ffb7191",
