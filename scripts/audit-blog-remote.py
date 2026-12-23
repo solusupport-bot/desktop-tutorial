@@ -53,8 +53,15 @@ if token:
     def safe_reasons(trace):
         if trace is None:return None
         rows=[]
+        error_context=0
         for line in trace.splitlines():
             line=re.sub(r"\\x1b\\[[0-9;]*m","",line)
+            if re.search(r'"errors"\\s*:',line):error_context=16
+            if error_context:
+                error_context-=1
+                if not re.search(r"token|password|secret|authorization|PRIVATE-TOKEN|export |curl |CLOUDFLARE_|access.key",line,re.I):
+                    rows.append(line[:400])
+                continue
             if re.search(r"token|password|secret|authorization|PRIVATE-TOKEN|export |curl |CLOUDFLARE_|access.key",line,re.I):continue
             if re.search(r"skip|publish|draft|held|hold|quality|quota|limit|error|exception|validation|검수|발행|보류|검증|sha256|mismatch|cover|image|photo|license|missing|caption",line,re.I):
                 rows.append(line[:400])
