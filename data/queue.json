@@ -88837,5 +88837,33 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-24T02:32:27.708Z",
     "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "179adef7-f42d-43a5-baa0-6590ff802fcb",
+    "text": "Planning a Daejeon day trip and wondering which Seongsimdang bakery to stop at?\n\nGo to the flagship: 15 Daejong-ro 480beon-gil, Jung-gu (listed as Sungsimdang). Open 8 am–10 pm.\n\nSave the main store in your map app; the English directory uses \"Sungsimdang\" spelling. Visit mid-day to avoid long breakfast lines; opening hours stay the same even on holidays. What Daejeon treat would you try first? Open the Land in Korea link in the profile.\n\n🇯🇵 大田のデイトリップで、ソンシムダン焼き菓子店のどの店舗に行くか迷っていますか? フラッグシップ店は大田区にあるです。15 大田中央大路480番地。8時から10時まで開店。地図アプリで主店を保存しておきましょう。英語の案内では「ソンシムダン」と書いています。昼間に行くと朝食の長い行列を避けることができます。休日でも営業時間は同じです。どんな大田の食べ物を最初に試したいですか?\n\n🇨🇳 在大田市的日游时，想知道哪个松心堂烘焙坊店去一下？旗舰店在大田区。地址是大田中央大路480号。8点到10点营业。将旗舰店保存在你的地图应用中，注意英文导览里写的是“松心堂”。中午去店的话可以避开早餐的长队伍。休息日也一样营业时间。\n\n🇹🇼 在大田市的日遊時，想知道哪個松心堂烘焙坊店去一下？旗艦店在大田區。地址是大田中央大路480號。8點到10點營業。將旗艦店保存在你的地圖應用中，注意英文導覽里寫的是「松心堂」。中午去店的话可以避开早餐的長隊伍。休息日也一样營業時間。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-24T03:25:42.049Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-24T03:25:43.715Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Daejeon day trip from Seoul: the 50-minute KTX, the Seongsimdang bakery lines, and the free Yuseong hot spring foot spa",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제의 핵심인 성심당 베이커리를 다루고 있어 관련성이 있어 통과",
+      "model": "groq",
+      "checkedAt": "2026-12-24T03:25:41.152Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-daejeon-day-trip-from-seoul-the-50-minute-ktx-the-seongsimdang-bakery-lines-and-the-free-yuseong-hot-spring-foot-spa.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
