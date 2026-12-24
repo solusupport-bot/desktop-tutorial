@@ -155,15 +155,10 @@ jobs:
           const api='https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog/';
           const get=async path=>{const r=await fetch(api+path,{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});if(!r.ok)throw Error(String(r.status));return r.json()};
           (async()=>{
-            for(const j of await get('jobs?per_page=3')){
-              const trace=await fetch(api+'jobs/'+j.id+'/trace',{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});
-              console.log(j.id,(await trace.text()).split('\n').filter(x=>/holding |released |daily ceiling|SKIP |editorial checks|korea-[a-z0-9-]+\.md|draft\(s\)|validation failed|no_new_article|verified_publication|Resuming|drafts? to|queue is|missing|article.*error|photo licence/i.test(x)&&!/(https?:|token|password|secret|authorization|\$ )/i.test(x)).map(x=>x.slice(30,250)).slice(-18).join('\n'))
+            for(const p of ['automation/publish_queue.py','automation/validate.py','automation/run_publication.sh']){
+              const f=await get('repository/files/'+encodeURIComponent(p)+'?ref=main');
+              console.log(p,Buffer.from(f.content,'base64').toString().split('\n').filter(x=>/MAX_PER_DAY|MAX_POSTS_PER_DATE|MAX_PER_RUN|remaining =|daily ceiling|publish_queue.py|already_today|cadence|2026-12-2/.test(x)).join('\n'))
             }
-            for(const j of await get('jobs?per_page=4'))console.log('JOB',j.id,j.status);
-            for(const f of await get('repository/tree?path=content/drafts&per_page=100'))console.log('DRAFT',f.name);
-            const site=await fetch('https://landinkorea.com/sitemap.xml');
-            const map=await site.text();console.log('COUNT',(map.match(/<loc>https:\/\/landinkorea.com\/posts\//g)||[]).length);
-            for(const slug of Object.values(require('./data/topic_blog_links.json')))if(!map.includes('/posts/'+slug+'<')&&!map.includes('/posts/'+slug+'.html<'))console.log('NOT_LISTED',slug);
           })();
           NODE
       - name: Check public pages for newly queued guides
