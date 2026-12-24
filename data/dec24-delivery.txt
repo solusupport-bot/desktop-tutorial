@@ -1,35 +1,50 @@
-DRAFT _pending_review
-DRAFT README.md
-DRAFT korea-daejeon-day-trip-from-seoul-the-50-minute-ktx-the-seongsimdang-bakery-lines-and-the-free-yuseong-hot-spring-foot-spa.md
-DRAFT korea-deoksugung-palace-in-seoul-the-9-pm-closing-the-guard-ceremony-times-the-rank-stones-and-the-seokjojeon-english-tours.md
-DRAFT korea-dumulmeori-and-semiwon-in-yangpyeong-yangsu-station-exit-1-the-free-riverside-and-the-garden-fees-that-sources-disagree-on.md
-DRAFT korea-gongju-day-trip-from-seoul-gongsanseong-fortress-the-muryeong-royal-tomb-area-and-why-winter-closing-time-is-5-pm.md
-DRAFT korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day.md
-DRAFT korea-korean-folk-village-in-yongin-the-bus-from-gangnam-why-hours-and-prices-disagree-and-how-to-check-before-you-go.md
-DRAFT korea-seoul-olympic-park-on-foot-the-40-minute-sculpture-walk-and-the-full-nine-sights-route.md
-PIPE 3242041980 schedule failed https://gitlab.com/land-in-korea/land-in-korea-blog/-/pipelines/3242041980
-PIPE 3241442727 schedule failed https://gitlab.com/land-in-korea/land-in-korea-blog/-/pipelines/3241442727
-PIPE 3240700115 schedule failed https://gitlab.com/land-in-korea/land-in-korea-blog/-/pipelines/3240700115
-PIPE 3239499612 schedule failed https://gitlab.com/land-in-korea/land-in-korea-blog/-/pipelines/3239499612
-PIPE 3238457079 schedule failed https://gitlab.com/land-in-korea/land-in-korea-blog/-/pipelines/3238457079
-PIPE 3238429981 push skipped https://gitlab.com/land-in-korea/land-in-korea-blog/-/pipelines/3238429981
-PIPE 3237522526 schedule failed https://gitlab.com/land-in-korea/land-in-korea-blog/-/pipelines/3237522526
-JOB 19279647151 publish-and-deploy failed
-JOB 19275867553 publish-and-deploy failed
-JOB 19270303190 publish-and-deploy failed
-JOB 19260866965 publish-and-deploy failed
-JOB 19253235211 publish-and-deploy failed
-JOB 19246648380 publish-and-deploy failed
-SCHEDULE 4525847 Blog auto-publish + Cloudflare deploy true
-
-
-
-review-publication:
-    - if: '$CI_PIPELINE_SOURCE == "merge_request_event" && $CI_MERGE_REQUEST_TARGET_BRANCH_NAME == "main"'
-publish-and-deploy:
-    - if: '$CI_PIPELINE_SOURCE == "schedule" && $CI_COMMIT_BRANCH == "main"'
-    - if: '$CI_PIPELINE_SOURCE == "web" && $CI_COMMIT_BRANCH == "main"'
-    - bash automation/run_publication.sh
+JOB 19279647151 failed 200
+2026-12-24T03:09:06.287384Z 01O Output: /builds/land-in-korea/land-in-korea-blog/site
+2026-12-24T03:09:09.677764Z 01O Article body image audit: 132/132
+2026-12-24T03:09:09.677771Z 01O {
+2026-12-24T03:09:09.677772Z 01O   "html_pages": 154,
+2026-12-24T03:09:09.677773Z 01O   "posts": 132,
+2026-12-24T03:09:09.677774Z 01O   "sitemap_urls": 153,
+2026-12-24T03:09:09.677774Z 01O   "rss_items": 132,
+2026-12-24T03:09:09.677775Z 01O   "errors": [
+2026-12-24T03:09:09.677775Z 01O     "...: invalid photo licence",
+2026-12-24T03:09:09.677776Z 01O     "...: capture outside review window"
+2026-12-24T03:09:09.677777Z 01O   ]
+2026-12-24T03:09:09.677777Z 01O }
+2026-12-24T03:09:09.808342Z 00O section_end:1798081749:step_script[0K
+2026-12-24T03:09:09.808878Z 00O+section_start:1798081749:upload_artifacts_on_failure[0K
+2026-12-24T03:09:09.808884Z 00O+[0KUploading artifacts for failed job
+2026-12-24T03:09:10.041882Z 01O Uploading artifacts...
+2026-12-24T03:09:10.088182Z 01E release-report/: found 5 matching artifact files and directories 
+2026-12-24T03:09:10.826796Z 00O section_end:1798081750:upload_artifacts_on_failure[0K
+2026-12-24T03:09:10.827066Z 00O+section_start:1798081750:cleanup_file_variables[0K
+2026-12-24T03:09:10.827071Z 00O+[0KCleaning up project directory and file based variables
+2026-12-24T03:09:11.133497Z 00O section_end:1798081751:cleanup_file_variables[0K
+2026-12-24T03:09:11.193604Z 00O ERROR: Job failed: exit code 1
+JOB 19275867553 failed 200
+2026-12-23T23:08:51.115638Z 01O Article body image audit: 133/133
+2026-12-23T23:08:51.115644Z 01O {
+2026-12-23T23:08:51.115645Z 01O   "html_pages": 155,
+2026-12-23T23:08:51.115645Z 01O   "posts": 133,
+2026-12-23T23:08:51.115646Z 01O   "sitemap_urls": 154,
+2026-12-23T23:08:51.115646Z 01O   "rss_items": 133,
+2026-12-23T23:08:51.115647Z 01O   "errors": [
+2026-12-23T23:08:51.115647Z 01O     "...: capture outside review window",
+2026-12-23T23:08:51.115648Z 01O     "...: invalid photo licence",
+2026-12-23T23:08:51.115649Z 01O     "...: capture outside review window"
+2026-12-23T23:08:51.115650Z 01O   ]
+2026-12-23T23:08:51.115650Z 01O }
+2026-12-23T23:08:51.591395Z 00O section_end:1798067331:step_script[0K
+2026-12-23T23:08:51.592056Z 00O+section_start:1798067331:upload_artifacts_on_failure[0K
+2026-12-23T23:08:51.592063Z 00O+[0KUploading artifacts for failed job
+2026-12-23T23:08:51.843040Z 01O Uploading artifacts...
+2026-12-23T23:08:51.891642Z 01E release-report/: found 5 matching artifact files and directories 
+2026-12-23T23:08:52.669574Z 00O section_end:1798067332:upload_artifacts_on_failure[0K
+2026-12-23T23:08:52.670037Z 00O+section_start:1798067332:cleanup_file_variables[0K
+2026-12-23T23:08:52.670047Z 00O+[0KCleaning up project directory and file based variables
+2026-12-23T23:08:52.993291Z 00O section_end:1798067332:cleanup_file_variables[0K
+2026-12-23T23:08:53.062980Z 00O ERROR: Job failed: exit code 1
+RETRY 201
 LIVE_GUIDE https://landinkorea.com/posts/korea-haedong-yonggungsa-in-busan-the-early-opening-hours-the-108-stairs-and-which-bus-gets-you-to-the-sea-temple.html
 LIVE_GUIDE https://landinkorea.com/posts/korea-first-timer-mistakes-part-2.html
 LIVE_GUIDE https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html
