@@ -155,12 +155,14 @@ jobs:
           const api='https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog/';
           const get=async path=>{const r=await fetch(api+path,{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});if(!r.ok)throw Error(String(r.status));return r.json()};
           (async()=>{
-            for(const f of await get('repository/tree?path=content/drafts/_pending_review&per_page=100').catch(()=>[]))console.log('HELD',f.name);
+            const latest=(await get('jobs?per_page=1'))[0];
+            const trace=await fetch(api+'jobs/'+latest.id+'/trace',{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});
+            console.log((await trace.text()).split('\n').filter(x=>/released korea-|[0-9]+ posts|[0-9]+ files|^.*Verified|.html_pages.|error:|Article body image audit|holding korea-/i.test(x)&&!/(https?:|token|password|secret|authorization|\$ )/i.test(x)).map(x=>x.slice(29,118)).slice(-6).join('\n'));
             for(const j of await get('jobs?per_page=4'))console.log('JOB',j.id,j.status);
             for(const f of await get('repository/tree?path=content/drafts&per_page=100'))console.log('DRAFT',f.name);
             const site=await fetch('https://landinkorea.com/sitemap.xml');
             const map=await site.text();console.log('COUNT',(map.match(/<loc>https:\/\/landinkorea.com\/posts\//g)||[]).length);
-            for(const path of map.match(/posts\/[a-z0-9-]+/g)||[])if(/jjim|bath|skiing|winter-street|bosingak|souvenir|shipping|post-office|k-eta|arrival-card|new-year|street-food/.test(path))console.log('RELATED',path);for(const slug of Object.values(require('./data/topic_blog_links.json')))if(!map.includes('/posts/'+slug+'<')&&!map.includes('/posts/'+slug+'.html<'))console.log('NOT_LISTED',slug);
+            for(const slug of Object.values(require('./data/topic_blog_links.json')))if(!map.includes('/posts/'+slug+'<')&&!map.includes('/posts/'+slug+'.html<'))console.log('NOT_LISTED',slug);
           })();
           NODE
       - name: Check public pages for newly queued guides
@@ -170,12 +172,12 @@ jobs:
           const {checkLiveGuide}=require('./lib/scheduler/guide_destination');
           const axios=require('axios');
           const fs=require('fs');
-          const links=["korea-public-bathhouse-culture-in-korea-beyond-the-jjimjilbang-the-mogyoktang-rules","korea-korean-winter-street-food-bungeoppang-hotteok-and-where-the-stalls-went","korea-skiing-near-seoul-without-a-car-konjiam-elysian-gangchon-and-shuttle-buses","korea-new-year-s-eve-in-korea-the-bosingak-bell-late-subways-and-first-sunrise-spots","korea-shipping-souvenirs-home-from-a-korean-post-office-ems-small-packets-and-sea-mail","korea-k-eta-and-the-e-arrival-card-what-to-submit-before-landing-and-what-the-2026-waiver-means-for-2027-trips"];
+          const links=Object.values(require('./data/topic_blog_links.json')).slice(-12);
           (async()=>{
             for(const slug of links){
               if(!/^[a-z0-9-]+$/.test(slug))continue;
               const url='https://landinkorea.com/posts/'+slug+'.html';
-              const response=await fetch(url);console.log(response.status,response.url,(await response.text()).match(/<title>(.*?)<\/title>/)?.[1]);let ok=false;
+              let ok=false;
               try {ok=await checkLiveGuide(url,(u,opts)=>axios.get(u,opts));}catch{}
               const line=(ok?'LIVE_GUIDE ':'PUBLIC_UNCONFIRMED ')+url;
               console.log(line);
