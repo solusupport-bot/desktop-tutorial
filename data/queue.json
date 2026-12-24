@@ -88111,7 +88111,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-24T04:06:59.998Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T02:12:57.783Z",
     "approved": true,
@@ -88131,7 +88131,8 @@
       "checkedAt": "2026-12-23T02:12:41.477Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51512459241/1"
   },
   {
     "id": "c49b50ce-52ea-45b9-be4e-7342bc109265",
@@ -88492,7 +88493,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-24T04:31:23.911Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-24T02:25:17.421Z",
     "approved": true,
@@ -88510,7 +88511,8 @@
       "checkedAt": "2026-12-24T02:25:10.427Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "5d2702a2-23d8-4509-869b-bc7f14ce5c1f",
@@ -88846,7 +88848,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-24T03:25:42.049Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-24T03:25:43.715Z",
     "approved": true,
@@ -88864,6 +88866,7 @@
       "checkedAt": "2026-12-24T03:25:41.152Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-daejeon-day-trip-from-seoul-the-50-minute-ktx-the-seongsimdang-bakery-lines-and-the-free-yuseong-hot-spring-foot-spa.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-daejeon-day-trip-from-seoul-the-50-minute-ktx-the-seongsimdang-bakery-lines-and-the-free-yuseong-hot-spring-foot-spa.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51512459241/1"
   }
 ]
