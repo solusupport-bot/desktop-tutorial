@@ -514,9 +514,14 @@
       "at": 1797985783326,
       "count": 1,
       "reason": "cut rejected"
+    },
+    "video Changdeokgung Secret Garden: how the timed Huwon tickets actually work https://videos.pexels.com/video-files/41818135/17921056_1920_1080_30fps.mp4": {
+      "at": 1798152861531,
+      "count": 1,
+      "reason": "unsuitable scene or incomplete languages"
     }
   },
-  "cursor": 7285,
+  "cursor": 7330,
   "unfilled": {
     "threads": 0,
     "bluesky": 0,
@@ -525,7 +530,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-24T22:44:51.807Z",
+  "updatedAt": "2026-12-24T22:54:26.091Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -680,6 +685,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 553,
+  "nextVideoSearch": 556,
   "nextPhotoSearch": 614
 }
