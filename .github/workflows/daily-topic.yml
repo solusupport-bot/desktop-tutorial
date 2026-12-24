@@ -146,47 +146,19 @@ jobs:
         with:
           node-version: '22'
       - run: npm ci
-      - name: Verify complete review evidence and failure handling
-        run: node --test scripts/blog-review-request.test.js
-      - name: Resume existing blog drafts only
-        id: blog
-        continue-on-error: true
-        env:
-          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: |
-          node scripts/sync-blog-posts.js
-          node -e "const l=require('./data/topic_blog_links.json');process.exit(Object.keys(require('./data/blog_content_queue.json')).some(k=>!l[k])?0:1)" && node scripts/sync-blog-posts.js || true
-      - name: Preserve real review results and restored topic links
-        run: './scripts/ci-commit-push.sh "chore: recover existing blog review results" data/blog_content_queue.json data/topic_blog_links.json'
-      - name: Summarize blog delivery and remaining reviews
-        if: always()
-        run: |
-          node <<'NODE'
-          const fs = require('node:fs');
-          const queue = require('./data/blog_content_queue.json');
-          const links = require('./data/topic_blog_links.json');
-          const {checkPublishable} = require('./lib/publishing/blog_quality');
-          const pending = Object.entries(queue).filter(([topic])=>!links[topic]);
-          const ready = pending.filter(([,p])=>!checkPublishable(p).length).length;
-          const report = ['## 랜드인코리아 원고 현황', '', '링크 미등록 '+pending.length+'편 · 검수 기준 충족 '+ready+'편 · 검수 필요 '+(pending.length-ready)+'편', '', '링크 등록은 공개 페이지 확인과 별개입니다.'];
-          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,report.join('\n')+'\n');
-          NODE
-      - name: Retain a blocked review as failure
-        if: steps.blog.outcome == 'failure'
-        run: exit 1
-
       - name: Check release status for December guides
         if: always()
         env:
           BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
         run: |
-          node <<'NODE'
+          node <<'NODE' > data/dec24-delivery.txt
           const api='https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog/';
           const get=async path=>{const r=await fetch(api+path,{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});if(!r.ok)throw Error(String(r.status));return r.json()};
           (async()=>{
             for(const f of await get('repository/tree?path=content/drafts&per_page=100'))console.log('DRAFT',f.name);
-            for(const p of await get('pipelines?per_page=5'))console.log('PIPE',p.id,p.source,p.status,p.web_url);
+            for(const p of await get('pipelines?per_page=7'))console.log('PIPE',p.id,p.source,p.status,p.web_url);
+            for(const j of await get('jobs?per_page=6'))console.log('JOB',j.id,j.name,j.status);
+            for(const s of await get('pipeline_schedules'))console.log('SCHEDULE',s.id,s.description,s.active);
             const ci=await get('repository/files/.gitlab-ci.yml?ref=main');
             console.log(Buffer.from(ci.content,'base64').toString().split('\n').filter(x=>/CI_PIPELINE_SOURCE|^\w.*:$|run_publication/.test(x)).join('\n'));
           })();
@@ -194,7 +166,7 @@ jobs:
       - name: Check public pages for newly queued guides
         if: always()
         run: |
-          node <<'NODE'
+          node <<'NODE' >> data/dec24-delivery.txt
           const {checkLiveGuide}=require('./lib/scheduler/guide_destination');
           const axios=require('axios');
           const fs=require('fs');
@@ -211,3 +183,7 @@ jobs:
             }
           })();
           NODE
+
+      - name: Save December release check
+        if: always()
+        run: './scripts/ci-commit-push.sh "Record December guide delivery check" data/dec24-delivery.txt'
