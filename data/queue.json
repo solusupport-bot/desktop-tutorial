@@ -88071,7 +88071,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-24T02:08:17.278Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T02:12:57.739Z",
     "approved": true,
@@ -88091,7 +88091,8 @@
       "checkedAt": "2026-12-23T02:12:41.477Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51490986847/1"
   },
   {
     "id": "7ec029f8-005e-41af-b675-6062f02b9c90",
@@ -88378,7 +88379,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-23T18:30:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T15:25:40.105Z",
     "approved": true,
@@ -88399,7 +88400,7 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51457683355/1",
+    "claimRun": "51490986847/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-23T23:23:45.907Z"
   },
