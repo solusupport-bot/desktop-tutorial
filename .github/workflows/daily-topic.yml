@@ -155,13 +155,14 @@ jobs:
           const api='https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog/';
           const get=async path=>{const r=await fetch(api+path,{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});if(!r.ok)throw Error(String(r.status));return r.json()};
           (async()=>{
-            const jobs=await get('jobs?per_page=4');
-            for(const j of jobs.slice(0,2)){
-              const trace=await fetch(api+'jobs/'+j.id+'/trace',{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});
-              console.log('JOB',j.id,j.status,trace.status);
-              console.log((await trace.text()).replace(/\x1b\[[0-9;]*m/g,'').split('\n').filter(x=>x.trim()&&!/token|password|secret|authorization|gitlab-runner|runner-|\$ |^section|^Using |^Fetching |^Running with|^Preparing |^Getting source|^Checking out|^Skipping Git|^Cleaning up|^Executing |^Pulling /i.test(x)).map(x=>x.replace(/https?:\S+/g,'[url]').replace(/[A-Za-z0-9_=-]{32,}/g,'...').slice(0,190)).slice(-22).join('\n'))
-            }
-            if(jobs[0].status==='failed')console.log('RETRY',(await fetch(api+'pipeline_schedules/4525847/play',{method:'POST',headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}})).status);
+            const links=Object.values(require('./data/topic_blog_links.json')).slice(-7);
+            const file=p=>get('repository/files/'+encodeURIComponent(p)+'?ref=main');
+            const decode=f=>Buffer.from(f.content,'base64').toString();
+            const covers=JSON.parse(decode(await file('automation/editorial-covers.json')));
+            for(const slug of links)console.log(slug.slice(0,25),JSON.stringify(covers[slug]));
+            const j=(await get('jobs?per_page=1'))[0];console.log(j.id,j.status);
+            const log=await fetch(api+'jobs/'+j.id+'/trace',{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});
+            console.log((await log.text()).split('\n').filter(x=>/korea-[a-z-]+: (capture|invalid)|Holding korea-|released korea-/.test(x)).join('\n'));
           })();
           NODE
       - name: Check public pages for newly queued guides
