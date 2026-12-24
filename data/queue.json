@@ -88356,7 +88356,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-23T16:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-23T09:25:51.926Z",
     "approved": true,
@@ -88377,7 +88377,7 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-dumulmeori-and-semiwon-in-yangpyeong-yangsu-station-exit-1-the-free-riverside-and-the-garden-fees-that-sources-disagree-on.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51486387387/1",
+    "claimRun": "51539980991/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-24T02:23:49.524Z"
   },
@@ -88557,7 +88557,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-24T07:05:54.604Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-24T02:25:17.575Z",
     "approved": true,
@@ -88575,7 +88575,8 @@
       "checkedAt": "2026-12-24T02:25:10.427Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "cf71eb68-0df3-4ff9-96aa-2469d4e316c0",
@@ -88930,7 +88931,8 @@
       "checkedAt": "2026-12-24T05:02:58.797Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-deoksugung-palace-in-seoul-the-9-pm-closing-the-guard-ceremony-times-the-rank-stones-and-the-seokjojeon-english-tours.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-deoksugung-palace-in-seoul-the-9-pm-closing-the-guard-ceremony-times-the-rank-stones-and-the-seokjojeon-english-tours.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "editorialHold": "Translated clock time differs from original"
   },
   {
     "id": "54e44713-ef59-448b-af97-a7b460f01408",
