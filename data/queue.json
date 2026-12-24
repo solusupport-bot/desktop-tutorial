@@ -88031,8 +88031,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-24T01:34:24.579Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n5exxc2otf2l",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n5exxc2otf2l"
+      }
+    },
     "createdAt": "2026-12-23T02:12:57.686Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -88052,7 +88057,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51486387387/1"
+    "claimRun": "51486387387/1",
+    "processedAt": "2026-12-24T01:53:49.480Z"
   },
   {
     "id": "f6aa7023-34af-4d92-b974-9eb5886a8bdd",
@@ -88336,7 +88342,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-23T16:00:00.000Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-23T09:25:51.926Z",
     "approved": true,
@@ -88359,7 +88365,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-dumulmeori-and-semiwon-in-yangpyeong-yangsu-station-exit-1-the-free-riverside-and-the-garden-fees-that-sources-disagree-on.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "51486387387/1",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-23T22:24:11.336Z"
+    "guideRetryAfter": "2026-12-24T02:23:49.524Z"
   },
   {
     "id": "00eb09f6-7d9e-438b-b9a9-3a0799a5e28c",
