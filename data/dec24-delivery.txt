@@ -1,21 +1,49 @@
-dumulmeori-24 200
-heyri-24 200
-yongin-24 200
-daejeon-24 200
-deoksugung-24 200
-gongju-24 200
-olympic-24 200
-repository/commits 201
+RESULT 19280924977 success
+01O Released 3. 4 draft(s) still queued.
+01O 0 error(s), 11 warning(s).
+01O   "errors": []
+01O verified 49 hosted image files -> ../deploy-out/media/images
+01O Verified feed, guide library, 3 article(s) and 6 image(s).
+01E Release verification failed: HTTP Error 404: Not Found
+01O Verified feed, guide library, 3 article(s) and 6 image(s).
+01O 2026-12-23 verified_articles 2
+WAITING 4
 pipeline_schedules/4525847/play 201
+RESULT 19280949012 success
+01O 0 error(s), 11 warning(s).
+01O   "errors": []
+01O verified 49 hosted image files -> ../deploy-out/media/images
+01O Verified feed, guide library, 0 article(s) and 0 image(s).
+01O Verified feed, guide library, 0 article(s) and 0 image(s).
+01O 2026-12-23 verified_articles 2
+WAITING 4
+pipeline_schedules/4525847/play 201
+RESULT 19280967913 success
+01O 0 error(s), 11 warning(s).
+01O   "errors": []
+01O verified 49 hosted image files -> ../deploy-out/media/images
+01O Verified feed, guide library, 0 article(s) and 0 image(s).
+01O Verified feed, guide library, 0 article(s) and 0 image(s).
+01O 2026-12-23 verified_articles 2
+WAITING 4
+pipeline_schedules/4525847/play 201
+RESULT 19280987415 success
+01O 0 error(s), 11 warning(s).
+01O   "errors": []
+01O verified 49 hosted image files -> ../deploy-out/media/images
+01O Verified feed, guide library, 0 article(s) and 0 image(s).
+01O Verified feed, guide library, 0 article(s) and 0 image(s).
+01O 2026-12-23 verified_articles 2
+WAITING 4
 LIVE_GUIDE https://landinkorea.com/posts/korea-haedong-yonggungsa-in-busan-the-early-opening-hours-the-108-stairs-and-which-bus-gets-you-to-the-sea-temple.html
 LIVE_GUIDE https://landinkorea.com/posts/korea-first-timer-mistakes-part-2.html
 LIVE_GUIDE https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html
 LIVE_GUIDE https://landinkorea.com/posts/korea-ganghwa-island-day-trip-from-seoul-bus-3000-from-sinchon-the-bugeun-ri-dolmen-the-old-town-and-the-peace-observatory.html
 LIVE_GUIDE https://landinkorea.com/posts/korea-seoul-botanic-park-in-magok-winter-greenhouse-hours-and-two-subway-approaches.html
 PUBLIC_UNCONFIRMED https://landinkorea.com/posts/korea-dumulmeori-and-semiwon-in-yangpyeong-yangsu-station-exit-1-the-free-riverside-and-the-garden-fees-that-sources-disagree-on.html
-PUBLIC_UNCONFIRMED https://landinkorea.com/posts/korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day.html
-PUBLIC_UNCONFIRMED https://landinkorea.com/posts/korea-korean-folk-village-in-yongin-the-bus-from-gangnam-why-hours-and-prices-disagree-and-how-to-check-before-you-go.html
+LIVE_GUIDE https://landinkorea.com/posts/korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day.html
+LIVE_GUIDE https://landinkorea.com/posts/korea-korean-folk-village-in-yongin-the-bus-from-gangnam-why-hours-and-prices-disagree-and-how-to-check-before-you-go.html
 PUBLIC_UNCONFIRMED https://landinkorea.com/posts/korea-daejeon-day-trip-from-seoul-the-50-minute-ktx-the-seongsimdang-bakery-lines-and-the-free-yuseong-hot-spring-foot-spa.html
 PUBLIC_UNCONFIRMED https://landinkorea.com/posts/korea-deoksugung-palace-in-seoul-the-9-pm-closing-the-guard-ceremony-times-the-rank-stones-and-the-seokjojeon-english-tours.html
-PUBLIC_UNCONFIRMED https://landinkorea.com/posts/korea-gongju-day-trip-from-seoul-gongsanseong-fortress-the-muryeong-royal-tomb-area-and-why-winter-closing-time-is-5-pm.html
+LIVE_GUIDE https://landinkorea.com/posts/korea-gongju-day-trip-from-seoul-gongsanseong-fortress-the-muryeong-royal-tomb-area-and-why-winter-closing-time-is-5-pm.html
 PUBLIC_UNCONFIRMED https://landinkorea.com/posts/korea-seoul-olympic-park-on-foot-the-40-minute-sculpture-walk-and-the-full-nine-sights-route.html
