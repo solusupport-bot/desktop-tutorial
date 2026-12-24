@@ -155,16 +155,13 @@ jobs:
           const api='https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog/';
           const get=async path=>{const r=await fetch(api+path,{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});if(!r.ok)throw Error(String(r.status));return r.json()};
           (async()=>{
-            for(const f of await get('repository/tree?path=content/drafts&per_page=100'))console.log('DRAFT',f.name);
-            for(const p of await get('pipelines?per_page=7'))console.log('PIPE',p.id,p.source,p.status,p.web_url);
-            for(const j of await get('jobs?per_page=6'))console.log('JOB',j.id,j.name,j.status);
-            for(const s of await get('pipeline_schedules').catch(()=>[]))console.log('SCHEDULE',s.id,s.description,s.active);
-            for(const j of (await get('jobs?per_page=14')).filter(j=>j.status==='success'||j.status==='failed').slice(0,3)){
+            const jobs=await get('jobs?per_page=4');
+            for(const j of jobs.slice(0,2)){
               const trace=await fetch(api+'jobs/'+j.id+'/trace',{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});
-              console.log((await trace.text()).split('\n').filter(x=>/^(holding |released |Released |SKIP |.*401 Unauthorized|.*missing cover|.*no cover|.*editorial checks failed)/i.test(x)&&!x.includes('http')).map(x=>x.slice(0,145)).slice(-12).join('\n'))
+              console.log('JOB',j.id,j.status,trace.status);
+              console.log((await trace.text()).replace(/\x1b\[[0-9;]*m/g,'').split('\n').filter(x=>x.trim()&&!/token|password|secret|authorization|gitlab-runner|runner-|\$ |^section|^Using |^Fetching |^Running with|^Preparing |^Getting source|^Checking out|^Skipping Git|^Cleaning up|^Executing |^Pulling /i.test(x)).map(x=>x.replace(/https?:\S+/g,'[url]').replace(/[A-Za-z0-9_=-]{32,}/g,'...').slice(0,190)).slice(-22).join('\n'))
             }
-            const ci=await get('repository/files/.gitlab-ci.yml?ref=main');
-            console.log(Buffer.from(ci.content,'base64').toString().split('\n').filter(x=>/CI_PIPELINE_SOURCE|^\w.*:$|run_publication/.test(x)).join('\n'));
+            if(jobs[0].status==='failed')console.log('RETRY',(await fetch(api+'pipeline_schedules/4525847/play',{method:'POST',headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}})).status);
           })();
           NODE
       - name: Check public pages for newly queued guides
