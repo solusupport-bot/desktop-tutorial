@@ -88966,8 +88966,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-24T10:00:18.224Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18130826018298911",
+        "linkReplyId": "18150412384581842",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18139313971705677"
+          },
+          {
+            "part": 3,
+            "id": "18160414750463029"
+          },
+          {
+            "part": 4,
+            "id": "18105637430553875"
+          },
+          {
+            "part": 5,
+            "id": "18125451613745746"
+          },
+          {
+            "part": 6,
+            "id": "17985345405154771"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "situation_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-gongju-day-trip-from-seoul-gongsanseong-fortress-the-muryeong-royal-tomb-area-and-why-winter-closing-time-is-5-pm.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=situation_v1"
+      }
+    },
     "createdAt": "2026-12-24T05:03:58.281Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -88987,7 +89017,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-gongju-day-trip-from-seoul-gongsanseong-fortress-the-muryeong-royal-tomb-area-and-why-winter-closing-time-is-5-pm.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51569710966/1"
+    "claimRun": "51569710966/1",
+    "processedAt": "2026-12-24T11:18:00.030Z"
   },
   {
     "id": "79f01dd2-3495-47c8-b6f1-980aabaf6c94",
