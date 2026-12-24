@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: land-in-korea-daily-topic
+  group: land-in-korea-dec24-inspection
   cancel-in-progress: false
 
 jobs:
@@ -151,35 +151,21 @@ jobs:
         env:
           BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
         run: |
-          node <<'NODE' > data/dec24-delivery.txt
+          node <<'NODE' > data/dec24-site.txt
           const api='https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog/';
           const get=async path=>{const r=await fetch(api+path,{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});if(!r.ok)throw Error(String(r.status));return r.json()};
           (async()=>{
-            const post=async(path,body={})=>{
-              const r=await fetch(api+path,{method:'POST',headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT,'Content-Type':'application/json'},body:JSON.stringify(body)});
-              console.log(path,r.status);if(!r.ok)throw Error(String(r.status))
-            };
-            const play=()=>post('pipeline_schedules/4525847/play');
-            const wait=ms=>new Promise(r=>setTimeout(r,ms));
-            const job=async()=> (await get('jobs?per_page=1'))[0];
-            const targets=Object.keys({"korea-dumulmeori-and-semiwon-in-yangpyeong-yangsu-station-exit-1-the-free-riverside-and-the-garden-fees-that-sources-disagree-on":1,"korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day":1,"korea-korean-folk-village-in-yongin-the-bus-from-gangnam-why-hours-and-prices-disagree-and-how-to-check-before-you-go":1,"korea-daejeon-day-trip-from-seoul-the-50-minute-ktx-the-seongsimdang-bakery-lines-and-the-free-yuseong-hot-spring-foot-spa":1,"korea-deoksugung-palace-in-seoul-the-9-pm-closing-the-guard-ceremony-times-the-rank-stones-and-the-seokjojeon-english-tours":1,"korea-gongju-day-trip-from-seoul-gongsanseong-fortress-the-muryeong-royal-tomb-area-and-why-winter-closing-time-is-5-pm":1,"korea-seoul-olympic-park-on-foot-the-40-minute-sculpture-walk-and-the-full-nine-sights-route":1});
-            for(let i=0;i<4;i++){
-              let j=await job();
-              for(let n=0;n<45&&['created','waiting_for_resource','running','pending','preparing'].includes(j.status);n++){await wait(8000);j=await job()}
-              console.log('RESULT',j.id,j.status);
-              const resp=await fetch(api+'jobs/'+j.id+'/trace',{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});
-              console.log((await resp.text()).split('\n').filter(x=>/holding +korea-|release[d] [0-9]|error|failed|verified|korea-[a-z-]+: /i.test(x)&&!/token|password|secret|authorization|runner-|\$ |https?:|^section/i.test(x)).map(x=>x.slice(28,210)).slice(-15).join('\n'));
-              const remain=(await get('repository/tree?path=content/drafts&per_page=100')).filter(x=>targets.includes(x.name.replace(/\.md$/,'')));
-              console.log('WAITING',remain.length);
-              if(!remain.length||j.status!=='success'||i===3)break;
-              await play();await wait(15000);if((await job()).id===j.id)break
-            }
+            for(const j of await get('jobs?per_page=4'))console.log('JOB',j.id,j.status);
+            for(const f of await get('repository/tree?path=content/drafts&per_page=100'))console.log('DRAFT',f.name);
+            const site=await fetch('https://landinkorea.com/sitemap.xml');
+            const map=await site.text();console.log('COUNT',(map.match(/<loc>https:\/\/landinkorea.com\/posts\//g)||[]).length);
+            for(const slug of Object.values(require('./data/topic_blog_links.json')))if(!map.includes('/posts/'+slug+'<')&&!map.includes('/posts/'+slug+'.html<'))console.log('NOT_LISTED',slug);
           })();
           NODE
       - name: Check public pages for newly queued guides
         if: always()
         run: |
-          node <<'NODE' >> data/dec24-delivery.txt
+          node <<'NODE' >> data/dec24-site.txt
           const {checkLiveGuide}=require('./lib/scheduler/guide_destination');
           const axios=require('axios');
           const fs=require('fs');
@@ -199,4 +185,4 @@ jobs:
 
       - name: Save December release check
         if: always()
-        run: 'git add -f data/dec24-delivery.txt && ./scripts/ci-commit-push.sh "Record December guide delivery check" data/dec24-delivery.txt'
+        run: 'git add -f data/dec24-site.txt && ./scripts/ci-commit-push.sh "Record December guide delivery check" data/dec24-site.txt'
