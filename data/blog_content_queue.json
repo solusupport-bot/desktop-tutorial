@@ -4352,6 +4352,13 @@
           "States a specific route instruction that is likely wrong: 'From Jungangno (중앙로), board toward Banseok (반석) and get off at Yuseong Oncheon'. On Daejeon Metro Line 1, to reach Yuseongseong (유성, the nearest station to the foot spa district/Yuseong Oncheon travel hub) from Jungangno, one must travel west toward **Ojeong** (or **Seodaejeon**), not Banseok. Banseok is a terminus on the east/northeast side. Traveling toward Banseok would take the reader in the wrong direction."
         ],
         "at": "2026-12-23T02:19:14.857Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "14526f6dd02b5848a8bf31edb2b9c3d7418edcfc60b398509dc48065004676b9",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-24T02:34:12.149Z"
       }
     ],
     "editorialEvidence": [
@@ -4691,6 +4698,15 @@
           "The second stop on Seoul Olympic Park’s nine-sight walk is number three – this contradicts the official numbering where the second stop should be #2 (source only provides distances, not numbering, making this claim likely inaccurate)."
         ],
         "at": "2026-12-23T05:54:44.718Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "5aa47b5ad83643e5241fb394c1f68ff79eae1eaec3897b464eedde4f4aa54c1e",
+        "pass": false,
+        "issues": [
+          "Likely inaccurate transit facts: The post claims 'For the World Peace Gate, take Subway Line 8 to Mongchontoseong Station' and 'find Olympic Park Station (올림픽공원역)... nearby Hanseong Baekje stop also serves Line 9'. As of 2026, the Baekje Museum and Mongchon Toseong (near the World Peace Gate) are not directly connected by a single Line 8 or a 'Line 8/Line 9' interchange at that specific node in the manner described; Line 8 is the line serving Mongchon Station (Exit 1/2), whereas Line 9 serves Jamsil, Gimpo, and later segments. The post conflates distinct stations or misstates line coverage for 2026."
+        ],
+        "at": "2026-12-24T02:35:12.955Z"
       }
     ],
     "editorialEvidence": [
