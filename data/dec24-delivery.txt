@@ -1,50 +1,14 @@
-JOB 19279647151 failed 200
-2026-12-24T03:09:06.287384Z 01O Output: /builds/land-in-korea/land-in-korea-blog/site
-2026-12-24T03:09:09.677764Z 01O Article body image audit: 132/132
-2026-12-24T03:09:09.677771Z 01O {
-2026-12-24T03:09:09.677772Z 01O   "html_pages": 154,
-2026-12-24T03:09:09.677773Z 01O   "posts": 132,
-2026-12-24T03:09:09.677774Z 01O   "sitemap_urls": 153,
-2026-12-24T03:09:09.677774Z 01O   "rss_items": 132,
-2026-12-24T03:09:09.677775Z 01O   "errors": [
-2026-12-24T03:09:09.677775Z 01O     "...: invalid photo licence",
-2026-12-24T03:09:09.677776Z 01O     "...: capture outside review window"
-2026-12-24T03:09:09.677777Z 01O   ]
-2026-12-24T03:09:09.677777Z 01O }
-2026-12-24T03:09:09.808342Z 00O section_end:1798081749:step_script[0K
-2026-12-24T03:09:09.808878Z 00O+section_start:1798081749:upload_artifacts_on_failure[0K
-2026-12-24T03:09:09.808884Z 00O+[0KUploading artifacts for failed job
-2026-12-24T03:09:10.041882Z 01O Uploading artifacts...
-2026-12-24T03:09:10.088182Z 01E release-report/: found 5 matching artifact files and directories 
-2026-12-24T03:09:10.826796Z 00O section_end:1798081750:upload_artifacts_on_failure[0K
-2026-12-24T03:09:10.827066Z 00O+section_start:1798081750:cleanup_file_variables[0K
-2026-12-24T03:09:10.827071Z 00O+[0KCleaning up project directory and file based variables
-2026-12-24T03:09:11.133497Z 00O section_end:1798081751:cleanup_file_variables[0K
-2026-12-24T03:09:11.193604Z 00O ERROR: Job failed: exit code 1
-JOB 19275867553 failed 200
-2026-12-23T23:08:51.115638Z 01O Article body image audit: 133/133
-2026-12-23T23:08:51.115644Z 01O {
-2026-12-23T23:08:51.115645Z 01O   "html_pages": 155,
-2026-12-23T23:08:51.115645Z 01O   "posts": 133,
-2026-12-23T23:08:51.115646Z 01O   "sitemap_urls": 154,
-2026-12-23T23:08:51.115646Z 01O   "rss_items": 133,
-2026-12-23T23:08:51.115647Z 01O   "errors": [
-2026-12-23T23:08:51.115647Z 01O     "...: capture outside review window",
-2026-12-23T23:08:51.115648Z 01O     "...: invalid photo licence",
-2026-12-23T23:08:51.115649Z 01O     "...: capture outside review window"
-2026-12-23T23:08:51.115650Z 01O   ]
-2026-12-23T23:08:51.115650Z 01O }
-2026-12-23T23:08:51.591395Z 00O section_end:1798067331:step_script[0K
-2026-12-23T23:08:51.592056Z 00O+section_start:1798067331:upload_artifacts_on_failure[0K
-2026-12-23T23:08:51.592063Z 00O+[0KUploading artifacts for failed job
-2026-12-23T23:08:51.843040Z 01O Uploading artifacts...
-2026-12-23T23:08:51.891642Z 01E release-report/: found 5 matching artifact files and directories 
-2026-12-23T23:08:52.669574Z 00O section_end:1798067332:upload_artifacts_on_failure[0K
-2026-12-23T23:08:52.670037Z 00O+section_start:1798067332:cleanup_file_variables[0K
-2026-12-23T23:08:52.670047Z 00O+[0KCleaning up project directory and file based variables
-2026-12-23T23:08:52.993291Z 00O section_end:1798067332:cleanup_file_variables[0K
-2026-12-23T23:08:53.062980Z 00O ERROR: Job failed: exit code 1
-RETRY 201
+korea-dumulmeori-and-semi {"key":"dumulmeori-2019","downloads":["https://upload.wikimedia.org/wikipedia/commons/5/54/Yangpyeong_Dumulmeori_2019-11-11.jpg"],"original_sha256":"aa285eba1d4f61b9858c28dfbb4c0e4964c28d6bbf75aff908d4749e089afa2a","alt":"Riverside photo frame at Dumulmeori, Yangpyeong, photographed in November 2019","author":"Foxy1219","source":"https://commons.wikimedia.org/wiki/File:Yangpyeong_Dumulmeori_2019-11-11.jpg","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","capture_date":"2019-11-11","label":"Photo","prepared":true,"reviewed_at":"2026-12-23","review_note":"Original image visually inspected; place, capture date and Commons license checked. Responsive copies use the deployed cover module.","cover_caption":"Dumulmeori riverside, photographed 11 November 2019 by Foxy1219. Display copies resized; card thumbnails may be cropped.","date_taken":"2019-11-11"}
+korea-heyri-art-village-a {"key":"heyri-studio-2010","downloads":["https://upload.wikimedia.org/wikipedia/commons/d/d4/Art-Service_Studio%2C_Heyri.jpg"],"original_sha256":"5abc2c2ab74ba1fda87158166c41fe0995cba4fe287c56eb698c2a7d93155813","alt":"Art-Service Studio exterior in Heyri Art Village, photographed in September 2010","author":"Seongbin Im","source":"https://commons.wikimedia.org/wiki/File:Art-Service_Studio,_Heyri.jpg","license":"CC BY-SA 2.0","license_url":"https://creativecommons.org/licenses/by-sa/2.0/","capture_date":"2010-09-12","label":"Photo","prepared":true,"reviewed_at":"2026-12-23","review_note":"Original image visually inspected; place, capture date and Commons license checked. Responsive copies use the deployed cover module.","cover_caption":"Art-Service Studio in Heyri, photographed 12 September 2010 by Seongbin Im. Display copies resized; card thumbnails may be cropped.","date_taken":"2010-09-12"}
+korea-korean-folk-village undefined
+korea-daejeon-day-trip-fr undefined
+korea-deoksugung-palace-i undefined
+korea-gongju-day-trip-fro undefined
+korea-seoul-olympic-park- undefined
+19280835266 failed
+2026-12-24T04:34:50.572535Z 01O released korea-gongju-day-trip-from-seoul-gongsanseong-fortress-the-muryeong-royal-tomb-area-and-why-winter-closing-time-is-5-pm.md  -> content/posts/ dated 2026-12-24
+2026-12-24T04:34:50.572539Z 01O released korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day.md  -> content/posts/ dated 2026-12-24
+2026-12-24T04:34:50.572540Z 01O released korea-korean-folk-village-in-yongin-the-bus-from-gangnam-why-hours-and-prices-disagree-and-how-to-check-before-you-go.md  -> content/posts/ dated 2026-12-24
 LIVE_GUIDE https://landinkorea.com/posts/korea-haedong-yonggungsa-in-busan-the-early-opening-hours-the-108-stairs-and-which-bus-gets-you-to-the-sea-temple.html
 LIVE_GUIDE https://landinkorea.com/posts/korea-first-timer-mistakes-part-2.html
 LIVE_GUIDE https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html
