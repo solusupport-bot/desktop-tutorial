@@ -88686,7 +88686,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-24T17:27:48.159Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-24T02:28:08.733Z",
     "approved": true,
@@ -88704,7 +88704,8 @@
       "checkedAt": "2026-12-24T02:27:45.981Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "96728143-d9d4-4795-8739-f1646e61f4b7",
