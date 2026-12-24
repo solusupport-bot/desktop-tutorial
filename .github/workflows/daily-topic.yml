@@ -154,7 +154,9 @@ jobs:
         env:
           BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: node scripts/sync-blog-posts.js
+        run: |
+          node scripts/sync-blog-posts.js
+          node -e "const l=require('./data/topic_blog_links.json');process.exit(Object.keys(require('./data/blog_content_queue.json')).some(k=>!l[k])?0:1)" && node scripts/sync-blog-posts.js || true
       - name: Preserve real review results and restored topic links
         run: './scripts/ci-commit-push.sh "chore: recover existing blog review results" data/blog_content_queue.json data/topic_blog_links.json'
       - name: Summarize blog delivery and remaining reviews
@@ -174,6 +176,21 @@ jobs:
         if: steps.blog.outcome == 'failure'
         run: exit 1
 
+      - name: Check release status for December guides
+        if: always()
+        env:
+          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
+        run: |
+          node <<'NODE'
+          const api='https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog/';
+          const get=async path=>{const r=await fetch(api+path,{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});if(!r.ok)throw Error(String(r.status));return r.json()};
+          (async()=>{
+            for(const f of await get('repository/tree?path=content/drafts&per_page=100'))console.log('DRAFT',f.name);
+            for(const p of await get('pipelines?per_page=5'))console.log('PIPE',p.id,p.source,p.status,p.web_url);
+            const ci=await get('repository/files/.gitlab-ci.yml?ref=main');
+            console.log(Buffer.from(ci.content,'base64').toString().split('\n').filter(x=>/CI_PIPELINE_SOURCE|^\w.*:$|run_publication/.test(x)).join('\n'));
+          })();
+          NODE
       - name: Check public pages for newly queued guides
         if: always()
         run: |
@@ -181,7 +198,7 @@ jobs:
           const {checkLiveGuide}=require('./lib/scheduler/guide_destination');
           const axios=require('axios');
           const fs=require('fs');
-          const links=Object.values(require('./data/topic_blog_links.json')).slice(-3);
+          const links=Object.values(require('./data/topic_blog_links.json')).slice(-12);
           (async()=>{
             for(const slug of links){
               if(!/^[a-z0-9-]+$/.test(slug))continue;
