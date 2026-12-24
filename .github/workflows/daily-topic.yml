@@ -158,7 +158,11 @@ jobs:
             for(const f of await get('repository/tree?path=content/drafts&per_page=100'))console.log('DRAFT',f.name);
             for(const p of await get('pipelines?per_page=7'))console.log('PIPE',p.id,p.source,p.status,p.web_url);
             for(const j of await get('jobs?per_page=6'))console.log('JOB',j.id,j.name,j.status);
-            for(const s of await get('pipeline_schedules'))console.log('SCHEDULE',s.id,s.description,s.active);
+            for(const s of await get('pipeline_schedules').catch(()=>[]))console.log('SCHEDULE',s.id,s.description,s.active);
+            for(const j of (await get('jobs?per_page=14')).filter(j=>j.status==='success'||j.status==='failed').slice(0,3)){
+              const trace=await fetch(api+'jobs/'+j.id+'/trace',{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});
+              console.log((await trace.text()).split('\n').filter(x=>/^(holding |released |Released |SKIP |.*401 Unauthorized|.*missing cover|.*no cover|.*editorial checks failed)/i.test(x)&&!x.includes('http')).map(x=>x.slice(0,145)).slice(-12).join('\n'))
+            }
             const ci=await get('repository/files/.gitlab-ci.yml?ref=main');
             console.log(Buffer.from(ci.content,'base64').toString().split('\n').filter(x=>/CI_PIPELINE_SOURCE|^\w.*:$|run_publication/.test(x)).join('\n'));
           })();
@@ -186,4 +190,4 @@ jobs:
 
       - name: Save December release check
         if: always()
-        run: './scripts/ci-commit-push.sh "Record December guide delivery check" data/dec24-delivery.txt'
+        run: 'git add -f data/dec24-delivery.txt && ./scripts/ci-commit-push.sh "Record December guide delivery check" data/dec24-delivery.txt'
