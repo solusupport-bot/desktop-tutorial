@@ -88998,5 +88998,38 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-24T05:05:37.016Z",
     "blogUrl": "https://landinkorea.com/posts/korea-seoul-olympic-park-on-foot-the-40-minute-sculpture-walk-and-the-full-nine-sights-route.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "9fd84d19-39c9-4e42-96f0-ff0d70fc9789",
+    "text": "Planning a stroll at Seoul Olympic Park and wondering how long the sculpture walk takes?\n\nIt’s a 1.9 km route that takes about 40 minutes from the World Peace Gate to the thumb.\n\nStart under the huge wings of the World Peace Gate – the path is clearly marked and easy to follow. If you add the longer 3.8 km route, expect roughly two hours, especially on the earthen rampart sections. Which pace fits your schedule, and have you misjudged park walks before? Open the Land in Korea link in my profile.\n\n🇯🇵 ソウルオリンピック公園の彫刻散歩はどれくらいかかるの？1.9kmのルートで約40分かかります。\n\n🇨🇳 想在首尔奥林匹克公园散步，走路有多长时间？1.9公里的路线约需要40分钟从世界和平门到拇指。\n\n🇹🇼 想在首爾奧林匹克公園散步，走路有多長時間？1.9公里的路線約需要40分鐘從世界和平門到拇指。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798093802523-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798093802523-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-24T12:30:18.224Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-24T06:30:04.309Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/32103397/pexels-photo-32103397.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seoul Olympic Park on foot: the 40-minute sculpture walk and the full nine sights route",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련되고 문장이 자연하며 사실도 과장되지 않아 여행 콘텐츠로 충분히 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-24T06:30:01.738Z",
+      "pattern": "B"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-olympic-park-on-foot-the-40-minute-sculpture-walk-and-the-full-nine-sights-route.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
