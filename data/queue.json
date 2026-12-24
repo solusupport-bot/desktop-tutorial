@@ -89065,7 +89065,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-24T12:30:18.224Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-24T06:30:04.309Z",
     "approved": true,
@@ -89085,6 +89085,7 @@
       "checkedAt": "2026-12-24T06:30:01.738Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seoul-olympic-park-on-foot-the-40-minute-sculpture-walk-and-the-full-nine-sights-route.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-olympic-park-on-foot-the-40-minute-sculpture-walk-and-the-full-nine-sights-route.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51598819768/1"
   }
 ]
