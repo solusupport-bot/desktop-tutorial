@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: land-in-korea-daily-topic
+  group: land-in-korea-dec24-inspection
   cancel-in-progress: false
 
 jobs:
@@ -151,53 +151,23 @@ jobs:
         env:
           BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
         run: |
-          node <<'NODE' > data/dec24-delivery.txt
+          node <<'NODE' > data/dec24-site.txt
           const api='https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog/';
           const get=async path=>{const r=await fetch(api+path,{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});if(!r.ok)throw Error(String(r.status));return r.json()};
           (async()=>{
-            const post=async(path,body={})=>{
-              const r=await fetch(api+path,{method:'POST',headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT,'Content-Type':'application/json'},body:JSON.stringify(body)});
-              console.log(path,r.status);if(!r.ok)throw Error(String(r.status))
-            };
-            const play=()=>post('pipeline_schedules/4525847/play');
-            const file_path='automation/publish_queue.py';
-            const read=async()=>await get('repository/files/'+encodeURIComponent(file_path)+'?ref=main');
-            const save=(file,content,commit_message)=>post('repository/commits',{branch:'main',commit_message,actions:[{action:'update',file_path,content,last_commit_id:file.last_commit_id}]});
-            const original=await read();
-            const source=Buffer.from(original.content,'base64').toString();
-            const only=["korea-dumulmeori-and-semiwon-in-yangpyeong-yangsu-station-exit-1-the-free-riverside-and-the-garden-fees-that-sources-disagree-on","korea-daejeon-day-trip-from-seoul-the-50-minute-ktx-the-seongsimdang-bakery-lines-and-the-free-yuseong-hot-spring-foot-spa","korea-deoksugung-palace-in-seoul-the-9-pm-closing-the-guard-ceremony-times-the-rank-stones-and-the-seokjojeon-english-tours","korea-seoul-olympic-park-on-foot-the-40-minute-sculpture-walk-and-the-full-nine-sights-route"];
-            const job=async()=> (await get('jobs?per_page=1'))[0];
-            const wait=ms=>new Promise(r=>setTimeout(r,ms));
-            const before=await job();
-            const drafts=(await get('repository/tree?path=content/drafts&per_page=100')).filter(x=>x.name.startsWith('korea-')).map(x=>x.name.slice(0,-3));
-            if(before.status!=='success'||drafts.length!==4||!drafts.every(x=>only.includes(x)))throw Error('Check current queue');
-            const marker='    remaining = max(0, MAX_PER_DAY - already_today)';
-            const modified=source.replace(marker,marker+'\n    if today == "2026-12-24" and already_today == 3 and not args.dry_run and set(candidates) == set('+JSON.stringify(only.map(x=>x+'.md'))+'):\n        count = remaining = 4');
-            if(modified===source)throw Error('Unexpected source');
-            await save(original,modified,'Release only the four remaining reviewed guides on December 24');
-            try{
-              await play();
-              for(let n=0;n<65;n++){
-                await wait(10000);
-                const j=await job();
-                if(j.id!==before.id&&['success','failed','canceled'].includes(j.status)){
-                  console.log('JOB',j.id,j.status);
-                  const log=await fetch(api+'jobs/'+j.id+'/trace',{headers:{'PRIVATE-TOKEN':process.env.BLOG_REPO_PAT}});
-                  console.log((await log.text()).split('\n').filter(x=>/released [0-9]|daily ceiling|holding +korea-|error:|invalid photo|capture outside|verification failed/i.test(x)&&!/(https?:|token|password|secret|authorization|\$ )/i.test(x)).map(x=>x.slice(29,190)).slice(-10).join('\n'));break
-                }
-              }
-            }finally{
-              const current=await read();
-              if(Buffer.from(current.content,'base64').toString()===modified)await save(current,source,'Restore regular publication settings following the December catch-up');
-              console.log('RESTORED',(await read()).blob_id===original.blob_id)
-            }
-            console.log('REMAINING',(await get('repository/tree?path=content/drafts&per_page=100')).filter(x=>x.name.startsWith('korea-')).length);
+            const f=await get('repository/files/automation%2Fpublish_queue.py?ref=main');
+            console.log("CATCHUP",Buffer.from(f.content,'base64').toString().includes('count = remaining = 4'));
+            for(const j of await get('jobs?per_page=4'))console.log('JOB',j.id,j.status);
+            for(const f of await get('repository/tree?path=content/drafts&per_page=100'))console.log('DRAFT',f.name);
+            const site=await fetch('https://landinkorea.com/sitemap.xml');
+            const map=await site.text();console.log('COUNT',(map.match(/<loc>https:\/\/landinkorea.com\/posts\//g)||[]).length);
+            for(const slug of Object.values(require('./data/topic_blog_links.json')))if(!map.includes('/posts/'+slug+'<')&&!map.includes('/posts/'+slug+'.html<'))console.log('NOT_LISTED',slug);
           })();
           NODE
       - name: Check public pages for newly queued guides
         if: always()
         run: |
-          node <<'NODE' >> data/dec24-delivery.txt
+          node <<'NODE' >> data/dec24-site.txt
           const {checkLiveGuide}=require('./lib/scheduler/guide_destination');
           const axios=require('axios');
           const fs=require('fs');
@@ -217,4 +187,4 @@ jobs:
 
       - name: Save December release check
         if: always()
-        run: 'git add -f data/dec24-delivery.txt && ./scripts/ci-commit-push.sh "Record December guide delivery check" data/dec24-delivery.txt'
+        run: 'git add -f data/dec24-site.txt && ./scripts/ci-commit-push.sh "Record December guide delivery check" data/dec24-site.txt'
