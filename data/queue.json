@@ -88508,8 +88508,30 @@
       "threads"
     ],
     "scheduledAt": "2026-12-23T23:48:36.780Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18123573793792544",
+        "linkReplyId": "17883573879693341",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18150216235595109"
+          },
+          {
+            "part": 3,
+            "id": "17936277294424882"
+          },
+          {
+            "part": 4,
+            "id": "18139988201506309"
+          }
+        ],
+        "expectedReplies": 3,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-korean-folk-village-in-yongin-the-bus-from-gangnam-why-hours-and-prices-disagree-and-how-to-check-before-you-go.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-23T16:20:04.051Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -88530,8 +88552,7 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-korean-folk-village-in-yongin-the-bus-from-gangnam-why-hours-and-prices-disagree-and-how-to-check-before-you-go.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "51656523982/1",
-    "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-24T03:54:50.931Z"
+    "processedAt": "2026-12-24T20:02:49.862Z"
   },
   {
     "id": "51ceb620-cc0a-4830-a1b7-3a9346556c0a",
