@@ -88111,8 +88111,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-24T04:06:59.998Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "836855785911877632",
+        "url": "https://landinkorea.tumblr.com/post/836855785911877632"
+      }
+    },
     "createdAt": "2026-12-23T02:12:57.783Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -88132,7 +88137,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-gyeongbokgung-palace.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51512459241/1"
+    "claimRun": "51512459241/1",
+    "processedAt": "2026-12-24T04:51:09.801Z"
   },
   {
     "id": "c49b50ce-52ea-45b9-be4e-7342bc109265",
@@ -88848,8 +88854,30 @@
       "threads"
     ],
     "scheduledAt": "2026-12-24T03:25:42.049Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "17981980562935938",
+        "linkReplyId": "17981097486176701",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18079843970770220"
+          },
+          {
+            "part": 3,
+            "id": "18104405327433558"
+          },
+          {
+            "part": 4,
+            "id": "18000934953060721"
+          }
+        ],
+        "expectedReplies": 3,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-daejeon-day-trip-from-seoul-the-50-minute-ktx-the-seongsimdang-bakery-lines-and-the-free-yuseong-hot-spring-foot-spa.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-24T03:25:43.715Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -88867,6 +88895,7 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-daejeon-day-trip-from-seoul-the-50-minute-ktx-the-seongsimdang-bakery-lines-and-the-free-yuseong-hot-spring-foot-spa.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51512459241/1"
+    "claimRun": "51512459241/1",
+    "processedAt": "2026-12-24T05:00:18.224Z"
   }
 ]
