@@ -88607,7 +88607,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-24T14:57:01.873Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-24T02:28:08.605Z",
     "approved": true,
@@ -88625,7 +88625,8 @@
       "checkedAt": "2026-12-24T02:27:45.981Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "64397d16-31de-4303-bf66-07e3a820b612",
@@ -88635,7 +88636,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-24T15:24:42.632Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-24T02:28:08.675Z",
     "approved": true,
@@ -88653,7 +88654,8 @@
       "checkedAt": "2026-12-24T02:27:45.981Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-n-seoul-tower-namsan.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "833c18ff-15fa-43fc-b484-45e0bdc587cb",
