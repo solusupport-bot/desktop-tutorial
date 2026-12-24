@@ -88413,8 +88413,30 @@
       "threads"
     ],
     "scheduledAt": "2026-12-23T18:30:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18151086184594920",
+        "linkReplyId": "17913448956333661",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "17921496900500038"
+          },
+          {
+            "part": 3,
+            "id": "18059898338820655"
+          },
+          {
+            "part": 4,
+            "id": "18003359223029618"
+          }
+        ],
+        "expectedReplies": 3,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-23T15:25:40.105Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -88435,8 +88457,7 @@
     },
     "blogUrl": "https://landinkorea.com/posts/korea-heyri-art-village-and-paju-book-city-from-seoul-bus-2200-from-hapjeong-monday-closures-and-how-to-plan-the-day.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "51628884838/1",
-    "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-24T02:54:35.798Z"
+    "processedAt": "2026-12-24T17:02:49.695Z"
   },
   {
     "id": "0d031ab7-98cb-4cb0-9072-4ef55805dcb2",
