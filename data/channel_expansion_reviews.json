@@ -289,6 +289,38 @@
         "Licensed real Korean video and opening/closing scene review not available"
       ],
       "nextAction": "Prepared only. Verify existing account, authorized connection, free quota, real footage rights and clickable guide path before first 1 test. No account creation, new scopes, paid quota, comments or publishing."
+    },
+    {
+      "channel": "tiktok",
+      "reviewedAtKST": "2026-12-24T09:11:00+09:00",
+      "previousDailyCandidate": "youtube_shorts",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Content Posting API supports Direct Post and drafts. Audit and video.publish scope plus per-post creator consent/privacy selection are required; unaudited clients are private-only. Internal-only account uploader tools are not an acceptable use under current sharing guidelines.",
+      "travelAudience": "Travel discovery potential; actual dedicated brand audience unverified.",
+      "cost": "Free eligibility, existing app quota and account-specific terms unverified; no spend authorized.",
+      "account": "No verified dedicated Land in Korea account or approved Direct Post publishing connection.",
+      "tracking": {
+        "proposedUtmSource": "tiktok",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://developers.tiktok.com/docs/en/content-sharing-guidelines",
+        "https://developers.tiktok.com/docs/en/content-posting-api-overview"
+      ],
+      "blockers": [
+        "Dedicated account, approved API client and existing posting permission unverified",
+        "Licensed real Korean video, opening/closing scenes and clickable individual-guide path unverified",
+        "Free operation and attributable visit/product-click analytics unverified"
+      ],
+      "nextAction": "Prepared only. Verify an existing compliant approved publishing service/account, free limits, real media rights and public click path. No internal uploader workaround, new accounts/scopes, comments, spend or test publication."
     }
   ]
 }
