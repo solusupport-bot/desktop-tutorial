@@ -89541,7 +89541,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-25T07:10:10.313Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-25T03:04:37.747Z",
     "approved": true,
@@ -89561,6 +89561,7 @@
       "checkedAt": "2026-12-25T03:04:15.659Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51750713649/1"
   }
 ]
