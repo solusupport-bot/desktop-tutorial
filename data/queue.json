@@ -89459,8 +89459,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-25T04:38:14.885Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n5hsi2d43j2a",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n5hsi2d43j2a"
+      }
+    },
     "createdAt": "2026-12-25T03:04:37.632Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -89480,7 +89485,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51727624071/1"
+    "claimRun": "51727624071/1",
+    "processedAt": "2026-12-25T04:53:49.258Z"
   },
   {
     "id": "b4368a60-8e08-4c02-a313-7b7b6d0db98e",
