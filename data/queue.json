@@ -89501,8 +89501,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-25T05:08:24.913Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117845518858923254",
+        "url": "https://mastodon.social/@landinkorea/117845518858923254"
+      }
+    },
     "createdAt": "2026-12-25T03:04:37.700Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -89522,7 +89527,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51739103387/1"
+    "claimRun": "51739103387/1",
+    "processedAt": "2026-12-25T06:25:19.013Z"
   },
   {
     "id": "939e3ae7-7320-4a59-be37-0ec73bd7577a",
