@@ -89299,7 +89299,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-25T17:55:56.159Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-25T03:02:48.759Z",
     "approved": true,
@@ -89319,7 +89319,8 @@
       "checkedAt": "2026-12-25T03:02:28.887Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "9d570c01-c1f0-47ff-9308-a33f7c8e7bd7",
