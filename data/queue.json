@@ -89459,7 +89459,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-25T04:38:14.885Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-25T03:04:37.632Z",
     "approved": true,
@@ -89479,7 +89479,8 @@
       "checkedAt": "2026-12-25T03:04:15.659Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51727624071/1"
   },
   {
     "id": "b4368a60-8e08-4c02-a313-7b7b6d0db98e",
