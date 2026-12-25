@@ -88739,7 +88739,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-25T02:49:36.048Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-24T02:30:06.706Z",
     "approved": true,
@@ -88759,7 +88759,8 @@
       "checkedAt": "2026-12-24T02:30:02.383Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "0ba680d1-081f-4364-a1af-ed8092ef8c79",
