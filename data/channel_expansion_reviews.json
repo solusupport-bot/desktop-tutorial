@@ -321,6 +321,39 @@
         "Free operation and attributable visit/product-click analytics unverified"
       ],
       "nextAction": "Prepared only. Verify an existing compliant approved publishing service/account, free limits, real media rights and public click path. No internal uploader workaround, new accounts/scopes, comments, spend or test publication."
+    },
+    {
+      "channel": "feedly_rss",
+      "reviewedAtKST": "2026-12-25T09:04:00+09:00",
+      "previousDailyCandidate": "tiktok",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official documentation permits discovering/following a publisher's public RSS URL; feed updates are aggregated by readers. This is RSS distribution, not an independently verified social publishing API. RSS Builder is a Pro+ feature and is unnecessary for the existing feed.",
+      "travelAudience": "Travel-guide discovery potential; actual Land in Korea Feedly followers/audience unverified.",
+      "cost": "Owned RSS is public. Account-specific free eligibility and API permissions have not been verified; no paid plan or Builder enabled.",
+      "account": "No verified dedicated Land in Korea Feedly account, publishing connection or public indexed source page.",
+      "sourceFeed": "https://landinkorea.com/feed.xml checked HTTP200, valid XML with137 items; latest item links to an individual Olympic Park guide. No enclosure elements; representative media and their rights in the reader remain unverified.",
+      "tracking": {
+        "proposedUtmSource": "feedly",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://help.feedly.com/article/288-how-to-follow-a-feed-in-your-feedly-account",
+        "https://help.feedly.com/article/557-can-someone-search-for-my-site-on-feedly-by-name"
+      ],
+      "blockers": [
+        "Dedicated approved account/indexed public source page unverified",
+        "Reader-visible representative media, individual-guide UTM and free-account eligibility unverified",
+        "No attributable visitor or product-click analytics"
+      ],
+      "nextAction": "Verify an existing approved account or public source listing, original media and individual-guide click path before a single test. Do not create accounts, grant persistent scopes, use paid Builder or count existing RSS items as new channel posts."
     }
   ]
 }
