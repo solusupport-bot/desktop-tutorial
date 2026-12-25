@@ -88807,7 +88807,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-25T05:20:22.877Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-24T02:30:06.823Z",
     "approved": true,
@@ -88827,7 +88827,8 @@
       "checkedAt": "2026-12-24T02:30:02.383Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "e05a2559-0c31-4030-a808-04779b7d3cbb",
@@ -89174,7 +89175,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-25T05:06:45.212Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-25T03:02:05.684Z",
     "approved": true,
@@ -89192,7 +89193,8 @@
       "checkedAt": "2026-12-25T03:01:50.247Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "84745d31-376b-4080-ba34-7746ae1639e9",
@@ -89499,7 +89501,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-25T05:08:24.913Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-25T03:04:37.700Z",
     "approved": true,
@@ -89519,7 +89521,8 @@
       "checkedAt": "2026-12-25T03:04:15.659Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51739103387/1"
   },
   {
     "id": "939e3ae7-7320-4a59-be37-0ec73bd7577a",
