@@ -4850,7 +4850,24 @@
         "url": "https://www.korea.net/NewsFocus/HonoraryReporters/view?articleId=168150"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "58833905e9df9b60e36f907a813e9099f76223ff83c6ee7ef38831e15380547a",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-25T03:07:08.998Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "58833905e9df9b60e36f907a813e9099f76223ff83c6ee7ef38831e15380547a",
+        "pass": false,
+        "issues": [
+          "Incorrect date for Daeboreum 2026 – the post states “In 2026 Daeboreum fell on March 3,” which is inconsistent with the lunar calendar (the 15th day of the first lunar month in 2026 occurred in February, not March)."
+        ],
+        "at": "2026-12-25T03:07:10.143Z"
+      }
+    ],
     "editorialEvidence": [
       {
         "url": "https://homesinkor.com/blog/jeongwol-daeboreum-2027-korea-full-moon-festival",
@@ -4897,7 +4914,32 @@
         "url": "https://lindagoeseast.com/2021/06/23/what-to-do-in-yeosu-koreas-beautiful-southern-port-city/"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "c15470c70cfda8df22c07ad521244b3a3fc7d8e9582432062f8ba730f4db6ca4",
+        "pass": false,
+        "issues": [
+          "It substantively duplicates the existing post 'Busan: Haeundae Beach + Gamcheon Culture Village (2026 Day Trip Guide)' in terms of structure and intent for a 'Day Trip from Seoul' guide for a major coastal city, but more critically, it claims specific facts about cable car fares (17,000 won/10,000 won etc.) and operating hours that are not provided in the verified source facts and are highly likely to be inaccurate or outdated for 2026 (Criterion 1). The post presents specific prices (e.g., '17,000 won round trip') as current operator facts, but the provided verified sources only confirm the cable car's existence, length, and cabin counts, not the pricing. Without verification, specific pricing claims are a hard fail under 'states a specific fact... that is wrong or that you believe is likely wrong'.",
+          "It states specific prices for the cable car (regular 17,000 won, crystal 24,000 won) and combined tickets (23,000 won, 30,000 won) that are not supported by the provided verified source facts. The sources only verify the cable car's specifications (1.5km, 15 crystal/35 regular cabins, first sea-crossing) and links to the city page, but do not verify the pricing. Presenting unverified specific prices as guide facts risks inaccuracy (Criterion 1)."
+        ],
+        "at": "2026-12-25T03:07:38.982Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "c15470c70cfda8df22c07ad521244b3a3fc7d8e9582432062f8ba730f4db6ca4",
+        "pass": false,
+        "issues": [
+          "A regular cabin costs 17,000 won round trip or 14,000 won one way (unverified fare)",
+          "A crystal cabin costs 24,000 won round trip or 19,000 won one way (unverified fare)",
+          "Child fares are lower: 12,000 won round trip for a regular cabin and 19,000 won for a crystal cabin (unverified fare)",
+          "A combined ticket with the Fantasy New World flower exhibit costs 23,000 won round trip for a regular cabin or 30,000 won for a crystal cabin, and the exhibit alone is 6,000 won (unverified fare)",
+          "A premium option costs 350,000 won per cabin for boarding without a wait (unlikely and unverified)",
+          "The operator says a regular cabin carries up to eight people together and a crystal cabin up to six (capacity not verified)"
+        ],
+        "at": "2026-12-25T03:07:58.347Z"
+      }
+    ],
     "editorialEvidence": [
       {
         "url": "http://yeosucablecar.com/kr/information/guide",
