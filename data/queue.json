@@ -89233,7 +89233,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-25T07:39:17.160Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-25T03:02:05.821Z",
     "approved": true,
@@ -89251,7 +89251,8 @@
       "checkedAt": "2026-12-25T03:01:50.247Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-christmas-in-korea-a-couples-holiday-light-displays-and-what-stays-open-on-december-25.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "c2747d18-99d1-46b1-8c29-56611b015a3c",
