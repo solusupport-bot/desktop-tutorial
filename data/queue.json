@@ -89569,5 +89569,38 @@
     "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "51750713649/1",
     "processedAt": "2026-12-25T07:54:06.659Z"
+  },
+  {
+    "id": "0db83df9-8319-458a-b540-2541f258177b",
+    "text": "Can I bring my laptop to a study café in Hongdae?\n\nNo – most study cafés enforce silence and often ban laptops; you pay by the hour, get a seat, free drip coffee, and reliable Wi‑Fi.\n\nCheck‑in is via a touchscreen kiosk that gives you a door code, then you’re on your own. If you need to call, step into the hallway; typing loudly inside will draw a glare. What silent‑work rule surprised you in Korea? Open the Land in Korea link in my profile for more tips. 📷 AI-generated image\n\n🇯🇵 韓国で静寂の仕事ルールに驚いたことはありますか？\n\n🇨🇳 韩国有没有让你惊讶的静默工作规则？\n\n🇹🇼 韓國有沒有讓你驚訝的靜默工作規則？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798185354918-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798185354918-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-25T10:25:55.810Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-25T07:55:56.298Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798185348935.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Cafes as workspaces in Korea: unspoken rules of study cafes, franchise chains, and 'no-laptop' signs",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 부합하며 자연스럽고 유용한 내용으로, 과도한 과장 없이 여행 정보로서 가치를 제공한다.",
+      "model": "groq",
+      "checkedAt": "2026-12-25T07:55:54.290Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-cafes-as-workspaces-in-korea-unspoken-rules-of-study-cafes-franchise-chains-and-no-laptop-signs.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
