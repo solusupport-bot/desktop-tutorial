@@ -4802,7 +4802,28 @@
         "url": "https://en.wikipedia.org/wiki/Seodaemun_Prison"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "0304d6aead913263015b5a2a079c9eb7bba7ace1635f7b41222b119a87bbb939",
+        "pass": false,
+        "issues": [
+          "States a specific fact that is likely wrong/outdated: 'January 1, 2027 is a Friday'. In 2027, January 1st falls on a Saturday. While this is a minor error, in the context of a strict pre-publication review for an AdSense application, stating an incorrect day of the week for a holiday is a factual inaccuracy that could confuse readers planning trips.",
+          "Potential inaccuracy regarding historical dates: The post states the prison was 'built in 1907... and opened in 1908'. Standard historical records for Seodaemun Prison (Gyeongseong Prison) typically cite its completion/opening in 1907 (specifically finishing construction in late 1907 after starting in 1906), making the 'opened in 1908' claim suspect or at least inconsistent with common historical summaries."
+        ],
+        "at": "2026-12-25T05:50:21.480Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "0304d6aead913263015b5a2a079c9eb7bba7ace1635f7b41222b119a87bbb939",
+        "pass": false,
+        "issues": [
+          "Statement: \"If a Monday is a public holiday, the closure moves to the following day.\" – not supported by the official source and likely inaccurate.",
+          "Statement: \"Groups of 20 or more get a lower rate, such as 2,400 won for adults.\" – no verified source; likely incorrect."
+        ],
+        "at": "2026-12-25T05:50:23.543Z"
+      }
+    ],
     "editorialEvidence": [
       {
         "url": "https://www.sdm.go.kr/culture/attraction.do",
@@ -4942,6 +4963,16 @@
           "The operator says a regular cabin carries up to eight people together and a crystal cabin up to six (capacity not verified)"
         ],
         "at": "2026-12-25T03:07:58.347Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "73c45e16ca46dd46181cff6e27d64f0d47b9f136336fe46228ec15b6605fb8ca",
+        "pass": false,
+        "issues": [
+          "The post invents first-person experience or editorial opinion that is not established fact or provided in the source, specifically the subjective recommendation: \"Choose a crystal cabin only if you are comfortable with heights.\" This is not a verified fact about the ride's safety or intensity provided in the sources, nor is it a standard procedural step; it is an unverified subjective judgment presented as advice.",
+          "The post claims \"SRT trains from Suseo arriving at Yeosu EXPO\" based on \"The Yeosu city traffic page\". While plausible, this is a specific factual claim about train schedules/services not supported by the provided [Verified source facts]. The verified sources only list KTX (Korail) data. Asserting a specific SRT service without a provided verified source is a risk for inaccurate information, potentially failing criterion 1 if the service does not exist or is not as described for 2026."
+        ],
+        "at": "2026-12-25T05:50:24.718Z"
       }
     ],
     "editorialEvidence": [
