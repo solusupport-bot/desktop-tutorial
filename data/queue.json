@@ -89583,7 +89583,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-25T10:25:55.810Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-25T07:55:56.298Z",
     "approved": true,
@@ -89603,6 +89603,7 @@
       "checkedAt": "2026-12-25T07:55:54.290Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-cafes-as-workspaces-in-korea-unspoken-rules-of-study-cafes-franchise-chains-and-no-laptop-signs.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-cafes-as-workspaces-in-korea-unspoken-rules-of-study-cafes-franchise-chains-and-no-laptop-signs.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51773531904/1"
   }
 ]
