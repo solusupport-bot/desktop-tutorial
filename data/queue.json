@@ -88773,7 +88773,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-25T03:20:37.421Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-24T02:30:06.764Z",
     "approved": true,
@@ -88793,7 +88793,8 @@
       "checkedAt": "2026-12-24T02:30:02.383Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "ca69d4aa-b903-4f25-86dc-86e7ee5c4561",
