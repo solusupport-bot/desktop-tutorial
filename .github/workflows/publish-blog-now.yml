@@ -1,0 +1,27 @@
+name: Publish blog now
+# GitLab의 기존 발행 스케줄을 지금 한 번 실행한다. 검사·하루 상한·배포 잠금은 GitLab 쪽 그대로.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  play:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.error, urllib.request
+          BASE = "https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog"
+          def api(path, method="GET"):
+              req = urllib.request.Request(BASE + path, method=method, headers={"PRIVATE-TOKEN": os.environ["BLOG_REPO_PAT"]})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as res: return json.load(res)
+              except urllib.error.HTTPError as exc: raise SystemExit(f"GitLab HTTP {exc.code} on {method} {path}")
+          active = [s for s in api("/pipeline_schedules?scope=active") if s["ref"].endswith("main")]
+          for s in active: print(s["id"], s["cron"], s["cron_timezone"], s["next_run_at"], s["description"])
+          if len(active) != 1: raise SystemExit(f"Expected one active main schedule, found {len(active)}")
+          print(api(f"/pipeline_schedules/{active[0]['id']}/play", "POST"))
+          PY
