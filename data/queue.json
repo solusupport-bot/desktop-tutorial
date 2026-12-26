@@ -90192,8 +90192,13 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-26T06:40:44.598Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "instagram": {
+        "error": "Video held before upload: progression, visibleEnding: The samples show a static close-up of the Sueojangdae sign without any progression from a wider context, and while the sign is visible in the closing samples, it does not represent a completed travel step or arrival result.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1798267727000-instagram.mp4"
+      }
+    },
     "createdAt": "2026-12-26T06:40:44.598Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90214,7 +90219,8 @@
         "rejectedCut": "https://landinkorea.com/sns-media/videos/1798265961000-instagram.mp4"
       }
     ],
-    "claimRun": "51911563272/1"
+    "claimRun": "51911563272/1",
+    "processedAt": "2026-12-26T06:51:09.770Z"
   },
   {
     "id": "48415819-ae22-4900-9046-b014b393a38a",
