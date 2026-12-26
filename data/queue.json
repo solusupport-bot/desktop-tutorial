@@ -89947,8 +89947,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-26T03:30:07.962Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n5kcxhllw62l",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n5kcxhllw62l"
+      }
+    },
     "createdAt": "2026-12-26T03:00:51.351Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -89966,7 +89971,8 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51899324558/1"
+    "claimRun": "51899324558/1",
+    "processedAt": "2026-12-26T04:54:04.662Z"
   },
   {
     "id": "517d6959-506c-4bfb-9100-e6525999d9f0",
@@ -89976,8 +89982,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-26T04:01:46.502Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117850822781832340",
+        "url": "https://mastodon.social/@landinkorea/117850822781832340"
+      }
+    },
     "createdAt": "2026-12-26T03:00:51.402Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -89995,7 +90006,8 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51899324558/1"
+    "claimRun": "51899324558/1",
+    "processedAt": "2026-12-26T04:54:10.244Z"
   },
   {
     "id": "8febaffc-442b-47f4-bf7a-00fab7211110",
