@@ -89797,7 +89797,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-26T16:15:31.926Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-26T02:56:31.058Z",
     "approved": true,
@@ -89817,7 +89817,8 @@
       "checkedAt": "2026-12-26T02:56:14.381Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "6ef02355-c52f-43ed-91ea-9f72623a1026",
@@ -89830,7 +89831,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-26T16:42:15.355Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-26T02:56:31.103Z",
     "approved": true,
@@ -89850,7 +89851,8 @@
       "checkedAt": "2026-12-26T02:56:14.381Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "bf631b28-34bc-4ee8-83bb-96535bc59656",
