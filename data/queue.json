@@ -90192,13 +90192,8 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-26T06:40:44.598Z",
-    "status": "partial",
-    "results": {
-      "instagram": {
-        "error": "Video held before upload: peopleNecessary: The sequence progresses from a wide shot of the Sueojangdae pavilion to a close-up of the sign, with the closing samples clearly showing the legible characters '守禦將臺' as promised.",
-        "rejectedCut": "https://landinkorea.com/sns-media/videos/1798267934000-instagram.mp4"
-      }
-    },
+    "status": "pending",
+    "results": {},
     "createdAt": "2026-12-26T06:40:44.598Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90221,10 +90216,12 @@
       {
         "error": "Video held before upload: progression, visibleEnding: The samples show a static close-up of the Sueojangdae sign without any progression from a wider context, and while the sign is visible in the closing samples, it does not represent a completed travel step or arrival result.",
         "rejectedCut": "https://landinkorea.com/sns-media/videos/1798267727000-instagram.mp4"
+      },
+      {
+        "error": "Video held before upload: peopleNecessary: The sequence progresses from a wide shot of the Sueojangdae pavilion to a close-up of the sign, with the closing samples clearly showing the legible characters '守禦將臺' as promised.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1798267934000-instagram.mp4"
       }
-    ],
-    "claimRun": "51912032187/1",
-    "processedAt": "2026-12-26T06:56:10.470Z"
+    ]
   },
   {
     "id": "48415819-ae22-4900-9046-b014b393a38a",
@@ -90235,13 +90232,8 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-26T06:40:44.598Z",
-    "status": "partial",
-    "results": {
-      "facebook": {
-        "error": "Video held before upload: peopleNecessary: The video progresses from a wide shot of the Sueojangdae pavilion to a clear close-up of the sign, which is legible in both closing samples. There are no identifiable faces, only distant figures in the first frame.",
-        "rejectedCut": "https://landinkorea.com/sns-media/videos/1798267934000-instagram.mp4"
-      }
-    },
+    "status": "pending",
+    "results": {},
     "createdAt": "2026-12-26T06:40:44.598Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90258,8 +90250,12 @@
     "blogUrl": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
-    "claimRun": "51918115996/1",
-    "processedAt": "2026-12-26T07:54:15.532Z"
+    "priorCutReviews": [
+      {
+        "error": "Video held before upload: peopleNecessary: The video progresses from a wide shot of the Sueojangdae pavilion to a clear close-up of the sign, which is legible in both closing samples. There are no identifiable faces, only distant figures in the first frame.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1798267934000-instagram.mp4"
+      }
+    ]
   },
   {
     "id": "82cdd819-7b4b-4294-a75d-e37b82263963",
@@ -90442,10 +90438,10 @@
       "threads"
     ],
     "scheduledAt": "2026-12-26T11:39:37.422Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-26T06:54:28.490Z",
-    "approved": true,
+    "approved": false,
     "factCheckStatus": "pending",
     "reviewedBy": null,
     "reviewedAt": null,
@@ -90462,7 +90458,8 @@
       "checkedAt": "2026-12-26T06:54:22.198Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gwangju-1913-songjeong-station-market-the-ktx-arrival-the-market-hours-and-the-second-and-fourth-monday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gwangju-1913-songjeong-station-market-the-ktx-arrival-the-market-hours-and-the-second-and-fourth-monday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "Second/fourth Monday closure mistranslated as Mondays in February and April"
   },
   {
     "id": "e74b6ae1-7e74-45a3-8d5b-9d1a7ad0e1af",
@@ -90475,10 +90472,10 @@
       "threads"
     ],
     "scheduledAt": "2026-12-26T14:09:37.422Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-26T06:56:50.850Z",
-    "approved": true,
+    "approved": false,
     "factCheckStatus": "pending",
     "reviewedBy": null,
     "reviewedAt": null,
@@ -90495,7 +90492,8 @@
       "checkedAt": "2026-12-26T06:56:45.433Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-udo-island-from-jeju-the-15-minute-ferry-from-seongsan-or-jongdal-the-17-km-loop-and-how-to-rent-wheels.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-udo-island-from-jeju-the-15-minute-ferry-from-seongsan-or-jongdal-the-17-km-loop-and-how-to-rent-wheels.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "Seongsan mistranslated; translations omit the facts; guide page 404"
   },
   {
     "id": "c4c05b04-187f-4102-a15c-abb28f67d7af",
