@@ -387,6 +387,39 @@
         "Reader-visible original media, public individual-guide UTM path and attributable visits/product clicks unverified"
       ],
       "nextAction": "Keep prepared only. Continue other eligible channels; no new account, persistent authorization, paid API or trial publication."
+    },
+    {
+      "channel": "newsblur_rss",
+      "reviewedAtKST": "2026-12-27T09:00:00+09:00",
+      "previousDailyCandidate": "inoreader_rss",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official REST API works on all plans and requires authentication. Public blurblog pages/RSS and feed subscription are documented. Existing authorized automatic brand sharing has not been verified.",
+      "travelAudience": "Travel-guide feed discovery is possible; actual Land in Korea travel readers are unverified.",
+      "cost": "Official Free plan includes 64 feeds and public blurblog sharing. OAuth application self-registration requires Premium Pro; no new app, subscription or spend authorized.",
+      "account": "No existing dedicated Land in Korea account or approved posting connection verified.",
+      "sourceFeed": "https://landinkorea.com/feed.xml; previous reader ingestion not revalidated. Current public guide list has 141 entries; do not count these as NewsBlur posts. Udo cover loads but rights credit missing; representative media and UTM in reader unverified.",
+      "tracking": {
+        "proposedUtmSource": "newsblur",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://www.newsblur.com/api",
+        "https://www.newsblur.com/pricing/"
+      ],
+      "blockers": [
+        "Existing dedicated brand account and posting authority unverified",
+        "Reader-visible original-media rights and individual-guide UTM/public path unverified",
+        "No attributable visits or product-click analytics"
+      ],
+      "nextAction": "Keep prepared only. Verify existing approved account and public source page, image rights, individual-guide UTM and click path before one test; no new account, persistent permissions, paid OAuth app, private messages or comments."
     }
   ]
 }
