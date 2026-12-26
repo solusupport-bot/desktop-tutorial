@@ -90712,5 +90712,38 @@
     "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "claimRun": "51949106620/1",
     "processedAt": "2026-12-26T12:43:12.069Z"
+  },
+  {
+    "id": "48c7d501-60d4-435b-b5e3-2e6871139f6f",
+    "text": "Is the 15‑minute ferry from Seongsan Port enough time to explore Udo Island in one day?\n\nThe ferry rides about 15 minutes, and the island’s 17‑km loop takes 3–4 hours on foot.\n\nMost travelers rent a bike or an electric mini‑car to cover the loop quickly. Catch the morning ferry out and the afternoon ferry back—missing the last boat means a night on the island. How will you explore Udo Island—bike, mini‑car, or on foot? Open the Land in Korea link in my profile for details.\n\n🇯🇵 15分間の城山港からの牛島へのフェリーは十分か?\n\n🇨🇳 城山港的15分钟渡轮是否足够时间游览牛岛?\n\n🇹🇼 城山港的15分鐘渡輪是否足夠時間遊覽牛島?",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798298730305-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798298730305-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-26T20:25:31.023Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-26T15:25:31.729Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/30966662/pexels-photo-30966662.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Udo Island from Jeju: the 15-minute ferry from Seongsan or Jongdal, the 17 km loop, and how to rent wheels",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 내용이 일치하고 문장이 자연하며 사실도 신뢰할 수 있어 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-26T15:25:29.409Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-udo-island-from-jeju-the-15-minute-ferry-from-seongsan-or-jongdal-the-17-km-loop-and-how-to-rent-wheels.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
