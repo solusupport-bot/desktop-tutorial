@@ -90455,5 +90455,38 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-gwangju-1913-songjeong-station-market-the-ktx-arrival-the-market-hours-and-the-second-and-fourth-monday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "e74b6ae1-7e74-45a3-8d5b-9d1a7ad0e1af",
+    "text": "Is the morning ferry from Seongsan to Udo Island enough time to see everything before the afternoon return?\n\nThe ferry ride is only about 15 minutes each way, and KTO advises taking the morning out‑gate and the afternoon back‑gate for a full day.\n\nUdo is 3.8 km long and 17 km around; walking the loop takes 3–4 hours, so most visitors rent a bus, bike or electric mini‑car. Make sure to catch the afternoon ferry as scheduled—late returns mean you’ll be stranded until the next day's service. What’s your go‑to way to explore Udo Island? Check the Land in Korea link in our profile for more tips.\n\n🇯🇵 ウド島の午前出発と午後帰還のフェリーは十分か？\n\n🇨🇳 从顺桑到乌多岛的上午船是够时间吗？\n\n🇹🇼 從順桑到烏多島的上午船是够時間嗎？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798268206472-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798268206472-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-26T14:09:37.422Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-26T06:56:50.850Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://sfj608538-sfj608538.ktcdn.co.kr/file/sightImage/service/3649.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Udo Island from Jeju: the 15-minute ferry from Seongsan or Jongdal, the 17 km loop, and how to rent wheels",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 문장이 자연스럽으며 사실도 과장되지 않아 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-26T06:56:45.433Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-udo-island-from-jeju-the-15-minute-ferry-from-seongsan-or-jongdal-the-17-km-loop-and-how-to-rent-wheels.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
