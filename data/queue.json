@@ -90187,18 +90187,13 @@
     "id": "887970ad-738b-4f0f-97c4-d2a7a252e264",
     "text": "At Namhansanseong Fortress, can you read the sign on this pavilion before the close-up?\n\nStart from the right: 守禦將臺, Sueojangdae (수어장대). It's the command post on the fortress wall, and the only one still standing.\n\nTo see it, take Line 8 to Sanseong Station, Exit 2, then bus 9 for about 21 minutes. Walking the fortress is free. Save this for your Seoul day trip.\n\nOpen our profile link and search \"Namhansanseong\" for the full guide.\n\n🇯🇵 南漢山城に残る将台「守禦将台（スオジャンデ）」。扁額は右から左へ「守禦將臺」と読みます。地下鉄8号線・山城駅2番出口からバス9番で約21分、城郭の散策は無料です。\n\n🇨🇳 南汉山城的守御将台。匾额从右往左读作“守禦將臺”。地铁8号线山城站2号出口换乘9路公交，约21分钟，城墙步道免费。\n\n🇹🇼 南漢山城的守禦將臺。匾額由右至左讀作「守禦將臺」。地鐵8號線山城站2號出口轉乘9號公車，約21分鐘，城牆步道免費。\n\n🎥 Pexels\n🎵 Eastern illusion by zero-project · CC BY 4.0 · excerpt with fades\n\n#Namhansanseong #SeoulDayTrip #UNESCOKorea #KoreaTravel",
     "imageUrl": null,
-    "videoUrl": "https://landinkorea.com/sns-media/videos/1798265961000-instagram.mp4",
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1798267727000-instagram.mp4",
     "platforms": [
       "instagram"
     ],
     "scheduledAt": "2026-12-26T06:40:44.598Z",
-    "status": "partial",
-    "results": {
-      "instagram": {
-        "error": "Video held before upload: peopleNecessary: The video progresses from a wide shot of the Sueojangdae pavilion to a close-up of the sign, which is clearly legible in both closing samples; no identifiable faces are present, and the subject is an architectural landmark.",
-        "rejectedCut": "https://landinkorea.com/sns-media/videos/1798265961000-instagram.mp4"
-      }
-    },
+    "status": "pending",
+    "results": {},
     "createdAt": "2026-12-26T06:40:44.598Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90213,14 +90208,18 @@
       "note": "Hand-edited reel. Location confirmed on screen: plaque reads Sueojangdae and a stele reads Namhansanseong. Caption facts checked against the live guide. Automated text quality gate not run."
     },
     "blogUrl": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html?utm_source=instagram&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51910591310/1",
-    "processedAt": "2026-12-26T06:46:09.660Z"
+    "priorCutReviews": [
+      {
+        "error": "Video held before upload: peopleNecessary: The video progresses from a wide shot of the Sueojangdae pavilion to a close-up of the sign, which is clearly legible in both closing samples; no identifiable faces are present, and the subject is an architectural landmark.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1798265961000-instagram.mp4"
+      }
+    ]
   },
   {
     "id": "48415819-ae22-4900-9046-b014b393a38a",
     "text": "Which way do you read the sign on this pavilion at Namhansanseong Fortress?\n\nRight to left. The close-up shows 守禦將臺, Sueojangdae (수어장대), the only command post still standing inside the fortress walls.\n\nIt's a half-day trip from Seoul: Line 8 to Sanseong Station, Exit 2, then bus 9 for about 21 minutes. Walking the fortress is free. Would you go for the walls or the view?\n\n📖 Full guide in the comments 👇\n\n🇯🇵 南漢山城に残る将台「守禦将台（スオジャンデ）」。扁額は右から左へ「守禦將臺」と読みます。地下鉄8号線・山城駅2番出口からバス9番で約21分、城郭の散策は無料です。\n\n🇨🇳 南汉山城的守御将台。匾额从右往左读作“守禦將臺”。地铁8号线山城站2号出口换乘9路公交，约21分钟，城墙步道免费。\n\n🇹🇼 南漢山城的守禦將臺。匾額由右至左讀作「守禦將臺」。地鐵8號線山城站2號出口轉乘9號公車，約21分鐘，城牆步道免費。\n\n🎥 Pexels\n🎵 Eastern illusion by zero-project · CC BY 4.0 · excerpt with fades\n\n#Namhansanseong #SeoulDayTrip #UNESCOKorea #KoreaTravel",
     "imageUrl": null,
-    "videoUrl": "https://landinkorea.com/sns-media/videos/1798265961000-instagram.mp4",
+    "videoUrl": "https://landinkorea.com/sns-media/videos/1798267727000-instagram.mp4",
     "platforms": [
       "facebook"
     ],
@@ -90255,10 +90254,10 @@
       "threads"
     ],
     "scheduledAt": "2026-12-26T09:09:37.422Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-26T06:43:46.542Z",
-    "approved": true,
+    "approved": false,
     "factCheckStatus": "pending",
     "reviewedBy": null,
     "reviewedAt": null,
@@ -90275,7 +90274,8 @@
       "checkedAt": "2026-12-26T06:43:44.200Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seoullo-7017-in-seoul-the-free-sky-garden-its-1970-overpass-origin-and-the-walk-toward-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seoullo-7017-in-seoul-the-free-sky-garden-its-1970-overpass-origin-and-the-walk-toward-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "Guide page 404; AI image; translations omit the origin and say visitors wonder why it never closes"
   },
   {
     "id": "0c57e2d3-024f-42aa-b576-40c5070d8c7d",
@@ -90288,10 +90288,10 @@
       "threads"
     ],
     "scheduledAt": "2026-12-26T11:39:37.422Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-26T06:44:09.929Z",
-    "approved": true,
+    "approved": false,
     "factCheckStatus": "pending",
     "reviewedBy": null,
     "reviewedAt": null,
@@ -90308,7 +90308,8 @@
       "checkedAt": "2026-12-26T06:44:06.760Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-gwangju-1913-songjeong-station-market-the-ktx-arrival-the-market-hours-and-the-second-and-fourth-monday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-gwangju-1913-songjeong-station-market-the-ktx-arrival-the-market-hours-and-the-second-and-fourth-monday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "Gwangju mistranslated as Guangzhou; second/fourth Monday closure mistranslated as the 2nd and 4th"
   },
   {
     "id": "3433d329-6012-43d4-bf1f-9f913e52a5db",
@@ -90321,10 +90322,10 @@
       "threads"
     ],
     "scheduledAt": "2026-12-26T14:09:37.422Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-26T06:44:32.202Z",
-    "approved": true,
+    "approved": false,
     "factCheckStatus": "pending",
     "reviewedBy": null,
     "reviewedAt": null,
@@ -90341,6 +90342,7 @@
       "checkedAt": "2026-12-26T06:44:29.887Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-udo-island-from-jeju-the-15-minute-ferry-from-seongsan-or-jongdal-the-17-km-loop-and-how-to-rent-wheels.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-udo-island-from-jeju-the-15-minute-ferry-from-seongsan-or-jongdal-the-17-km-loop-and-how-to-rent-wheels.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "Guide page 404; Seongsan and Udo place names mistranslated; translations omit the facts"
   }
 ]
