@@ -90496,5 +90496,38 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-udo-island-from-jeju-the-15-minute-ferry-from-seongsan-or-jongdal-the-17-km-loop-and-how-to-rent-wheels.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "c4c05b04-187f-4102-a15c-abb28f67d7af",
+    "text": "Walking from Seoul Station toward Namdaemun Market and wondering how long the stroll takes.\n\nIt takes about 20 minutes on foot from Seoul Station to Namdaemun Market via the Seoullo 7017 sky garden.\n\nFollow the street signs, since Seoul Station exits differ in distance to the walkway. Don’t assume a single exit is the nearest—guides disagree, so verify the signs before you go. Did you discover a faster shortcut on your first walk? Open the Land in Korea link in the profile. 📷 AI-generated image\n\n🇯🇵 ソウル駅から南大門市場へ歩いて行く途中で、どれくらいの時間か気になる。\n\n🇨🇳 从首尔站步行前往南大门市场，路途中不知道会花多久时间。\n\n🇹🇼 從首爾站步行前往南大門市場，途中不知道會花多久時間。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798277357551-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798277357551-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-26T16:00:00.000Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-26T09:29:19.243Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798277263070.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seoullo 7017 in Seoul: the free sky garden, its 1970 overpass origin, and the walk toward Namdaemun Market",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 사실도 과장되지 않아 여행 정보로 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-26T09:29:16.464Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seoullo-7017-in-seoul-the-free-sky-garden-its-1970-overpass-origin-and-the-walk-toward-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
