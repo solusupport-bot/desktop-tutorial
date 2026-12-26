@@ -90192,8 +90192,13 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-26T06:40:44.598Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "instagram": {
+        "error": "Video held before upload: peopleNecessary: The video progresses from a wide shot of the Sueojangdae pavilion to a close-up of the sign, which is clearly legible in both closing samples; no identifiable faces are present, and the subject is an architectural landmark.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1798265961000-instagram.mp4"
+      }
+    },
     "createdAt": "2026-12-26T06:40:44.598Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90208,7 +90213,8 @@
       "note": "Hand-edited reel. Location confirmed on screen: plaque reads Sueojangdae and a stele reads Namhansanseong. Caption facts checked against the live guide. Automated text quality gate not run."
     },
     "blogUrl": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html?utm_source=instagram&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51910591310/1"
+    "claimRun": "51910591310/1",
+    "processedAt": "2026-12-26T06:46:09.660Z"
   },
   {
     "id": "48415819-ae22-4900-9046-b014b393a38a",
