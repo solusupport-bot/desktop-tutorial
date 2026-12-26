@@ -90192,8 +90192,13 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-26T06:40:44.598Z",
-    "status": "claimed",
-    "results": {},
+    "status": "partial",
+    "results": {
+      "instagram": {
+        "error": "Video held before upload: peopleNecessary: The sequence progresses from a wide shot of the Sueojangdae pavilion to a close-up of the sign, with the closing samples clearly showing the legible characters '守禦將臺' as promised.",
+        "rejectedCut": "https://landinkorea.com/sns-media/videos/1798267934000-instagram.mp4"
+      }
+    },
     "createdAt": "2026-12-26T06:40:44.598Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90218,7 +90223,8 @@
         "rejectedCut": "https://landinkorea.com/sns-media/videos/1798267727000-instagram.mp4"
       }
     ],
-    "claimRun": "51912032187/1"
+    "claimRun": "51912032187/1",
+    "processedAt": "2026-12-26T06:56:10.470Z"
   },
   {
     "id": "48415819-ae22-4900-9046-b014b393a38a",
