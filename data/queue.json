@@ -90192,8 +90192,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-26T06:40:44.598Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "17946967380407324"
+      }
+    },
     "createdAt": "2026-12-26T06:40:44.598Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90222,7 +90226,8 @@
         "rejectedCut": "https://landinkorea.com/sns-media/videos/1798267934000-instagram.mp4"
       }
     ],
-    "claimRun": "51937624511/1"
+    "claimRun": "51937624511/1",
+    "processedAt": "2026-12-26T10:57:53.386Z"
   },
   {
     "id": "48415819-ae22-4900-9046-b014b393a38a",
@@ -90233,8 +90238,14 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-26T06:40:44.598Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "1037209569447500",
+        "coverApplied": true,
+        "firstCommentId": "1037209569447500_1075545035571095"
+      }
+    },
     "createdAt": "2026-12-26T06:40:44.598Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90257,7 +90268,8 @@
         "rejectedCut": "https://landinkorea.com/sns-media/videos/1798267934000-instagram.mp4"
       }
     ],
-    "claimRun": "51937624511/1"
+    "claimRun": "51937624511/1",
+    "processedAt": "2026-12-26T10:58:08.180Z"
   },
   {
     "id": "82cdd819-7b4b-4294-a75d-e37b82263963",

@@ -3,15 +3,15 @@
   "platforms": {
     "facebook": {
       "attempts": [
-        "2026-12-16T15:18:24.357Z"
+        "2026-12-26T10:58:08.179Z"
       ],
       "successes": [
-        "2026-12-16T15:18:24.357Z"
+        "2026-12-26T10:58:08.179Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-16T15:18:24.357Z",
-      "lastSuccessAt": "2026-12-16T15:18:24.357Z"
+      "lastAttemptAt": "2026-12-26T10:58:08.179Z",
+      "lastSuccessAt": "2026-12-26T10:58:08.179Z"
     },
     "threads": {
       "attempts": [
@@ -81,15 +81,15 @@
     },
     "instagram": {
       "attempts": [
-        "2026-12-16T15:10:45.714Z"
+        "2026-12-26T10:57:53.386Z"
       ],
       "successes": [
-        "2026-12-16T15:10:45.714Z"
+        "2026-12-26T10:57:53.386Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-16T15:10:45.714Z",
-      "lastSuccessAt": "2026-12-16T15:10:45.714Z",
+      "lastAttemptAt": "2026-12-26T10:57:53.386Z",
+      "lastSuccessAt": "2026-12-26T10:57:53.386Z",
       "lastFailureAt": "2026-12-04T10:53:35.697Z"
     },
     "bluesky_comment": {
