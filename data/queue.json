@@ -90777,5 +90777,38 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-udo-island-from-jeju-the-15-minute-ferry-from-seongsan-or-jongdal-the-17-km-loop-and-how-to-rent-wheels.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d48f7cc2-f694-469a-8eaf-cb0fd971b99b",
+    "text": "You're trying to navigate Seoul streets with Google Maps and it just stops giving you walking directions.\n\nSwitch to Naver Map – it shows detailed routes, indoor subway exits, and real-time bus arrivals in English.\n\nTip: copy the Korean place name from Google into Naver for precise navigation. Caution: Google's data export ban means its maps may be outdated for new constructions. Did you ever get lost because of this? Open the Land in Korea link in our profile for more. 📷 AI-generated image\n\n🇯🇵 ナビアーメップを使ってみてください。\n\n🇨🇳 试试用百度地图吧！\n\n🇹🇼 試試用NAVER地圖吧！",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798303122330-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798303122330-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-27T00:07:46.835Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-26T16:38:43.951Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798303116102.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Why Google Maps fails in Korea and how the road-name address system actually works",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 유용성을 갖추고 있다",
+      "model": "groq",
+      "checkedAt": "2026-12-26T16:38:41.289Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
