@@ -354,6 +354,39 @@
         "No attributable visitor or product-click analytics"
       ],
       "nextAction": "Verify an existing approved account or public source listing, original media and individual-guide click path before a single test. Do not create accounts, grant persistent scopes, use paid Builder or count existing RSS items as new channel posts."
+    },
+    {
+      "channel": "inoreader_rss",
+      "reviewedAtKST": "2026-12-26T09:02:00+09:00",
+      "previousDailyCandidate": "feedly_rss",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Public RSS can be followed on the free reader. Official developer portal requires Pro for ordinary API use; free reader access is not a free automatic publishing entitlement.",
+      "travelAudience": "Travel-feed discovery potential; dedicated Land in Korea readership unverified.",
+      "cost": "Free RSS reading available; ordinary programmatic API use requires paid Pro. No purchase or account change.",
+      "account": "No verified existing dedicated Land in Korea account, API authorization, or public indexed source listing.",
+      "sourceFeed": "https://landinkorea.com/feed.xml; prior 12/25 check 137 items retained. Current reader ingestion and representative image have not been verified.",
+      "tracking": {
+        "proposedUtmSource": "inoreader",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://www.inoreader.com/developers/",
+        "https://www.inoreader.com/pricing"
+      ],
+      "blockers": [
+        "No verified dedicated account or publishing permission",
+        "Free ordinary API condition not met",
+        "Reader-visible original media, public individual-guide UTM path and attributable visits/product clicks unverified"
+      ],
+      "nextAction": "Keep prepared only. Continue other eligible channels; no new account, persistent authorization, paid API or trial publication."
     }
   ]
 }
