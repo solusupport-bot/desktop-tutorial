@@ -5045,7 +5045,22 @@
         "url": "https://news.seoul.go.kr/citybuild/archives/234594"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "f17b105faabaed961c08a7f455c1ff8fed2658e261b4edaf1d49ade70d8b6786",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-26T03:02:53.412Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "f17b105faabaed961c08a7f455c1ff8fed2658e261b4edaf1d49ade70d8b6786",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-26T03:04:09.273Z"
+      }
+    ],
     "editorialEvidence": [
       {
         "url": "https://archive.much.go.kr/data/01/folderView.do?jobdirSeq=897",
@@ -5097,7 +5112,18 @@
         "url": "https://tripguidekorea.com/guides/damyang-city-guide/"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "ea988dedc184276209d1d576668f46cfc52a5fd35f13bca00acd64855de7c867",
+        "pass": false,
+        "issues": [
+          "The text falsely claims 'Damyang is in South Jeolla Province'. Damyang County (Damyang-gun) is located in North Jeolla Province (Jeollabuk-do), while Gwangju is in South Jeolla Province or a metropolitan city thereof. This is a verifiable geographic error regarding a specific fact.",
+          "The text includes a link to an external post '[KTX vs SRT vs intercity bus](https://landinkorea.com/posts/korea-ktx-vs-srt-vs-intercity-bus-for-long-distance-travel.html)' which is not listed in the existing posts provided. If this post does not exist on the site, it is a broken link or hallucinated resource; if it does exist, the prompt implies the provided list is exhaustive for duplication checks, but referencing a non-listed specific guide is risky. However, the primary failure is the geographic error."
+        ],
+        "at": "2026-12-26T03:04:48.024Z"
+      }
+    ],
     "editorialEvidence": [
       {
         "url": "https://english.visitkorea.or.kr/svc/whereToGo/hdrdslt/hdrdsltView.do?crsSn=198",
@@ -5149,7 +5175,22 @@
         "url": "https://www.trip.com/guide/train/seoul-to-gwangju.html"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "628f5214244bba588a3403eebdc5e1225572f16371d89764bc80188751b6cbb6",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-26T03:06:47.244Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "628f5214244bba588a3403eebdc5e1225572f16371d89764bc80188751b6cbb6",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-26T03:07:57.845Z"
+      }
+    ],
     "editorialEvidence": [
       {
         "url": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=66186",
