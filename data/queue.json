@@ -90541,5 +90541,38 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-seoullo-7017-in-seoul-the-free-sky-garden-its-1970-overpass-origin-and-the-walk-toward-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "e402e9dd-613c-4ad2-b6ea-ea3704f28800",
+    "text": "Arriving at Gwangju Songjeong KTX and hoping to snack at the nearby market, but it could be closed.\n\nThe market runs 11:00‑22:00 Mon‑Thu, 11:00‑23:00 Fri‑Sun, and shuts on the 2nd and 4th Monday each month.\n\nIt’s right across the street, ideal for a first‑taste of Gwangju dishes right after your train. Always check the calendar for those Monday closures, or you’ll waste travel time. Did you ever miss a market because of a hidden closure day? Open the Land in Korea link in my profile for more.\n\n🇯🇵  광주송정KTX到着で、近くの市場で食事を楽しむ予定ですが、市場が閉まっている可能性があります。市場の営業時間は月～木11:00～22:00、金～日11:00～23:00、毎月2日と4日の月曜日は営業停止です。\n\n🇨🇳 到达光州松亭KTX，想在附近的市場吃點東西，但市場可能已經關閉。市場營業時間為每周一到四11:00-22:00，五到日11:00-23:00，月初二和初四的星期一則會關閉。\n\n🇹🇼 抵達光州松亭KTX，想在附近的市場吃點東西，但市場可能已經關閉。市場營業時間為每周一到四11:00-22:00，五到日11:00-23:00，月初二和初四的星期一則會關閉。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798282783667-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798282783667-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-26T13:29:44.363Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-26T10:59:45.433Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1775142967362-5d5122c30b9a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MTd8fHNvdXRoJTIwa29yZWElMjBnd2FuZ2p1JTIwc29uZ2plb25nJTIwc3RhdGlvbiUyMG1hcmtldCUyMDE5MTMlMjBzb3V0aCUyMGtvcmVhfGVufDB8MHx8fDE3OTgyNjA4OTB8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=WVEl1lnJ8RU"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gwangju 1913 Songjeong Station Market: the KTX arrival, the market hours, and the second and fourth Monday closure",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이 모두 포함되고 문장이 자연하며, 사실 주장도 신뢰할 수 있어 여행 정보로 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-26T10:59:39.695Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-gwangju-1913-songjeong-station-market-the-ktx-arrival-the-market-hours-and-the-second-and-fourth-monday-closure.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
