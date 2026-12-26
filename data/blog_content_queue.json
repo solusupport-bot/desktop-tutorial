@@ -4826,6 +4826,17 @@
           "Statement: \"Groups of 20 or more get a lower rate, such as 2,400 won for adults.\" – no verified source; likely incorrect."
         ],
         "at": "2026-12-25T05:50:23.543Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "d5c4af1c5571ffcaa1f73e7f4c8f22cfa09858e574f3f8cc51a3ebc0206e98a8",
+        "pass": false,
+        "issues": [
+          "The kitchen, demolished in 1988 and rebuilt in 2010.",
+          "The execution hall was built in 1923.",
+          "The kitchen now holds excavated remains and a museum shop."
+        ],
+        "at": "2026-12-26T05:45:21.465Z"
       }
     ],
     "editorialEvidence": [
@@ -5242,7 +5253,24 @@
         "url": "https://takingflights.com/passenger-and-car-ferry-schedule-and-fares-to-udo-island/"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "fc32b0881c8735bcef1f5db0697b5d23cd926ce538a0c2e6f09293ad134d54ba",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-26T05:46:49.060Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "fc32b0881c8735bcef1f5db0697b5d23cd926ce538a0c2e6f09293ad134d54ba",
+        "pass": false,
+        "issues": [
+          "\"One traveler guide says the ferry runs about every 30 minutes and also carries cars.\" – no verified source confirms Udo ferries carry cars, likely inaccurate"
+        ],
+        "at": "2026-12-26T05:46:50.624Z"
+      }
+    ],
     "editorialEvidence": [
       {
         "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110876",
@@ -5294,7 +5322,22 @@
         "url": "https://us.trip.com/moments/detail/gyeongju-431-152521965/"
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "a2412386ff32838ce0f3b8e2f91a6bf530f8a2a4df5ad014f939b29ecabfc79f",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-26T05:48:41.805Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "a2412386ff32838ce0f3b8e2f91a6bf530f8a2a4df5ad014f939b29ecabfc79f",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-26T05:49:37.510Z"
+      }
+    ],
     "editorialEvidence": [
       {
         "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=94404",
