@@ -3,15 +3,17 @@
   "platforms": {
     "facebook": {
       "attempts": [
-        "2026-12-26T10:58:08.179Z"
+        "2026-12-26T10:58:08.179Z",
+        "2026-12-26T12:43:12.069Z"
       ],
       "successes": [
-        "2026-12-26T10:58:08.179Z"
+        "2026-12-26T10:58:08.179Z",
+        "2026-12-26T12:43:12.069Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-26T10:58:08.179Z",
-      "lastSuccessAt": "2026-12-26T10:58:08.179Z"
+      "lastAttemptAt": "2026-12-26T12:43:12.069Z",
+      "lastSuccessAt": "2026-12-26T12:43:12.069Z"
     },
     "threads": {
       "attempts": [
@@ -81,15 +83,17 @@
     },
     "instagram": {
       "attempts": [
-        "2026-12-26T10:57:53.386Z"
+        "2026-12-26T10:57:53.386Z",
+        "2026-12-26T12:42:51.874Z"
       ],
       "successes": [
-        "2026-12-26T10:57:53.386Z"
+        "2026-12-26T10:57:53.386Z",
+        "2026-12-26T12:42:51.874Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-26T10:57:53.386Z",
-      "lastSuccessAt": "2026-12-26T10:57:53.386Z",
+      "lastAttemptAt": "2026-12-26T12:42:51.874Z",
+      "lastSuccessAt": "2026-12-26T12:42:51.874Z",
       "lastFailureAt": "2026-12-04T10:53:35.697Z"
     },
     "bluesky_comment": {

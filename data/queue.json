@@ -90644,8 +90644,12 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-26T13:58:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "instagram": {
+        "id": "18658214101056208"
+      }
+    },
     "createdAt": "2026-12-26T11:20:25.223Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90665,7 +90669,8 @@
       "note": "Hand-edited reel checked frame by frame; captions checked against the live guide. Automated text quality gate not run."
     },
     "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=instagram&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51949106620/1"
+    "claimRun": "51949106620/1",
+    "processedAt": "2026-12-26T12:42:51.875Z"
   },
   {
     "id": "39df7dbb-10ff-4a3a-baed-f34c4abc989c",
@@ -90676,8 +90681,14 @@
       "facebook"
     ],
     "scheduledAt": "2026-12-26T12:59:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "facebook": {
+        "id": "1229653666391660",
+        "coverApplied": true,
+        "firstCommentId": "1229653666391660_1079436271836871"
+      }
+    },
     "createdAt": "2026-12-26T11:20:25.223Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90699,6 +90710,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
     "linkVariant": "comment",
     "firstComment": "📖 Full guide: https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=facebook&utm_medium=social&utm_campaign=fb_link_comment",
-    "claimRun": "51949106620/1"
+    "claimRun": "51949106620/1",
+    "processedAt": "2026-12-26T12:43:12.069Z"
   }
 ]
