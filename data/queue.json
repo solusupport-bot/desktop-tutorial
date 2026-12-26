@@ -90759,8 +90759,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-26T20:25:31.023Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18506528968111517",
+        "linkReplyId": "18094548221526633",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18124973914969738"
+          },
+          {
+            "part": 3,
+            "id": "18002030307115712"
+          },
+          {
+            "part": 4,
+            "id": "18130378885938764"
+          },
+          {
+            "part": 5,
+            "id": "18406643926166145"
+          },
+          {
+            "part": 6,
+            "id": "18158120848532075"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-udo-island-from-jeju-the-15-minute-ferry-from-seongsan-or-jongdal-the-17-km-loop-and-how-to-rent-wheels.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-26T15:25:31.729Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90780,7 +90810,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-udo-island-from-jeju-the-15-minute-ferry-from-seongsan-or-jongdal-the-17-km-loop-and-how-to-rent-wheels.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52006204766/1"
+    "claimRun": "52006204766/1",
+    "processedAt": "2026-12-26T21:09:21.567Z"
   },
   {
     "id": "d48f7cc2-f694-469a-8eaf-cb0fd971b99b",
