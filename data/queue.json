@@ -89367,7 +89367,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-26T01:55:43.676Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-25T03:03:25.566Z",
     "approved": true,
@@ -89387,7 +89387,8 @@
       "checkedAt": "2026-12-25T03:03:20.933Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "615bc15e-f462-43f1-960b-baa03d9509cf",
@@ -89400,7 +89401,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-26T02:27:25.347Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-25T03:03:25.627Z",
     "approved": true,
@@ -89420,7 +89421,8 @@
       "checkedAt": "2026-12-25T03:03:20.933Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "806f2b1a-02fc-42d2-86df-93d92aab9d64",
