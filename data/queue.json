@@ -90519,8 +90519,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-26T16:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18083322389444675",
+        "linkReplyId": "18089567558373101",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "17908004607612085"
+          },
+          {
+            "part": 3,
+            "id": "17918813346482504"
+          },
+          {
+            "part": 4,
+            "id": "18083969336435689"
+          },
+          {
+            "part": 5,
+            "id": "18005366997105633"
+          },
+          {
+            "part": 6,
+            "id": "18481370287188824"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "situation_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-seoullo-7017-in-seoul-the-free-sky-garden-its-1970-overpass-origin-and-the-walk-toward-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=situation_v1"
+      }
+    },
     "createdAt": "2026-12-26T09:29:19.243Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90540,7 +90570,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-seoullo-7017-in-seoul-the-free-sky-garden-its-1970-overpass-origin-and-the-walk-toward-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "51973566622/1"
+    "claimRun": "51973566622/1",
+    "processedAt": "2026-12-26T16:37:46.835Z"
   },
   {
     "id": "e402e9dd-613c-4ad2-b6ea-ea3704f28800",
