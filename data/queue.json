@@ -89685,7 +89685,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-26T03:41:23.684Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-26T02:55:49.293Z",
     "approved": true,
@@ -89708,7 +89708,8 @@
       "pattern": "O",
       "checkedAt": "2026-12-26T02:55:47.006Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "84cdf966-0f74-4fff-987b-028772bc0314",
@@ -89721,7 +89722,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-26T04:13:41.953Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-26T02:55:49.363Z",
     "approved": true,
@@ -89744,7 +89745,8 @@
       "pattern": "O",
       "checkedAt": "2026-12-26T02:55:47.006Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "96bf56d8-447f-4737-b757-afcc60808c78",
@@ -90190,7 +90192,7 @@
       "instagram"
     ],
     "scheduledAt": "2026-12-26T06:40:44.598Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-26T06:40:44.598Z",
     "approved": true,
@@ -90205,7 +90207,8 @@
       "source": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html",
       "note": "Hand-edited reel. Location confirmed on screen: plaque reads Sueojangdae and a stele reads Namhansanseong. Caption facts checked against the live guide. Automated text quality gate not run."
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html?utm_source=instagram&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-namhansanseong-fortress-from-seoul-line-8-to-sanseong-station-bus-9-the-five-hiking-courses-and-the-1636-winter-siege.html?utm_source=instagram&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "51910591310/1"
   },
   {
     "id": "48415819-ae22-4900-9046-b014b393a38a",
