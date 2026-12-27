@@ -74,17 +74,15 @@
     },
     "mastodon": {
       "attempts": [
-        "2026-12-25T06:25:19.012Z",
-        "2026-12-26T04:54:10.244Z"
+        "2026-12-27T06:25:32.466Z"
       ],
       "successes": [
-        "2026-12-25T06:25:19.012Z",
-        "2026-12-26T04:54:10.244Z"
+        "2026-12-27T06:25:32.466Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-26T04:54:10.244Z",
-      "lastSuccessAt": "2026-12-26T04:54:10.244Z",
+      "lastAttemptAt": "2026-12-27T06:25:32.466Z",
+      "lastSuccessAt": "2026-12-27T06:25:32.466Z",
       "lastFailureAt": "2026-12-18T15:24:58.217Z"
     },
     "instagram": {

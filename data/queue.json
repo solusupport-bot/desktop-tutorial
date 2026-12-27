@@ -91226,8 +91226,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-27T05:01:21.856Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117856844317516308",
+        "url": "https://mastodon.social/@landinkorea/117856844317516308"
+      }
+    },
     "createdAt": "2026-12-27T03:29:00.015Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -91247,7 +91252,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52068476448/1"
+    "claimRun": "52068476448/1",
+    "processedAt": "2026-12-27T06:25:32.467Z"
   },
   {
     "id": "ebb1f467-93e2-401d-bdd3-0f001a02b95a",
