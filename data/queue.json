@@ -91320,5 +91320,38 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-tongyeong-cable-car-on-mireuksan-the-9-minute-ride-weekday-10-am-and-weekend-9-am-starts-the-50-minute-last-ticket-rule-and-the-wednesday-closures.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "82054c2d-6d48-462d-bacb-9365e7484e49",
+    "text": "Don't try to enter the Janggyeongpanjeon Depositories at Haeinsa Temple before checking the closing time.\n\nThey close at 5 pm in winter, and interior access is prohibited—only the exterior can be viewed.\n\nYou can still see related artifacts at the Haeinsa Museum, and the temple offers a popular templestay program. Because the grounds sit inside Gayasan National Park, wear comfortable shoes if you plan to walk the trails. What’s your backup plan when a site closes early? Check the Land in Korea link in our profile for more.\n\n🇯🇵 閉鎖時間を確認せずにjanggyeongpanjeonに入るのは避けてください。\n\n🇨🇳 请先核实关闭时间再入janggyeongpanjeon，否则无法进入内部，只能看到外部。\n\n🇹🇼 請先核實關閉時間再入janggyeongpanjeon，否則無法進入內部，只能看到外部。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798352825260-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798352825260-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-27T11:27:06.036Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-27T06:27:06.735Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/32402677/pexels-photo-32402677.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Haeinsa Temple in Hapcheon: the Tripitaka Koreana depositories, the 3,000 won ticket, the winter 5 pm closing, and what you cannot enter",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 사실도 신뢰할 수 있어 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-27T06:26:51.366Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-haeinsa-temple-in-hapcheon-the-tripitaka-koreana-depositories-the-3-000-won-ticket-the-winter-5-pm-closing-and-what-you-cannot-enter.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
