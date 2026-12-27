@@ -91020,7 +91020,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-27T13:45:20.856Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-27T03:26:27.239Z",
     "approved": true,
@@ -91040,7 +91040,8 @@
       "checkedAt": "2026-12-27T03:26:01.628Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "c5fe4b70-89e7-4729-a2a3-ab834758cd9b",
@@ -91368,7 +91369,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-27T11:27:06.036Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-27T06:27:06.735Z",
     "approved": true,
@@ -91388,7 +91389,8 @@
       "checkedAt": "2026-12-27T06:26:51.366Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-haeinsa-temple-in-hapcheon-the-tripitaka-koreana-depositories-the-3-000-won-ticket-the-winter-5-pm-closing-and-what-you-cannot-enter.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-haeinsa-temple-in-hapcheon-the-tripitaka-koreana-depositories-the-3-000-won-ticket-the-winter-5-pm-closing-and-what-you-cannot-enter.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52118544313/1"
   },
   {
     "id": "268fcad4-33ce-45a2-a6a4-65513ec28706",
