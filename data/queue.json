@@ -90390,7 +90390,7 @@
     "status": "pending",
     "results": {},
     "createdAt": "2026-12-26T06:52:29.083Z",
-    "approved": false,
+    "approved": true,
     "factCheckStatus": "pending",
     "reviewedBy": null,
     "reviewedAt": null,
