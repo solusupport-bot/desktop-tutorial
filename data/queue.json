@@ -90387,8 +90387,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-27T03:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18122895326017546",
+        "linkReplyId": "18116846807246211",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18136722490887525"
+          },
+          {
+            "part": 3,
+            "id": "17999724063117729"
+          },
+          {
+            "part": 4,
+            "id": "17932606245443430"
+          },
+          {
+            "part": 5,
+            "id": "18113458046367361"
+          },
+          {
+            "part": 6,
+            "id": "17985472716154313"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-donggung-palace-and-wolji-pond-in-gyeongju-the-10-pm-closing-the-9-30-last-entry-and-the-night-view.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-26T06:52:29.083Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -90408,7 +90438,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-donggung-palace-and-wolji-pond-in-gyeongju-the-10-pm-closing-the-9-30-last-entry-and-the-night-view.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52077690857/3"
+    "claimRun": "52077690857/3",
+    "processedAt": "2026-12-27T10:13:28.735Z"
   },
   {
     "id": "745c5f5b-1012-4cdb-b88a-1c6757ccb30a",
