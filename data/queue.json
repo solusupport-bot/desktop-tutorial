@@ -91280,5 +91280,38 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "7871a235-5ceb-4174-91ac-ffc924a596d1",
+    "text": "You’re at the Tongyeong Cable Car on Mireysan on a Saturday morning and wonder how late you can ride.\n\nRide time is 9 minutes, runs until 18:00 on weekends, and the final ticket is sold at 17:10 (50 min before close).\n\nEight‑person gondolas run nonstop, but check the weather‑dependent schedule before you go. The cable car is closed every Wednesday, so plan alternative transport that day. What would you ask before landing? Open the Land in Korea link in my profile.\n\n🇯🇵 乗り降り時間は9分、土日は18時まで運行するが、最終券は17時10分まで販売される。\n\n🇨🇳 上车时间9分钟，周末18:00为运营时间，最后一张票是17:10售完。\n\n🇹🇼 上車時間9分鐘，週末18:00為營運時間，最後一張票是17:10售完。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798347331433-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798347331433-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-27T07:25:32.193Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-27T04:55:32.766Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/38440405/pexels-photo-38440405.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Tongyeong Cable Car on Mireuksan: the 9-minute ride, weekday 10 am and weekend 9 am starts, the 50-minute last ticket rule, and the Wednesday closures",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 핵심 정보(9분 소요, 50분 전 마지막 티켓, 수요일 휴무 등)를 자연스럽게 전달하며 사실성 및 유용성도 충분합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-27T04:55:30.489Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-tongyeong-cable-car-on-mireuksan-the-9-minute-ride-weekday-10-am-and-weekend-9-am-starts-the-50-minute-last-ticket-rule-and-the-wednesday-closures.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
