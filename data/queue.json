@@ -91186,8 +91186,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-27T04:34:18.026Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n5mtgx2db623",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n5mtgx2db623"
+      }
+    },
     "createdAt": "2026-12-27T03:28:59.959Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -91207,7 +91212,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52059287317/1"
+    "claimRun": "52059287317/1",
+    "processedAt": "2026-12-27T04:54:24.348Z"
   },
   {
     "id": "df0fdb01-300f-4570-8888-1666cd4def11",

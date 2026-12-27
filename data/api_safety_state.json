@@ -62,15 +62,15 @@
     },
     "bluesky": {
       "attempts": [
-        "2026-12-26T04:54:04.662Z"
+        "2026-12-27T04:54:24.348Z"
       ],
       "successes": [
-        "2026-12-26T04:54:04.662Z"
+        "2026-12-27T04:54:24.348Z"
       ],
       "consecutiveFailures": 0,
       "blockedUntil": null,
-      "lastAttemptAt": "2026-12-26T04:54:04.662Z",
-      "lastSuccessAt": "2026-12-26T04:54:04.662Z"
+      "lastAttemptAt": "2026-12-27T04:54:24.348Z",
+      "lastSuccessAt": "2026-12-27T04:54:24.348Z"
     },
     "mastodon": {
       "attempts": [
