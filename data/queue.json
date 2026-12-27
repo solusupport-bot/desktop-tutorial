@@ -91088,7 +91088,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-27T16:15:38.036Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-27T03:26:27.330Z",
     "approved": true,
@@ -91108,7 +91108,8 @@
       "checkedAt": "2026-12-27T03:26:01.628Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "e539fb39-c649-4a8c-b280-166190939707",
