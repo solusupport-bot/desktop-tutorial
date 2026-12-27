@@ -91462,7 +91462,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-27T16:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-27T10:14:52.557Z",
     "approved": true,
@@ -91480,6 +91480,7 @@
       "checkedAt": "2026-12-27T10:14:51.013Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hailing-a-taxi-in-korea-kakao-t-vs-street-taxis-vs-airport-deluxe-cabs.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hailing-a-taxi-in-korea-kakao-t-vs-street-taxis-vs-airport-deluxe-cabs.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52160733579/1"
   }
 ]
