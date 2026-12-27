@@ -91266,7 +91266,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-27T07:05:00.894Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-27T03:29:00.069Z",
     "approved": true,
@@ -91286,7 +91286,8 @@
       "checkedAt": "2026-12-27T03:28:56.331Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "7871a235-5ceb-4174-91ac-ffc924a596d1",
@@ -91299,7 +91300,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-27T07:25:32.193Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-27T04:55:32.766Z",
     "approved": true,
@@ -91319,7 +91320,8 @@
       "checkedAt": "2026-12-27T04:55:30.489Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-tongyeong-cable-car-on-mireuksan-the-9-minute-ride-weekday-10-am-and-weekend-9-am-starts-the-50-minute-last-ticket-rule-and-the-wednesday-closures.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-tongyeong-cable-car-on-mireuksan-the-9-minute-ride-weekday-10-am-and-weekend-9-am-starts-the-50-minute-last-ticket-rule-and-the-wednesday-closures.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52077690857/1"
   },
   {
     "id": "82054c2d-6d48-462d-bacb-9365e7484e49",
