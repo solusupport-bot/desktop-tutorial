@@ -4837,6 +4837,16 @@
           "The kitchen now holds excavated remains and a museum shop."
         ],
         "at": "2026-12-26T05:45:21.465Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "d5c4af1c5571ffcaa1f73e7f4c8f22cfa09858e574f3f8cc51a3ebc0206e98a8",
+        "pass": false,
+        "issues": [
+          "Inaccurate claim: The post states 'The detention center moved to Uiwang in Gyeonggi Province in November 1987'. This is either wrong or unverifiable based on the provided sources. Seoul Prison (Seodaemun) was abolished in 2000, not 1987. In 1987, Jeju Prison moved to Uiwang. Since the site is an operating/past prison and the date/location is specific but contradicts general historical knowledge of Seoul Prison's abolition, this is a likely factual error.",
+          "Inaccurate claim: The post states 'The kitchen now holds excavated remains and a museum shop.' The provided official sources do not mention 'excavated remains' in the kitchen. While the reconstruction is mentioned in some contexts, attributing specific archaeological exhibits to the kitchen without source backing is a specific factual claim that is likely inaccurate or at least unsupported, risking the 'inaccurate content' fail criterion."
+        ],
+        "at": "2026-12-27T03:29:01.562Z"
       }
     ],
     "editorialEvidence": [
@@ -5467,7 +5477,22 @@
         "checked": "2026-12-26"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "bc940e4fdf49f065b52da6f3eb67060abf51f2c715b2b5c9f6c71e626aa0acb2",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-27T03:31:57.337Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "bc940e4fdf49f065b52da6f3eb67060abf51f2c715b2b5c9f6c71e626aa0acb2",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-27T03:33:18.500Z"
+      }
+    ]
   },
   "Jeongdongjin Station and Sandglass Park in Gangneung: the sea-side platform, the sunrise train, the free beach, and the once-a-year sandglass turn": {
     "title": "Jeongdongjin Station and Sandglass Park Visitor Guide",
@@ -5528,7 +5553,17 @@
         "checked": "2026-12-26"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "f2ad65897803f87283585cd65009a0f809313bc196520a99f8c6778e9df991f0",
+        "pass": false,
+        "issues": [
+          "Factual error: The text states the sandglass 'measures 8.06 meters in diameter and 3.2 meters in width'. The verified source (Chosun Daily) lists '8.06 m' and '3.2 m' but does not explicitly define 8.06 as diameter. Given the object's shape (an hourglass), 8.06m is almost certainly the total height, not the diameter. Labeling 8.06m as the diameter is a specific factual error likely to be false."
+        ],
+        "at": "2026-12-27T03:33:21.463Z"
+      }
+    ]
   },
   "Gunsan day trip: the Gyeongam-dong Railroad Village, the Modern History Street, the Monday museum closure, and a 4.3 km walking course": {
     "title": "Gunsan Day Trip Railroad Village and Modern History Street",
