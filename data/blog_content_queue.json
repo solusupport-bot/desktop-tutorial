@@ -5425,7 +5425,15 @@
         "checked": "2026-12-26"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "070c0ff83ce9fd407bbc07f496283d1039a6e2f6dac85e5797f8d45f13841d1c",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-27T05:36:40.995Z"
+      }
+    ]
   },
   "Tongyeong Cable Car on Mireuksan: the 9-minute ride, weekday 10 am and weekend 9 am starts, the 50-minute last ticket rule, and the Wednesday closures": {
     "title": "Tongyeong Cable Car on Mireuksan Hours and Planning Guide",
@@ -5624,6 +5632,16 @@
         "checked": "2026-12-26"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "a89dfacfa44930911cfa3b8b37199117727492c5fb300c37b7a965d265581dc8",
+        "pass": false,
+        "issues": [
+          "Inaccurate opening fact: The text states 'a railway village where the tracks still run between rows of old shops', implying active rail traffic. Verified source fact #1 states 'trains no longer run'. While the track exists, the phrasing 'still run' is misleading and factually incorrect regarding the operation."
+        ],
+        "at": "2026-12-27T05:39:47.655Z"
+      }
+    ]
   }
 }
