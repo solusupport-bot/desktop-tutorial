@@ -90824,7 +90824,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-27T00:07:46.835Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-26T16:38:43.951Z",
     "approved": true,
@@ -90844,6 +90844,7 @@
       "checkedAt": "2026-12-26T16:38:41.289Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-why-google-maps-fails-in-korea-and-how-the-road-name-address-system-actually-works.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52031072951/1"
   }
 ]
