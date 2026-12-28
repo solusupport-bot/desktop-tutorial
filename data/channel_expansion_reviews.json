@@ -420,6 +420,39 @@
         "No attributable visits or product-click analytics"
       ],
       "nextAction": "Keep prepared only. Verify existing approved account and public source page, image rights, individual-guide UTM and click path before one test; no new account, persistent permissions, paid OAuth app, private messages or comments."
+    },
+    {
+      "channel": "blogger",
+      "reviewedAtKST": "2026-12-28T09:05:00+09:00",
+      "previousDailyCandidate": "newsblur_rss",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official Blogger v3 REST API supports adding and updating posts; authenticated publishing requires OAuth 2.0 and a blog owned by the authorized account.",
+      "travelAudience": "Travel guide discovery potential; actual dedicated Land in Korea audience unverified.",
+      "cost": "Account-specific free publishing/API quota not verified; no spending, account creation or new persistent authorization.",
+      "account": "Existing dedicated Land in Korea Blogger blog, blogId, approved connection and write permission unverified.",
+      "sourceFeed": "Current public blog list144; Tongyeong article/AI cover loads. No Blogger-specific original article/media, destination UTM or duplicate-canonical arrangement verified.",
+      "tracking": {
+        "proposedUtmSource": "blogger",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://developers.google.com/blogger/docs/3.0/using",
+        "https://www.blogger.com/about/"
+      ],
+      "blockers": [
+        "Existing dedicated blog and approved OAuth publishing authority unverified",
+        "Free quota, original excerpt/media rights and canonical/nonduplicate content unverified",
+        "Public individual-guide UTM path and attributable visits/product clicks unverified"
+      ],
+      "nextAction": "Prepared only. Verify an existing dedicated approved blog, free entitlement, distinct useful excerpt with licensed cover and public UTM before one test. Do not create accounts, request new scopes, spend or publish duplicate full articles."
     }
   ]
 }
