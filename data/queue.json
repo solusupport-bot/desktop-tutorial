@@ -91842,7 +91842,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-28T05:18:51.791Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-28T03:29:37.306Z",
     "approved": true,
@@ -91862,7 +91862,8 @@
       "checkedAt": "2026-12-28T03:29:27.193Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "cf4537fe-0031-46c4-b25a-e65f7bf5232b",
@@ -91875,7 +91876,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-28T05:52:13.914Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-28T03:29:37.375Z",
     "approved": true,
@@ -91895,7 +91896,8 @@
       "checkedAt": "2026-12-28T03:29:27.193Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "446e7a19-1814-4f10-843b-55f81351a937",
@@ -91941,7 +91943,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-28T07:25:55.168Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T04:55:55.790Z",
     "approved": true,
@@ -91961,7 +91963,8 @@
       "checkedAt": "2026-12-28T04:55:53.226Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-homigot-sunrise-square-in-pohang-the-hand-of-harmony-the-1908-lighthouse-free-24-hour-entry-and-the-january-1-sunrise.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-homigot-sunrise-square-in-pohang-the-hand-of-harmony-the-1908-lighthouse-free-24-hour-entry-and-the-january-1-sunrise.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52251582908/1"
   },
   {
     "id": "f7f2e0e2-2430-4b48-a373-02b6125d8d74",
