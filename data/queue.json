@@ -91698,7 +91698,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-28T16:31:12.420Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T03:27:15.349Z",
     "approved": true,
@@ -91716,7 +91716,8 @@
       "checkedAt": "2026-12-28T03:27:01.178Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52341353613/1"
   },
   {
     "id": "87d33db7-f263-41c3-a2a0-8372efbeafe0",
