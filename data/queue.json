@@ -92069,5 +92069,33 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-gunsan-day-trip-the-gyeongam-dong-railroad-village-the-modern-history-street-the-monday-museum-closure-and-a-4-3-km-walking-course.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "fe96c4e5-06d7-4477-93aa-9d9b25b84625",
+    "text": "Don't book a short‑term Airbnb in Seoul yet if you only have a few months.\n\nInstead, book a goshiwon – tiny private room, month‑to‑month lease, no deposit, utilities included.\n\nGoshiwons are often windowless and tight, but you can move in instantly without paperwork. If you want more space, share houses or monthly‑rent guesthouses offer private or shared rooms with lighter contracts. Which housing style fits your stay length? Save this for your trip and check the Land in Korea link in my profile.\n\n🇯🇵 短期のアパートを予約する前に、1、2ヶ月だけの滞在の場合、コシウオンを検討してください。\n\n🇨🇳 如果您只需要几个月的住宿空间，别在首尔租短期的Airbnb。考虑一下住在小房间里，月租，押金不要，水电费包含的 \"コシウオン\"。\n\n🇹🇼 如果您只需要几个月的住宿空间，别在首尔租短期的Airbnb。考慮一下住在小房间里，月租，押金不要，水電費包含的 \"コシウオン\"。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-28T16:00:00.000Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-28T09:26:20.418Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Short-term vs. long-term housing in Korea: guesthouse, goshiwon, officetel, and the deposit system",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 사실 주장에 큰 문제는 없어 통과",
+      "model": "groq",
+      "checkedAt": "2026-12-28T09:26:18.956Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-short-term-vs-long-term-housing-in-korea-guesthouse-goshiwon-officetel-and-the-deposit-system.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
