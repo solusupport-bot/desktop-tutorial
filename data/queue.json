@@ -92133,5 +92133,38 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-short-term-vs-long-term-housing-in-korea-guesthouse-goshiwon-officetel-and-the-deposit-system.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "ada8f750-7ff4-488a-8f91-eed036b19ea3",
+    "text": "Is Manjanggul Lava Tube closed on the first Wednesday of the month?\n\nYes—every first Wednesday it shuts, so plan your visit on any other day.\n\nThe tour runs every hour from 10 am to 4 pm, guiding you through the 1 km open section. Remember, only about 1 km of the 7.4 km tube is accessible; stay near the exit to avoid getting lost. Did you discover any other hidden restrictions in Jeju? Open the Land in Korea link in my profile for more.\n\n🇯🇵 Manjanggul は1月の第1水曜日に閉じますか? はい、毎月の第1水曜日に閉じますので、他の日を訪問計画してください。\n\n🇨🇳 济州的曼让古溶洞是否在每月第一周三关闭? 是的，每月第一周三都关闭，所以计划在其他日游览。\n\n🇹🇼 濟州的曼讓古溶洞是否在每月第一週三關閉? 是的，每月第一週三都關閉，所以計畫在其他日遊覽。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798471564172-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798471564172-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-28T20:26:04.725Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-28T15:26:05.787Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.unsplash.com/photo-1562680829-7927493f7a50?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTA2MTc1fDB8MXxzZWFyY2h8MXx8c291dGglMjBrb3JlYSUyMG1hbmphbmdndWwlMjBsYXZhJTIwdHViZSUyMGplanUlMjBzb3V0aCUyMGtvcmVhfGVufDB8MHx8fDE3OTg0NzE1NTl8MA&ixlib=rb-4.1.0&q=80&w=1080#unsplash=MjA321GFb6k"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Manjanggul Lava Tube on Jeju: the 1 km open section, the first-Wednesday closure, 4,000 won tickets, and the 7.6 m lava column",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 핵심 내용(첫째 수요일 폐쇄와 1 km 개방 구간)만 다루며 문장이 자연스럽고 사실 주장에 큰 문제 없음",
+      "model": "groq",
+      "checkedAt": "2026-12-28T15:26:03.303Z",
+      "pattern": "D"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
