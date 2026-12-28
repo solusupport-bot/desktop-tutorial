@@ -91626,7 +91626,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-28T06:46:29.959Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T03:26:07.664Z",
     "approved": true,
@@ -91646,7 +91646,8 @@
       "checkedAt": "2026-12-28T03:25:40.551Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/index.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52265503481/1"
   },
   {
     "id": "bfef3701-a411-46c2-9eeb-f88cbde1fbfd",
