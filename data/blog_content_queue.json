@@ -5832,6 +5832,23 @@
         "checked": "2026-12-28"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "Codex independent editor reviewer /root/editor",
+        "hash": "11b70f6743485640171cff67d422238f48ecddd28297daaf458d3e81e843b3e7",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-28T03:31:16Z",
+        "note": "Checked travel utility, departure calculation, English and Korean map pins."
+      },
+      {
+        "reviewer": "Codex independent facts reviewer /root/facts",
+        "hash": "11b70f6743485640171cff67d422238f48ecddd28297daaf458d3e81e843b3e7",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-28T03:31:16Z",
+        "note": "Confirmed square details and 45.65 km itinerary against both linked KTO sources."
+      }
+    ]
   }
 }
