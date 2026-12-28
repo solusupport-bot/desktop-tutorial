@@ -521,7 +521,7 @@
       "reason": "unsuitable scene or incomplete languages"
     }
   },
-  "cursor": 11110,
+  "cursor": 11155,
   "unfilled": {
     "threads": 0,
     "bluesky": 0,
@@ -530,7 +530,7 @@
     "instagram": 9,
     "facebook": 9
   },
-  "updatedAt": "2026-12-28T16:41:17.087Z",
+  "updatedAt": "2026-12-28T16:54:39.746Z",
   "channels": {
     "threads": {
       "goal": 10,
@@ -685,6 +685,6 @@
   "trackFix": true,
   "trackFix2": true,
   "reviewRevision3": true,
-  "nextVideoSearch": 846,
+  "nextVideoSearch": 849,
   "nextPhotoSearch": 614
 }
