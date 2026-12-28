@@ -5150,6 +5150,16 @@
           "The text includes a link to an external post '[KTX vs SRT vs intercity bus](https://landinkorea.com/posts/korea-ktx-vs-srt-vs-intercity-bus-for-long-distance-travel.html)' which is not listed in the existing posts provided. If this post does not exist on the site, it is a broken link or hallucinated resource; if it does exist, the prompt implies the provided list is exhaustive for duplication checks, but referencing a non-listed specific guide is risky. However, the primary failure is the geographic error."
         ],
         "at": "2026-12-26T03:04:48.024Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "ea988dedc184276209d1d576668f46cfc52a5fd35f13bca00acd64855de7c867",
+        "pass": false,
+        "issues": [
+          "\"Sinsikdang, said to be open since 1932\" – opening year is not verified and may be inaccurate",
+          "\"Deokingwan, said to be open since 1963\" – opening year is not verified and may be inaccurate"
+        ],
+        "at": "2026-12-28T06:09:53.678Z"
       }
     ],
     "editorialEvidence": [
@@ -5648,6 +5658,22 @@
           "Inaccurate opening fact: The text states 'a railway village where the tracks still run between rows of old shops', implying active rail traffic. Verified source fact #1 states 'trains no longer run'. While the track exists, the phrasing 'still run' is misleading and factually incorrect regarding the operation."
         ],
         "at": "2026-12-27T05:39:47.655Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "7d5a0bf1b14e0e4e6a9307a573a246f75884bc2a01e31c6b232fa226fe16cb44",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-28T06:12:19.255Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "7d5a0bf1b14e0e4e6a9307a573a246f75884bc2a01e31c6b232fa226fe16cb44",
+        "pass": false,
+        "issues": [
+          "The post claims Jinpo Maritime Theme Park \"displays decommissioned military equipment including naval vessels, fighter jets and armored vehicles,\" which is not supported by the provided KTO source (source 4 only mentions the Jinpo Naval Battle and the Wibongham ship)."
+        ],
+        "at": "2026-12-28T06:12:54.812Z"
       }
     ]
   },
@@ -5764,6 +5790,15 @@
           "The FAQ section substantially duplicates the body content. For example, the FAQ answers for hours, coin cost, and directions repeat the exact details and source attributions provided in the 'What KTO says', 'How the coin system works', and 'Getting there' sections, violating the rule against FAQ answers that just repeat the body."
         ],
         "at": "2026-12-28T03:37:04.125Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "afee97ae1c65f17524445e204a0c4a069b68c619ff947f11a69905071dd97045",
+        "pass": false,
+        "issues": [
+          "The FAQ answers are generic filler not grounded in the specific Tongin Market coin system described in the body (e.g., 'Show the specific allergy to each vendor' or 'walk past the stalls' are generic advice, not specific to the coin/tray mechanics or verified sources), and the post includes unverified practical advice ('Arriving at 11:00... or after 13:30, usually means less waiting') that presents speculation as established fact contrary to the lack of source data."
+        ],
+        "at": "2026-12-28T06:14:51.798Z"
       }
     ]
   },
@@ -5817,7 +5852,15 @@
         "checked": "2026-12-27"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "e467ee40b02c43cce21ce9757828d1caefef2f4316edc2e1cdc81b7bbd2dcf1d",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-28T06:17:37.756Z"
+      }
+    ]
   },
   "Homigot Sunrise Square in Pohang: the Hand of Harmony, the 1908 lighthouse, free 24-hour entry, and the January 1 sunrise": {
     "title": "Homigot Sunrise in Pohang, From the Square to the Sea",
