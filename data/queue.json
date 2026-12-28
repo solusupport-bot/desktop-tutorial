@@ -91663,7 +91663,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-28T16:01:58.617Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T03:27:15.283Z",
     "approved": true,
@@ -91681,7 +91681,8 @@
       "checkedAt": "2026-12-28T03:27:01.178Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52334739925/1"
   },
   {
     "id": "258cc802-fa4f-4a1f-b9e0-fc8354a9a971",
@@ -92114,7 +92115,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-28T16:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T09:26:20.418Z",
     "approved": true,
@@ -92132,7 +92133,8 @@
       "checkedAt": "2026-12-28T09:26:18.956Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-short-term-vs-long-term-housing-in-korea-guesthouse-goshiwon-officetel-and-the-deposit-system.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-short-term-vs-long-term-housing-in-korea-guesthouse-goshiwon-officetel-and-the-deposit-system.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52334739925/1"
   },
   {
     "id": "ada8f750-7ff4-488a-8f91-eed036b19ea3",
