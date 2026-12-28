@@ -91202,7 +91202,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-28T05:11:38.395Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-27T03:27:46.352Z",
     "approved": true,
@@ -91222,7 +91222,8 @@
       "checkedAt": "2026-12-27T03:27:24.449Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52235582544/1"
   },
   {
     "id": "727dc945-966c-476c-9483-87ebc127584d",
@@ -91539,7 +91540,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-28T04:17:11.548Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T03:26:07.527Z",
     "approved": true,
@@ -91559,7 +91560,8 @@
       "checkedAt": "2026-12-28T03:25:40.551Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/index.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52235582544/1"
   },
   {
     "id": "d99d4159-5084-46eb-b1d4-886d4959f6ee",
@@ -91572,7 +91574,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-28T04:42:12.823Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T03:26:07.602Z",
     "approved": true,
@@ -91592,7 +91594,8 @@
       "checkedAt": "2026-12-28T03:25:40.551Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/index.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52235582544/1"
   },
   {
     "id": "f714a347-e6f7-4766-a6e4-decd2e6ccece",
