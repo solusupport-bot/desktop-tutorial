@@ -91733,7 +91733,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-28T18:35:10.082Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T03:27:15.409Z",
     "approved": true,
@@ -91751,7 +91751,8 @@
       "checkedAt": "2026-12-28T03:27:01.178Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52373005965/1"
   },
   {
     "id": "be8939c7-4264-4cbc-840e-3bd7fb4a576a",
@@ -92095,7 +92096,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-28T13:57:10.407Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T06:27:10.972Z",
     "approved": true,
@@ -92116,7 +92117,7 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-gunsan-day-trip-the-gyeongam-dong-railroad-village-the-modern-history-street-the-monday-museum-closure-and-a-4-3-km-walking-course.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52325314499/1",
+    "claimRun": "52373005965/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-28T15:54:53.999Z"
   },
