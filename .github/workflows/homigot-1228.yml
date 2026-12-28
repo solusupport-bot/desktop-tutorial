@@ -1,22 +1,78 @@
-name: Verify Homigot guide
+name: Review and deliver Homigot guide
 on:
   push:
     branches: [main]
     paths: [.github/workflows/homigot-1228.yml]
 concurrency:
-  group: land-in-korea-daily-topic
+  group: homigot-1228
   cancel-in-progress: false
-permissions:
-  contents: read
 jobs:
-  verify:
-    if: github.event.head_commit.message == 'Verify Homigot delivery'
+  homigot:
+    if: github.event.head_commit.message == 'Review and deliver the Homigot guide only'
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 12
+    permissions:
+      contents: write
     steps:
-      - run: echo "Checking Homigot in the existing daily queue"
-        shell: bash
       - uses: actions/checkout@v4
         with:
           ref: main
-      - run: node -e "console.log(Object.values(require('./data/topic_blog_links.json')).filter(x=>x.startsWith('korea-homigot-')))"
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+      - name: Review and stage only this article
+        env:
+          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: |
+          node <<'NODE'
+          if(require('./data/topic_blog_links.json')["Homigot Sunrise Square in Pohang: the Hand of Harmony, the 1908 lighthouse, free 24-hour entry, and the January 1 sunrise"]) process.exit(0);
+          const travel=require('./lib/ingestion/korea_travel');
+          const topic="Homigot Sunrise Square in Pohang: the Hand of Harmony, the 1908 lighthouse, free 24-hour entry, and the January 1 sunrise";
+          const fetchTopics=travel.fetchKoreaTravelTopics;
+          travel.fetchKoreaTravelTopics=async()=> (await fetchTopics()).filter(t=>t.source===topic);
+          require('./scripts/sync-blog-posts.js');
+          NODE
+      - if: always()
+        run: './scripts/ci-commit-push.sh "Record Homigot editorial review and guide link" data/blog_content_queue.json data/topic_blog_links.json'
+      - name: Confirm guide link before release
+        run: |
+          node <<'NODE'
+          const slug=require('./data/topic_blog_links.json')["Homigot Sunrise Square in Pohang: the Hand of Harmony, the 1908 lighthouse, free 24-hour entry, and the January 1 sunrise"];
+          if (!slug?.startsWith('korea-homigot-')) process.exit(1);
+          console.log(slug);
+          NODE
+      - env:
+          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.error, urllib.request
+          BASE = "https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog"
+          def api(path, method="GET"):
+              req = urllib.request.Request(BASE + path, method=method, headers={"PRIVATE-TOKEN": os.environ["BLOG_REPO_PAT"]})
+              try:
+                  with urllib.request.urlopen(req, timeout=60) as res: return json.load(res)
+              except urllib.error.HTTPError as exc: raise SystemExit(f"GitLab HTTP {exc.code} on {method} {path}")
+          drafts=[x['name'] for x in api('/repository/tree?path=content/drafts&per_page=100') if x['name'].endswith('.md') and x['name']!='README.md']
+          print(drafts)
+          if len(drafts)!=1 or drafts[0]!='korea-homigot-sunrise-square-in-pohang-the-hand-of-harmony-the-1908-lighthouse-free-24-hour-entry-and-the-january-1-sunrise.md': raise SystemExit('Check release queue')
+          active = [s for s in api("/pipeline_schedules?scope=active") if s["ref"].endswith("main")]
+          for s in active: print(s["id"], s["cron"], s["cron_timezone"], s["next_run_at"], s["description"])
+          if len(active) != 1: raise SystemExit(f"Expected one active main schedule, found {len(active)}")
+          print(api(f"/pipeline_schedules/{active[0]['id']}/play", "POST"))
+          import time
+          slug='korea-homigot-sunrise-square-in-pohang-the-hand-of-harmony-the-1908-lighthouse-free-24-hour-entry-and-the-january-1-sunrise'
+          for attempt in range(18):
+              try:
+                  with urllib.request.urlopen('https://landinkorea.com/posts/'+slug, timeout=12) as page:
+                      html=page.read().decode()
+                      if 'Work backward from first light' in html and 'Guryongpo' in html and 'Official sources' in html:
+                          print('LIVE',page.status,page.url,len(html))
+                          break
+              except urllib.error.HTTPError as e: print('HTTP',e.code)
+              if attempt==17: raise SystemExit('Check deployment')
+              time.sleep(12)
+          else: raise SystemExit('Awaiting deployment')
+          PY
