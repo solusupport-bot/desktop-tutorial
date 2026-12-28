@@ -91995,5 +91995,38 @@
       "pattern": "B"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-yeosu-day-trip-from-seoul-the-ktx-to-yeosu-expo-station-the-sea-cable-car-fares-and-odongdo.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "4c9cc9d1-bde7-43e7-a30a-b58a12905f8b",
+    "text": "Visit the Gyeongam-dong Railroad Village at night and wonder if it stays open?\n\n24 hours daily, free entry — you can walk in any time.\n\nThe 4.3 km Gunsan walking trail hits Dongguksa Temple, a Japanese‑style house, Jinpo Maritime Theme Park, then the Railroad Village. Remember the Modern History Street museum is closed on Mondays, so plan your visit accordingly. Which spot on the Gunsan trail are you most excited to explore? Open the Land in Korea link in my profile for details.\n\n🇯🇵 夜間でもギョンアム洞鉄道村を訪問できる！24時間営業、無料入場。\n\n🇨🇳 夜间也可以去ギョンアム洞铁路村！24小时营业，免费入场。\n\n🇹🇼 夜間也可以去基永洞鐵路村！24小時營業，免費入場。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798439229607-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798439229607-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-28T13:57:10.407Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-28T06:27:10.972Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://images.pexels.com/photos/39515078/pexels-photo-39515078.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gunsan day trip: the Gyeongam-dong Railroad Village, the Modern History Street, the Monday museum closure, and a 4.3 km walking course",
+    "qualityGate": {
+      "pass": true,
+      "reason": "캡션이 주제와 일치하고, 문장이 자연스럽고, 사실 주장도 과장되지 않아 여행 정보로 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2026-12-28T06:27:08.700Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-gunsan-day-trip-the-gyeongam-dong-railroad-village-the-modern-history-street-the-monday-museum-closure-and-a-4-3-km-walking-course.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
