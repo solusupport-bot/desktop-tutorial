@@ -92248,7 +92248,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-28T20:26:04.725Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T15:26:05.787Z",
     "approved": true,
@@ -92269,7 +92269,7 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52452081431/1",
+    "claimRun": "52464000748/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-29T05:23:56.910Z"
   },
@@ -92611,7 +92611,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-29T04:58:23.313Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-29T03:30:12.136Z",
     "approved": true,
@@ -92632,7 +92632,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-29T03:30:03.578Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "d978b911-2f17-4b35-8f86-45bdc14c6629",
