@@ -91771,8 +91771,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-28T23:42:23.541Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n5rfcu3yxe2m",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n5rfcu3yxe2m"
+      }
+    },
     "createdAt": "2026-12-28T03:28:44.274Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -91792,7 +91797,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52416483675/1"
+    "claimRun": "52416483675/1",
+    "processedAt": "2026-12-29T00:24:53.234Z"
   },
   {
     "id": "a55c32b5-7163-41a4-a005-167c04046b27",
@@ -91805,8 +91811,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-29T00:12:06.183Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117866751280727123",
+        "url": "https://mastodon.social/@landinkorea/117866751280727123"
+      }
+    },
     "createdAt": "2026-12-28T03:28:44.343Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -91826,7 +91837,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52416483675/1"
+    "claimRun": "52416483675/1",
+    "processedAt": "2026-12-29T00:24:58.905Z"
   },
   {
     "id": "2988bff4-955f-4914-a22b-2995a4638a3b",
@@ -92229,7 +92241,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-28T20:26:04.725Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-28T15:26:05.787Z",
     "approved": true,
@@ -92252,6 +92264,6 @@
     "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "52416483675/1",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-28T23:24:06.299Z"
+    "guideRetryAfter": "2026-12-29T00:54:59.006Z"
   }
 ]
