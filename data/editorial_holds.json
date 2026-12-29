@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:05:00Z",
+  "updatedAt": "2026-12-29T05:12:00Z",
   "posts": {
     "d1b5e98d-30e6-4923-9faa-30147e87f135": {
       "reason": "The official Garden of Morning Calm transportation page lists the final garden-to-Cheongpyeong bus 30-6 at 20:00. All pending language captions were corrected from 20:30 to 20:00 in d441a8c8b329ea8532b6bbb10209a4d01573a8db. Keep this post on verification hold until the queued photo's exact Garden of Morning Calm location/season and usage rights, and the corrected captions, pass the existing review. Preserve original schedule and receipts; other posts remain eligible.",
@@ -88,6 +88,11 @@
     "Gwangju 1913 Songjeong Station Market: the KTX arrival, the market hours, and the second and fourth Monday closure": {
       "reason": "Photos sourced so far show other places, and translations keep getting the second/fourth Monday closure wrong. Needs a verified market photo and corrected translations before release.",
       "observedAtKST": "2026-12-26T20:02:22+09:00"
+    },
+    "Garden of Morning Calm light festival: season dates, the Cheongpyeong bus, and why the last bus leaves before closing": {
+      "reason": "New 2026-12-29 captions again advise leaving at 20:30/22:30 and mistranslate evening as morning. Official garden-to-Cheongpyeong bus 30-6 final departure is 20:00. Hold this topic until corrected captions and exact photo location/season/rights pass the existing review. Other topics remain eligible; preserve schedules and receipts.",
+      "source": "https://www.morningcalm.co.kr/eng/about/about03.php",
+      "observedAtKST": "2026-12-29T14:12:00+09:00"
     }
   }
 }
