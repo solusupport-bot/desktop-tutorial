@@ -92248,7 +92248,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-28T20:26:04.725Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-28T15:26:05.787Z",
     "approved": true,
@@ -92271,7 +92271,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "52585080198/1",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-29T16:58:55.500Z"
+    "guideRetryAfter": "2026-12-29T18:55:00.529Z"
   },
   {
     "id": "f09dccc0-e5be-4285-b554-20357275a24f",
@@ -92464,8 +92464,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-29T17:17:17.834Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "837359973364285440",
+        "url": "https://landinkorea.tumblr.com/post/837359973364285440"
+      }
+    },
     "createdAt": "2026-12-29T03:26:58.349Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -92485,7 +92490,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52585080198/1"
+    "claimRun": "52585080198/1",
+    "processedAt": "2026-12-29T18:25:00.400Z"
   },
   {
     "id": "08a55ece-3777-49c2-9a0d-047da7ed4473",
