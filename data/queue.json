@@ -91851,8 +91851,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-29T02:08:29.434Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "837303342678081536",
+        "url": "https://landinkorea.tumblr.com/post/837303342678081536"
+      }
+    },
     "createdAt": "2026-12-28T03:28:44.402Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -91872,7 +91877,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52440603178/1"
+    "claimRun": "52440603178/1",
+    "processedAt": "2026-12-29T03:24:53.203Z"
   },
   {
     "id": "2cfdae8c-0de3-4146-ae07-49ac0efb86ab",
@@ -92242,7 +92248,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-28T20:26:04.725Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-28T15:26:05.787Z",
     "approved": true,
@@ -92265,6 +92271,6 @@
     "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "52440603178/1",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2026-12-29T02:24:00.687Z"
+    "guideRetryAfter": "2026-12-29T03:54:53.304Z"
   }
 ]
