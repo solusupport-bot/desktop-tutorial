@@ -92424,7 +92424,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-29T15:21:01.931Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-29T03:26:58.282Z",
     "approved": true,
@@ -92444,7 +92444,8 @@
       "checkedAt": "2026-12-29T03:26:44.248Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52551743333/1"
   },
   {
     "id": "70c22f6a-06be-4863-9ae7-54a20ff61f0e",
@@ -92686,7 +92687,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-29T08:57:38.775Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-29T06:27:39.306Z",
     "approved": true,
@@ -92707,7 +92708,7 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-public-bathhouse-culture-in-korea-beyond-the-jjimjilbang-the-mogyoktang-rules.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52490548262/1",
+    "claimRun": "52551743333/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-29T09:54:53.812Z"
   },
