@@ -453,6 +453,40 @@
         "Public individual-guide UTM path and attributable visits/product clicks unverified"
       ],
       "nextAction": "Prepared only. Verify an existing dedicated approved blog, free entitlement, distinct useful excerpt with licensed cover and public UTM before one test. Do not create accounts, request new scopes, spend or publish duplicate full articles."
+    },
+    {
+      "channel": "wordpress_com",
+      "reviewedAtKST": "2026-12-29T09:05:00+09:00",
+      "previousDailyCandidate": "blogger",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official WordPress.com REST API manages posts, media and stats; authenticated publishing requires an authorized app and scopes. No new app or scope was requested.",
+      "travelAudience": "Public travel-guide distribution is possible; actual dedicated Land in Korea travel audience is unverified.",
+      "cost": "Official free hosting plan exists. Account-specific free API access, publishing quota and analytics entitlement remain unverified; no paid plan enabled.",
+      "account": "Existing dedicated Land in Korea site ID, approved connection and publishing permission unverified; no personal account used.",
+      "sourceFeed": "Current public guide list147 includes Gunsan. A distinct WordPress excerpt, representative photo rights, public click path and canonical arrangement have not been verified.",
+      "tracking": {
+        "proposedUtmSource": "wordpress",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://developer.wordpress.com/docs/api/",
+        "https://developer.wordpress.com/docs/api/oauth2/",
+        "https://wordpress.com/pricing/"
+      ],
+      "blockers": [
+        "Dedicated brand site and existing approved publishing permission unverified",
+        "Free account quota and reader-visible original media/individual-guide UTM unverified",
+        "Attributable visits and product clicks unavailable"
+      ],
+      "nextAction": "Prepared only. Verify existing approved brand site, free entitlement, licensed representative photo and distinct useful excerpt/guide click path before one test; no new account, persistent scopes, spending, comments or duplicate full article."
     }
   ]
 }
