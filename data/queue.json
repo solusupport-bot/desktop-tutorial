@@ -92703,5 +92703,38 @@
     "claimRun": "52490548262/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-29T09:54:53.812Z"
+  },
+  {
+    "id": "df330643-c806-4b9a-8bd0-57a706087bfd",
+    "text": "Trying to use Kakao Pay at a Seoul subway gate with only your foreign credit card.\n\nIt won’t work – phone wallets need a Korean bank account or ARC, but contactless cards still swipe through.\n\nMost shops and taxis accept the same foreign card; only the app‑based wallets are limited. If you rely on Kakao or Naver Pay, set up their foreign‑card top‑up mode before you travel. Did you run into this payment snag in Korea? Open the Land in Korea link in our profile for the full guide. 📷 AI-generated image\n\n🇯🇵 外国クレジットカードのみでKakao Payを使うのは難しい、 Seoulの地下鉄のゲートで使えない。\n\n🇨🇳 只有外国信用卡就不能在首尔地铁门口使用Kakao Pay，需要韩国银行账户或ARC。\n\n🇹🇼 只有外國信用卡就不能在首爾地鐵門口使用Kakao Pay，需要韓國銀行帳戶或ARC。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798536377108-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798536377108-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-29T11:56:17.807Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-29T09:26:18.459Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798536370825.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Mobile payments in Korea: Kakao Pay, Naver Pay, and why Apple Pay doesn’t work",
+    "qualityGate": {
+      "pass": true,
+      "reason": "관련 주제와 일치하고 문장이 자연스럽고 유용함",
+      "model": "groq",
+      "checkedAt": "2026-12-29T09:26:15.992Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-mobile-payments-in-korea-kakao-pay-naver-pay-and-why-apple-pay-doesn-t-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
