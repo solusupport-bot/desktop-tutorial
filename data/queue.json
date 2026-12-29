@@ -92384,7 +92384,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-29T14:46:32.250Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-29T03:26:58.179Z",
     "approved": true,
@@ -92404,7 +92404,8 @@
       "checkedAt": "2026-12-29T03:26:44.248Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-camellia-hill-on-jeju-the-nov-feb-hours-ticket-tiers-by-age-why-guides-disagree-on-prices-and-timing-your-visit-before-dusk.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52496616750/1"
   },
   {
     "id": "bd27c6ba-2721-4f56-96ce-39c6e666e85b",
@@ -92715,7 +92716,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-29T11:56:17.807Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-29T09:26:18.459Z",
     "approved": true,
@@ -92735,6 +92736,7 @@
       "checkedAt": "2026-12-29T09:26:15.992Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-mobile-payments-in-korea-kakao-pay-naver-pay-and-why-apple-pay-doesn-t-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-mobile-payments-in-korea-kakao-pay-naver-pay-and-why-apple-pay-doesn-t-work.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52496616750/1"
   }
 ]
