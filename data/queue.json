@@ -92248,7 +92248,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-28T20:26:04.725Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-28T15:26:05.787Z",
     "approved": true,
@@ -92269,7 +92269,7 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52440603178/1",
+    "claimRun": "52452081431/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-29T03:54:53.304Z"
   },
@@ -92284,7 +92284,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-29T04:35:51.863Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-29T03:25:31.441Z",
     "approved": true,
@@ -92304,7 +92304,8 @@
       "checkedAt": "2026-12-29T03:25:24.885Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-garden-of-morning-calm-light-festival-season-dates-the-cheongpyeong-bus-and-why-the-last-bus-leaves-before-closing.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "9f5f451a-304b-4fbb-8ff2-9c14c22917f2",
@@ -92578,7 +92579,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-29T04:26:59.385Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-29T03:30:12.028Z",
     "approved": true,
@@ -92599,7 +92600,8 @@
       "pattern": "C",
       "checkedAt": "2026-12-29T03:30:03.578Z"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "36cd6686-1a4f-474f-bdbd-fe3b6db9f4cc",
