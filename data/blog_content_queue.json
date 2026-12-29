@@ -5171,6 +5171,25 @@
           "Criterion 3/5: The description promises 'bus 311 or the intercity bus, Juknokwon bamboo forest, free Gwanbangjerim, the Metasequoia road, tickets and lunch.' The body delivers on all these. However, the intro mentions 'Meta Provence' as part of the KTO course, but the body never mentions Meta Providence again after the intro, leaving the reader with a dangling item from the KTO course structure that is not elaborated upon, making the guide incomplete regarding the 'four-stop course' it claims to explain."
         ],
         "at": "2026-12-29T03:30:14.517Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "49b868600358a4ebedaeb69aeacb011b40d43eb3c494268a53b9aeeea8b4447b",
+        "pass": false,
+        "issues": [
+          "Contradicts verified source fact: The post states 'the famous green tunnel is a summer picture' and that trees are 'bare in winter', but Metasequoia-lined trees are famous for being evergreen and specifically for their red/gold leaves in late autumn (September-November), not disappearing completely or being a 'summer' highlight. The claim that it is a 'summer picture' is factually incorrect for this specific location which is iconic in autumn.",
+          "Invents first-person experience: The phrase 'the guide above suggests allowing 30 to 60 minutes' uses 'suggests' in a way that implies an opinion or subjective recommendation from the author/reviewer, but more critically, the post invents specific subjective value judgments like 'cooler inside than on the street' and 'feels cooler' which are not in the sources and are presented as fact. However, the primary failure is the factual inaccuracy about the seasonal appearance of the Metasequoia road."
+        ],
+        "at": "2026-12-29T06:58:41.119Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "49b868600358a4ebedaeb69aeacb011b40d43eb3c494268a53b9aeeea8b4447b",
+        "pass": false,
+        "issues": [
+          "\"Metasequoia-lined Road\" opening hours are stated as \"09:00 to 19:00 from May to August and 09:00 to 18:00 from September to April\", a specific schedule not supported by the provided verified sources and therefore likely inaccurate."
+        ],
+        "at": "2026-12-29T06:59:50.528Z"
       }
     ],
     "editorialEvidence": [
@@ -5749,6 +5768,17 @@
           "States a specific fact without verification or hedging that implies accuracy: 'Jongmyo Shrine... has its own timed tours... and a different closing day... Because the shrine closes on Tuesday...' While Jongmyo is closed Tuesdays, the post presents internal links as facts and mixes unverified schedule details for a different location into a post focused on Changgyeonggung, creating potential inaccuracy/confusion."
         ],
         "at": "2026-12-28T03:34:23.527Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "98f7b54df5f717d88f5925d96b5ba67a0c04d3f6268b7b7d821ff0a431aa7881",
+        "pass": false,
+        "issues": [
+          "The post states that King Seongjong 'renamed it Changgyeonggung' and was its renovator, whereas the verified source fact states that Seongjong renamed it to **Gwanghuungung** (or simply renamed the palace), and the previous owner Sejong built it as Suganggung. The historical record indicates Seongjong renamed it Gwanghugung, and it was restored/renamed back to Changgyeonggung later (or the name derives from the location). More critically, the verified fact only says 'Seongjong renamed it', but the post claims a specific narrative of 'renovated it and renamed it Changgyeonggung' which confuses the timeline (Sejong -> Suganggung, Seongjong -> Gwanghugung, later -> Changgyeonggung). The post incorrectly attributes the name 'Changgyeonggung' directly to Seongjong's renaming act without mentioning the intermediate name or the specific royal lineage details which are historically specific and likely inaccurate as phrased.",
+          "The post claims 'King Sejong... built the complex as Suganggung for his retired father, King Taejong... King Seongjong... renamed it Changgyeonggung.' The verified source says 'Sejong built Suganggung... Seongjong renamed it'. It does *not* verify that Seongjong renamed it 'Changgyeonggung'; historically he renamed it Gwanghugung. The post asserts a specific fact (the name on the stone gate/changing of the name) that is historically inaccurate or at least not supported by the provided 'verified' text which only says he 'renamed it').",
+          "Criterion 2: Substantial duplication. The post 'Changgyeonggung Before Dinner' covers the same subject (Changgyeonggung) and includes a section 'Why this palace feels different' and general logistics. However, there is no existing post specifically for Changgyeonggung in the list. The existing posts are Gyeongbokgung, Bukchon, etc. So Criterion 2 does not apply. \n\nRe-evaluating Criterion 1: The specific claim 'King Seongjong... renovated it and renamed it Changgyeonggung' is historically incorrect. Seongjong renamed it Gwanghugung (King's East Palace) to honor his deceased father (Sejong's son, Munjong?). Actually, Sejong built Suganggung for Taejong. Munjong (Seongjong's father) expanded it. Seongjong renamed it Gwanghugung. In 1835 King Sunjong restored it and called it Changgyeonggung. The post's historical summary is factually wrong regarding who gave it the name 'Changgyeonggung' and the specific actions attributed to Seongjong."
+        ],
+        "at": "2026-12-29T07:00:18.663Z"
       }
     ]
   },
@@ -5820,6 +5850,16 @@
           "The FAQ answers are generic filler not grounded in the specific Tongin Market coin system described in the body (e.g., 'Show the specific allergy to each vendor' or 'walk past the stalls' are generic advice, not specific to the coin/tray mechanics or verified sources), and the post includes unverified practical advice ('Arriving at 11:00... or after 13:30, usually means less waiting') that presents speculation as established fact contrary to the lack of source data."
         ],
         "at": "2026-12-28T06:14:51.798Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "b1d430fb9981a3b5961e5b814af5fb45744bd5b2b16fce97c2dfcd7d6ad87c7d",
+        "pass": false,
+        "issues": [
+          "The post states as fact that 'KTO says it holds 75 stores, mostly restaurants and grocery shops,' but while the verified KTO source confirms 75 stores, it does not specify the composition of those stores; the claim 'mostly restaurants and grocery shops' is an unverified invention of detail beyond the provided sources.",
+          "The post claims 'It was set up in June 1941 as a public market for Japanese residents near Hyoja-dong, when Korea was under Japanese rule.' While the founding date (June 1941) is in the source, the specific detail 'for Japanese residents near Hyoja-dong' is not present in the provided verified facts or sources and is likely inaccurate or unsupported hallucination."
+        ],
+        "at": "2026-12-29T07:02:27.427Z"
       }
     ]
   },
