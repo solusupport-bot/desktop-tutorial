@@ -5160,6 +5160,17 @@
           "\"Deokingwan, said to be open since 1963\" – opening year is not verified and may be inaccurate"
         ],
         "at": "2026-12-28T06:09:53.678Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "9d677c3910f76277a92b44d8f19d65f345ebb48f12951a4d6e243b94678709a0",
+        "pass": false,
+        "issues": [
+          "Claim 'Eight, the canopy... crossed by eight named walking paths' is asserted as fact, but the verified sources only state 'eight paths' without confirming they are 'named'. More critically, the post lists 'Damyang Meta Provence shopping area' as a key stop in the second paragraph and description, but the body provides zero information on what it is, how to get there, or if it's worth visiting, while the KTO source describes it simply as part of the course. The title promises 'Bamboo Forest and Tree Road' (plural/general) but the body focuses heavily on logistics and one shopping area not detailed in the text, leading to an uneven delivery of the promised 'four-stop' guide where one stop is effectively ignored in the detailed sections.",
+          "Substantial duplication with existing post style/angle? No, unique subject. However, Criterion 1 violation: The source fact #2 mentions 'Juknokwon opened 2003, eight paths...'. The post states it is 'planted almost entirely in bamboo'. While likely true, it is not in the verified facts. More importantly, the post states 'Metasequoia road... 8.5 km avenue... planted in the early 1970s'. The verified source #2 lists 'Metasequoia road 8.5 km... closed Lunar New Year and Chuseok' but does NOT mention 'planted in the early 1970s'. This is an unverified specific historical date claim.",
+          "Criterion 3/5: The description promises 'bus 311 or the intercity bus, Juknokwon bamboo forest, free Gwanbangjerim, the Metasequoia road, tickets and lunch.' The body delivers on all these. However, the intro mentions 'Meta Provence' as part of the KTO course, but the body never mentions Meta Providence again after the intro, leaving the reader with a dangling item from the KTO course structure that is not elaborated upon, making the guide incomplete regarding the 'four-stop course' it claims to explain."
+        ],
+        "at": "2026-12-29T03:30:14.517Z"
       }
     ],
     "editorialEvidence": [
@@ -5587,6 +5598,16 @@
           "Factual error: The text states the sandglass 'measures 8.06 meters in diameter and 3.2 meters in width'. The verified source (Chosun Daily) lists '8.06 m' and '3.2 m' but does not explicitly define 8.06 as diameter. Given the object's shape (an hourglass), 8.06m is almost certainly the total height, not the diameter. Labeling 8.06m as the diameter is a specific factual error likely to be false."
         ],
         "at": "2026-12-27T03:33:21.463Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "c3766c72a82b41947fb678cca534f30c1bb9eadffdac3119678853c689bdbfcf",
+        "pass": false,
+        "issues": [
+          "Incorrect factual claim: The text states 'Jeongdongjin Station... opened as a regular station in 1962'. The verified source (KTO) states the station 'opened 1962' but does not confirm it opened as a *regular* station; historically, Jeongdongjin was a coastal halt/side platform. More critically, the text claims 'KTX trains on the Gangneung line stop at Jeongdongjin'. This is geographically and factually incorrect. The KTX Gyeongchun line stops at Gangneung Station. Jeongdongjin Station is on the conventional Donghae Line (Gyeongbu/Gyeongin line extension), served by Mugunghwa and ITX-Saemaeul trains, not KTX. KTX does not normally stop at Jeongdongjin.",
+          "Inaccurate factual claim: The text states 'korea has three long-distance transit options... cost, speed...'. While this is general knowledge, the specific claim in the 'Getting there' section that 'KTX trains on the Gangneung line stop at Jeongdongjin' is a hard fail on accuracy as KTX trains do not serve Jeongdongjin station."
+        ],
+        "at": "2026-12-29T03:31:45.350Z"
       }
     ]
   },
