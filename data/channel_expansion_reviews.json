@@ -487,6 +487,39 @@
         "Attributable visits and product clicks unavailable"
       ],
       "nextAction": "Prepared only. Verify existing approved brand site, free entitlement, licensed representative photo and distinct useful excerpt/guide click path before one test; no new account, persistent scopes, spending, comments or duplicate full article."
+    },
+    {
+      "channel": "dev_community",
+      "reviewedAtKST": "2026-12-30T09:00:00+09:00",
+      "previousDailyCandidate": "wordpress_com",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Forem V1 documents authenticated article publishing, cover images and canonical_url. Existing authorized brand API connection has not been verified.",
+      "travelAudience": "DEV explicitly focuses on software development and careers. General travel-guide audience fit is weak and unverified; do not syndicate generic travel promotions.",
+      "cost": "Free account/API entitlement and account-specific quota unverified; no spend authorized.",
+      "account": "No existing dedicated Land in Korea organization/account or approved publishing key verified.",
+      "sourceFeed": "Public Land in Korea guide list147. No DEV-specific article/representative image rights/canonical arrangement or individual-guide UTM path verified.",
+      "tracking": {
+        "proposedUtmSource": "devto",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://developers.forem.com/api/v1",
+        "https://dev.to/code-of-conduct"
+      ],
+      "blockers": [
+        "Dedicated brand account and posting authority unverified",
+        "Travel audience fit is weak; community relevance and AI-disclosure rules must be satisfied",
+        "Free quota, licensed media, individual-guide public click path and attributable analytics unverified"
+      ],
+      "nextAction": "Do not connect or test-publish generic travel content. Continue suitable travel channels; reconsider only an original, community-relevant article through an existing approved dedicated account."
     }
   ]
 }
