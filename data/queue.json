@@ -93345,8 +93345,38 @@
       "threads"
     ],
     "scheduledAt": "2026-12-30T13:29:50.931Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18143831614727478",
+        "linkReplyId": "18126038584961252",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18104096228669876"
+          },
+          {
+            "part": 3,
+            "id": "18139137394752691"
+          },
+          {
+            "part": 4,
+            "id": "18044790905891007"
+          },
+          {
+            "part": 5,
+            "id": "18110513261021255"
+          },
+          {
+            "part": 6,
+            "id": "18095538476262063"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-luggage-storage-forwarding-services.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-30T10:59:51.453Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -93366,6 +93396,7 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-luggage-storage-forwarding-services.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52763986862/1"
+    "claimRun": "52763986862/1",
+    "processedAt": "2026-12-30T14:17:27.845Z"
   }
 ]
