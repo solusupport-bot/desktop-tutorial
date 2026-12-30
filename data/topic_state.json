@@ -1,36 +1,6 @@
 {
-  "lastIndex": 2,
+  "lastIndex": 0,
   "history": [
-    {
-      "index": 0,
-      "topic": "Opening a Korean bank account as a foreigner — and why your ARC and phone number come first",
-      "at": "2026-12-29T13:55:12.949Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Jagalchi Fish Market and Gukje Market in Busan: ordering raw fish upstairs, BIFF Square snacks, and the Nampo-dong walk",
-      "at": "2026-12-29T13:55:25.493Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Jeonju Hanok Village from Seoul: KTX vs express bus, the station-to-village bus, and day trip vs hanok stay",
-      "at": "2026-12-29T13:55:28.547Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Shipping souvenirs home from a Korean post office: EMS, small packets, and sea mail",
-      "at": "2026-12-29T15:26:30.596Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "New Year's Eve in Korea: the Bosingak bell, late subways, and first-sunrise spots",
-      "at": "2026-12-29T15:26:33.192Z",
-      "source": "instagram-fill"
-    },
     {
       "index": 0,
       "topic": "National Museum of Korea: free entry, the galleries to see first, and the Room of Quiet Contemplation",
@@ -1200,6 +1170,36 @@
       "topic": "Homigot Sunrise Square in Pohang: the Hand of Harmony, the 1908 lighthouse, free 24-hour entry, and the January 1 sunrise",
       "at": "2026-12-30T14:20:59.247Z",
       "source": "facebook-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples",
+      "at": "2026-12-30T15:25:28.857Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Trash and recycling rules for residents",
+      "at": "2026-12-30T15:25:52.058Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Hongdae nightlife and youth culture district",
+      "at": "2026-12-30T15:26:19.988Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Jjimjilbang etiquette",
+      "at": "2026-12-30T15:26:46.307Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Yeosu day trip from Seoul: the KTX to Yeosu-Expo Station, the sea cable car fares, and Odongdo",
+      "at": "2026-12-30T15:27:18.604Z",
+      "source": "instagram-fill"
     }
   ],
   "recentImageUrls": [
@@ -3232,7 +3232,9 @@
     "https://landinkorea.com/sns-media/images/ai-1798617363528.jpg",
     "https://landinkorea.com/sns-media/images/ai-1798628383562.jpg",
     "https://images.pexels.com/photos/41293815/pexels-photo-41293815.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "https://images.pexels.com/photos/41794166/pexels-photo-41794166.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    "https://images.pexels.com/photos/41794166/pexels-photo-41794166.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "https://images.pexels.com/photos/12648394/pexels-photo-12648394.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "https://pixabay.com/get/gc262614b76707b472f8bbe152f31d46133a83707228923fe7cbbed536602cea72e6b726139cbdfdabc5909a0ba3798b252d7f6d88ec15ff6141604233e21336c_1280.jpg#pixabay=2068333"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -3938,7 +3940,8 @@
     "https://cdn.pixabay.com/video/2018/02/09/14200-255658024_large.mp4",
     "https://videos.pexels.com/video-files/36459510/15460142_1920_1080_30fps.mp4",
     "https://videos.pexels.com/video-files/31801557/13548686_3840_2160_24fps.mp4",
-    "https://landinkorea.com/sns-media/videos/beb411b6-760c-4648-9852-6d6f6391d03c-photo-motion.mp4"
+    "https://landinkorea.com/sns-media/videos/beb411b6-760c-4648-9852-6d6f6391d03c-photo-motion.mp4",
+    "https://landinkorea.com/sns-media/videos/0be2b5a1-f3ab-4ccb-ab98-2dd67042a124-photo-motion.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -4527,7 +4530,9 @@
       "byunghyun lee",
       "정규송 Nui MALAMA",
       "Asia Culture Center",
-      "MH Jeong"
+      "MH Jeong",
+      "Kiki Firmansyah",
+      "Nicholaus Choi"
     ],
     "Gyeongbokgung Palace": [
       "대정 김",
@@ -4717,7 +4722,8 @@
     ],
     "Hongdae nightlife and youth culture district": [
       "Ethan Brooke",
-      "Nuhyil Ahammed"
+      "Nuhyil Ahammed",
+      "Kiki Firmansyah"
     ],
     "Nami Island and Petite France day trip": [
       "정규송 Nui MALAMA",
@@ -5188,7 +5194,10 @@
       "Stephen Kim"
     ],
     "Yeosu day trip from Seoul: the KTX to Yeosu-Expo Station, the sea cable car fares, and Odongdo": [
-      "Christian S."
+      "Christian S.",
+      "Junsu Park",
+      "Coman Yu",
+      "Gyubeen Hong"
     ],
     "Gunsan day trip: the Gyeongam-dong Railroad Village, the Modern History Street, the Monday museum closure, and a 4.3 km walking course": [
       "Aibek Skakov",
@@ -5237,6 +5246,11 @@
       "정규송 Nui MALAMA",
       "MH Jeong",
       "Jong Ho CHA"
+    ],
+    "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples": [
+      "Fhriestley Penaflor",
+      "Virginia Chien",
+      "Changhee Kim"
     ]
   }
 }
