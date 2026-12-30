@@ -1,24 +1,6 @@
 {
-  "lastIndex": 0,
+  "lastIndex": 1,
   "history": [
-    {
-      "index": 87,
-      "topic": "Garden of Morning Calm light festival: season dates, the Cheongpyeong bus, and why the last bus leaves before closing",
-      "at": "2026-12-29T03:25:07.715Z",
-      "source": "daily"
-    },
-    {
-      "index": 111,
-      "topic": "Camellia Hill on Jeju: the Nov-Feb hours, ticket tiers by age, why guides disagree on prices, and timing your visit before dusk",
-      "at": "2026-12-29T03:25:31.580Z",
-      "source": "daily"
-    },
-    {
-      "index": 4,
-      "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
-      "at": "2026-12-29T03:26:58.389Z",
-      "source": "daily"
-    },
     {
       "index": 23,
       "topic": "Insadong traditional culture street",
@@ -1200,6 +1182,24 @@
       "topic": "Sokcho Abai Village: the hand-pulled gaetbae ferry, ojingeo sundae, and the Jungang fish market walk",
       "at": "2026-12-30T19:27:31.070Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount",
+      "at": "2026-12-30T19:28:04.512Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Donggung Palace and Wolji Pond in Gyeongju: the 10 pm closing, the 9:30 last entry, and the night view",
+      "at": "2026-12-30T19:28:58.587Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 1,
+      "topic": "Haedong Yonggungsa in Busan: the early opening hours, the 108 stairs, and which bus gets you to the sea temple",
+      "at": "2026-12-30T19:29:20.900Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -3236,7 +3236,10 @@
     "https://images.pexels.com/photos/12648394/pexels-photo-12648394.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "https://pixabay.com/get/gc262614b76707b472f8bbe152f31d46133a83707228923fe7cbbed536602cea72e6b726139cbdfdabc5909a0ba3798b252d7f6d88ec15ff6141604233e21336c_1280.jpg#pixabay=2068333",
     "https://images.pexels.com/photos/6193057/pexels-photo-6193057.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "https://images.pexels.com/photos/14777759/pexels-photo-14777759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    "https://images.pexels.com/photos/14777759/pexels-photo-14777759.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "https://images.pexels.com/photos/30940697/pexels-photo-30940697.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "https://images.pexels.com/photos/28486315/pexels-photo-28486315.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "https://images.pexels.com/photos/30262958/pexels-photo-30262958.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -3944,7 +3947,8 @@
     "https://videos.pexels.com/video-files/31801557/13548686_3840_2160_24fps.mp4",
     "https://landinkorea.com/sns-media/videos/beb411b6-760c-4648-9852-6d6f6391d03c-photo-motion.mp4",
     "https://landinkorea.com/sns-media/videos/0be2b5a1-f3ab-4ccb-ab98-2dd67042a124-photo-motion.mp4",
-    "https://landinkorea.com/sns-media/videos/8b2a7cdd-b7de-402f-a645-ee446dbc6195-photo-motion.mp4"
+    "https://landinkorea.com/sns-media/videos/8b2a7cdd-b7de-402f-a645-ee446dbc6195-photo-motion.mp4",
+    "https://landinkorea.com/sns-media/videos/858965b8-7515-4523-8a7d-0682aa72795c-photo-motion.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -5032,7 +5036,10 @@
     "Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount": [
       "정규송 Nui MALAMA",
       "대정 김",
-      "poppy suga"
+      "poppy suga",
+      "YEON JUNG",
+      "Jo Yu",
+      "hyo jeong han"
     ],
     "Sokcho Abai Village: the hand-pulled gaetbae ferry, ojingeo sundae, and the Jungang fish market walk": [
       "MH Jeong",
@@ -5107,7 +5114,10 @@
       "Kiki Firmansyah"
     ],
     "Haedong Yonggungsa in Busan: the early opening hours, the 108 stairs, and which bus gets you to the sea temple": [
-      "Helena Nguyen"
+      "Helena Nguyen",
+      "Dmitry Voronov",
+      "Andrea De Santis",
+      "Evgeniy Mironov"
     ],
     "Gwangmyeong Cave near Seoul: the Monday closure, ticket prices, the cool 12 degree temperature, and the bus from the station": [
       "byunghyun lee",
@@ -5210,7 +5220,10 @@
       "Coman Yu"
     ],
     "Donggung Palace and Wolji Pond in Gyeongju: the 10 pm closing, the 9:30 last entry, and the night view": [
-      "WON JONG LEE"
+      "WON JONG LEE",
+      "Muneeb Babar",
+      "Memory Lane",
+      "MH Jeong"
     ],
     "Tongyeong Cable Car on Mireuksan: the 9-minute ride, weekday 10 am and weekend 9 am starts, the 50-minute last ticket rule, and the Wednesday closures": [
       "Christian S.",
