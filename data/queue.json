@@ -93090,7 +93090,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-30T05:10:46.804Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-30T03:30:35.810Z",
     "approved": true,
@@ -93110,7 +93110,8 @@
       "checkedAt": "2026-12-30T03:30:16.155Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "4594c89d-f6b8-4d27-9a5b-26a4f39a69c3",
@@ -93123,7 +93124,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-30T05:39:48.831Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-30T03:30:35.870Z",
     "approved": true,
@@ -93143,7 +93144,8 @@
       "checkedAt": "2026-12-30T03:30:16.155Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "e7c64256-f274-4a5b-8305-9dfe4e9b9435",
