@@ -92855,7 +92855,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-30T04:30:41.887Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-30T03:25:48.049Z",
     "approved": true,
@@ -92875,7 +92875,8 @@
       "checkedAt": "2026-12-30T03:25:43.120Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "00881f6d-7e31-47c6-8834-89d1707803bf",
@@ -93185,7 +93186,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-30T04:39:32.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-30T04:39:32.000Z",
     "approved": true,
@@ -93196,7 +93197,8 @@
     "sourceVideoUrl": null,
     "videoAttribution": null,
     "topic": "Manjanggul Lava Tube on Jeju: the 1 km open section, the first-Wednesday closure, 4,000 won tickets, and the 7.6 m lava column",
-    "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52680736075/1"
   },
   {
     "id": "1a97deb4-116f-405e-bc11-c586680b806b",
@@ -93206,7 +93208,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-30T04:39:32.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-30T04:39:32.000Z",
     "approved": true,
@@ -93217,7 +93219,8 @@
     "sourceVideoUrl": null,
     "videoAttribution": null,
     "topic": "Manjanggul Lava Tube on Jeju: the 1 km open section, the first-Wednesday closure, 4,000 won tickets, and the 7.6 m lava column",
-    "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52680736075/1"
   },
   {
     "id": "781b65b0-a751-4511-8f52-26a7a1936b68",
@@ -93227,7 +93230,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-30T04:39:32.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-30T04:39:32.000Z",
     "approved": true,
@@ -93238,6 +93241,7 @@
     "sourceVideoUrl": null,
     "videoAttribution": null,
     "topic": "Manjanggul Lava Tube on Jeju: the 1 km open section, the first-Wednesday closure, 4,000 won tickets, and the 7.6 m lava column",
-    "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52680736075/1"
   }
 ]
