@@ -93345,7 +93345,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-30T13:29:50.931Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-30T10:59:51.453Z",
     "approved": true,
@@ -93365,6 +93365,7 @@
       "checkedAt": "2026-12-30T10:59:48.893Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-luggage-storage-forwarding-services.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-luggage-storage-forwarding-services.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52763986862/1"
   }
 ]
