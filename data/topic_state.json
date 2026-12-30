@@ -1,5 +1,5 @@
 {
-  "lastIndex": 0,
+  "lastIndex": 4,
   "history": [
     {
       "index": 0,
@@ -1014,6 +1014,24 @@
       "topic": "Hailing a taxi in Korea: Kakao T vs. street taxis vs. airport 'deluxe' cabs",
       "at": "2026-12-30T09:26:20.594Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Learning to read Hangul in a weekend — and why romanized signs still confuse you",
+      "at": "2026-12-30T09:26:33.270Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 4,
+      "topic": "Gyeongju from Seoul: the KTX, the bus to Bulguksa, and which tombs to see first",
+      "at": "2026-12-30T09:26:53.259Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 4,
+      "topic": "Seoul Winter Festival 2026: Cheonggyecheon lanterns, the Gwanghwamun market, and the Seoul Plaza ice rink",
+      "at": "2026-12-30T09:27:08.284Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -4156,7 +4174,9 @@
       "성두 홍",
       "Paul De Vota",
       "Seongpack Cho",
-      "Muneeb Babar"
+      "Muneeb Babar",
+      "MH Jeong",
+      "Yanto Sam"
     ],
     "Hospital vs. clinic vs. pharmacy in Korea: where to actually go when you get sick": [
       "Theodore Nguyen",
@@ -4756,7 +4776,10 @@
       "Joel M B Marrinan",
       "대정 김",
       "Khan ishaan",
-      "Maxim Makarov"
+      "Maxim Makarov",
+      "MH Jeong",
+      "Mayank Chourasia",
+      "dolf"
     ],
     "Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths": [
       "Honggrider Rock",
@@ -4983,6 +5006,11 @@
     "Chuncheon day trip from Seoul: the ITX-Cheongchun, the Soyanggang Skywalk, dakgalbi alley, and choosing the right station": [
       "MH Jeong",
       "oh kk"
+    ],
+    "Seoul Winter Festival 2026: Cheonggyecheon lanterns, the Gwanghwamun market, and the Seoul Plaza ice rink": [
+      "Theodore Nguyen",
+      "Martin Shen Lee",
+      "Afham Hamsyari"
     ]
   }
 }
