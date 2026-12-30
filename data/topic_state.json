@@ -1,5 +1,5 @@
 {
-  "lastIndex": 0,
+  "lastIndex": 3,
   "history": [
     {
       "index": 0,
@@ -966,6 +966,24 @@
       "topic": "Tongin Market lunchbox cafe in Seoul: the 500 won brass coins, the 3 pm sales stop, and the Gyeongbokgung Station walk",
       "at": "2026-12-30T07:55:58.809Z",
       "source": "threads-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+      "at": "2026-12-30T07:56:37.724Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 3,
+      "topic": "Chuncheon day trip from Seoul: the ITX-Cheongchun, the Soyanggang Skywalk, dakgalbi alley, and choosing the right station",
+      "at": "2026-12-30T07:58:09.545Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 3,
+      "topic": "Daejeon day trip from Seoul: the 50-minute KTX, the Seongsimdang bakery lines, and the free Yuseong hot spring foot spa",
+      "at": "2026-12-30T07:58:30.649Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -4184,7 +4202,9 @@
       "Minwoo SEO",
       "Line Knipst",
       "seongi han",
-      "kevin yung"
+      "kevin yung",
+      "MH Jeong",
+      "大卫"
     ],
     "Where Koreans actually buy everyday stuff: Daiso vs. Olive Young vs. hypermarkets vs. the traditional market": [
       "Theodore Nguyen"
@@ -4842,7 +4862,10 @@
       "MH Jeong",
       "Theodore Nguyen",
       "Viridiana Rivera",
-      "FREE VIDEO HAPPY"
+      "FREE VIDEO HAPPY",
+      "Delphie Y.",
+      "Emila Yusof",
+      "한기 장"
     ],
     "Deoksugung Palace in Seoul: the 9 pm closing, the guard ceremony times, the rank stones, and the Seokjojeon English tours": [
       "Henry Acevedo"
@@ -4923,6 +4946,10 @@
     ],
     "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish": [
       "Theodore Nguyen"
+    ],
+    "Chuncheon day trip from Seoul: the ITX-Cheongchun, the Soyanggang Skywalk, dakgalbi alley, and choosing the right station": [
+      "MH Jeong",
+      "oh kk"
     ]
   }
 }
