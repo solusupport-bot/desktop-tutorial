@@ -93407,8 +93407,25 @@
       "threads"
     ],
     "scheduledAt": "2026-12-30T16:10:38Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18133928230645254",
+        "linkReplyId": "18108933092556778",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18297209329292443"
+          },
+          {
+            "part": 3,
+            "id": "18492157318117308"
+          }
+        ],
+        "expectedReplies": 2,
+        "guideUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=threads&utm_medium=social&utm_campaign=seoul_tteokguk"
+      }
+    },
     "createdAt": "2026-12-30T16:10:38Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -93416,7 +93433,8 @@
     "sourceVideoUrl": null,
     "topic": "Where to Eat Tteokguk in Seoul and How to Order It in Korean",
     "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=threads&utm_medium=social&utm_campaign=seoul_tteokguk",
-    "claimRun": "52788649912/1"
+    "claimRun": "52788649912/1",
+    "processedAt": "2026-12-30T16:16:23.476Z"
   },
   {
     "id": "tteokguk-1231-bluesky",
@@ -93426,8 +93444,13 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-30T16:10:38Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "bluesky": {
+        "id": "at://did:plc:sxnptqcsql7loey2hs3sfcb5/app.bsky.feed.post/3n5vkqfeo7g22",
+        "url": "https://bsky.app/profile/landinkorea.bsky.social/post/3n5vkqfeo7g22"
+      }
+    },
     "createdAt": "2026-12-30T16:10:38Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -93435,7 +93458,8 @@
     "sourceVideoUrl": null,
     "topic": "Where to Eat Tteokguk in Seoul and How to Order It in Korean",
     "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=bluesky&utm_medium=social&utm_campaign=seoul_tteokguk",
-    "claimRun": "52788649912/1"
+    "claimRun": "52788649912/1",
+    "processedAt": "2026-12-30T16:12:34.354Z"
   },
   {
     "id": "tteokguk-1231-mastodon",
@@ -93445,8 +93469,13 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-30T16:10:38Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117876139948199381",
+        "url": "https://mastodon.social/@landinkorea/117876139948199381"
+      }
+    },
     "createdAt": "2026-12-30T16:10:38Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -93454,7 +93483,8 @@
     "sourceVideoUrl": null,
     "topic": "Where to Eat Tteokguk in Seoul and How to Order It in Korean",
     "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=mastodon&utm_medium=social&utm_campaign=seoul_tteokguk",
-    "claimRun": "52788649912/1"
+    "claimRun": "52788649912/1",
+    "processedAt": "2026-12-30T16:12:37.637Z"
   },
   {
     "id": "tteokguk-1231-tumblr",
@@ -93464,8 +93494,13 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-30T16:10:38Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "837442242162622465",
+        "url": "https://landinkorea.tumblr.com/post/837442242162622465"
+      }
+    },
     "createdAt": "2026-12-30T16:10:38Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -93473,6 +93508,7 @@
     "sourceVideoUrl": null,
     "topic": "Where to Eat Tteokguk in Seoul and How to Order It in Korean",
     "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=tumblr&utm_medium=social&utm_campaign=seoul_tteokguk",
-    "claimRun": "52788649912/1"
+    "claimRun": "52788649912/1",
+    "processedAt": "2026-12-30T16:12:38.095Z"
   }
 ]
