@@ -1,576 +1,6 @@
 {
-  "lastIndex": 3,
+  "lastIndex": 66,
   "history": [
-    {
-      "index": 0,
-      "topic": "Sokcho Abai Village: the hand-pulled gaetbae ferry, ojingeo sundae, and the Jungang fish market walk",
-      "at": "2026-12-29T01:54:18.895Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Suncheon Bay Wetland and National Garden from Seoul: opening hours, the 10,000 won tickets, and the evening discount",
-      "at": "2026-12-29T01:54:21.639Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Donggung Palace and Wolji Pond in Gyeongju: the 10 pm closing, the 9:30 last entry, and the night view",
-      "at": "2026-12-29T01:54:29.284Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Domestic flights vs. KTX for Jeju and long-distance trips",
-      "at": "2026-12-29T01:54:32.913Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Haedong Yonggungsa in Busan: the early opening hours, the 108 stairs, and which bus gets you to the sea temple",
-      "at": "2026-12-29T01:54:46.731Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Short-term vs. long-term housing in Korea: guesthouse, goshiwon, officetel, and the deposit system",
-      "at": "2026-12-29T03:25:34.659Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Korean Folk Village in Yongin: the bus from Gangnam, why hours and prices disagree, and how to check before you go",
-      "at": "2026-12-29T01:54:48.421Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seongsan Ilchulbong on Jeju: the winter 6 am opening, the 182 meter climb, ticket price, and New Year sunrise planning",
-      "at": "2026-12-29T03:24:57.459Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Changdeokgung Secret Garden: how the timed Huwon tickets actually work",
-      "at": "2026-12-29T03:25:03.744Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Eating alone in Korea: which restaurants refuse solo diners and where honbap works",
-      "at": "2026-12-29T03:25:10.131Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Gwangmyeong Cave near Seoul: the Monday closure, ticket prices, the cool 12 degree temperature, and the bus from the station",
-      "at": "2026-12-29T03:25:15.018Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Gyeongbokgung Palace",
-      "at": "2026-12-29T03:25:21.347Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "eSIM & mobile data",
-      "at": "2026-12-28T11:17:51.191Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Emergency numbers & 24hr pharmacies",
-      "at": "2026-12-28T11:17:53.861Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
-      "at": "2026-12-28T11:18:06.615Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 3,
-      "topic": "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
-      "at": "2026-12-29T03:25:41.760Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 3,
-      "topic": "Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying",
-      "at": "2026-12-29T03:25:53.411Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seasonal packing & weather tips",
-      "at": "2026-12-28T12:25:07.646Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "T-money transit card",
-      "at": "2026-12-28T12:25:09.676Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Jeju Island",
-      "at": "2026-12-28T12:25:11.980Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Noraebang etiquette: how Korean karaoke actually works for first-timers",
-      "at": "2026-12-28T12:25:16.041Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Noryangjin Fish Market in Seoul: Line 1 vs Line 9 exits, buying downstairs, and the upstairs cooking fees",
-      "at": "2026-12-28T12:25:28.362Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
-      "at": "2026-12-28T13:54:39.975Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Useful travel apps",
-      "at": "2026-12-28T13:54:42.909Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Travel advisories & safety notices",
-      "at": "2026-12-28T13:54:51.724Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
-      "at": "2026-12-28T13:55:08.142Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 87,
-      "topic": "Garden of Morning Calm light festival: season dates, the Cheongpyeong bus, and why the last bus leaves before closing",
-      "at": "2026-12-29T03:25:07.715Z",
-      "source": "daily"
-    },
-    {
-      "index": 111,
-      "topic": "Camellia Hill on Jeju: the Nov-Feb hours, ticket tiers by age, why guides disagree on prices, and timing your visit before dusk",
-      "at": "2026-12-29T03:25:31.580Z",
-      "source": "daily"
-    },
-    {
-      "index": 4,
-      "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
-      "at": "2026-12-29T03:26:58.389Z",
-      "source": "daily"
-    },
-    {
-      "index": 23,
-      "topic": "Insadong traditional culture street",
-      "at": "2026-12-29T03:27:39.336Z",
-      "source": "daily"
-    },
-    {
-      "index": 0,
-      "topic": "Jongmyo Shrine in Seoul: timed English tours, the 1,000 won ticket, self-guided days, and the Tuesday closure",
-      "at": "2026-12-29T04:54:08.355Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seonamsa Temple in Suncheon: the Seungseongyo stone bridge, the forest path, and what the World Heritage listing means",
-      "at": "2026-12-29T04:54:14.654Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seoul subway details nobody tells you: exit numbers, transfer walks, express trains, and the last train",
-      "at": "2026-12-29T04:54:16.484Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seoul attraction pass comparison",
-      "at": "2026-12-29T04:54:23.382Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Mobile payments in Korea: Kakao Pay, Naver Pay, and why Apple Pay doesn’t work",
-      "at": "2026-12-29T04:54:32.946Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Korean public holidays that disrupt travel plans",
-      "at": "2026-12-29T04:54:37.222Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 2,
-      "topic": "Chuncheon day trip from Seoul: the ITX-Cheongchun, the Soyanggang Skywalk, dakgalbi alley, and choosing the right station",
-      "at": "2026-12-29T04:54:47.117Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 2,
-      "topic": "Daejeon day trip from Seoul: the 50-minute KTX, the Seongsimdang bakery lines, and the free Yuseong hot spring foot spa",
-      "at": "2026-12-29T04:54:49.102Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Hailing a taxi in Korea: Kakao T vs. street taxis vs. airport 'deluxe' cabs",
-      "at": "2026-12-29T06:25:16.072Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Learning to read Hangul in a weekend — and why romanized signs still confuse you",
-      "at": "2026-12-29T06:25:21.653Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
-      "at": "2026-12-29T06:25:33.030Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Reserving restaurants and joining waitlists in Korea: Catch Table, Naver booking, and the Tabling tablet",
-      "at": "2026-12-29T06:25:35.491Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Hospital vs. clinic vs. pharmacy in Korea: where to actually go when you get sick",
-      "at": "2026-12-29T06:25:38.217Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Public bathhouse culture in Korea beyond the jjimjilbang: the mogyoktang rules",
-      "at": "2026-12-29T06:25:44.116Z",
-      "source": "threads-fill"
-    },
-    {
-      "index": 0,
-      "topic": "KTX vs. SRT vs. intercity bus for long-distance travel",
-      "at": "2026-12-29T06:27:41.299Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Gyeongju from Seoul: the KTX, the bus to Bulguksa, and which tombs to see first",
-      "at": "2026-12-29T06:27:54.384Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Seoul Winter Festival 2026: Cheonggyecheon lanterns, the Gwanghwamun market, and the Seoul Plaza ice rink",
-      "at": "2026-12-29T06:27:57.166Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Trash and recycling rules for residents",
-      "at": "2026-12-29T07:54:18.442Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Airport transfer options",
-      "at": "2026-12-29T07:54:27.152Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Luggage storage & forwarding services",
-      "at": "2026-12-29T07:54:40.848Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Cafes as workspaces in Korea: unspoken rules of study cafes, franchise chains, and 'no-laptop' signs",
-      "at": "2026-12-29T07:54:43.424Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seoul City Wall (Hanyangdoseong): the six trail sections, Naksan at night, Baegak rules, and the free wall museum",
-      "at": "2026-12-29T07:54:53.851Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
-      "at": "2026-12-29T07:55:08.586Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Starfield Library at COEX Mall: free entry, which subway exit, and how to pair it with Bongeunsa Temple",
-      "at": "2026-12-29T07:55:31.941Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Incheon Chinatown day trip: Line 1 to Incheon Station, jjajangmyeon's birthplace, and Songwol-dong Fairy Tale Village",
-      "at": "2026-12-29T07:55:34.173Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Unmanned kiosk ordering in Korea: why humans are disappearing from the counter",
-      "at": "2026-12-29T08:06:51.880Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Convenience store hacks",
-      "at": "2026-12-29T08:07:02.584Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Gangneung day trip from Seoul: the KTX from Seoul Station, Anmok coffee street, Gyeongpo beach, and Ojukheon",
-      "at": "2026-12-29T08:07:04.404Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
-      "at": "2026-12-29T08:07:12.623Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Incheon Airport transit tour: layover rules, the registration desk, and what a free tour covers",
-      "at": "2026-12-29T08:07:23.427Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Tipping in Korea: why you shouldn't and what to do instead",
-      "at": "2026-12-29T08:07:32.439Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Deoksugung Palace in Seoul: the 9 pm closing, the guard ceremony times, the rank stones, and the Seokjojeon English tours",
-      "at": "2026-12-29T08:07:34.535Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Gongju day trip from Seoul: Gongsanseong Fortress, the Muryeong royal tomb area, and why winter closing time is 5 pm",
-      "at": "2026-12-29T08:07:36.729Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "First-timer etiquette & common mistakes",
-      "at": "2026-12-29T09:24:58.149Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Bukchon Hanok Village",
-      "at": "2026-12-29T09:25:05.817Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Korean winter street food: bungeoppang, hotteok, and where the stalls went",
-      "at": "2026-12-29T09:25:08.348Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "N Seoul Tower (Namsan)",
-      "at": "2026-12-29T09:25:10.737Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Currency & card payments",
-      "at": "2026-12-29T09:25:24.590Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Mobile payments in Korea: Kakao Pay, Naver Pay, and why Apple Pay doesn’t work",
-      "at": "2026-12-29T09:25:28.607Z",
-      "source": "threads-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Why Google Maps fails in Korea and how the road-name address system actually works",
-      "at": "2026-12-29T09:26:21.007Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Seoul Olympic Park on foot: the 40-minute sculpture walk and the full nine sights route",
-      "at": "2026-12-29T09:26:23.218Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Taebaeksan Snow Festival 2027: free entry, January 31 to February 8 dates, the bus from Dong Seoul, and what to wear",
-      "at": "2026-12-29T09:26:35.183Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Pyeongchang Trout Festival 2027: January 1 to 31 dates, tent fishing, bare-hand catching, and getting to Jinbu",
-      "at": "2026-12-29T10:31:22.879Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Ganghwa Island day trip from Seoul: Bus 3000 from Sinchon, the Bugeun-ri dolmen, the old town, and the Peace Observatory",
-      "at": "2026-12-29T10:31:31.228Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Templestay in Korea: booking on templestay.com, day vs overnight programs, and 108 bows at Seoul temples",
-      "at": "2026-12-29T10:31:33.020Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Hongdae nightlife and youth culture district",
-      "at": "2026-12-29T10:31:34.390Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Jjimjilbang etiquette",
-      "at": "2026-12-29T10:31:36.278Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
-      "at": "2026-12-29T10:31:39.623Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Everland vs. Lotte World theme parks",
-      "at": "2026-12-29T10:31:46.171Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Homigot Sunrise Square in Pohang: the Hand of Harmony, the 1908 lighthouse, free 24-hour entry, and the January 1 sunrise",
-      "at": "2026-12-29T10:31:48.848Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Yeosu day trip from Seoul: the KTX to Yeosu-Expo Station, the sea cable car fares, and Odongdo",
-      "at": "2026-12-29T10:54:42.062Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Doing laundry in Korea: coin laundromats, the dryer problem, and neighborhood dry cleaners",
-      "at": "2026-12-29T10:54:56.364Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seoul Botanic Park in Magok: winter greenhouse hours and two subway approaches",
-      "at": "2026-12-29T10:54:58.993Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "K-ETA and the e-Arrival Card: what to submit before landing, and what the 2026 waiver means for 2027 trips",
-      "at": "2026-12-29T10:55:12.291Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Dumulmeori and Semiwon in Yangpyeong: Yangsu Station Exit 1, the free riverside, and the garden fees that sources disagree on",
-      "at": "2026-12-29T10:55:15.239Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Suwon Hwaseong Fortress",
-      "at": "2026-12-29T10:55:25.151Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Tongyeong Cable Car on Mireuksan: the 9-minute ride, weekday 10 am and weekend 9 am starts, the 50-minute last ticket rule, and the Wednesday closures",
-      "at": "2026-12-29T10:55:27.871Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seoullo 7017 in Seoul: the free sky garden, its 1970 overpass origin, and the walk toward Namdaemun Market",
-      "at": "2026-12-29T10:55:41.943Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Myeongdong shopping district",
-      "at": "2026-12-29T12:25:05.843Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Nami Island and Petite France day trip",
-      "at": "2026-12-29T12:25:22.087Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "DMZ and JSA tours",
-      "at": "2026-12-29T12:25:30.288Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Korean drinking etiquette: soju pouring rules, pojangmacha tents, and year-end hoesik nights",
-      "at": "2026-12-29T12:25:44.337Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Tax refund (Tax Free) shopping",
-      "at": "2026-12-29T12:25:47.087Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Gwangju 1913 Songjeong Station Market: the KTX arrival, the market hours, and the second and fourth Monday closure",
-      "at": "2026-12-29T12:25:52.093Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Udo Island from Jeju: the 15-minute ferry from Seongsan or Jongdal, the 17 km loop, and how to rent wheels",
-      "at": "2026-12-29T12:26:00.757Z",
-      "source": "facebook-fill"
-    },
     {
       "index": 0,
       "topic": "Gunsan day trip: the Gyeongam-dong Railroad Village, the Modern History Street, the Monday museum closure, and a 4.3 km walking course",
@@ -581,12 +11,6 @@
       "index": 0,
       "topic": "Manjanggul Lava Tube on Jeju: the 1 km open section, the first-Wednesday closure, 4,000 won tickets, and the 7.6 m lava column",
       "at": "2026-12-29T13:54:18.139Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Trash and recycling rules for residents",
-      "at": "2026-12-29T13:54:31.589Z",
       "source": "instagram-fill"
     },
     {
@@ -758,6 +182,12 @@
       "source": "facebook-fill"
     },
     {
+      "index": 0,
+      "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
+      "at": "2026-12-29T18:25:04.832Z",
+      "source": "instagram-fill"
+    },
+    {
       "index": 1,
       "topic": "Jeju winter tangerine picking: season dates, how farms measure your haul, and which varieties to expect",
       "at": "2026-12-29T16:58:46.264Z",
@@ -768,12 +198,6 @@
       "topic": "Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying",
       "at": "2026-12-29T16:58:48.433Z",
       "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Timing cherry blossoms and fall foliage in Korea without hitting peak crowds",
-      "at": "2026-12-29T18:25:04.832Z",
-      "source": "instagram-fill"
     },
     {
       "index": 0,
@@ -806,24 +230,6 @@
       "source": "facebook-fill"
     },
     {
-      "index": 3,
-      "topic": "Jongmyo Shrine in Seoul: timed English tours, the 1,000 won ticket, self-guided days, and the Tuesday closure",
-      "at": "2026-12-29T18:26:13.223Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 3,
-      "topic": "Seonamsa Temple in Suncheon: the Seungseongyo stone bridge, the forest path, and what the World Heritage listing means",
-      "at": "2026-12-29T18:26:18.893Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Trash and recycling rules for residents",
-      "at": "2026-12-29T19:54:49.646Z",
-      "source": "instagram-fill"
-    },
-    {
       "index": 0,
       "topic": "Korean BBQ restaurants: two-portion minimums, who does the grilling, ssam wraps, and the fried rice finish",
       "at": "2026-12-29T19:54:57.179Z",
@@ -843,15 +249,69 @@
     },
     {
       "index": 0,
+      "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
+      "at": "2026-12-29T19:55:46.789Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 87,
+      "topic": "Garden of Morning Calm light festival: season dates, the Cheongpyeong bus, and why the last bus leaves before closing",
+      "at": "2026-12-29T03:25:07.715Z",
+      "source": "daily"
+    },
+    {
+      "index": 111,
+      "topic": "Camellia Hill on Jeju: the Nov-Feb hours, ticket tiers by age, why guides disagree on prices, and timing your visit before dusk",
+      "at": "2026-12-29T03:25:31.580Z",
+      "source": "daily"
+    },
+    {
+      "index": 4,
+      "topic": "Busan Haeundae Beach & Gamcheon Culture Village",
+      "at": "2026-12-29T03:26:58.389Z",
+      "source": "daily"
+    },
+    {
+      "index": 23,
+      "topic": "Insadong traditional culture street",
+      "at": "2026-12-29T03:27:39.336Z",
+      "source": "daily"
+    },
+    {
+      "index": 3,
+      "topic": "Jongmyo Shrine in Seoul: timed English tours, the 1,000 won ticket, self-guided days, and the Tuesday closure",
+      "at": "2026-12-29T18:26:13.223Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 3,
+      "topic": "Seonamsa Temple in Suncheon: the Seungseongyo stone bridge, the forest path, and what the World Heritage listing means",
+      "at": "2026-12-29T18:26:18.893Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 0,
       "topic": "Seoul subway details nobody tells you: exit numbers, transfer walks, express trains, and the last train",
       "at": "2026-12-29T19:55:37.500Z",
       "source": "instagram-fill"
     },
     {
       "index": 0,
-      "topic": "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture",
-      "at": "2026-12-29T19:55:46.789Z",
-      "source": "facebook-fill"
+      "topic": "Seoul attraction pass comparison",
+      "at": "2026-12-29T21:25:06.108Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Mobile payments in Korea: Kakao Pay, Naver Pay, and why Apple Pay doesn’t work",
+      "at": "2026-12-30T01:54:22.153Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Korean public holidays that disrupt travel plans",
+      "at": "2026-12-29T21:25:09.212Z",
+      "source": "instagram-fill"
     },
     {
       "index": 2,
@@ -864,18 +324,6 @@
       "topic": "Daejeon day trip from Seoul: the 50-minute KTX, the Seongsimdang bakery lines, and the free Yuseong hot spring foot spa",
       "at": "2026-12-29T19:56:12.169Z",
       "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seoul attraction pass comparison",
-      "at": "2026-12-29T21:25:06.108Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Korean public holidays that disrupt travel plans",
-      "at": "2026-12-29T21:25:09.212Z",
-      "source": "instagram-fill"
     },
     {
       "index": 0,
@@ -902,18 +350,6 @@
       "source": "facebook-fill"
     },
     {
-      "index": 3,
-      "topic": "Gyeongju from Seoul: the KTX, the bus to Bulguksa, and which tombs to see first",
-      "at": "2026-12-29T21:25:52.480Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 3,
-      "topic": "Seoul Winter Festival 2026: Cheonggyecheon lanterns, the Gwanghwamun market, and the Seoul Plaza ice rink",
-      "at": "2026-12-29T21:26:04.498Z",
-      "source": "facebook-fill"
-    },
-    {
       "index": 0,
       "topic": "Hospital vs. clinic vs. pharmacy in Korea: where to actually go when you get sick",
       "at": "2026-12-29T22:40:47.010Z",
@@ -929,6 +365,24 @@
       "index": 0,
       "topic": "KTX vs. SRT vs. intercity bus for long-distance travel",
       "at": "2026-12-29T22:41:12.066Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 3,
+      "topic": "Gyeongju from Seoul: the KTX, the bus to Bulguksa, and which tombs to see first",
+      "at": "2026-12-29T21:25:52.480Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 3,
+      "topic": "Seoul Winter Festival 2026: Cheonggyecheon lanterns, the Gwanghwamun market, and the Seoul Plaza ice rink",
+      "at": "2026-12-29T21:26:04.498Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Trash and recycling rules for residents",
+      "at": "2026-12-30T03:25:28.571Z",
       "source": "instagram-fill"
     },
     {
@@ -950,6 +404,18 @@
       "source": "facebook-fill"
     },
     {
+      "index": 0,
+      "topic": "Seoul City Wall (Hanyangdoseong): the six trail sections, Naksan at night, Baegak rules, and the free wall museum",
+      "at": "2026-12-29T22:54:03.009Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+      "at": "2026-12-29T22:54:26.758Z",
+      "source": "facebook-fill"
+    },
+    {
       "index": 1,
       "topic": "Starfield Library at COEX Mall: free entry, which subway exit, and how to pair it with Bongeunsa Temple",
       "at": "2026-12-29T22:41:32.962Z",
@@ -960,12 +426,6 @@
       "topic": "Incheon Chinatown day trip: Line 1 to Incheon Station, jjajangmyeon's birthplace, and Songwol-dong Fairy Tale Village",
       "at": "2026-12-29T22:41:43.957Z",
       "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Seoul City Wall (Hanyangdoseong): the six trail sections, Naksan at night, Baegak rules, and the free wall museum",
-      "at": "2026-12-29T22:54:03.009Z",
-      "source": "instagram-fill"
     },
     {
       "index": 0,
@@ -993,9 +453,15 @@
     },
     {
       "index": 0,
-      "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
-      "at": "2026-12-29T22:54:26.758Z",
-      "source": "facebook-fill"
+      "topic": "Incheon Airport transit tour: layover rules, the registration desk, and what a free tour covers",
+      "at": "2026-12-30T00:24:47.558Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Tipping in Korea: why you shouldn't and what to do instead",
+      "at": "2026-12-30T00:24:55.056Z",
+      "source": "instagram-fill"
     },
     {
       "index": 2,
@@ -1008,18 +474,6 @@
       "topic": "Gongju day trip from Seoul: Gongsanseong Fortress, the Muryeong royal tomb area, and why winter closing time is 5 pm",
       "at": "2026-12-29T22:54:43.338Z",
       "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Incheon Airport transit tour: layover rules, the registration desk, and what a free tour covers",
-      "at": "2026-12-30T00:24:47.558Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Tipping in Korea: why you shouldn't and what to do instead",
-      "at": "2026-12-30T00:24:55.056Z",
-      "source": "instagram-fill"
     },
     {
       "index": 0,
@@ -1041,8 +495,20 @@
     },
     {
       "index": 0,
+      "topic": "N Seoul Tower (Namsan)",
+      "at": "2026-12-30T01:54:18.286Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
       "topic": "Currency & card payments",
       "at": "2026-12-30T00:25:39.378Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Why Google Maps fails in Korea and how the road-name address system actually works",
+      "at": "2026-12-30T01:54:59.842Z",
       "source": "facebook-fill"
     },
     {
@@ -1056,18 +522,6 @@
       "topic": "Taebaeksan Snow Festival 2027: free entry, January 31 to February 8 dates, the bus from Dong Seoul, and what to wear",
       "at": "2026-12-30T00:25:52.021Z",
       "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "N Seoul Tower (Namsan)",
-      "at": "2026-12-30T01:54:18.286Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Mobile payments in Korea: Kakao Pay, Naver Pay, and why Apple Pay doesn’t work",
-      "at": "2026-12-30T01:54:22.153Z",
-      "source": "instagram-fill"
     },
     {
       "index": 0,
@@ -1089,8 +543,20 @@
     },
     {
       "index": 0,
-      "topic": "Why Google Maps fails in Korea and how the road-name address system actually works",
-      "at": "2026-12-30T01:54:59.842Z",
+      "topic": "Hongdae nightlife and youth culture district",
+      "at": "2026-12-30T03:25:35.208Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Jjimjilbang etiquette",
+      "at": "2026-12-30T03:25:43.184Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
+      "at": "2026-12-30T03:26:15.574Z",
       "source": "facebook-fill"
     },
     {
@@ -1107,24 +573,6 @@
     },
     {
       "index": 0,
-      "topic": "Trash and recycling rules for residents",
-      "at": "2026-12-30T03:25:28.571Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Hongdae nightlife and youth culture district",
-      "at": "2026-12-30T03:25:35.208Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Jjimjilbang etiquette",
-      "at": "2026-12-30T03:25:43.184Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
       "topic": "Yeosu day trip from Seoul: the KTX to Yeosu-Expo Station, the sea cable car fares, and Odongdo",
       "at": "2026-12-30T03:25:57.540Z",
       "source": "instagram-fill"
@@ -1137,15 +585,15 @@
     },
     {
       "index": 0,
-      "topic": "Day-tripping from Seoul by regular train: Mugunghwa, ITX-Saemaeul, and the Gyeongui-Jungang line",
-      "at": "2026-12-30T03:26:15.574Z",
+      "topic": "Seoul Botanic Park in Magok: winter greenhouse hours and two subway approaches",
+      "at": "2026-12-30T03:26:23.461Z",
       "source": "facebook-fill"
     },
     {
       "index": 0,
-      "topic": "Seoul Botanic Park in Magok: winter greenhouse hours and two subway approaches",
-      "at": "2026-12-30T03:26:23.461Z",
-      "source": "facebook-fill"
+      "topic": "K-ETA and the e-Arrival Card: what to submit before landing, and what the 2026 waiver means for 2027 trips",
+      "at": "2026-12-30T03:27:48.967Z",
+      "source": "instagram-fill"
     },
     {
       "index": 1,
@@ -1155,9 +603,9 @@
     },
     {
       "index": 0,
-      "topic": "K-ETA and the e-Arrival Card: what to submit before landing, and what the 2026 waiver means for 2027 trips",
-      "at": "2026-12-30T03:27:48.967Z",
-      "source": "instagram-fill"
+      "topic": "Suwon Hwaseong Fortress",
+      "at": "2026-12-30T03:28:33.893Z",
+      "source": "facebook-fill"
     },
     {
       "index": 0,
@@ -1185,9 +633,21 @@
     },
     {
       "index": 0,
-      "topic": "Suwon Hwaseong Fortress",
-      "at": "2026-12-30T03:28:33.893Z",
-      "source": "facebook-fill"
+      "topic": "DMZ and JSA tours",
+      "at": "2026-12-29T12:25:30.288Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Korean drinking etiquette: soju pouring rules, pojangmacha tents, and year-end hoesik nights",
+      "at": "2026-12-29T12:25:44.337Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Tax refund (Tax Free) shopping",
+      "at": "2026-12-29T12:25:47.087Z",
+      "source": "instagram-fill"
     },
     {
       "index": 3,
@@ -1200,6 +660,30 @@
       "topic": "Udo Island from Jeju: the 15-minute ferry from Seongsan or Jongdal, the 17 km loop, and how to rent wheels",
       "at": "2026-12-30T03:28:55.734Z",
       "source": "facebook-fill"
+    },
+    {
+      "index": 19,
+      "topic": "Namdaemun Market",
+      "at": "2026-12-30T03:25:05.471Z",
+      "source": "daily"
+    },
+    {
+      "index": 38,
+      "topic": "Renting a car in Korea: when it's smart, when it's a waste, and what the rental desk will ask for",
+      "at": "2026-12-30T03:25:48.146Z",
+      "source": "daily"
+    },
+    {
+      "index": 43,
+      "topic": "Bus travel inside Korean cities: color codes, tag-off transfers, and why you must flag the bus",
+      "at": "2026-12-30T03:26:38.735Z",
+      "source": "daily"
+    },
+    {
+      "index": 66,
+      "topic": "Ttareungyi, Seoul's public bike: buying a pass as a visitor and riding the Han River paths",
+      "at": "2026-12-30T03:28:27.130Z",
+      "source": "daily"
     }
   ],
   "recentImageUrls": [
@@ -3224,7 +2708,9 @@
     "https://landinkorea.com/sns-media/images/ai-1798514750366.jpg",
     "https://landinkorea.com/sns-media/images/ai-1798514833257.jpg",
     "https://landinkorea.com/sns-media/images/ai-1798525652173.jpg",
-    "https://landinkorea.com/sns-media/images/ai-1798536370825.jpg"
+    "https://landinkorea.com/sns-media/images/ai-1798536370825.jpg",
+    "https://landinkorea.com/sns-media/images/ai-1798601136645.jpg",
+    "https://landinkorea.com/sns-media/images/ai-1798601319428.jpg"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -4266,7 +3752,8 @@
       "하 여나",
       "MH Jeong",
       "Gyubeen Hong",
-      "なかむーちょ Nakamuhcho"
+      "なかむーちょ Nakamuhcho",
+      "Lajos Kristóf Kántor"
     ],
     "Noraebang etiquette: how Korean karaoke actually works for first-timers": [
       "Jeffry Surianto",
@@ -4445,7 +3932,8 @@
       "JAMIE  DIAZ",
       "Bruna Santos",
       "Theodore Nguyen",
-      "Kiki Firmansyah"
+      "Kiki Firmansyah",
+      "Nuhyil Ahammed"
     ],
     "DMZ and JSA tours": [
       "Jueon Kim 김주언",
@@ -4935,7 +4423,8 @@
       "Junsu Park",
       "Kiki Firmansyah",
       "Jueon Kim 김주언",
-      "MH Jeong"
+      "MH Jeong",
+      "Hyeok Jang"
     ],
     "Christmas in Korea: a couples' holiday, light displays, and what stays open on December 25": [
       "Theodore Nguyen",

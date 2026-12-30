@@ -5190,6 +5190,15 @@
           "\"Metasequoia-lined Road\" opening hours are stated as \"09:00 to 19:00 from May to August and 09:00 to 18:00 from September to April\", a specific schedule not supported by the provided verified sources and therefore likely inaccurate."
         ],
         "at": "2026-12-29T06:59:50.528Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "64d19418b16138abb5debf37b52376d26c5aab127a92711807e725510dde29bd",
+        "pass": false,
+        "issues": [
+          "The title and opening describe a 4-stop KTO course (Juknokwon, Meta Provence, Gwanbangjerim, Metasequoia) but the body explicitly focuses on only three stops, excluding 'Meta Provence' (also known as Damyang Meta Bamboo Forest Park), which is a distinct paid attraction from Juknokwon. This constitutes an inconsistency between the source fact provided at the top of the brief (listing four stops) and the post content, potentially misleading readers about the scope of the course."
+        ],
+        "at": "2026-12-30T03:30:40.461Z"
       }
     ],
     "editorialEvidence": [
@@ -5779,6 +5788,16 @@
           "Criterion 2: Substantial duplication. The post 'Changgyeonggung Before Dinner' covers the same subject (Changgyeonggung) and includes a section 'Why this palace feels different' and general logistics. However, there is no existing post specifically for Changgyeonggung in the list. The existing posts are Gyeongbokgung, Bukchon, etc. So Criterion 2 does not apply. \n\nRe-evaluating Criterion 1: The specific claim 'King Seongjong... renovated it and renamed it Changgyeonggung' is historically incorrect. Seongjong renamed it Gwanghugung (King's East Palace) to honor his deceased father (Sejong's son, Munjong?). Actually, Sejong built Suganggung for Taejong. Munjong (Seongjong's father) expanded it. Seongjong renamed it Gwanghugung. In 1835 King Sunjong restored it and called it Changgyeonggung. The post's historical summary is factually wrong regarding who gave it the name 'Changgyeonggung' and the specific actions attributed to Seongjong."
         ],
         "at": "2026-12-29T07:00:18.663Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "f8c5274e1b79a7309bb007d59c496feb633ad0f8b833318e375591f3f5666fff",
+        "pass": false,
+        "issues": [
+          "Substantially duplicates the existing post 'Gyeongbokgung Palace' in terms of generic palace tips (address, hours, pricing structure) but fails to provide unique, high-value substance specific to Changgyeonggung beyond basic facts; however, the primary failure is factual inaccuracy.",
+          "Factual inaccuracy: States 'KTO traces this site to Suganggung, built in 1418 for the retired King Taejong.' Verified fact 1 states 'Sejong built Suganggung for Taejong'. The palace was originally built by King Sejong for his father Taejong, not 'for the retired King Taejong' in a way that implies Taejong built it or that the date 1418 is the sole anchor without context of Sejong's agency more clearly. More critically, the text says 'In 1483, King Seongjong expanded the palace... and gave it the name Changgyeonggung.' Verified fact 1 states 'Seongjong renamed it'. While this part is close, the attribution of the initial build needs care. However, the most significant error is likely the claim 'The main gate and main hall face east, unlike the south-facing layout of other palaces.' The main entrance (Honghwamun) faces South (towards the palace complex, which is east of Gyeongbokgung but the gate itself faces south towards the streets/venue). Changgyeonggung is located to the *east* of Gyeongbokgung. The claim that the main gate faces East is geographically/logically incorrect for a palace entrance which typically faces the main axis (South). Actually, Honghwamun faces South. The Palace is generally South-facing. This is a distinct factual error."
+        ],
+        "at": "2026-12-30T03:31:47.802Z"
       }
     ]
   },
