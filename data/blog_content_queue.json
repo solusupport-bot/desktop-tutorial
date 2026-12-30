@@ -5879,6 +5879,23 @@
           "The post claims 'It was set up in June 1941 as a public market for Japanese residents near Hyoja-dong, when Korea was under Japanese rule.' While the founding date (June 1941) is in the source, the specific detail 'for Japanese residents near Hyoja-dong' is not present in the provided verified facts or sources and is likely inaccurate or unsupported hallucination."
         ],
         "at": "2026-12-29T07:02:27.427Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "aa75003daa33fea78b9c4e725532065f797fef1ff237493134575aa3a22b176f",
+        "pass": false,
+        "issues": [
+          "States '8 to 10 minutes' walk which is likely wrong for Korea as of 2026. The verified source states '~500 m', which is a standard 5-6 minute walk. Unless the source explicitly said 8-10 minutes (which it does not in the provided facts), this is an unsupported and likely inaccurate detail regarding specific timing.",
+          "Fails Criterion 3: The FAQ section consists of arithmetic applications of facts already stated in the body ('Using the secondary guide’s prices of two coins for rice and two for soup, a 10-coin bundle leaves six coins...'). This is repetitive filler that adds no new Korea-specific substance, failing the 'no repeated sentences/templated phrasing' rule."
+        ],
+        "at": "2026-12-30T06:08:35.220Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "aa75003daa33fea78b9c4e725532065f797fef1ff237493134575aa3a22b176f",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-30T06:10:39.814Z"
       }
     ]
   },
