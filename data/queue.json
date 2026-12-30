@@ -93407,7 +93407,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-30T16:10:38Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-30T16:10:38Z",
     "approved": true,
@@ -93415,7 +93415,8 @@
     "sourceImageUrls": [],
     "sourceVideoUrl": null,
     "topic": "Where to Eat Tteokguk in Seoul and How to Order It in Korean",
-    "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=threads&utm_medium=social&utm_campaign=seoul_tteokguk"
+    "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=threads&utm_medium=social&utm_campaign=seoul_tteokguk",
+    "claimRun": "52788649912/1"
   },
   {
     "id": "tteokguk-1231-bluesky",
@@ -93425,7 +93426,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-30T16:10:38Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-30T16:10:38Z",
     "approved": true,
@@ -93433,7 +93434,8 @@
     "sourceImageUrls": [],
     "sourceVideoUrl": null,
     "topic": "Where to Eat Tteokguk in Seoul and How to Order It in Korean",
-    "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=bluesky&utm_medium=social&utm_campaign=seoul_tteokguk"
+    "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=bluesky&utm_medium=social&utm_campaign=seoul_tteokguk",
+    "claimRun": "52788649912/1"
   },
   {
     "id": "tteokguk-1231-mastodon",
@@ -93443,7 +93445,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-30T16:10:38Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-30T16:10:38Z",
     "approved": true,
@@ -93451,7 +93453,8 @@
     "sourceImageUrls": [],
     "sourceVideoUrl": null,
     "topic": "Where to Eat Tteokguk in Seoul and How to Order It in Korean",
-    "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=mastodon&utm_medium=social&utm_campaign=seoul_tteokguk"
+    "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=mastodon&utm_medium=social&utm_campaign=seoul_tteokguk",
+    "claimRun": "52788649912/1"
   },
   {
     "id": "tteokguk-1231-tumblr",
@@ -93461,7 +93464,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-30T16:10:38Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-30T16:10:38Z",
     "approved": true,
@@ -93469,6 +93472,7 @@
     "sourceImageUrls": [],
     "sourceVideoUrl": null,
     "topic": "Where to Eat Tteokguk in Seoul and How to Order It in Korean",
-    "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=tumblr&utm_medium=social&utm_campaign=seoul_tteokguk"
+    "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=tumblr&utm_medium=social&utm_campaign=seoul_tteokguk",
+    "claimRun": "52788649912/1"
   }
 ]
