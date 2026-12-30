@@ -93297,5 +93297,38 @@
     "rejectedBy": "auto-quality-gate",
     "rejectedAt": "2026-12-30T06:27:38.490Z",
     "blogUrl": "https://landinkorea.com/posts/korea-tongin-market-lunchbox-cafe-in-seoul-the-500-won-brass-coins-the-3-pm-sales-stop-and-the-gyeongbokgung-station-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "adb90b4f-fe78-4485-ab9e-866637fde9ae",
+    "text": "Grabbing a Dosirak at Tongin Market after 3 pm and finding the lunchbox cafe closed.\n\nThe Dosirak Café only serves 11:00‑15:00, so any time after 3 pm it’s shut.\n\nBring the 500‑won brass coins for the tray system; regular cash won’t work for the Dosirak. Each stall may have its own closed days, so double‑check before you plan a snack break. Did you ever miss the lunch window at Tongin Market? Open the Land in Korea link in the profile for more. 📷 AI-generated image\n\n🇯🇵 Tongin MarketのランチBOXカフェは15:00までです。\n\n🇨🇳 通仁市场的午餐盒餐厅15:00关门\n\n🇹🇼 通仁市場的午餐盒餐廳15:00關門",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798617393989-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798617393989-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-30T10:26:35.092Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-30T07:56:35.666Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798617363528.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Tongin Market lunchbox cafe in Seoul: the 500 won brass coins, the 3 pm sales stop, and the Gyeongbokgung Station walk",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용(톤진 시장 도시락 카페, 500원 동전, 3시 마감)만 다루고 문장이 자연스럽고 사실도 적절함",
+      "model": "groq",
+      "checkedAt": "2026-12-30T07:56:26.890Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-tongin-market-lunchbox-cafe-in-seoul-the-500-won-brass-coins-the-3-pm-sales-stop-and-the-gyeongbokgung-station-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
