@@ -93309,7 +93309,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-30T10:26:35.092Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-30T07:56:35.666Z",
     "approved": true,
@@ -93330,6 +93330,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-tongin-market-lunchbox-cafe-in-seoul-the-500-won-brass-coins-the-3-pm-sales-stop-and-the-gyeongbokgung-station-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52734862206/1"
+    "claimRun": "52734862206/1",
+    "guideHold": "The linked article could not be verified on the public site",
+    "guideRetryAfter": "2026-12-30T11:27:57.145Z"
   }
 ]
