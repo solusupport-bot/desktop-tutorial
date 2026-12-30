@@ -93263,5 +93263,37 @@
     "blogUrl": "https://landinkorea.com/posts/korea-manjanggul-lava-tube-on-jeju-the-1-km-open-section-the-first-wednesday-closure-4-000-won-tickets-and-the-7-6-m-lava-column?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "52680736075/1",
     "processedAt": "2026-12-30T04:41:19.779Z"
+  },
+  {
+    "id": "37ac0a02-ed6a-4ce7-88ce-3d189a2d6ac7",
+    "text": "Buying lunch at Tongin Market and worrying you’ll run out of coins after 3 pm.\n\nCoin sales stop at 3 pm, each brass yeopjeon is worth ₩500, and bundles start at ₩5,000.\n\nMost dishes cost 2–4 coins (₩1,000‑₩2,000) and rice or soup is exactly ₩1,000. If you wait past 3 pm you’ll need cash or miss the lunchbox experience, so grab coins early. What dish did you try with your yeopjeon? Open the Land in Korea link in my profile for more tips.\n\n🇯🇵 トンイン市場でランチを買うのに、3時までにコインが足りなくなる心配が。3時までにコインの販売が終わるから、各の銅製の業者は500ウォン、5000ウォンから始まるセットが売られている。多くの料理は2〜4枚(1000〜2000ウォン)で、ご飯やスープは1,000ウォンで売っている。3時を過ぎると、現金かランチボックスの体験を逃すことになるので、早くコインを手に入れ。\n\n🇨🇳 在通仁市场购买午餐时担心会在3点前卖完硬币，铜制业主每枚价值500元，套餐从5000元开始，菜肴大多售价2-4枚（1000-2000元），饭或汤则售价1000元。如果等到3点后，就需要现金或会错过午餐盒体验，早点购买硬币。\n\n🇹🇼 在通仁市場買午餐時擔心會在3點前賣完硬幣，銅製業主每枚價值500元，套餐從5000元開始，菜餚大多售價2-4枚（1000-2000元），飯或湯則售價1000元。如果等到3點後，就需要現金或會錯過午餐盒體驗，早點購買硬幣。",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-30T09:39:09.913Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2026-12-30T06:27:38.522Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Tongin Market lunchbox cafe in Seoul: the 500 won brass coins, the 3 pm sales stop, and the Gyeongbokgung Station walk",
+    "qualityGate": {
+      "pass": false,
+      "reason": "원본 자료에 없는 금액: threads: ₩500, threads: ₩2,000",
+      "model": "rule",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "checkedAt": "2026-12-30T06:27:36.951Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2026-12-30T06:27:38.490Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-tongin-market-lunchbox-cafe-in-seoul-the-500-won-brass-coins-the-3-pm-sales-stop-and-the-gyeongbokgung-station-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
