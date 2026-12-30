@@ -92720,7 +92720,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-29T08:57:38.775Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-29T06:27:39.306Z",
     "approved": true,
@@ -92741,7 +92741,7 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-public-bathhouse-culture-in-korea-beyond-the-jjimjilbang-the-mogyoktang-rules.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52678823146/1",
+    "claimRun": "52706710589/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-30T04:57:12.485Z"
   },
@@ -92889,7 +92889,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-30T06:28:24.240Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-30T03:25:48.107Z",
     "approved": true,
@@ -92909,7 +92909,8 @@
       "checkedAt": "2026-12-30T03:25:43.120Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "8e672030-c723-4d10-a296-45a96c3c6eeb",
@@ -93158,7 +93159,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-30T07:41:07.694Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-30T03:30:35.920Z",
     "approved": true,
@@ -93178,7 +93179,8 @@
       "checkedAt": "2026-12-30T03:30:16.155Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "018a2281-73fc-4e13-ac43-be028c24b1f2",
