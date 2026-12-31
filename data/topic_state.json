@@ -1,36 +1,6 @@
 {
-  "lastIndex": 1,
+  "lastIndex": 0,
   "history": [
-    {
-      "index": 0,
-      "topic": "National Museum of Korea: free entry, the galleries to see first, and the Room of Quiet Contemplation",
-      "at": "2026-12-30T18:26:56.825Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "War Memorial of Korea: free entry, Monday closure, the Korean War Room, and the outdoor tank yard near Samgakji",
-      "at": "2026-12-30T18:27:19.000Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Hallasan summit hike: reserving Seongpanak or Gwaneumsa, winter cut-off times, and the trails that need no booking",
-      "at": "2026-12-30T19:25:29.004Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Skiing near Seoul without a car: Konjiam, Elysian Gangchon, and shuttle buses",
-      "at": "2026-12-30T19:26:16.214Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Hwacheon Sancheoneo Ice Festival: ice fishing for trout, dates, and getting there from Seoul",
-      "at": "2026-12-30T19:26:48.321Z",
-      "source": "instagram-fill"
-    },
     {
       "index": 0,
       "topic": "Daegu day trip from Seoul: the KTX, Seomun Market night stalls, Cheongna Hill, and Dongseong-ro",
@@ -1200,6 +1170,36 @@
       "topic": "Homigot Sunrise Square in Pohang: the Hand of Harmony, the 1908 lighthouse, free 24-hour entry, and the January 1 sunrise",
       "at": "2026-12-31T21:28:26.547Z",
       "source": "facebook-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Yeosu day trip from Seoul: the KTX to Yeosu-Expo Station, the sea cable car fares, and Odongdo",
+      "at": "2026-12-31T23:00:50.068Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Doing laundry in Korea: coin laundromats, the dryer problem, and neighborhood dry cleaners",
+      "at": "2026-12-31T23:01:08.538Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Seoul Botanic Park in Magok: winter greenhouse hours and two subway approaches",
+      "at": "2026-12-31T23:01:24.924Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "K-ETA and the e-Arrival Card: what to submit before landing, and what the 2026 waiver means for 2027 trips",
+      "at": "2026-12-31T23:01:38.756Z",
+      "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Dumulmeori and Semiwon in Yangpyeong: Yangsu Station Exit 1, the free riverside, and the garden fees that sources disagree on",
+      "at": "2026-12-31T23:01:55.865Z",
+      "source": "instagram-fill"
     }
   ],
   "recentImageUrls": [
@@ -3251,7 +3251,9 @@
     "https://images.pexels.com/photos/29485286/pexels-photo-29485286.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "https://landinkorea.com/sns-media/images/ai-1798747009822.jpg",
     "https://images.pexels.com/photos/19270852/pexels-photo-19270852.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "https://images.pexels.com/photos/6627550/pexels-photo-6627550.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+    "https://images.pexels.com/photos/6627550/pexels-photo-6627550.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "https://images.pexels.com/photos/41293816/pexels-photo-41293816.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "https://pixabay.com/get/g28bfdbf3acc1729e64b9efaf8c68b9d3e9d061e1e2c0cacffb5260cc7c028d5a8c6ee71d5033a289e289b734e68454573696a21576334620a15ad53fab739adf_1280.jpg#pixabay=4997205"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -3965,7 +3967,8 @@
     "https://landinkorea.com/sns-media/videos/16a6855f-f3e2-440c-8cde-dccbd237fde0-photo-motion.mp4",
     "https://cdn.pixabay.com/video/2022/08/22/128769-742066370_large.mp4",
     "https://cdn.pixabay.com/video/2026/10/23/384751_large.mp4",
-    "https://landinkorea.com/sns-media/videos/cc5dfde9-2491-4b6f-a453-bed3cccfb121-photo-motion.mp4"
+    "https://landinkorea.com/sns-media/videos/cc5dfde9-2491-4b6f-a453-bed3cccfb121-photo-motion.mp4",
+    "https://landinkorea.com/sns-media/videos/8e19d7d9-762d-4d9b-8e9c-83d2078f0785-photo-motion.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -5233,7 +5236,10 @@
       "Saksham Vikram",
       "Asia Culture Center",
       "Theodore Nguyen",
-      "dolf"
+      "dolf",
+      "권민",
+      "Nicholaus Choi",
+      "정규송 Nui MALAMA"
     ],
     "Dumulmeori and Semiwon in Yangpyeong: Yangsu Station Exit 1, the free riverside, and the garden fees that sources disagree on": [
       "정규송 Nui MALAMA",
@@ -5242,7 +5248,10 @@
       "다솔 박",
       "대정 김",
       "byunghyun lee",
-      "bum's kim"
+      "bum's kim",
+      "한기 장",
+      "MH Jeong",
+      "지훈 이"
     ],
     "Heyri Art Village and Paju Book City from Seoul: bus 2200 from Hapjeong, Monday closures, and how to plan the day": [
       "Ivan B",
@@ -5367,7 +5376,10 @@
       "Gyubeen Hong",
       "KYUTAE PARK",
       "Alexander Bautista",
-      "정규송 Nui MALAMA"
+      "정규송 Nui MALAMA",
+      "아이엠드론 imdrone",
+      "Hajung Kim",
+      "chanho choi"
     ],
     "Gunsan day trip: the Gyeongam-dong Railroad Village, the Modern History Street, the Monday museum closure, and a 4.3 km walking course": [
       "Aibek Skakov",
