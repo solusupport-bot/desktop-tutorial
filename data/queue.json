@@ -93525,8 +93525,30 @@
       "threads"
     ],
     "scheduledAt": "2026-12-31T03:31:22.151Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18424572751095086",
+        "linkReplyId": "18140273281594380",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18133335040921650"
+          },
+          {
+            "part": 3,
+            "id": "18118930616629077"
+          },
+          {
+            "part": 4,
+            "id": "17989012497127761"
+          }
+        ],
+        "expectedReplies": 3,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-unmanned-kiosk-ordering-in-korea-why-humans-are-disappearing-from-the-counter.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2026-12-31T01:01:22.724Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -93544,7 +93566,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-unmanned-kiosk-ordering-in-korea-why-humans-are-disappearing-from-the-counter.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52904465668/1"
+    "claimRun": "52904465668/1",
+    "processedAt": "2026-12-31T05:02:59.999Z"
   },
   {
     "id": "921f80ca-9dce-41bb-bfc9-a62eed8dcde8",
