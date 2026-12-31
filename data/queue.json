@@ -93515,5 +93515,33 @@
     "blogUrl": "https://landinkorea.com/posts/korea-tteokguk-in-seoul?utm_source=tumblr&utm_medium=social&utm_campaign=seoul_tteokguk",
     "claimRun": "52788649912/1",
     "processedAt": "2026-12-30T16:12:38.095Z"
+  },
+  {
+    "id": "27675a4c-74be-4606-a26c-4fd11b55822b",
+    "text": "At a Starbucks kiosk in Seoul, does the menu start in Korean and hide the English option?\nMost major chains like Starbucks, Lotteria, Mom's Touch, and Baskin‑Robbins have a small ENGLISH or flag icon—tap it and the whole menu switches to English.\nIf a kiosk truly shows only Korean, Google Translate’s camera mode can read the screen in a pinch.\nAlways scan the corners for that tiny language icon; if it’s missing, assume you’ll need translation help.\nWhat’s the most confusing kiosk you’ve faced in Korea? Open the Land in Korea link in my profile for more tips.\n\n🇯🇵 韓国で星バックスのキオスクで、メニューは韓国語で英語オプションを隠している?\n\n🇨🇳 在韩国星巴克的自助服务机是否只显示韩语，英语选项被隐藏?\n\n🇹🇼 韓國星巴克的自助服務機，是否只有韓文，英語選項被隱藏?",
+    "imageUrl": null,
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-31T03:31:22.151Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-31T01:01:22.724Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Unmanned kiosk ordering in Korea: why humans are disappearing from the counter",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 직접 연관된 내용이고 문장이 자연스럽고 여행 팁으로 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-31T01:01:21.062Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-unmanned-kiosk-ordering-in-korea-why-humans-are-disappearing-from-the-counter.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]

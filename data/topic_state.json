@@ -3,12 +3,6 @@
   "history": [
     {
       "index": 0,
-      "topic": "N Seoul Tower (Namsan)",
-      "at": "2026-12-30T01:54:18.286Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 0,
       "topic": "Currency & card payments",
       "at": "2026-12-30T00:25:39.378Z",
       "source": "facebook-fill"
@@ -1200,6 +1194,12 @@
       "topic": "Dongdaemun Design Plaza and the night fashion malls: which exit, free vs paid exhibitions, and wholesale vs retail hours",
       "at": "2026-12-31T01:01:02.025Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "Unmanned kiosk ordering in Korea: why humans are disappearing from the counter",
+      "at": "2026-12-31T01:01:09.357Z",
+      "source": "threads-fill"
     }
   ],
   "recentImageUrls": [
