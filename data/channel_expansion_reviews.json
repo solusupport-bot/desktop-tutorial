@@ -520,6 +520,40 @@
         "Free quota, licensed media, individual-guide public click path and attributable analytics unverified"
       ],
       "nextAction": "Do not connect or test-publish generic travel content. Continue suitable travel channels; reconsider only an original, community-relevant article through an existing approved dedicated account."
+    },
+    {
+      "channel": "flipboard",
+      "reviewedAtKST": "2026-12-31T09:03:00+09:00",
+      "previousDailyCandidate": "dev_community",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official RSS guidelines describe discovery from publisher-owned feeds into Magazines, with original regularly published content, bylines, verifiable contact identity, dated items and representative media. Current account-level publisher/RSS approval remains unverified.",
+      "travelAudience": "Topic-based discovery and website referral are documented; actual dedicated Land in Korea travel audience unverified.",
+      "cost": "Official Help Center says Flipboard is free. Brand-specific RSS eligibility and allowance are unverified; no paid promotion authorized.",
+      "account": "Existing dedicated Land in Korea publisher profile/Magazine and approved feed permission unverified.",
+      "sourceFeed": "Existing Land in Korea public feed and article ownership/media/UTM require fresh channel-level validation before a trial; no feed registration or publication attempted.",
+      "tracking": {
+        "proposedUtmSource": "flipboard",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://about.flipboard.com/rss-guidelines/",
+        "https://about.flipboard.com/forpublishers/",
+        "https://flipboard.helpshift.com/hc/en/1-flipboard/faq/638-what-is-flipboard/"
+      ],
+      "blockers": [
+        "Existing dedicated profile/Magazine and approved RSS authority unverified",
+        "Representative media rights, public individual-guide UTM path and actual audience unverified",
+        "Attributable visits/product clicks unavailable"
+      ],
+      "nextAction": "Keep prepared only. Verify an existing approved dedicated publisher account, media rights and public UTM path before one test; do not create accounts, grant scopes, spend or send private/group messages."
     }
   ]
 }
