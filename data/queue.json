@@ -93315,7 +93315,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-30T10:26:35.092Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-30T07:56:35.666Z",
     "approved": true,
@@ -93336,7 +93336,7 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-tongin-market-lunchbox-cafe-in-seoul-the-500-won-brass-coins-the-3-pm-sales-stop-and-the-gyeongbokgung-station-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "52893509822/1",
+    "claimRun": "52926782977/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2026-12-31T03:54:54.627Z"
   },
@@ -93945,7 +93945,7 @@
       "tumblr"
     ],
     "scheduledAt": "2026-12-31T07:53:58.759Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-31T03:30:51.956Z",
     "approved": true,
@@ -93965,7 +93965,8 @@
       "checkedAt": "2026-12-31T03:30:33.621Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52926782977/1"
   },
   {
     "id": "3c46b173-767b-4c69-ac25-ef43827dca6e",
