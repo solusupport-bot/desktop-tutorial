@@ -93985,7 +93985,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-31T10:02:59.999Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-31T06:27:40.438Z",
     "approved": true,
@@ -94005,6 +94005,7 @@
       "checkedAt": "2026-12-31T06:27:38.262Z",
       "pattern": "B"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-damyang-day-trip-juknokwon-bamboo-forest-gwanbangjerim-the-metasequoia-road-and-the-gwangju-bus.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-damyang-day-trip-juknokwon-bamboo-forest-gwanbangjerim-the-metasequoia-road-and-the-gwangju-bus.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "52951517657/1"
   }
 ]
