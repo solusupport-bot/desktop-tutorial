@@ -94079,7 +94079,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-31T22:26:56.646Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-31T19:56:57.252Z",
     "approved": true,
@@ -94099,6 +94099,7 @@
       "checkedAt": "2026-12-31T19:56:55.024Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "53049472811/1"
   }
 ]
