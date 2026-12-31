@@ -93877,7 +93877,7 @@
       "bluesky"
     ],
     "scheduledAt": "2026-12-31T05:23:35.185Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-31T03:30:51.799Z",
     "approved": true,
@@ -93897,7 +93897,8 @@
       "checkedAt": "2026-12-31T03:30:33.621Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "98819335-b3e6-4464-a1b3-d17576d56a88",
@@ -93910,7 +93911,7 @@
       "mastodon"
     ],
     "scheduledAt": "2026-12-31T05:54:55.516Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-31T03:30:51.887Z",
     "approved": true,
@@ -93930,7 +93931,8 @@
       "checkedAt": "2026-12-31T03:30:33.621Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-insadong-traditional-culture-street.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "4c780a48-7415-4202-aa16-843f008a8e0e",
