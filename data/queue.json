@@ -94067,5 +94067,38 @@
     "blogUrl": "https://landinkorea.com/posts/korea-damyang-day-trip-juknokwon-bamboo-forest-gwanbangjerim-the-metasequoia-road-and-the-gwangju-bus.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "52951517657/1",
     "processedAt": "2026-12-31T11:17:21.298Z"
+  },
+  {
+    "id": "8490d4a7-eb28-479e-ad9f-16db708c3525",
+    "text": "Don't head to Myeongdong for late‑night shopping if you think Namdaemun closes early.\n\nNamdaemun stalls stay open until 5 AM, some even from 10 PM to 5 AM.\n\nBring cash for bargaining; fixed‑price stores are rare here. Sundays are quieter, so plan your market crawl for a weekday if you want crowds. Which day will you pick for the best market vibe? Open the Land in Korea link in our profile for more. 📷 AI-generated image\n\n🇯🇵 ナムデムンは夜遅くまで営業しています。\n\n🇨🇳 南大门夜市到5点，部分商店从10点到5点开放。\n\n🇹🇼 南大門夜市到5點，部分商店從10點到5點營業。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798747015944-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798747015944-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2026-12-31T22:26:56.646Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-31T19:56:57.252Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798747009822.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Namdaemun Market",
+    "qualityGate": {
+      "pass": true,
+      "reason": "내용이 남대문시장과 직접 관련되고, 문장이 자연스럽고 사실 주장도 합리적이며 여행 정보로 유용합니다",
+      "model": "groq",
+      "checkedAt": "2026-12-31T19:56:55.024Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
