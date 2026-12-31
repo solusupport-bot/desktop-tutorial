@@ -5199,6 +5199,13 @@
           "The title and opening describe a 4-stop KTO course (Juknokwon, Meta Provence, Gwanbangjerim, Metasequoia) but the body explicitly focuses on only three stops, excluding 'Meta Provence' (also known as Damyang Meta Bamboo Forest Park), which is a distinct paid attraction from Juknokwon. This constitutes an inconsistency between the source fact provided at the top of the brief (listing four stops) and the post content, potentially misleading readers about the scope of the course."
         ],
         "at": "2026-12-30T03:30:40.461Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "64d19418b16138abb5debf37b52376d26c5aab127a92711807e725510dde29bd",
+        "pass": true,
+        "issues": [],
+        "at": "2026-12-31T06:07:19.484Z"
       }
     ],
     "editorialEvidence": [
