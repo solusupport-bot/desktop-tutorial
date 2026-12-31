@@ -94132,5 +94132,38 @@
     "blogUrl": "https://landinkorea.com/posts/korea-namdaemun-market.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "53049472811/1",
     "processedAt": "2026-12-31T23:00:32.304Z"
+  },
+  {
+    "id": "d409d8cb-e767-4c3c-88c7-c05ef54a48f5",
+    "text": "Will my foreign card work at the market stalls in Myeongdong?\n\nMost stalls accept Visa/Mastercard, but Namdaemun's traditional stalls are cash-only.\n\nLook for \"Global\" ATMs or Woori, KEB Hana, 7-Eleven machines for reliable cash withdrawals. Notify your bank before you travel or your card may be frozen on first use. What's the most surprising payment surprise you've hit in Korea? Open the Land in Korea link in my profile for more. 📷 AI-generated image\n\n🇯🇵 外国カードは明洞の市場で使えるか？南大門の伝統的な店舗は現金のみ。グローバルATMやウォリ、ケビハナ、セブンイレブンで安心して現金を引き出す。旅行前、銀行に連絡してカードが凍結されないように。\n\n🇨🇳 外国卡在明洞的市场里能用吗？南大门的传统店铺只接受现金。找个全球ATM或沃里、KEB Hana、7-Eleven机器，靠谱的现金取款。旅行前，银行联系一下，避免卡被冻结。\n\n🇹🇼 外國卡在明洞的市場里能用嗎？南大門的傳統店鋪只接受現金。找個全球ATM或沃里、KEB Hana、7-Eleven機器，靠譜的現金取款。旅行前，銀行聯絡一下，避免卡被凍結。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798758210179-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798758210179-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2027-01-01T04:00:32.304Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2026-12-31T23:03:32.372Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798758163667.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Currency & card payments",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 부합하고 자연스러운 문장으로 여행자에게 유용한 결제 정보를 제공한다",
+      "model": "groq",
+      "checkedAt": "2026-12-31T23:02:57.094Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-currency-card-payments.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
