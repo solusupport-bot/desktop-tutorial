@@ -6070,6 +6070,10 @@
       {
         "name": "Korea Fact Book, National Folk Museum of Korea guide",
         "url": "https://koreafactbook.com/en/seoul/things-to-do/national-folk-museum-of-korea"
+      },
+      {
+        "name": "Korea Astronomy and Space Science Institute: Korea/China lunar date difference (2027 table)",
+        "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/2151?cPage=76"
       }
     ],
     "editorialEvidence": [
@@ -6082,6 +6086,11 @@
         "url": "https://koreafactbook.com/en/seoul/things-to-do/national-folk-museum-of-korea",
         "note": "Secondary guide (search excerpt): walk about 15 min from Anguk Station Exit 1; Children's Museum 09:30-16:50; recreated streets outdoors. Used only for walking time and Children's Museum hours, worded as \"guides say\".",
         "checked": "2026-12-31"
+      },
+      {
+        "url": "https://www.kasi.re.kr/kor/publication/post/newsMaterial/2151?cPage=76",
+        "checked": "2027-01-01",
+        "note": "Read official KASI press release table row 7: Korean Seollal is 2027-02-07; conjunction 00:55:48 Korea time; China's festival date is 2027-02-06 (23:55:48 China time). These countries differ by a day in 2027. Preserve the draft's February 7 Korean date. The Qwen February 6 objection conflicts with this official table; this evidence is not a review approval. Existing body and reviews are unchanged; do not force a re-review of unchanged content."
       }
     ],
     "reviews": [
