@@ -94212,7 +94212,7 @@
       "threads"
     ],
     "scheduledAt": "2027-01-01T06:56:00.634Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2027-01-01T01:56:02.507Z",
     "approved": true,
@@ -94232,7 +94232,8 @@
       "checkedAt": "2027-01-01T01:55:58.648Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "53109480991/1"
   },
   {
     "id": "41837fa1-7b9e-4e78-af43-f4aaa69d8e4b",
@@ -94333,7 +94334,8 @@
       "checkedAt": "2027-01-01T03:25:44.854Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/index.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "guideHold": "Awaiting a matching article URL"
   },
   {
     "id": "cca3a1ed-01c9-43e6-90eb-d3ff612a7c94",
@@ -94603,7 +94605,7 @@
       "tumblr"
     ],
     "scheduledAt": "2027-01-01T07:18:39.414Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2027-01-01T03:28:29.499Z",
     "approved": true,
@@ -94623,6 +94625,7 @@
       "checkedAt": "2027-01-01T03:28:26.651Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "53109480991/1"
   }
 ]
