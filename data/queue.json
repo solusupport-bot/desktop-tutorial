@@ -92720,7 +92720,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-29T08:57:38.775Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-29T06:27:39.306Z",
     "approved": true,
@@ -92741,7 +92741,7 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-public-bathhouse-culture-in-korea-beyond-the-jjimjilbang-the-mogyoktang-rules.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "53072024676/1",
+    "claimRun": "53081813527/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2027-01-01T02:23:54.359Z"
   },
@@ -93807,7 +93807,7 @@
       "bluesky"
     ],
     "scheduledAt": "2027-01-01T03:01:11.309Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-31T03:28:55.016Z",
     "approved": true,
@@ -93827,7 +93827,8 @@
       "checkedAt": "2026-12-31T03:28:34.997Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "a562bf5c-230f-473f-b81a-9729d492c25d",
