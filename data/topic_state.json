@@ -1,24 +1,6 @@
 {
-  "lastIndex": 0,
+  "lastIndex": 1,
   "history": [
-    {
-      "index": 0,
-      "topic": "Useful travel apps",
-      "at": "2026-12-30T22:55:57.676Z",
-      "source": "facebook-fill"
-    },
-    {
-      "index": 0,
-      "topic": "Travel advisories & safety notices",
-      "at": "2026-12-31T00:25:07.455Z",
-      "source": "instagram-fill"
-    },
-    {
-      "index": 1,
-      "topic": "Seonamsa Temple in Suncheon: the Seungseongyo stone bridge, the forest path, and what the World Heritage listing means",
-      "at": "2026-12-30T22:56:16.805Z",
-      "source": "facebook-fill"
-    },
     {
       "index": 0,
       "topic": "Seoul subway details nobody tells you: exit numbers, transfer walks, express trains, and the last train",
@@ -1200,6 +1182,24 @@
       "topic": "Trash and recycling rules for residents",
       "at": "2027-01-01T03:26:34.815Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "War Memorial of Korea: free entry, Monday closure, the Korean War Room, and the outdoor tank yard near Samgakji",
+      "at": "2027-01-01T03:26:50.765Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 1,
+      "topic": "Hwacheon Sancheoneo Ice Festival: ice fishing for trout, dates, and getting there from Seoul",
+      "at": "2027-01-01T03:27:12.732Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 1,
+      "topic": "Daegu day trip from Seoul: the KTX, Seomun Market night stalls, Cheongna Hill, and Dongseong-ro",
+      "at": "2027-01-01T03:27:30.168Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -5498,7 +5498,10 @@
     "War Memorial of Korea: free entry, Monday closure, the Korean War Room, and the outdoor tank yard near Samgakji": [
       "MH Jeong",
       "Jan Tang",
-      "dolf"
+      "dolf",
+      "Theodore Nguyen",
+      "Анна Шаталова",
+      "Afham Hamsyari"
     ],
     "Hallasan summit hike: reserving Seongpanak or Gwaneumsa, winter cut-off times, and the trails that need no booking": [
       "Kwangho Cha",
@@ -5516,12 +5519,16 @@
     "Hwacheon Sancheoneo Ice Festival: ice fishing for trout, dates, and getting there from Seoul": [
       "정규송 Nui MALAMA",
       "FREE VIDEO HAPPY",
-      "Clive Kim"
+      "Clive Kim",
+      "Lajos Kristóf Kántor",
+      "Gije Cho",
+      "권민"
     ],
     "Daegu day trip from Seoul: the KTX, Seomun Market night stalls, Cheongna Hill, and Dongseong-ro": [
       "Nuhyil Ahammed",
       "Saksham Vikram",
-      "Theodore Nguyen"
+      "Theodore Nguyen",
+      "Lajos Kristóf Kántor"
     ],
     "Damyang day trip: Juknokwon bamboo forest, Gwanbangjerim, the Metasequoia road, and the Gwangju bus": [
       "정규송 Nui MALAMA",
