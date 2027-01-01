@@ -6084,7 +6084,17 @@
         "checked": "2026-12-31"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "29a3f0a407f734c5fb276cdcc00a869e664c2e8bc746d132d33fb6331f48f676",
+        "pass": false,
+        "issues": [
+          "It states a specific fact that is wrong for Korea as of 2026: 'Seollal falls on February 7, 2027, so that date is closed.' The Lunar New Year in 2027 is February 6, not February 7. (Verified fact: Seollal is a holiday, but the specific date cited is incorrect.)"
+        ],
+        "at": "2027-01-01T03:29:01.387Z"
+      }
+    ]
   },
   "Namsangol Hanok Village in Seoul: free entry, the Monday closure, the 24-hour garden, and the Chungmuro Station Exit 4 walk": {
     "title": "Namsangol Hanok Village in Seoul, Free Hours and the Exit",
@@ -6127,7 +6137,17 @@
         "checked": "2026-12-31"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "4ed0ef2c3bdbdc31d79b438248d1df5857213d8cb85e34cc9f82f3a75f3ced38",
+        "pass": false,
+        "issues": [
+          "Incorrect fact: The post states 'It is a planned heritage site, not a neighborhood where people live.' This is factually wrong. Namsangol Hanok Village is a living traditional neighborhood where approximately 60 local residents still inhabit the reconstructed houses. While it is a preserved heritage site, it is distinctly a residential neighborhood, unlike the description which implies it is solely for tourist viewing/historical display without inhabitants, contradicting well-established facts about the site's dual role as a heritage zone and community."
+        ],
+        "at": "2027-01-01T03:29:02.103Z"
+      }
+    ]
   },
   "Woljeongsa Temple and its fir forest path in Pyeongchang: free entry, the 1 km walk, the Goblin scenes, and the Jinbu Station route": {
     "title": "Woljeongsa Fir Forest Trail in Pyeongchang, Free Winter Walk",
@@ -6227,6 +6247,17 @@
         "checked": "2026-12-31"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "59fef39e14b1f6d499516f258d24128fd21e00c44ab51a7a0594c1632b1b8b4a",
+        "pass": false,
+        "issues": [
+          "It substantially duplicates the existing post 'Seoul Winter Festival 2026 Guide to Lanterns, Market, Rink', as the primary content (Seoul Lantern Festival dates, hours, free entry, and specific stream route) is identical and merely links to that post, failing to provide a distinct angle for a general walk guide.",
+          "The body states 'The second bridge, Gwangtonggyo, is a rebuilt Joseon-era stone bridge.' This contains multiple factual errors for the Cheonggyecheon context; the second bridge from Cheonggye Plaza is Gilsutgyo (or Samilgyo, which is the first full 'visitor' bridge often cited), Gwangtonggyo is not the second, and 'Gwangtonggyo' is not a standard name on the main route (likely a hallucination of Gilsutgyo or confusion with a different bridge), making the specific factual claim incorrect."
+        ],
+        "at": "2027-01-01T03:31:06.824Z"
+      }
+    ]
   }
 }
