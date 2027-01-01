@@ -554,6 +554,42 @@
         "Attributable visits/product clicks unavailable"
       ],
       "nextAction": "Keep prepared only. Verify an existing approved dedicated publisher account, media rights and public UTM path before one test; do not create accounts, grant scopes, spend or send private/group messages."
+    },
+    {
+      "channel": "raindrop_public_collections",
+      "reviewedAtKST": "2027-01-01T09:15:00+09:00",
+      "previousDailyCandidate": "flipboard",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official REST v1 supports POST /raindrop with a required link and optional title, excerpt, cover and collection. Public collections expose read-only pages. Existing app registration/OAuth and verified account email are required; API terms permit compliant commercial use and prohibit abuse/rate-limit circumvention.",
+      "travelAudience": "Travel-resource collections are possible, but this is a bookmarking/public-resource channel rather than an established travel community; actual Land in Korea audience and discovery value are unverified.",
+      "cost": "Official free tier provides unlimited bookmarks and collections; uploads limited to 100 MB/month. Account-level eligibility and current API allowance unverified; no paid plan or MCP Pro feature enabled.",
+      "account": "No verified dedicated Land in Korea account, public collection or existing approved Raindrop posting connection in accessible configuration. No account, token or OAuth permission created.",
+      "sourceFeed": "Public Land in Korea list contains 151 guides. Tongin guide and existing Threads situation_v1 destination opened with UTM retained; Raindrop-specific representative image rights and public click path remain unverified. Tongin AI cover caption/alt needs correction before reuse.",
+      "tracking": {
+        "proposedUtmSource": "raindrop",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://developer.raindrop.io/v1/raindrops/single",
+        "https://developer.raindrop.io/",
+        "https://developer.raindrop.io/terms.md",
+        "https://help.raindrop.io/public-page",
+        "https://help.raindrop.io/limitations"
+      ],
+      "blockers": [
+        "Existing dedicated brand account, verified email, public collection and approved posting authority unverified",
+        "Travel audience fit and incremental discovery unverified",
+        "Representative image rights, channel-specific UTM public click path and attributable visits/product clicks unverified"
+      ],
+      "nextAction": "Keep prepared only. Verify an existing approved dedicated account/collection, licensed representative media and individual-guide UTM before one test. Do not create accounts, grant persistent scopes, use personal/private collections or spend."
     }
   ]
 }
