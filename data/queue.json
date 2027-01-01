@@ -94146,7 +94146,7 @@
       "threads"
     ],
     "scheduledAt": "2027-01-01T04:00:32.304Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-31T23:03:32.372Z",
     "approved": true,
@@ -94166,7 +94166,8 @@
       "checkedAt": "2026-12-31T23:02:57.094Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-currency-card-payments.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-currency-card-payments.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "53090973406/1"
   },
   {
     "id": "be766de4-a082-40d7-8eb8-b81acbf36b82",
@@ -94232,7 +94233,8 @@
       "checkedAt": "2027-01-01T03:25:44.854Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/index.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "guideHold": "Awaiting a matching article URL"
   },
   {
     "id": "df79b903-ebd0-454b-9f37-b0277d4e6495",
@@ -94265,7 +94267,8 @@
       "checkedAt": "2027-01-01T03:25:44.854Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/index.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/index.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "guideHold": "Awaiting a matching article URL"
   },
   {
     "id": "0de2d1ff-059f-49a5-b33e-c5facc87cd4f",
@@ -94494,7 +94497,7 @@
       "bluesky"
     ],
     "scheduledAt": "2027-01-01T04:47:59.611Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2027-01-01T03:28:29.394Z",
     "approved": true,
@@ -94514,7 +94517,8 @@
       "checkedAt": "2027-01-01T03:28:26.651Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "53090973406/1"
   },
   {
     "id": "72759d8f-13d1-4298-b0e4-d9ffd2ce3d5d",
