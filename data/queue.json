@@ -94212,8 +94212,38 @@
       "threads"
     ],
     "scheduledAt": "2027-01-01T06:56:00.634Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18663680848062668",
+        "linkReplyId": "17929293984454028",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18049389194839637"
+          },
+          {
+            "part": 3,
+            "id": "18094079531299251"
+          },
+          {
+            "part": 4,
+            "id": "18399224194233956"
+          },
+          {
+            "part": 5,
+            "id": "18113224757198960"
+          },
+          {
+            "part": 6,
+            "id": "18504031012105679"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2027-01-01T01:56:02.507Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -94233,7 +94263,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "53109480991/1"
+    "claimRun": "53109480991/1",
+    "processedAt": "2027-01-01T08:17:55.711Z"
   },
   {
     "id": "41837fa1-7b9e-4e78-af43-f4aaa69d8e4b",
@@ -94605,8 +94636,13 @@
       "tumblr"
     ],
     "scheduledAt": "2027-01-01T07:18:39.414Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "837592099192979456",
+        "url": "https://landinkorea.tumblr.com/post/837592099192979456"
+      }
+    },
     "createdAt": "2027-01-01T03:28:29.499Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -94626,6 +94662,7 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "53109480991/1"
+    "claimRun": "53109480991/1",
+    "processedAt": "2027-01-01T07:54:32.932Z"
   }
 ]
