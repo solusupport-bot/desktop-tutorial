@@ -94673,7 +94673,7 @@
       "threads"
     ],
     "scheduledAt": "2027-01-01T13:26:14.281Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2027-01-01T10:56:14.988Z",
     "approved": true,
@@ -94691,6 +94691,7 @@
       "checkedAt": "2027-01-01T10:56:13.390Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-jjimjilbang-etiquette.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-jjimjilbang-etiquette.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "53147833244/1"
   }
 ]
