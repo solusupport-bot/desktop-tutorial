@@ -94724,5 +94724,38 @@
     "blogUrl": "https://landinkorea.com/posts/korea-jjimjilbang-etiquette.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "53147833244/1",
     "processedAt": "2027-01-01T14:17:20.443Z"
+  },
+  {
+    "id": "c08c1f45-0b71-4aca-a112-d40e6ca5ba10",
+    "text": "Trying the famous mayak gimbap at Gwangjang Market and worrying about the stall closing time.\n\nThe food alley operates daily from 9 a.m. to 11 p.m., so you have until 11 p.m. to grab a bite.\n\nMost fabric and clothing shops shut on Sundays, so plan your shopping for other days. Use Jongno 5‑ga Exit 8 or Euljiro 4‑ga Exit 4 for the quickest market access. Which stall will you try first? Open the Land in Korea link in the profile.\n\n🇯🇵 GWANGJANG市場の名物のマヤクキンバプを試したいが、店が閉まる時間に心配だ。\n\n🇨🇳 在光街市場的名店马亚克冷拌饭，我要试试看，但店家要关门了。\n\n🇹🇼 光街市場的名店馬亞克冷拌飯，我要試試看，但店家要關門了。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798813084030-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798813084030-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2027-01-01T16:00:00.000Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2027-01-01T14:18:05.441Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/g6ac268923d66da255a47c232a6a272a70fe7644b1107783a5f1900f3314c632c2729cef7aa1e7d11c1a21b097d0252eecebfd059032251e8a65e6318a9af9a96_1280.jpg#pixabay=2544051"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Gwangjang Market: what to eat, when stalls close, and how to avoid overpaying",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이며 문장이 자연스럽고 사실도 타당해 발행 가능",
+      "model": "groq",
+      "checkedAt": "2027-01-01T14:17:57.971Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-gwangjang-market-what-to-eat-when-stalls-close-and-how-to-avoid-overpaying.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
