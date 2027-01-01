@@ -5643,6 +5643,15 @@
           "Inaccurate factual claim: The text states 'korea has three long-distance transit options... cost, speed...'. While this is general knowledge, the specific claim in the 'Getting there' section that 'KTX trains on the Gangneung line stop at Jeongdongjin' is a hard fail on accuracy as KTX trains do not serve Jeongdongjin station."
         ],
         "at": "2026-12-29T03:31:45.350Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "c3766c72a82b41947fb678cca534f30c1bb9eadffdac3119678853c689bdbfcf",
+        "pass": false,
+        "issues": [
+          "KTX trains on the Gangneung line stop at Jeongdongjin and take around two hours from Seoul (KTX does not stop at Jeongdongjin)"
+        ],
+        "at": "2027-01-01T06:41:29.564Z"
       }
     ]
   },
