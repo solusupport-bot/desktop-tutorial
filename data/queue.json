@@ -94165,5 +94165,38 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-currency-card-payments.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "be766de4-a082-40d7-8eb8-b81acbf36b82",
+    "text": "Which exit should you take at Seoul’s Jongno 3-ga station to avoid a 10‑minute walk back?\n\nUse Exit 4 – it drops you right next to the transfer stairs for Line 1 to Line 5.\n\nNaver and Kakao Map list the exact exit and even the car door you need to board. Skipping the exit check can send you across a busy road with no crosswalk, costing extra time. Did you ever get lost because of the wrong exit? Open the Land in Korea link in our profile for more subway hacks. 📷 AI-generated image\n\n🇯🇵 ソウル・鍾路3街駅では4番出口を使うと、1号線から5号線へ直接乗り換えられます。\n\n🇨🇳 在首尔钟路三街站使用4号出口，可直接从1号线换乘5号线。\n\n🇹🇼 在首爾鐘路三街站使用4號出口，可直接從1號線換乘5號線。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798768559944-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798768559944-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2027-01-01T06:56:00.634Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2027-01-01T01:56:02.507Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798768553400.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Seoul subway details nobody tells you: exit numbers, transfer walks, express trains, and the last train",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 출구 정보와 환승 팁을 자연스럽게 제시해 여행자에게 유용합니다",
+      "model": "groq",
+      "checkedAt": "2027-01-01T01:55:58.648Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-seoul-subway-details-nobody-tells-you-exit-numbers-transfer-walks-express-trains-and-the-last-train.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
