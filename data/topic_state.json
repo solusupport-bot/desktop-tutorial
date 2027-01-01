@@ -1,5 +1,5 @@
 {
-  "lastIndex": 0,
+  "lastIndex": 4,
   "history": [
     {
       "index": 0,
@@ -930,6 +930,24 @@
       "topic": "Food delivery apps in Korea: why signing up is harder than ordering",
       "at": "2027-01-01T09:26:06.229Z",
       "source": "instagram-fill"
+    },
+    {
+      "index": 0,
+      "topic": "The closed-on-Monday trap: how Korean palaces and museums schedule their days off",
+      "at": "2027-01-01T09:26:28.887Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 2,
+      "topic": "Gongju day trip from Seoul: Gongsanseong Fortress, the Muryeong royal tomb area, and why winter closing time is 5 pm",
+      "at": "2027-01-01T09:26:58.315Z",
+      "source": "facebook-fill"
+    },
+    {
+      "index": 4,
+      "topic": "Seoul Olympic Park on foot: the 40-minute sculpture walk and the full nine sights route",
+      "at": "2027-01-01T09:27:15.742Z",
+      "source": "facebook-fill"
     }
   ],
   "recentImageUrls": [
@@ -2990,7 +3008,9 @@
     "https://landinkorea.com/sns-media/images/ai-1798768553400.jpg",
     "https://images.pexels.com/photos/36324410/pexels-photo-36324410.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
     "https://images.pexels.com/photos/31925347/pexels-photo-31925347.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "https://landinkorea.com/sns-media/images/ai-1798774069417.jpg"
+    "https://landinkorea.com/sns-media/images/ai-1798774069417.jpg",
+    "https://pixabay.com/get/g9d37b6b3aa5606cf14d26969d2522dea28827468d5dabc2d5be65214afe167327cd639eb47da8029b88ab75bf694127570af4d78ca55dca3fe73dd35cad4d92d_1280.jpg#pixabay=5967399",
+    "https://pixabay.com/get/g7aff8fb615b9f3c07304b17020a9576dadf33b68af9f96b295a1ae8187a7baddbb71ab1b897183c28fe882a0227a8595762386d640f1cf3f5673156a05e34328_1280.jpg#pixabay=7375338"
   ],
   "recentVideoUrls": [
     "https://videos.pexels.com/video-files/19577787/19577787-uhd_2160_3840_30fps.mp4",
@@ -3706,7 +3726,8 @@
     "https://cdn.pixabay.com/video/2026/10/23/384751_large.mp4",
     "https://landinkorea.com/sns-media/videos/cc5dfde9-2491-4b6f-a453-bed3cccfb121-photo-motion.mp4",
     "https://landinkorea.com/sns-media/videos/8e19d7d9-762d-4d9b-8e9c-83d2078f0785-photo-motion.mp4",
-    "https://landinkorea.com/sns-media/videos/be570c49-f471-44ea-9ac4-7e163bfa0ff9-photo-motion.mp4"
+    "https://landinkorea.com/sns-media/videos/be570c49-f471-44ea-9ac4-7e163bfa0ff9-photo-motion.mp4",
+    "https://landinkorea.com/sns-media/videos/fc2f0efe-cb78-4672-b806-016e9ca2844c-photo-motion.mp4"
   ],
   "recentMusicUrls": [
     "https://prod-1.storage.jamendo.com/?trackid=20237&format=mp32",
@@ -4184,7 +4205,8 @@
       "MH Jeong",
       "dolf",
       "大卫",
-      "Markus Winkler"
+      "Markus Winkler",
+      "Asia Culture Center"
     ],
     "Hiking in Korea like a local: subway-accessible peaks, seasonal trail closures, and the gear culture": [
       "Theodore Nguyen",
