@@ -93875,7 +93875,7 @@
       "tumblr"
     ],
     "scheduledAt": "2027-01-01T05:31:26.151Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2026-12-31T03:28:55.165Z",
     "approved": true,
@@ -93895,7 +93895,8 @@
       "checkedAt": "2026-12-31T03:28:34.997Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-busan-haeundae-beach-gamcheon-culture-village.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "9fff2f59-72e7-42ec-b9e2-72c498705884",
@@ -94568,7 +94569,7 @@
       "mastodon"
     ],
     "scheduledAt": "2027-01-01T05:20:15.843Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2027-01-01T03:28:29.450Z",
     "approved": true,
@@ -94588,7 +94589,8 @@
       "checkedAt": "2027-01-01T03:28:26.651Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-bus-travel-inside-korean-cities-color-codes-tag-off-transfers-and-why-you-must-flag-the-bus.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "5e9c28e3-045a-4ed0-9005-3aa950aaef21",
