@@ -92720,7 +92720,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-29T08:57:38.775Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2026-12-29T06:27:39.306Z",
     "approved": true,
@@ -92741,7 +92741,7 @@
       "pattern": "D"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-public-bathhouse-culture-in-korea-beyond-the-jjimjilbang-the-mogyoktang-rules.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "53232163624/1",
+    "claimRun": "53241649877/1",
     "guideHold": "The linked article could not be verified on the public site",
     "guideRetryAfter": "2027-01-02T02:23:54.721Z"
   },
@@ -94478,7 +94478,7 @@
       "bluesky"
     ],
     "scheduledAt": "2027-01-02T02:07:43.487Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2027-01-01T03:27:38.385Z",
     "approved": true,
@@ -94496,7 +94496,8 @@
       "checkedAt": "2027-01-01T03:27:35.899Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "2ab7527a-9962-47d9-9775-4fb71eb3e3de",
@@ -94506,7 +94507,7 @@
       "mastodon"
     ],
     "scheduledAt": "2027-01-02T02:37:01.793Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2027-01-01T03:27:38.505Z",
     "approved": true,
@@ -94524,7 +94525,8 @@
       "checkedAt": "2027-01-01T03:27:35.899Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "76ec3b1e-2751-4cef-85e9-42eeeb5dff5c",
