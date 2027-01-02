@@ -94536,7 +94536,7 @@
       "tumblr"
     ],
     "scheduledAt": "2027-01-02T04:32:30.306Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2027-01-01T03:27:38.565Z",
     "approved": true,
@@ -94554,7 +94554,8 @@
       "checkedAt": "2027-01-01T03:27:35.899Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-renting-a-car-in-korea-when-it-s-smart-when-it-s-a-waste-and-what-the-rental-desk-will-ask-for.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "c89ea372-ebf6-456a-974a-16f3fc42d077",
@@ -94806,7 +94807,7 @@
       "threads"
     ],
     "scheduledAt": "2027-01-02T04:24:28.354Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2027-01-02T01:54:28.993Z",
     "approved": true,
@@ -94826,7 +94827,8 @@
       "checkedAt": "2027-01-02T01:54:26.739Z",
       "pattern": "D"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-nami-island-and-petite-france-day-trip.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-nami-island-and-petite-france-day-trip.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "53250679438/1"
   },
   {
     "id": "c5742634-fbee-4d68-b761-7a54a88f124c",
@@ -95106,7 +95108,7 @@
       "bluesky"
     ],
     "scheduledAt": "2027-01-02T04:43:07.653Z",
-    "status": "pending",
+    "status": "rejected",
     "results": {},
     "createdAt": "2027-01-02T03:28:30.880Z",
     "approved": true,
@@ -95126,7 +95128,8 @@
       "checkedAt": "2027-01-02T03:28:17.732Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=bluesky&utm_medium=social&utm_campaign=auto_post",
+    "rejectReason": "duplicate: same text or same topic already published on this platform within 7 days"
   },
   {
     "id": "9ab82c5b-0adf-4ace-a677-600c90937fa5",
