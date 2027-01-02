@@ -177,6 +177,7 @@ if bundle.is_file():
                 misses.append(slug)
                 continue
             fresh=public_get("https://landinkorea.com/posts/"+slug+"?revision=641ed34f")
+            print("PUBLIC_DIFF",slug,fresh.get("status"),fresh.get("finalUrl"),matches[:1],words(" ".join(parse_public(fresh).text))[:600],flush=True)
             if fresh.get("status")!=200 or not any(s in words(" ".join(parse_public(fresh).text)) for s in matches):misses.append(slug)
     result["revisions"]={"publicMatches":len(candidates)-len(misses),"misses":misses}
     print("REVISION_CHECK",json.dumps(result["revisions"]),flush=True)
