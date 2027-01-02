@@ -92720,7 +92720,7 @@
       "threads"
     ],
     "scheduledAt": "2026-12-29T08:57:38.775Z",
-    "status": "claimed",
+    "status": "pending",
     "results": {},
     "createdAt": "2026-12-29T06:27:39.306Z",
     "approved": true,
@@ -92743,7 +92743,7 @@
     "blogUrl": "https://landinkorea.com/posts/korea-public-bathhouse-culture-in-korea-beyond-the-jjimjilbang-the-mogyoktang-rules.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
     "claimRun": "53268703726/1",
     "guideHold": "The linked article could not be verified on the public site",
-    "guideRetryAfter": "2027-01-02T03:54:46.356Z"
+    "guideRetryAfter": "2027-01-02T08:24:56.004Z"
   },
   {
     "id": "df330643-c806-4b9a-8bd0-57a706087bfd",
@@ -95213,8 +95213,13 @@
       "tumblr"
     ],
     "scheduledAt": "2027-01-02T07:14:50.974Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "tumblr": {
+        "id": "837682720237813760",
+        "url": "https://landinkorea.tumblr.com/post/837682720237813760"
+      }
+    },
     "createdAt": "2027-01-02T03:28:30.973Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -95234,7 +95239,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "53268703726/1"
+    "claimRun": "53268703726/1",
+    "processedAt": "2027-01-02T07:54:55.914Z"
   },
   {
     "id": "3b751417-eebc-4b08-ae71-fbc8789a23e0",
