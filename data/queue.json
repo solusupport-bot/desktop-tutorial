@@ -95418,7 +95418,7 @@
       "threads"
     ],
     "scheduledAt": "2027-01-02T16:00:00.000Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2027-01-02T11:17:42.255Z",
     "approved": true,
@@ -95436,7 +95436,8 @@
       "checkedAt": "2027-01-02T11:17:40.640Z",
       "pattern": "O"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-useful-travel-apps.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-useful-travel-apps.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "53327734419/1"
   },
   {
     "id": "9e33d698-8594-4e8a-8a8f-3c4e5977a7ac",
