@@ -153,6 +153,28 @@ print("QUEUE_CHECK "+json.dumps({"recent":recent_checks,"schedules":result.get("
 parser=parse_public(guides)
 urls=sorted(set(urljoin(guides["url"],u).split("?")[0].split("#")[0] for u in parser.links if urlparse(urljoin(guides["url"],u)).netloc=="landinkorea.com" and urlparse(urljoin(guides["url"],u)).path.startswith("/posts/")))
 with ThreadPoolExecutor(max_workers=12) as pool:posts=list(pool.map(public_get,urls))
+# Verify one long, newly edited passage per guide, not just status codes.
+from pathlib import Path
+bundle=Path("scripts/editorial-refresh-20270102.json")
+if bundle.is_file():
+    import gzip,unicodedata
+    batch=json.loads(bundle.read_text())
+    patch=json.loads(gzip.decompress(base64.b64decode(batch["patch"])))
+    candidates={name[:-3]:[s for s in rows if isinstance(s,str)] for name,(_,_,rows) in patch.items()}
+    for e in batch["entries"]:
+        candidates[e["name"][:-3]]=[s for s in e["to"].splitlines() if s not in e["from"]]
+    def words(txt):return " ".join(re.findall(r"[a-z0-9가-힣]+",unicodedata.normalize("NFKC",txt).lower()))
+    live={urlparse(p["url"]).path.split("/")[-1].removesuffix(".html"):words(" ".join(parse_public(p).text)) for p in posts if p.get("status")==200}
+    misses=[]
+    for slug,lines in candidates.items():
+        matches=[]
+        for line in lines:
+            if line.startswith(("description:","title:","##","- [")):continue
+            cleaned=words(re.sub(r"https?://[^) ]+"," ",line)).split()
+            if len(cleaned)>=12:matches.append(" ".join(cleaned[:12]))
+        if not any(s in live.get(slug,"") for s in matches):misses.append(slug)
+    result["revisions"]={"publicMatches":len(candidates)-len(misses),"misses":misses}
+    print("REVISION_CHECK",json.dumps(result["revisions"]),flush=True)
 images=set();missing=[];dates={}
 for page in [guides]+posts:
     parsed=parse_public(page)
