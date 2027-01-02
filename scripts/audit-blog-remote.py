@@ -140,8 +140,13 @@ for slug in recent_slugs:
     target="https://landinkorea.com/posts/"+slug+".html"
     page=public_get(target)
     html=page.get("html","").lower()
-    recent_checks.append({"slug":slug,"http":page.get("status"),"sameUrl":page.get("finalUrl")==target,
-                          "hasHeading":"<h1" in html,"listed":slug+".html" in guides.get("html",""),
+    import re
+    final=urlparse(page.get("finalUrl",""))
+    match=re.search(r"<h1\b[^>]*>(.*?)</h1>",page.get("html",""),re.I|re.S)
+    heading=re.sub(r"<[^>]*>","",match.group(1)).strip()[:180] if match else ""
+    same=final.scheme=="https" and final.hostname=="landinkorea.com" and final.path.rstrip("/").removesuffix(".html")=="/posts/"+slug
+    recent_checks.append({"slug":slug,"http":page.get("status"),"sameUrl":same,"heading":heading,"final":page.get("finalUrl"),
+                          "hasHeading":"<h1" in html,"listed":any(urlparse(a).path.rstrip("/").removesuffix(".html")=="/posts/"+slug for a in parse_public(guides).links),
                           "locations":[folder for folder in ("content/posts","content/drafts") if folder+"/"+slug+".md" in result.get(folder,{}).get("paths",[])]})
 result["recentChecks"]=recent_checks
 print("QUEUE_CHECK "+json.dumps({"recent":recent_checks,"schedules":result.get("schedules"),"pipelines":result.get("pipelines",{}).get("items",[])[:3]}),flush=True)
