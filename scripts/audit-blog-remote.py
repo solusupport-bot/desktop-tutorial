@@ -145,7 +145,7 @@ for slug in recent_slugs:
     match=re.search(r"<h1\b[^>]*>(.*?)</h1>",page.get("html",""),re.I|re.S)
     heading=re.sub(r"<[^>]*>","",match.group(1)).strip()[:180] if match else ""
     same=final.scheme=="https" and final.hostname=="landinkorea.com" and final.path.rstrip("/").removesuffix(".html")=="/posts/"+slug
-    recent_checks.append({"slug":slug,"http":page.get("status"),"sameUrl":same,"heading":heading,"final":page.get("finalUrl"),
+    recent_checks.append({"slug":slug,"http":page.get("status"),"sameUrl":same,"heading":heading,"bodyPresent":len(" ".join(parse_public(page).text))>1800,"creditPresent":"CC BY-SA 4.0" in page.get("html",""),"final":page.get("finalUrl"),
                           "hasHeading":"<h1" in html,"listed":any(urlparse(a).path.rstrip("/").removesuffix(".html")=="/posts/"+slug for a in parse_public(guides).links),
                           "locations":[folder for folder in ("content/posts","content/drafts") if folder+"/"+slug+".md" in result.get(folder,{}).get("paths",[])]})
 result["recentChecks"]=recent_checks
