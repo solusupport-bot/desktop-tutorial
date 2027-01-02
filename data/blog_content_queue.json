@@ -6217,7 +6217,27 @@
         "checked": "2026-12-31"
       }
     ],
-    "reviews": []
+    "reviews": [
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "d7a76a18662a348e0bf061dc479f96745b58825983a42c4772383b33fe161fc6",
+        "pass": false,
+        "issues": [
+          "Major factual error regarding the physical location of the 1,700 fir trees: The verified sources state that the **temple** (Woljeongsa) has over 1,700 fir trees in its grounds, while the **trail** is a 1km path from the gate to the bridge. The post conflates these, stating: 'KTO describes the trail... lined with more than 1,700 fir trees.' This implies the entire 1km path is lined with these specific trees, which contradicts the source distinction between the 'temple' having the trees and the 'trail' being the walking path. The 'Nine fir trees' story is separate from the '1,700 fir trees' fact; the post attributes the 1,700 count to the trail lining.",
+          "Unverified specific claim: The post states 'The octagonal nine-story stone pagoda in the courtyard is a National Treasure.' While Woljeongsa's pagoda is historically significant (Tangible Cultural Property #301, Woljeongsa Ssangpagoda), it is a **two** layer (2-story) pagoda, not a 'nine-story' pagoda. There is no nine-story stone pagoda at Woljeongsa; the famous nine-story pagoda is at Hwaeomsa. This is a significant factual error regarding the landmark's structure."
+        ],
+        "at": "2027-01-02T03:29:56.325Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "d7a76a18662a348e0bf061dc479f96745b58825983a42c4772383b33fe161fc6",
+        "pass": false,
+        "issues": [
+          "\"the octagonal nine-story stone pagoda in the courtyard is a National Treasure\" – the pagoda at Woljeongsa is a designated Treasure, not a National Treasure, making this specific claim inaccurate."
+        ],
+        "at": "2027-01-02T03:29:57.498Z"
+      }
+    ]
   },
   "Cheonggyecheon stream walk in Seoul: the 5.84 km route, winter lights, rain closures, and which stations to use": {
     "title": "Cheonggyecheon Stream Walk in Seoul, Route, Exits and Winter",
