@@ -95356,7 +95356,7 @@
       "threads"
     ],
     "scheduledAt": "2027-01-02T12:56:00.798Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2027-01-02T07:56:01.352Z",
     "approved": true,
@@ -95376,7 +95376,8 @@
       "checkedAt": "2027-01-02T07:55:58.793Z",
       "pattern": "C"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-hongdae-nightlife-and-youth-culture-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-hongdae-nightlife-and-youth-culture-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "53306590805/1"
   },
   {
     "id": "1626ab76-9ed9-44d2-a735-1ee13179131b",
