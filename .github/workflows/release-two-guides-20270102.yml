@@ -40,6 +40,17 @@ jobs:
               require(file(path)['last_commit_id']==sha and not file(path.replace('/drafts/','/posts/')),'Already moved or changed')
           runs=api('/pipelines?ref=main&per_page=10')
           require(all(p['status'] in ('success','failed','skipped','canceled') for p in runs),'Other pipeline active')
+          entries={"korea-changgyeonggung-palace-in-seoul-the-9-pm-closing-the-1-000-won-ticket-the-monday-closure-and-the-hyehwa-station-approach":{"key":"changgyeong-0102","prepared":True,"label":"Wikimedia Commons","author":"Rtflakfizer","alt":"Changgyeonggung Palace in Seoul","source":"https://commons.wikimedia.org/wiki/File:Changgyeong_Palace,_Seoul.jpg","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","cover_caption":"Changgyeonggung Palace in Seoul. Photo by Rtflakfizer, CC BY-SA 4.0. Resized for web.","downloads":["https://upload.wikimedia.org/wikipedia/commons/a/ad/Changgyeong_Palace%2C_Seoul.jpg","https://upload.wikimedia.org/wikipedia/commons/a/ad/Changgyeong_Palace,_Seoul.jpg"]},"korea-national-folk-museum-of-korea-in-seoul-free-entry-the-5-pm-winter-closing-tuesday-opening-and-the-anguk-station-walk":{"key":"folk-seoul-0102","prepared":True,"label":"Wikimedia Commons","author":"Ethan Doyle White","alt":"Exterior of the National Folk Museum of Korea in Seoul","source":"https://commons.wikimedia.org/wiki/File:External_View_of_the_National_Folk_Museum_of_Korea,_Seoul.jpg","license":"CC BY-SA 4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","cover_caption":"Exterior of the National Folk Museum of Korea in Seoul. Photo by Ethan Doyle White, CC BY-SA 4.0. Resized for web.","downloads":["https://upload.wikimedia.org/wikipedia/commons/9/94/External_View_of_the_National_Folk_Museum_of_Korea%2C_Seoul.jpg","https://upload.wikimedia.org/wikipedia/commons/9/94/External_View_of_the_National_Folk_Museum_of_Korea,_Seoul.jpg"]}}
+          manifest='automation/editorial-covers.json'
+          prev=file(manifest)
+          covers=json.loads(base64.b64decode(prev['content']))
+          for slug,item in entries.items():
+              require(slug not in covers or covers[slug]==item,'Cover changed')
+              covers[slug]=item
+          payload={'branch':'main','commit_message':'Add credited Wikimedia Commons covers for Changgyeonggung and National Folk Museum','last_commit_id':prev['last_commit_id'],'content':json.dumps(covers,ensure_ascii=False,indent=2)+'\n'}
+          if any(k not in json.loads(base64.b64decode(prev['content'])) for k in entries):
+              change=req.Request(base+'/repository/files/'+url.quote(manifest,safe=''),method='PUT',data=json.dumps(payload).encode(),headers={'PRIVATE-TOKEN':os.environ['BLOG_REPO_PAT'],'Content-Type':'application/json'})
+              with req.urlopen(change,timeout=30) as r: print('Cover manifest',r.status,flush=True)
           print('Checked both drafts. Starting scheduled publication once.',flush=True)
           api(schedule+'/play','POST')
           for i in range(50):
@@ -50,5 +61,5 @@ jobs:
               print(p['web_url'],p['status'],flush=True)
               if p['status'] in ('success','failed','canceled','skipped'):break
           for path in expected:
-              print(path,'published path',bool(file(path.replace('/drafts/','/posts/'))))
+              require(file(path.replace('/drafts/','/posts/')),path+' still held')
           PY
