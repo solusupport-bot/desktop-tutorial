@@ -95437,5 +95437,71 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-useful-travel-apps.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "9e33d698-8594-4e8a-8a8f-3c4e5977a7ac",
+    "text": "Is the gate at Changgyeonggung Palace still open after 8 pm?\n\nNo—last admission is 20:00 and the palace closes at 21:00; entry costs ₩1,000 per person.\n\nRemember, it’s closed every Monday, and if Monday is a holiday it skips the next business day. Bring cash for the ₩1,000 ticket and use subway; there’s no parking at the palace. Did you ever get turned away at the gate because of the time? Open the Land in Korea link in my profile for more.\n\n🇯🇵 チョンギョンゴン宮の門は20時まで開いていますが、21時閉鎖です。入場料は1,000ウォンです。\n\n🇨🇳 昌庆宫的门口在20:00后仍然开放，但21:00关闭。门票价格是每人1000韩元。\n\n🇹🇼 昌慶宮的門口在20:00後仍然開放，但21:00關閉。門票費用是每人1000韓元。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798903549517-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798903549517-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2027-01-02T21:47:13.853Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2027-01-02T15:25:50.992Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/ga2e46978b8286d15865390c7ad16487892a7edb6a96657f712951048e42ee428184400a95a41b2f6b59b565f3424cfe01cba4499c81ae653cf2c0e53aadc3df1_1280.jpg#pixabay=7455905"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Changgyeonggung Palace in Seoul: the 9 pm closing, the 1,000 won ticket, the Monday closure, and the Hyehwa Station approach",
+    "qualityGate": {
+      "pass": true,
+      "reason": "Relevant, factually accurate, natural language and useful for travelers",
+      "model": "groq",
+      "checkedAt": "2027-01-02T15:25:42.396Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-changgyeonggung-palace-in-seoul-the-9-pm-closing-the-1-000-won-ticket-the-monday-closure-and-the-hyehwa-station-approach.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "0ff50e72-be8b-4ce6-9d50-ef7de53ec2c9",
+    "text": "I'm at Anguk Station and see the National Folk Museum closes at 5 pm in winter—can I still get inside?\n\nFrom Nov to Feb it’s open 09:00‑17:00, and you may enter up to an hour before closing, so latest entry is 16:00.\n\nFree English docent tours run Mon & Fri at 10:30 & 14:30, Wed at 14:30, Thu & Sun at 10:30 – grab a spot for a guided walk. Hall 1 stays closed for redesign until 21 Dec 2026, and the outdoor exhibit isn’t open on weekends or public holidays. Did you ever miss the last entry time at a Korean museum? Open the Land in Korea link in our profile for more details. 📷 AI-generated image\n\n🇯🇵 アングク駅で国民文化財博物館が閉館時間が5時で、冬は閉館時間が5時で、入館が可能ですか？\n\n🇨🇳 我在安国站看到国民文化财博物馆的闭馆时间是5点，冬季闭馆时间是17:00，能否在此时间入馆？\n\n🇹🇼 我在安國站看到國民文化財博物館的閉館時間是5點，冬季閉館時間是17:00，能否在此時間入館？",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798903590712-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798903590712-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2027-01-03T00:17:13.853Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2027-01-02T15:26:32.014Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798903585121.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "National Folk Museum of Korea in Seoul: free entry, the 5 pm winter closing, Tuesday opening, and the Anguk Station walk",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 관련된 내용이 모두 포함되어 있고, 문장이 자연스럽고 사실도 신뢰할 수 있어 여행 정보로 충분히 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2027-01-02T15:26:29.543Z",
+      "pattern": "O"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-national-folk-museum-of-korea-in-seoul-free-entry-the-5-pm-winter-closing-tuesday-opening-and-the-anguk-station-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
