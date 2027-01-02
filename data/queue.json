@@ -95535,5 +95535,38 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-national-folk-museum-of-korea-in-seoul-free-entry-the-5-pm-winter-closing-tuesday-opening-and-the-anguk-station-walk.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "d364b293-6907-4b03-a5c1-57f2e54b55ea",
+    "text": "Don't plan a KTX ride to Jeju yet if you think there's a train.\n\nJeju has zero rail connection to the mainland, so flying is the only practical option, and Gimpo‑Jeju is one of the busiest domestic air routes.\n\nFor Seoul‑Busan, KTX often matches door‑to‑door travel time once you add airport security and transfers. Always add at least an hour for airport checks when comparing flight vs. train travel times. Did this confuse you too? Open the Land in Korea link in my profile for the full guide. 📷 AI-generated image\n\n🇯🇵 ジェジュ島と本土との鉄道はありません。\n\n🇨🇳 济州岛和大陆之间没有铁路连接，飞机是唯一的实用选项。\n\n🇹🇼 濟州島與大陸之間沒有鐵路連接，飛機是唯一的實用選項。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798919676959-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798919676959-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2027-01-03T03:24:37.754Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2027-01-02T19:54:38.366Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798919669600.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Domestic flights vs. KTX for Jeju and long-distance trips",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 일치하고 내용이 자연스럽게 구성되어 있으며 사실 주장도 과장되지 않아 여행 콘텐츠로 충분히 유용합니다.",
+      "model": "groq",
+      "checkedAt": "2027-01-02T19:54:36.145Z",
+      "pattern": "A"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-domestic-flights-vs-ktx-for-jeju-and-long-distance-trips.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
