@@ -172,7 +172,12 @@ if bundle.is_file():
             if line.startswith(("description:","title:","##","- [")):continue
             cleaned=words(re.sub(r"https?://[^) ]+"," ",line)).split()
             if len(cleaned)>=12:matches.append(" ".join(cleaned[:12]))
-        if not any(s in live.get(slug,"") for s in matches):misses.append(slug)
+        if not any(s in live.get(slug,"") for s in matches):
+            if not re.fullmatch("[a-z0-9-]+",slug) or len(misses)>3:
+                misses.append(slug)
+                continue
+            fresh=public_get("https://landinkorea.com/posts/"+slug+"?revision=641ed34f")
+            if fresh.get("status")!=200 or not any(s in words(" ".join(parse_public(fresh).text)) for s in matches):misses.append(slug)
     result["revisions"]={"publicMatches":len(candidates)-len(misses),"misses":misses}
     print("REVISION_CHECK",json.dumps(result["revisions"]),flush=True)
 images=set();missing=[];dates={}
