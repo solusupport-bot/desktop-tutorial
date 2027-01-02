@@ -590,6 +590,40 @@
         "Representative image rights, channel-specific UTM public click path and attributable visits/product clicks unverified"
       ],
       "nextAction": "Keep prepared only. Verify an existing approved dedicated account/collection, licensed representative media and individual-guide UTM before one test. Do not create accounts, grant persistent scopes, use personal/private collections or spend."
+    },
+    {
+      "channel": "blogger",
+      "reviewedAtKST": "2027-01-02T09:06:26+09:00",
+      "previousDailyCandidate": "raindrop_public_collections",
+      "status": "prepared_not_connected",
+      "officialAutomation": "Official Blogger API v3 posts.insert supports blogId, HTML content and isDraft, returns post ID/URL, and requires existing author authority plus OAuth blogger scope. Content Policy prohibits spam and copyright misuse; do not syndicate duplicate full guides or misleading traffic bait.",
+      "travelAudience": "Public travel summaries are possible; existing Land in Korea readership and incremental discovery unverified.",
+      "cost": "Blogspot hosting and built-in analytics documented on official overview; current free API/account quota and eligibility unverified. No spend or custom domain.",
+      "account": "No verified dedicated Land in Korea Blogger blogId or existing approved posting connection in accessible configuration. No account created or persistent OAuth scope granted.",
+      "sourceFeed": "151 public guides observed. Current Gwangjang Threads links to the specific Gwangjang guide and retains situation_v1 UTM on arrival. Blogger-specific representative image rights, account and public click path remain unverified.",
+      "tracking": {
+        "proposedUtmSource": "blogger",
+        "proposedUtmMedium": "social",
+        "proposedUtmCampaign": "guide_discovery",
+        "visits": null,
+        "productClicks": null
+      },
+      "firstPublication": {
+        "id": null,
+        "publicUrl": null,
+        "status": "not_attempted"
+      },
+      "sources": [
+        "https://developers.google.com/blogger/docs/3.0/reference/posts/insert",
+        "https://www.blogger.com/about/",
+        "https://www.blogger.com/content-policy"
+      ],
+      "blockers": [
+        "Dedicated brand blog and existing author/OAuth authority unverified",
+        "Travel audience and free allowance unverified",
+        "Channel-specific media rights, public UTM click path and attributable visits/product clicks unverified"
+      ],
+      "nextAction": "Keep prepared only until an existing approved dedicated blog, rights and quota are verified; then use one original summary through supported API and verify its ID/public URL/UTM. No account creation, new persistent scopes, full-guide duplicate publication or private/group sends."
     }
   ]
 }
