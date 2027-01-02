@@ -95173,8 +95173,13 @@
       "mastodon"
     ],
     "scheduledAt": "2027-01-02T05:14:07.753Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "mastodon": {
+        "id": "117890815618717893",
+        "url": "https://mastodon.social/@landinkorea/117890815618717893"
+      }
+    },
     "createdAt": "2027-01-02T03:28:30.932Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -95194,7 +95199,8 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=mastodon&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "53259771822/1"
+    "claimRun": "53259771822/1",
+    "processedAt": "2027-01-02T06:24:50.833Z"
   },
   {
     "id": "56c815c7-f5a2-4e35-818d-1fef9dac62b0",
