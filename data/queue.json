@@ -95227,5 +95227,43 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-ttareungyi-seoul-s-public-bike-buying-a-pass-as-a-visitor-and-riding-the-han-river-paths.html?utm_source=tumblr&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "3b751417-eebc-4b08-ae71-fbc8789a23e0",
+    "text": "You’re at Incheon Airport with a big suitcase and wonder which ride gets you to Seoul fastest.\n\nThe AREX express train costs ₩13,000 and arrives at Seoul Station in 43 minutes.\n\nIf you’re on a budget, the all‑stop AREX is only ₩4,150–₩4,750 but adds about 16 minutes. Heavy bags are easier on the N6701 limousine bus (₩18,000, ~60 min) since it drops near hotels. Which option fits your travel style? Tap the Land in Korea link in my profile for full details.\n\n🇯🇵 仁川空港で大きな鞄を持って、ソウルへどの乗車券が一番速いのか?\n\n🇨🇳 仁川机场你带着大行李想知道哪种车票可以快速到达首尔。AREX快速列车票价为人民币13,000元，到达首尔站需要43分钟。如果你是-budget，全部站点的AREX票价为人民币4,150-4,750元，需要约16分钟。\n\n🇹🇼 仁川機場你帶著大行李想知道哪種車票可以快速到達首爾。AREX快速列車票價為人民幣13,000元，到達首爾站需要43分鐘。如果你是-budget，全部站點的AREX票價為人民幣4,150-4,750元，需要約16分鐘。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798867123194-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798867123194-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2027-01-02T10:17:10.981Z",
+    "status": "rejected",
+    "results": {},
+    "createdAt": "2027-01-02T05:18:45.496Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://pixabay.com/get/gaf0837f329bd965b4988731c121d6f8446e8b2923265820c3c7db81e360ff1c79e3b3b8724f39a055ad6c69ff9716b0bccb7f8eb57e878bf6e0c4494e089f90d_1280.jpg#pixabay=7996479"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Airport transfer options",
+    "qualityGate": {
+      "pass": false,
+      "reason": "후킹-마무리 불일치/반응 유도 부족: threads: payoff - does not explicitly state which ride is fastest, only lists options without a clear conclusion | threads: reaction - missing engagement prompt, only link CTA",
+      "failedPlatforms": [
+        "threads"
+      ],
+      "model": "groq",
+      "pattern": "O",
+      "checkedAt": "2027-01-02T05:18:43.194Z"
+    },
+    "rejectedBy": "auto-quality-gate",
+    "rejectedAt": "2027-01-02T05:18:45.471Z",
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
