@@ -1,0 +1,54 @@
+name: Release two reviewed guides on 2027-01-02
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-two-guides-20270102.yml']
+permissions: {}
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Verify exact drafts and run the existing GitLab schedule once
+        env:
+          BLOG_REPO_PAT: ${{ secrets.BLOG_REPO_PAT }}
+        run: |
+          python3 - <<'PY'
+          import json,os,urllib.request as req,urllib.parse as url,urllib.error as err,base64,time
+          base='https://gitlab.com/api/v4/projects/land-in-korea%2Fland-in-korea-blog'
+          def api(path,method='GET',missing=False):
+              request=req.Request(base+path,method=method,headers={'PRIVATE-TOKEN':os.environ['BLOG_REPO_PAT']})
+              try:
+                  with req.urlopen(request,timeout=25) as r:return json.load(r)
+              except err.HTTPError as e:
+                  if missing and e.code==404:return None
+                  raise
+          def file(path):
+              return api('/repository/files/'+url.quote(path,safe='')+'?ref=main',missing=True)
+          expected={"content/drafts/korea-changgyeonggung-palace-in-seoul-the-9-pm-closing-the-1-000-won-ticket-the-monday-closure-and-the-hyehwa-station-approach.md":"b91b229d92ecf6fc69a522d0c483121e0d29cad4","content/drafts/korea-national-folk-museum-of-korea-in-seoul-free-entry-the-5-pm-winter-closing-tuesday-opening-and-the-anguk-station-walk.md":"78944a040aefc917626dab29b9327cb42278881d"}
+          def require(ok,reason):
+              if not ok:raise SystemExit(reason)
+          require(time.time()<1798901400,'Release window closed')
+          schedule='/pipeline_schedules/4525847'
+          info=api(schedule)
+          require(info['active'] and info['ref'] in ['main','refs/heads/main'],'Unexpected schedule')
+          pending=file('automation/pending-publication.txt')
+          require(not pending or not base64.b64decode(pending['content']).strip(),'Another release is pending')
+          files=api('/repository/tree?path=content%2Fdrafts&ref=main&per_page=100')
+          require(len(files)<100 and {f['path'] for f in files if f['type']=='blob' and f['name'].endswith('.md') and f['name']!='README.md'}==set(expected),'Draft list changed')
+          for path,sha in expected.items():
+              require(file(path)['last_commit_id']==sha and not file(path.replace('/drafts/','/posts/')),'Already moved or changed')
+          runs=api('/pipelines?ref=main&per_page=10')
+          require(all(p['status'] in ('success','failed','skipped','canceled') for p in runs),'Other pipeline active')
+          print('Checked both drafts. Starting scheduled publication once.',flush=True)
+          api(schedule+'/play','POST')
+          for i in range(50):
+              time.sleep(10)
+              fresh=[p for p in api('/pipelines?ref=main&per_page=10') if p['id']>runs[0]['id'] and p.get('source')=='schedule']
+              if not fresh:continue
+              p=fresh[-1]
+              print(p['web_url'],p['status'],flush=True)
+              if p['status'] in ('success','failed','canceled','skipped'):break
+          for path in expected:
+              print(path,'published path',bool(file(path.replace('/drafts/','/posts/'))))
+          PY
