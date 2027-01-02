@@ -131,6 +131,20 @@ def public_get(url):
 def parse_public(page):
     parser=PublicHTML();parser.feed(page.get("html",""));return parser
 guides=public_get("https://landinkorea.com/guides")
+# Compare the newest queue entries with the actual public destinations.
+recent_checks=[]
+with open("data/topic_blog_links.json", encoding="utf-8") as stream:
+    recent_slugs=list(dict.fromkeys(json.load(stream).values()))[-3:]
+for slug in recent_slugs:
+    if not isinstance(slug,str) or not __import__("re").fullmatch("[a-z0-9-]+",slug):continue
+    target="https://landinkorea.com/posts/"+slug+".html"
+    page=public_get(target)
+    html=page.get("html","").lower()
+    recent_checks.append({"slug":slug,"http":page.get("status"),"sameUrl":page.get("finalUrl")==target,
+                          "hasHeading":"<h1" in html,"listed":slug+".html" in guides.get("html",""),
+                          "locations":[folder for folder in ("content/posts","content/drafts") if folder+"/"+slug+".md" in result.get(folder,{}).get("paths",[])]})
+result["recentChecks"]=recent_checks
+print("QUEUE_CHECK "+json.dumps({"recent":recent_checks,"schedules":result.get("schedules"),"pipelines":result.get("pipelines",{}).get("items",[])[:3]}),flush=True)
 parser=parse_public(guides)
 urls=sorted(set(urljoin(guides["url"],u).split("?")[0].split("#")[0] for u in parser.links if urlparse(urljoin(guides["url"],u)).netloc=="landinkorea.com" and urlparse(urljoin(guides["url"],u)).path.startswith("/posts/")))
 with ThreadPoolExecutor(max_workers=12) as pool:posts=list(pool.map(public_get,urls))
