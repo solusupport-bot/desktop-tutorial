@@ -18,7 +18,7 @@ const { fetchKoreaTravelTopics } = require('../lib/ingestion/korea_travel');
 const { loadTopicSlugs, saveTopicSlugs } = require('../lib/ingestion/topic_blog_links');
 const { pushBlogPost, listExistingSlugs } = require('../lib/publishing/blog_repo');
 const { blogContentQueue } = require('../lib/scheduler/prewritten_content');
-const { checkPostQuality, checkReviews, checkPublishable } = require('../lib/publishing/blog_quality');
+const { checkPostQuality, checkReviews, checkPublishable, contentHash } = require('../lib/publishing/blog_quality');
 const { addReviews } = require('../lib/publishing/ai_review');
 
 // 알려진 12개 주제의 카테고리는 사람이 직접 정한 값을 그대로 쓰고, 앞으로
@@ -147,7 +147,8 @@ const main = async () => {
     }
     const problems = checkPublishable(generated);
     if (problems.length) {
-      const issues = (generated.reviews || []).filter((r) => !r.pass).flatMap((r) => r.issues || []);
+      const currentHash = contentHash(generated);
+      const issues = (generated.reviews || []).filter((r) => r && r.hash === currentHash && r.pass === false).flatMap((r) => r.issues || []);
       log.err(`"${topic.source}" 발행 차단: ${[...problems, ...issues].join(', ')}`);
       continue;
     }
@@ -175,7 +176,7 @@ const main = async () => {
       process.exitCode = 1;
     }
   } else {
-    log.ok(`새 블로그 글 ${created}건 land-in-korea-blog에 푸시 완료 — blog-build.yml이 이어서 이미지까지 채워 배포합니다.`);
+    log.ok(`GitLab에 블로그 초안 ${created}건 등록 완료 — 공개 발행은 GitLab 예약 작업의 검증 결과로 확인하세요.`);
   }
 
   // 재고 = "주제만 있는 것"이 아니라 "기준을 통과한 사전 작성 글이 준비된 것"만 센다.
