@@ -95418,8 +95418,38 @@
       "threads"
     ],
     "scheduledAt": "2027-01-02T16:00:00.000Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18128181523939189",
+        "linkReplyId": "18380132275215576",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18000963207098420"
+          },
+          {
+            "part": 3,
+            "id": "18127349368985293"
+          },
+          {
+            "part": 4,
+            "id": "18088235603344079"
+          },
+          {
+            "part": 5,
+            "id": "18113891453528083"
+          },
+          {
+            "part": 6,
+            "id": "18518566447099066"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "situation_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-useful-travel-apps.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=situation_v1"
+      }
+    },
     "createdAt": "2027-01-02T11:17:42.255Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -95437,7 +95467,8 @@
       "pattern": "O"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-useful-travel-apps.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "53327734419/1"
+    "claimRun": "53327734419/1",
+    "processedAt": "2027-01-02T17:17:15.733Z"
   },
   {
     "id": "9e33d698-8594-4e8a-8a8f-3c4e5977a7ac",
