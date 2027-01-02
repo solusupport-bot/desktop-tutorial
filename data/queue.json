@@ -95356,8 +95356,38 @@
       "threads"
     ],
     "scheduledAt": "2027-01-02T12:56:00.798Z",
-    "status": "claimed",
-    "results": {},
+    "status": "published",
+    "results": {
+      "threads": {
+        "id": "18110896553458513",
+        "linkReplyId": "18113304191212966",
+        "replyIds": [
+          {
+            "part": 2,
+            "id": "18463388308121130"
+          },
+          {
+            "part": 3,
+            "id": "18093759992287481"
+          },
+          {
+            "part": 4,
+            "id": "17915013543600812"
+          },
+          {
+            "part": 5,
+            "id": "18459425818126594"
+          },
+          {
+            "part": 6,
+            "id": "18123809902790450"
+          }
+        ],
+        "expectedReplies": 5,
+        "openingVariant": "question_v1",
+        "guideUrl": "https://landinkorea.com/posts/korea-hongdae-nightlife-and-youth-culture-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post&utm_content=question_v1"
+      }
+    },
     "createdAt": "2027-01-02T07:56:01.352Z",
     "approved": true,
     "factCheckStatus": "pending",
@@ -95377,7 +95407,8 @@
       "pattern": "C"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-hongdae-nightlife-and-youth-culture-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
-    "claimRun": "53306590805/1"
+    "claimRun": "53306590805/1",
+    "processedAt": "2027-01-02T14:17:13.853Z"
   },
   {
     "id": "1626ab76-9ed9-44d2-a735-1ee13179131b",
