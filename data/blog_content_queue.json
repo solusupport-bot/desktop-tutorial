@@ -6164,6 +6164,24 @@
           "Incorrect fact: The post states 'It is a planned heritage site, not a neighborhood where people live.' This is factually wrong. Namsangol Hanok Village is a living traditional neighborhood where approximately 60 local residents still inhabit the reconstructed houses. While it is a preserved heritage site, it is distinctly a residential neighborhood, unlike the description which implies it is solely for tourist viewing/historical display without inhabitants, contradicting well-established facts about the site's dual role as a heritage zone and community."
         ],
         "at": "2027-01-01T03:29:02.103Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "d81441d0e7e19dc772c9affec5b8a973bb10e075e7a3910059642bc1e8042ef9",
+        "pass": false,
+        "issues": [
+          "The post contains a factual error regarding the reason for the time capsule's burial. It states: 'The capsule was buried in 1994 to mark the 600th anniversary of Seoul as the capital'. However, Seoul was established as a capital in 1394, making 1994 only the 600th anniversary. Verified source facts do not support the '600th anniversary' claim (they only mention the burial date and the 2394 reopening date). Furthermore, burying a capsule in 1994 to be opened in 2394 is exactly 400 years later, which aligns with the '400 years later' statement, but the *reason* cited (600th anniversary) is chronologically inconsistent with the 2394 date if the anniversary was the starting point for a 400-year lock, or it implies a different historical anchor not supported by the provided sources which only confirm the 1994 burial date and 2394 reopening."
+        ],
+        "at": "2027-01-02T12:08:23.859Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "d81441d0e7e19dc772c9affec5b8a973bb10e075e7a3910059642bc1e8042ef9",
+        "pass": false,
+        "issues": [
+          "The claim \"The traditional garden is listed as open 24 hours\" (and \"The garden never closes\") is not supported by the verified source facts and is likely inaccurate."
+        ],
+        "at": "2027-01-02T12:08:29.517Z"
       }
     ]
   },
@@ -6241,6 +6259,16 @@
           "\"the octagonal nine-story stone pagoda in the courtyard is a National Treasure\" – the pagoda at Woljeongsa is a designated Treasure, not a National Treasure, making this specific claim inaccurate."
         ],
         "at": "2027-01-02T03:29:57.498Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "a4791ad337de7779c71d82686682ab043f0f66501968f3af88fe41f0b6a7c2f0",
+        "pass": false,
+        "issues": [
+          "States 'Pets are not allowed' citing that the trail is inside Odaesan National Park, but verified evidence specifies 'Pets are not allowed in the national park' specifically, whereas Woljeongsa Temple and its immediate forest trail are typically outside the strict national park boundary (in Odaesan Provincial Park or buffer zones) and often permit pets on leash, making the blanket prohibition inaccurate for the specific spot described without further qualification.",
+          "Duplicates existing post 'Hiking in Korea Like a Local - Subway Peaks and Closures' in terms of subject (winter hiking/gear) and angle (practical tips including crampons/traction spikes), though the primary subject is distinct, the heavy reliance on generic gear advice that is already covered undermines uniqueness."
+        ],
+        "at": "2027-01-02T12:08:54.877Z"
       }
     ]
   },
@@ -6300,6 +6328,15 @@
           "The body states 'The second bridge, Gwangtonggyo, is a rebuilt Joseon-era stone bridge.' This contains multiple factual errors for the Cheonggyecheon context; the second bridge from Cheonggye Plaza is Gilsutgyo (or Samilgyo, which is the first full 'visitor' bridge often cited), Gwangtonggyo is not the second, and 'Gwangtonggyo' is not a standard name on the main route (likely a hallucination of Gilsutgyo or confusion with a different bridge), making the specific factual claim incorrect."
         ],
         "at": "2027-01-01T03:31:06.824Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "9e07a2646da1abdbae120edf38af8ede2443911120cb694787e139e8a64267cf",
+        "pass": false,
+        "issues": [
+          "Factual inaccuracy regarding geography/adjacency: The text states the stream 'passes the Sewoon area and continues toward Majeongyo, where it reaches the Gwangjang Market district'. In reality, Gwangjang Market is located in the Jongno district, immediately east of Cheonggye Plaza (north of Samilgyo/Naejeonggyo), while the Sewoon district is west of Cheonggye Plaza (between the plaza and City Hall/Gwanghwamun). The stream does not pass Sewoon to reach Gwangjang from the Plaza start point; it moves east directly to Gwangjang, and Sewoon is to the west/behind the starting point."
+        ],
+        "at": "2027-01-02T12:11:29.436Z"
       }
     ]
   }
