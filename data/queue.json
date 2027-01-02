@@ -95312,5 +95312,38 @@
       "pattern": "A"
     },
     "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+  },
+  {
+    "id": "9b688536-64f9-4dee-9db0-ce7cec1d3863",
+    "text": "Visiting Hongdae on a Saturday afternoon and expecting clubs to be alive?\n\nAfter 6 PM the clubs stay quiet; the real vibe kicks off around 7 PM at Hongdae Playground.\n\nArrive early to browse daytime street art and indie shops before the night crowds arrive. Don’t plan dinner before 8 PM; many weekend restaurants open later. What time will you hit Hongdae? Open the Land in Korea link in my profile for more. 📷 AI-generated image\n\n🇯🇵 香港大学の夜は7時以降から始まる。\n\n🇨🇳 香港大学周末的夜生活从晚上7点开始。\n\n🇹🇼 香港大學周末的夜生活從晚上7點開始。",
+    "imageUrl": "https://landinkorea.com/sns-media/images/1798876560021-v0-0.jpg",
+    "imageUrls": [
+      "https://landinkorea.com/sns-media/images/1798876560021-v0-0.jpg"
+    ],
+    "platforms": [
+      "threads"
+    ],
+    "scheduledAt": "2027-01-02T12:56:00.798Z",
+    "status": "pending",
+    "results": {},
+    "createdAt": "2027-01-02T07:56:01.352Z",
+    "approved": true,
+    "factCheckStatus": "pending",
+    "reviewedBy": null,
+    "reviewedAt": null,
+    "sourceImageUrls": [
+      "https://landinkorea.com/sns-media/images/ai-1798876552742.jpg"
+    ],
+    "sourceVideoUrl": null,
+    "videoAttribution": null,
+    "topic": "Hongdae nightlife and youth culture district",
+    "qualityGate": {
+      "pass": true,
+      "reason": "주제와 맞는 내용이며 자연스럽고 신뢰할 수 있는 정보를 제공하므로 통과합니다.",
+      "model": "groq",
+      "checkedAt": "2027-01-02T07:55:58.793Z",
+      "pattern": "C"
+    },
+    "blogUrl": "https://landinkorea.com/posts/korea-hongdae-nightlife-and-youth-culture-district.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
   }
 ]
