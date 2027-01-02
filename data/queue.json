@@ -95291,7 +95291,7 @@
       "threads"
     ],
     "scheduledAt": "2027-01-02T10:17:10.981Z",
-    "status": "pending",
+    "status": "claimed",
     "results": {},
     "createdAt": "2027-01-02T06:26:04.514Z",
     "approved": true,
@@ -95311,7 +95311,8 @@
       "checkedAt": "2027-01-02T06:25:54.420Z",
       "pattern": "A"
     },
-    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post"
+    "blogUrl": "https://landinkorea.com/posts/korea-airport-transfer-options.html?utm_source=threads&utm_medium=social&utm_campaign=auto_post",
+    "claimRun": "53287245230/1"
   },
   {
     "id": "9b688536-64f9-4dee-9db0-ce7cec1d3863",
