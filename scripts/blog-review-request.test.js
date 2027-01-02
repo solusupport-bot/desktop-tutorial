@@ -69,3 +69,24 @@ test('retry hints in milliseconds are parsed without shortening Retry-After', ()
   assert.equal(parse({headers:{get:()=> '2'}},'try again in 500ms'),2000);
   assert.equal(parse({},'try again in 17.79s.'),17790);
 });
+
+test('two short 429s wait and recover without changing a verdict', async () => {
+  const {sandbox}=harness(()=>({}));
+  const delays=[];
+  sandbox.setTimeout=(fn,ms)=>{ delays.push(ms); fn(); };
+  let calls=0;
+  sandbox.fetch=async()=>++calls<3 ? {status:429,json:async()=>({error:{message:'try again in 1.245s'}})} : {status:200,ok:true,json:async()=>({pass:false})};
+  const request=vm.runInNewContext('requestVerdict',sandbox);
+  assert.equal((await request('test',{})).pass,false);
+  assert.deepEqual(delays,[2245,2245]);
+});
+test('a long quota limit defers, malformed output retries once only',async()=>{
+  const {sandbox}=harness(()=>({}));
+  const request=vm.runInNewContext('requestVerdict',sandbox);
+  let calls=0;
+  sandbox.fetch=async()=>({status:429,json:async()=>({error:{message:'try again in 3m'}})});
+  await assert.rejects(request('long',{}),/보류/);
+  sandbox.fetch=async()=>{calls++;return {status:400,json:async()=>({error:{code:'json_validate_failed'}})};};
+  await assert.rejects(request('broken',{}),/실패/);
+  assert.equal(calls,2);
+});
