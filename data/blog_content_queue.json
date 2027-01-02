@@ -5814,6 +5814,13 @@
           "Factual inaccuracy: States 'KTO traces this site to Suganggung, built in 1418 for the retired King Taejong.' Verified fact 1 states 'Sejong built Suganggung for Taejong'. The palace was originally built by King Sejong for his father Taejong, not 'for the retired King Taejong' in a way that implies Taejong built it or that the date 1418 is the sole anchor without context of Sejong's agency more clearly. More critically, the text says 'In 1483, King Seongjong expanded the palace... and gave it the name Changgyeonggung.' Verified fact 1 states 'Seongjong renamed it'. While this part is close, the attribution of the initial build needs care. However, the most significant error is likely the claim 'The main gate and main hall face east, unlike the south-facing layout of other palaces.' The main entrance (Honghwamun) faces South (towards the palace complex, which is east of Gyeongbokgung but the gate itself faces south towards the streets/venue). Changgyeonggung is located to the *east* of Gyeongbokgung. The claim that the main gate faces East is geographically/logically incorrect for a palace entrance which typically faces the main axis (South). Actually, Honghwamun faces South. The Palace is generally South-facing. This is a distinct factual error."
         ],
         "at": "2026-12-30T03:31:47.802Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "f8c5274e1b79a7309bb007d59c496feb633ad0f8b833318e375591f3f5666fff",
+        "pass": true,
+        "issues": [],
+        "at": "2027-01-02T12:16:06.575Z"
       }
     ]
   },
@@ -6111,6 +6118,20 @@
           "It states a specific fact that is wrong for Korea as of 2026: 'Seollal falls on February 7, 2027, so that date is closed.' The Lunar New Year in 2027 is February 6, not February 7. (Verified fact: Seollal is a holiday, but the specific date cited is incorrect.)"
         ],
         "at": "2027-01-01T03:29:01.387Z"
+      },
+      {
+        "reviewer": "qwen/qwen3.8-27b",
+        "hash": "7475826335b8b785854c4c60c9556bf804e1a1588207491a10f8a1396c2be8ad",
+        "pass": true,
+        "issues": [],
+        "at": "2027-01-02T12:18:45.320Z"
+      },
+      {
+        "reviewer": "openai/gpt-oss-120b",
+        "hash": "7475826335b8b785854c4c60c9556bf804e1a1588207491a10f8a1396c2be8ad",
+        "pass": true,
+        "issues": [],
+        "at": "2027-01-02T12:20:37.696Z"
       }
     ]
   },
